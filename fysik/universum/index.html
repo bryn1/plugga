@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universum Åk 7 - Pluggportal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0b0f19;
+            color: #f8fafc;
+            background-image: 
+                radial-gradient(white, rgba(255,255,255,.2) 2px, transparent 4px),
+                radial-gradient(white, rgba(255,255,255,.15) 1px, transparent 3px),
+                radial-gradient(white, rgba(255,255,255,.1) 2px, transparent 4px);
+            background-size: 550px 550px, 350px 350px, 250px 250px;
+            background-position: 0 0, 40px 60px, 130px 270px;
+        }
+
+        /* 3D Flip-effekt för Flashcards */
+        .perspective-1000 {
+            perspective: 1000px;
+        }
+        .transform-style-3d {
+            transform-style: preserve-3d;
+            transition: transform 0.6s cubic-bezier(0.4, 0.2, 0.2, 1);
+        }
+        .backface-hidden {
+            backface-visibility: hidden;
+        }
+        .rotate-y-180 {
+            transform: rotateY(180deg);
+        }
+        
+        /* Anpassad scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0f172a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #334155;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #475569;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <!-- Toppnavigering -->
+    <header class="sticky top-0 z-50 bg-slate-900/90 backdrop-blur-md border-b border-slate-800 shadow-lg">
+        <div class="max-w-5xl mx-auto px-4 py-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+                <span class="text-3xl">🌌</span>
+                <div>
+                    <h1 class="text-xl font-extrabold bg-gradient-to-r from-indigo-400 via-purple-400 to-pink-400 bg-clip-text text-transparent">
+                        Universum Åk 7
+                    </h1>
+                    <p class="text-xs text-slate-400">Din kompletta pluggportal inför NO-provet</p>
+                </div>
+            </div>
+
+            <!-- Flikar / Meny -->
+            <nav class="flex bg-slate-800/80 p-1 rounded-xl border border-slate-700 w-full sm:w-auto justify-center">
+                <button onclick="switchTab('las')" id="tab-las" class="tab-btn flex-1 sm:flex-none px-4 py-2 rounded-lg text-sm font-semibold transition-all bg-indigo-600 text-white shadow">
+                    📖 Läs & Lär
+                </button>
+                <button onclick="switchTab('kort')" id="tab-kort" class="tab-btn flex-1 sm:flex-none px-4 py-2 rounded-lg text-sm font-semibold transition-all text-slate-300 hover:text-white">
+                    🗂️ Flashcards
+                </button>
+                <button onclick="switchTab('quiz')" id="tab-quiz" class="tab-btn flex-1 sm:flex-none px-4 py-2 rounded-lg text-sm font-semibold transition-all text-slate-300 hover:text-white">
+                    🎯 Test-quiz
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Huvudinnehåll -->
+    <main class="flex-grow max-w-5xl w-full mx-auto px-4 py-8">
+
+        <!-- SEKTION 1: LÄS & LÄR (Sammanfattningar baserade på provdokumentet) -->
+        <section id="sec-las" class="space-y-6 animate-fade-in">
+            <div class="bg-gradient-to-r from-indigo-900/40 to-purple-900/40 border border-indigo-500/30 rounded-2xl p-6 shadow-xl">
+                <h2 class="text-2xl font-bold text-white mb-2">Att kunna till provet: Universum 🚀</h2>
+                <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                    Den här sidan är skräddarsydd efter ditt provdokument. Läs igenom alla fem punkter och ordlistan nedan, träna sedan på begreppen med <strong>Flashcards</strong> och avsluta med <strong>Test-quizet</strong>!
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Kort 1: Solsystemet & Planeterna -->
+                <article class="bg-slate-900/80 border border-slate-800 hover:border-purple-500/50 transition-colors rounded-2xl p-6 shadow-lg flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="text-3xl bg-slate-800 p-2 rounded-xl">🪐</span>
+                            <h3 class="text-lg font-bold text-purple-300">1. Solsystemet & Planeterna</h3>
+                        </div>
+                        <p class="text-xs text-slate-300 mb-3 bg-slate-800/80 p-3 rounded-xl border border-purple-500/30">
+                            <strong>Minnesramsa:</strong> <em>“<strong>M</strong>amma <strong>V</strong>attnar <strong>J</strong>orden <strong>M</strong>edans <strong>J</strong>ag <strong>S</strong>ätter <strong>U</strong>t <strong>N</strong>ya (<strong>P</strong>lantor).”</em><br>
+                            <span class="text-slate-400 mt-1 block">Merkurius – Venus – Jorden – Mars – Jupiter – Saturnus – Uranus – Neptunus – (Pluto)</span>
+                        </p>
+                        <ul class="space-y-2.5 text-sm text-slate-300">
+                            <li class="flex items-start gap-2">
+                                <span class="text-purple-400 font-bold">•</span>
+                                <span><strong>Stenplaneter (4 inre):</strong> Små planeter med fast yta (Merkurius, Venus, Jorden, Mars). <em>Minst är Merkurius.</em></span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-purple-400 font-bold">•</span>
+                                <span><strong>Asteroidbältet:</strong> Ligger mellan Mars och Jupiter. Består av stora stenar och dvärgplaneter (t.ex. Pluto).</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-purple-400 font-bold">•</span>
+                                <span><strong>Gasjättar (4 yttre):</strong> Stora planeter utan fast yta (Jupiter, Saturnus, Uranus, Neptunus). <em>Störst är Jupiter</em> (har sin röda fläck) och <em>Saturnus</em> har sina ringar.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Kort 2: Solen & Grundämnen -->
+                <article class="bg-slate-900/80 border border-slate-800 hover:border-amber-500/50 transition-colors rounded-2xl p-6 shadow-lg flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="text-3xl bg-slate-800 p-2 rounded-xl">☀️</span>
+                            <h3 class="text-lg font-bold text-amber-300">2. Solen & Grundämnen</h3>
+                        </div>
+                        <ul class="space-y-2.5 text-sm text-slate-300">
+                            <li class="flex items-start gap-2">
+                                <span class="text-amber-400 font-bold">•</span>
+                                <span><strong>Fusion:</strong> Solen består mest av <strong>Väte (H)</strong> och <strong>Helium (He)</strong>. Energi skapas när vätekärnor slås ihop till heliumkärnor (fusion).</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-amber-400 font-bold">•</span>
+                                <span><strong>Skapandet av grundämnen:</strong> Stjärnor bildar tyngre grundämnen via fusion upp till grundämne 26, <strong>Järn</strong>. Tyngre ämnen (t.ex. <strong>Guld och Silver</strong>) kräver en <strong>Supernovaexplosion</strong>.</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-amber-400 font-bold">•</span>
+                                <span><strong>Temperatur:</strong> Ca <strong>15 miljoner grader</strong> i kärnan, men bara ca <strong>6 000 grader</strong> på ytan (därför ser den gul ut).</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-amber-400 font-bold">•</span>
+                                <span><strong>Solfläckar & Protuberanser:</strong> Mindre varma områden på ytan kallas <em>solfläckar</em>. Utbrott som kastar ut partiklar kallas <em>protuberanser</em> – dessa skapar <strong>norrsken</strong> på jorden och kan skada elektronik.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Kort 3: Världsbilder & Ljusår -->
+                <article class="bg-slate-900/80 border border-slate-800 hover:border-indigo-500/50 transition-colors rounded-2xl p-6 shadow-lg flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="text-3xl bg-slate-800 p-2 rounded-xl">🔭</span>
+                            <h3 class="text-lg font-bold text-indigo-300">3 & 4. Världsbilder & Ljusets hastighet</h3>
+                        </div>
+                        <ul class="space-y-2.5 text-sm text-slate-300">
+                            <li class="flex items-start gap-2">
+                                <span class="text-indigo-400 font-bold">•</span>
+                                <span><strong>Geocentrisk världsbild:</strong> Den gamla tron att <em>Jorden</em> är i universums centrum och allt kretsar runt oss.</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-indigo-400 font-bold">•</span>
+                                <span><strong>Heliocentrisk världsbild:</strong> <em>Solen</em> är i centrum av vårt solsystem och planeterna rör sig runt solen.</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-indigo-400 font-bold">•</span>
+                                <span><strong>Nuvarande världsbild (Big Bang):</strong> Universum har inget centrum utan uppstod ur Big Bang och fortsätter att utvidgas (expandera).</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-indigo-400 font-bold">•</span>
+                                <span><strong>Ljusets hastighet:</strong> <strong>300 000 km/s</strong> i rymden. Ett <strong>ljusår</strong> är den <em>sträcka</em> ljuset hinner färdas på ett år.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Kort 4: Stjärnbilder - Karlavagnen & Polstjärnan (Interaktiv!) -->
+                <article class="bg-slate-900/80 border border-slate-800 hover:border-sky-500/50 transition-colors rounded-2xl p-6 shadow-lg flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <div class="flex items-center gap-3">
+                                <span class="text-3xl bg-slate-800 p-2 rounded-xl">✨</span>
+                                <h3 class="text-lg font-bold text-sky-300">5. Karlavagnen & Polstjärnan</h3>
+                            </div>
+                            <button onclick="togglePolstjarnan()" id="btn-polstjarnan" class="text-xs px-3 py-1.5 rounded-lg bg-sky-600 hover:bg-sky-500 text-white font-semibold transition">
+                                Visa hjälplinje ↗
+                            </button>
+                        </div>
+                        <p class="text-xs sm:text-sm text-slate-300 mb-3">
+                            För att hitta <strong>Polstjärnan</strong> (som alltid visar rakt mot norr): Ta avståndet mellan de två bakersta stjärnorna i Karlavagnens "korg" och förläng det <strong>5 gånger uppåt</strong>!
+                        </p>
+                        <!-- Interaktiv SVG Stjärnkarta -->
+                        <div class="bg-slate-950 border border-slate-800 rounded-xl p-2 relative overflow-hidden">
+                            <svg viewBox="0 0 360 190" class="w-full h-auto">
+                                <!-- Bakgrundsstjärnor -->
+                                <circle cx="30" cy="30" r="1" fill="#475569"/>
+                                <circle cx="120" cy="25" r="1.2" fill="#475569"/>
+                                <circle cx="310" cy="40" r="1" fill="#475569"/>
+                                <circle cx="290" cy="150" r="1.5" fill="#475569"/>
+                                <circle cx="60" cy="170" r="1" fill="#475569"/>
+
+                                <!-- Karlavagnens linjer -->
+                                <polyline points="45,135 85,120 125,130 160,145 165,175 215,170 215,135 160,145" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.6"/>
+                                
+                                <!-- Hjälplinje 5x uppåt (dold från början) -->
+                                <g id="polstjarnan-guide" class="opacity-0 transition-opacity duration-500">
+                                    <line x1="215" y1="170" x2="215" y2="30" stroke="#fbbf24" stroke-width="2" stroke-dasharray="4 4"/>
+                                    <text x="223" y="105" fill="#fbbf24" font-size="11" font-weight="bold">5 × avståndet uppåt</text>
+                                    <circle cx="215" cy="25" r="10" fill="none" stroke="#fbbf24" stroke-width="1.5"/>
+                                </g>
+
+                                <!-- Karlavagnens 7 stjärnor -->
+                                <circle cx="45" cy="135" r="3.5" fill="#ffffff"/>
+                                <circle cx="85" cy="120" r="3.5" fill="#ffffff"/>
+                                <circle cx="125" cy="130" r="3.5" fill="#ffffff"/>
+                                <circle cx="160" cy="145" r="3.5" fill="#ffffff"/>
+                                <circle cx="165" cy="175" r="3.5" fill="#ffffff"/>
+                                <!-- De två bakre stjärnorna (Merak & Dubhe) -->
+                                <circle cx="215" cy="170" r="4.5" fill="#38bdf8"/>
+                                <circle cx="215" cy="135" r="4.5" fill="#38bdf8"/>
+
+                                <!-- Polstjärnan -->
+                                <circle cx="215" cy="25" r="5" fill="#fef08a"/>
+                                <text x="230" y="29" fill="#fef08a" font-size="12" font-weight="bold">Polstjärnan (Norr)</text>
+                                <text x="45" y="160" fill="#94a3b8" font-size="11">Karlavagnen</text>
+                            </svg>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Viktiga ord-sektion (Exakt från dokumentet) -->
+            <div class="bg-slate-900/90 border border-slate-800 rounded-2xl p-6 shadow-xl">
+                <h3 class="text-xl font-bold text-pink-300 mb-4 flex items-center gap-2">
+                    <span>📚</span> Viktiga ord & begrepp att kunna utantill
+                </h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-sm">
+                    <div class="bg-slate-800/60 p-4 rounded-xl border border-slate-700/70">
+                        <h4 class="font-bold text-indigo-300 mb-1">Nebulosa</h4>
+                        <p class="text-slate-300 text-xs leading-relaxed">Stora gasmoln i rymden – här föds nya stjärnor.</p>
+                    </div>
+                    <div class="bg-slate-800/60 p-4 rounded-xl border border-slate-700/70">
+                        <h4 class="font-bold text-pink-300 mb-1">Big Bang</h4>
+                        <p class="text-slate-300 text-xs leading-relaxed">Så kallas universums uppkomst (när allt började utvidgas).</p>
+                    </div>
+                    <div class="bg-slate-800/60 p-4 rounded-xl border border-slate-700/70">
+                        <h4 class="font-bold text-amber-300 mb-1">Supernova</h4>
+                        <p class="text-slate-300 text-xs leading-relaxed">En mycket stor ljusstark stjärna (som exploderar och skapar tunga grundämnen som guld och silver).</p>
+                    </div>
+                    <div class="bg-slate-800/60 p-4 rounded-xl border border-slate-700/70">
+                        <h4 class="font-bold text-slate-200 mb-1">Asteroid</h4>
+                        <p class="text-slate-300 text-xs leading-relaxed">Små stenar och stora klippblock i rymden (finns t.ex. i asteroidbältet).</p>
+                    </div>
+                    <div class="bg-slate-800/60 p-4 rounded-xl border border-slate-700/70">
+                        <h4 class="font-bold text-purple-300 mb-1">Dvärgplanet</h4>
+                        <p class="text-slate-300 text-xs leading-relaxed">En mycket stor asteroid (t.ex. Pluto).</p>
+                    </div>
+                    <div class="bg-slate-800/60 p-4 rounded-xl border border-slate-700/70">
+                        <h4 class="font-bold text-cyan-300 mb-1">Komet</h4>
+                        <p class="text-slate-300 text-xs leading-relaxed">En stor is- och snöboll som kretsar runt solen i en oval bana och får en svans nära solen.</p>
+                    </div>
+                    <div class="bg-slate-800/60 p-4 rounded-xl border border-emerald-500/30">
+                        <h4 class="font-bold text-emerald-300 mb-1">Meteor</h4>
+                        <p class="text-slate-300 text-xs leading-relaxed">En asteroid som brinner upp i atmosfären, s.k. stjärnfall. <em>Minnesregel: “ej oss når”.</em></p>
+                    </div>
+                    <div class="bg-slate-800/60 p-4 rounded-xl border border-rose-500/30">
+                        <h4 class="font-bold text-rose-300 mb-1">Meteorit</h4>
+                        <p class="text-slate-300 text-xs leading-relaxed">Större sten som slår ner på jorden och bildar en krater. <em>Minnesregel: “ända hit”.</em></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEKTION 2: FLASHCARDS (Begreppsträning) -->
+        <section id="sec-kort" class="hidden space-y-6">
+            <div class="text-center max-w-xl mx-auto">
+                <h2 class="text-2xl font-bold text-white mb-2">Träna begrepp med Flashcards 🗂️</h2>
+                <p class="text-slate-400 text-sm">Klicka på kortet för att vända det och se förklaringen. Använd knapparna nedan för att byta kort.</p>
+            </div>
+
+            <!-- Korträknare -->
+            <div class="flex justify-center">
+                <span id="card-counter" class="px-4 py-1 rounded-full bg-slate-800 border border-slate-700 text-xs font-semibold text-indigo-300">
+                    Kort 1 av 10
+                </span>
+            </div>
+
+            <!-- Själva Flashcardet -->
+            <div class="max-w-lg mx-auto perspective-1000">
+                <div id="flashcard-inner" onclick="flipCard()" class="relative w-full h-72 cursor-pointer transform-style-3d shadow-2xl rounded-2xl">
+                    <!-- Framsida -->
+                    <div class="absolute inset-0 backface-hidden bg-gradient-to-br from-slate-800 to-slate-900 border-2 border-indigo-500/40 rounded-2xl p-8 flex flex-col items-center justify-center text-center">
+                        <span class="text-xs uppercase tracking-wider text-indigo-400 font-bold mb-3">Begrepp / Fråga</span>
+                        <h3 id="card-front" class="text-2xl sm:text-3xl font-extrabold text-white">Ljusår</h3>
+                        <span class="mt-6 text-xs text-slate-400 flex items-center gap-1">
+                            👆 Klicka för att vända
+                        </span>
+                    </div>
+                    <!-- Baksida -->
+                    <div class="absolute inset-0 backface-hidden rotate-y-180 bg-gradient-to-br from-indigo-900 to-purple-950 border-2 border-purple-400/50 rounded-2xl p-8 flex flex-col items-center justify-center text-center">
+                        <span class="text-xs uppercase tracking-wider text-purple-300 font-bold mb-3">Förklaring</span>
+                        <p id="card-back" class="text-base sm:text-lg text-white leading-relaxed font-medium">
+                            Ett mått på avstånd i rymden. Det är den sträcka som ljuset hinner färdas på ett år (cirka 9,5 biljoner kilometer).
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Navigeringsknappar -->
+            <div class="flex items-center justify-center gap-4 pt-2">
+                <button onclick="prevCard()" class="px-5 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-white font-semibold transition flex items-center gap-2">
+                    ← Föregående
+                </button>
+                <button onclick="shuffleCards()" class="px-4 py-3 rounded-xl bg-slate-800/60 hover:bg-slate-700 border border-slate-700 text-slate-300 text-sm font-medium transition" title="Blanda korten">
+                    🔀 Blanda
+                </button>
+                <button onclick="nextCard()" class="px-5 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-semibold transition flex items-center gap-2 shadow-lg shadow-indigo-600/20">
+                    Nästa →
+                </button>
+            </div>
+        </section>
+
+        <!-- SEKTION 3: TEST-QUIZ -->
+        <section id="sec-quiz" class="hidden max-w-2xl mx-auto">
+            <!-- Quiz-container -->
+            <div id="quiz-box" class="bg-slate-900/90 border border-slate-800 rounded-2xl p-6 sm:p-8 shadow-2xl">
+                <!-- Progress bar -->
+                <div class="flex items-center justify-between text-xs font-semibold text-slate-400 mb-2">
+                    <span id="quiz-progress-text">Fråga 1 av 10</span>
+                    <span id="quiz-score-text" class="text-indigo-400">Poäng: 0</span>
+                </div>
+                <div class="w-full bg-slate-800 h-2.5 rounded-full overflow-hidden mb-6">
+                    <div id="quiz-progress-bar" class="bg-gradient-to-r from-indigo-500 to-purple-500 h-full transition-all duration-300" style="width: 10%;"></div>
+                </div>
+
+                <!-- Fråga -->
+                <h3 id="quiz-question" class="text-lg sm:text-xl font-bold text-white mb-6 leading-snug">
+                    Laddar fråga...
+                </h3>
+
+                <!-- Svarsalternativ -->
+                <div id="quiz-options" class="space-y-3">
+                    <!-- Fylls i av JS -->
+                </div>
+
+                <!-- Förklaring efter svar -->
+                <div id="quiz-feedback" class="hidden mt-6 p-4 rounded-xl border text-sm leading-relaxed">
+                    <p id="quiz-feedback-title" class="font-bold mb-1"></p>
+                    <p id="quiz-feedback-text" class="text-slate-200"></p>
+                </div>
+
+                <!-- Nästa fråga-knapp -->
+                <div class="mt-6 flex justify-end">
+                    <button id="quiz-next-btn" onclick="nextQuestion()" class="hidden px-6 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-semibold transition shadow-lg">
+                        Nästa fråga →
+                    </button>
+                </div>
+            </div>
+
+            <!-- Resultatvy (visas när quizet är klart) -->
+            <div id="quiz-result" class="hidden bg-slate-900/90 border border-slate-800 rounded-2xl p-8 text-center shadow-2xl space-y-6">
+                <div id="result-emoji" class="text-6xl">🏆</div>
+                <div>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-white mb-2">Quizet är klart!</h2>
+                    <p id="result-score" class="text-lg text-indigo-300 font-semibold">Du fick 8 av 10 rätt!</p>
+                </div>
+                <p id="result-message" class="text-slate-300 text-sm sm:text-base max-w-md mx-auto">
+                    Grymt jobbat! Du har superbra koll på universum.
+                </p>
+                <div class="pt-2 flex flex-wrap justify-center gap-4">
+                    <button onclick="restartQuiz()" class="px-6 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-semibold transition shadow-lg">
+                        🔄 Gör quizet igen
+                    </button>
+                    <button onclick="switchTab('las')" class="px-6 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-white font-semibold transition">
+                        📖 Läs sammanfattningen
+                    </button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Sidfot -->
+    <footer class="border-t border-slate-800/80 py-6 text-center text-xs text-slate-500">
+        Lycka till på NO-provet om universum! 🌟
+    </footer>
+
+    <script>
+        // --- INTERAKTIV STJÄRNKARTA ---
+        function togglePolstjarnan() {
+            const guide = document.getElementById('polstjarnan-guide');
+            const btn = document.getElementById('btn-polstjarnan');
+            if (guide.classList.contains('opacity-0')) {
+                guide.classList.remove('opacity-0');
+                btn.textContent = "Dölj hjälplinje";
+            } else {
+                guide.classList.add('opacity-0');
+                btn.textContent = "Visa hjälplinje ↗";
+            }
+        }
+
+        // --- DATA FÖR FLASHCARDS (16 kort från provdokumentet) ---
+        let flashcards = [
+            { front: "Planeternas ordning & minnesramsa", back: "Merkurius, Venus, Jorden, Mars, Jupiter, Saturnus, Uranus, Neptunus (Pluto). 'Mamma Vattnar Jorden Medans Jag Sätter Ut Nya Plantor.'" },
+            { front: "Stenplaneter vs Gasjättar", back: "De 4 inre är små stenplaneter (minst är Merkurius). De 4 yttre är stora gasjättar utan fast yta (störst är Jupiter med sin röda fläck)." },
+            { front: "Asteroidbältet", back: "Ligger mellan Mars och Jupiter och består av stora stenar och dvärgplaneter som Pluto." },
+            { front: "Fusion", back: "Processen i solens och stjärnors kärna där Väte (H) slås ihop till Helium (He), vilket skapar ljus och värme." },
+            { front: "Hur skapas guld och silver?", back: "Stjärnor skapar grundämnen via fusion upp till Järn (nr 26). Tyngre grundämnen som guld och silver kräver en supernovaexplosion." },
+            { front: "Solens temperatur", back: "Ca 15 miljoner grader i kärnan, men bara ca 6 000 grader på ytan (vilket gör att vi ser den som gul)." },
+            { front: "Solfläckar & Protuberanser", back: "Solfläckar är mindre varma områden på ytan. Protuberanser är utbrott av partiklar som skapar norrsken och kan störa elektronik." },
+            { front: "Nebulosa", back: "Stora gasmoln i rymden där nya stjärnor föds." },
+            { front: "Supernova", back: "En mycket stor ljusstark stjärna som exploderar." },
+            { front: "Komet", back: "En stor is- och snöboll som kretsar runt solen i en oval bana och får en svans när den närmar sig solen." },
+            { front: "Meteor vs Meteorit", back: "Meteor = asteroid som brinner upp i atmosfären (stjärnfall, 'ej oss når'). Meteorit = sten som slår ner på jorden och gör en krater ('ända hit')." },
+            { front: "Geocentrisk världsbild", back: "Den äldre världsbilden där man trodde att Jorden låg i centrum och allt kretsade runt oss." },
+            { front: "Heliocentrisk världsbild", back: "Världsbilden där Solen ligger i centrum och planeterna kretsar runt solen." },
+            { front: "Ljusets hastighet & Ljusår", back: "Ljuset färdas i 300 000 km/s. Ett ljusår är den sträcka ljuset hinner färdas på ett år." },
+            { front: "Hitta Polstjärnan", back: "Ta avståndet mellan de två bakersta stjärnorna i Karlavagnen och förläng det 5 gånger uppåt." }
+        ];
+
+        let currentCardIndex = 0;
+        let isFlipped = false;
+
+        // --- DATA FÖR QUIZ (12 frågor baserade på provdokumentet) ---
+        const quizData = [
+            {
+                question: "Vilken är rätt ordning på planeterna från solen och utåt?",
+                options: [
+                    "Merkurius, Venus, Jorden, Mars, Saturnus, Jupiter, Uranus, Neptunus",
+                    "Merkurius, Venus, Jorden, Mars, Jupiter, Saturnus, Uranus, Neptunus",
+                    "Venus, Merkurius, Jorden, Mars, Jupiter, Saturnus, Neptunus, Uranus",
+                    "Merkurius, Mars, Jorden, Venus, Jupiter, Saturnus, Uranus, Neptunus"
+                ],
+                correct: 1,
+                explanation: "Minnesramsan: Mamma Vattnar Jorden Medans Jag Sätter Ut Nya (Plantor) = Merkurius, Venus, Jorden, Mars, Jupiter, Saturnus, Uranus, Neptunus."
+            },
+            {
+                question: "Var i solsystemet hittar vi Asteroidbältet och dvärgplaneter?",
+                options: [
+                    "Mellan Jorden och Mars",
+                    "Mellan Mars och Jupiter",
+                    "Mellan Saturnus och Uranus",
+                    "Innanför Merkurius bana"
+                ],
+                correct: 1,
+                explanation: "Mellan de fyra inre stenplaneterna och de fyra yttre gasjättarna – alltså mellan Mars och Jupiter – finns Asteroidbältet."
+            },
+            {
+                question: "Vilka två grundämnen består solen huvudsakligen av?",
+                options: [
+                    "Syre och Kväve",
+                    "Järn och Guld",
+                    "Väte (H) och Helium (He)",
+                    "Koldioxid och Väte"
+                ],
+                correct: 2,
+                explanation: "Solen består mest av väte och helium. I kärnan slås vätekärnor ihop till heliumkärnor i en process som kallas fusion."
+            },
+            {
+                question: "Vad krävs för att tyngre grundämnen än järn (t.ex. guld och silver) ska kunna bildas i universum?",
+                options: [
+                    "Att en komet krockar med solen",
+                    "En supernovaexplosion",
+                    "Att en gasjätte svalnar",
+                    "Vanlig fusion i en liten stjärna som solen"
+                ],
+                correct: 1,
+                explanation: "Stjärnor kan skapa grundämnen upp till grundämne 26 (Järn) via fusion. För ämnen tyngre än järn, som guld och silver, krävs den extrema energin i en supernovaexplosion."
+            },
+            {
+                question: "Ungefär hur varm är solen i sin kärna respektive på sin yta?",
+                options: [
+                    "6 000 grader i kärnan och 15 miljoner grader på ytan",
+                    "15 miljoner grader i kärnan och 6 000 grader på ytan",
+                    "1 miljon grader i kärnan och 100 000 grader på ytan",
+                    "15 000 grader i kärnan och 600 grader på ytan"
+                ],
+                correct: 1,
+                explanation: "Solen är ca 15 miljoner grader varm i kärnan, men bara ca 6 000 grader på ytan – vilket är anledningen till att vi uppfattar solen som gul."
+            },
+            {
+                question: "Vad kallas de utbrott från solens yta som kastar ut partiklar som kan skapa norrsken och skada elektronik på jorden?",
+                options: [
+                    "Nebulosor",
+                    "Solfläckar",
+                    "Protuberanser",
+                    "Meteorer"
+                ],
+                correct: 2,
+                explanation: "Protuberanser är jättelika utbrott av partiklar från solen. Solfläckar är istället de mörkare, lite svalare områdena på solens yta."
+            },
+            {
+                question: "Vad är en nebulosa?",
+                options: [
+                    "En is- och snöboll med svans",
+                    "Ett stort gasmoln i rymden där nya stjärnor föds",
+                    "En sten som slår ner på jorden och bildar en krater",
+                    "En slocknad dvärgplanet"
+                ],
+                correct: 1,
+                explanation: "Nebulosor är enorma gas- och stoftmoln i rymden som fungerar som stjärnornas barnkammare."
+            },
+            {
+                question: "Vilken minnesregel hjälper dig att skilja på en meteor och en meteorit?",
+                options: [
+                    "Meteor = 'ända hit' (slår ner), Meteorit = 'ej oss når' (brinner upp)",
+                    "Meteor = 'ej oss når' (brinner upp som stjärnfall), Meteorit = 'ända hit' (slår ner på jorden)",
+                    "Meteor består av is, Meteorit består av gas",
+                    "Meteor är en stjärna, Meteorit är en planet"
+                ],
+                correct: 1,
+                explanation: "En meteor brinner upp i atmosfären ('ej oss når' = stjärnfall), medan en meteorit når hela vägen fram ('ända hit') och bildar en krater."
+            },
+            {
+                question: "Vad innebär den geocentriska världsbilden?",
+                options: [
+                    "Att Solen befinner sig i universums centrum",
+                    "Att Jorden befinner sig i universums centrum",
+                    "Att universum uppstod i Big Bang",
+                    "Att Vintergatan är den enda galaxen"
+                ],
+                correct: 1,
+                explanation: "Geo betyder jord. I den geocentriska världsbilden trodde man att Jorden var i centrum, till skillnad från den heliocentriska (Helios = sol) där Solen är i centrum."
+            },
+            {
+                question: "Hur snabbt färdas ljuset i rymden?",
+                options: [
+                    "300 km/s",
+                    "3 000 km/s",
+                    "300 000 km/s",
+                    "300 000 km/h"
+                ],
+                correct: 2,
+                explanation: "Ljusets hastighet i rymden är 300 000 kilometer per sekund (km/s). Sträckan ljuset hinner på ett helt år kallas ett ljusår."
+            },
+            {
+                question: "Hur använder du stjärnbilden Karlavagnen för att hitta Polstjärnan?",
+                options: [
+                    "Följ handtaget 3 gånger åt vänster",
+                    "Ta avståndet mellan de två bakersta stjärnorna i vagnen och förläng det 5 gånger uppåt",
+                    "Titta rakt ner under det mittersta hjulet",
+                    "Polstjärnan är den starkaste stjärnan i själva Karlavagnen"
+                ],
+                correct: 1,
+                explanation: "Genom att mäta avståndet mellan de två bakre stjärnorna i Karlavagnen och gå 5 gånger det avståndet rakt uppåt hittar du Polstjärnan, som visar väderstrecket norr."
+            }
+        ];
+
+        let currentQuizIndex = 0;
+        let score = 0;
+        let answeredCurrent = false;
+
+        // --- FLIKHANTERING ---
+        function switchTab(tabName) {
+            // Dölj alla sektioner
+            document.getElementById('sec-las').classList.add('hidden');
+            document.getElementById('sec-kort').classList.add('hidden');
+            document.getElementById('sec-quiz').classList.add('hidden');
+
+            // Återställ knappstilar
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.classList.remove('bg-indigo-600', 'text-white', 'shadow');
+                btn.classList.add('text-slate-300', 'hover:text-white');
+            });
+
+            // Visa vald sektion och markera knapp
+            document.getElementById('sec-' + tabName).classList.remove('hidden');
+            const activeBtn = document.getElementById('tab-' + tabName);
+            activeBtn.classList.remove('text-slate-300', 'hover:text-white');
+            activeBtn.classList.add('bg-indigo-600', 'text-white', 'shadow');
+
+            if (tabName === 'kort') renderCard();
+            if (tabName === 'quiz' && currentQuizIndex === 0 && !answeredCurrent) renderQuizQuestion();
+        }
+
+        // --- FLASHCARD-FUNKTIONER ---
+        function renderCard() {
+            const cardInner = document.getElementById('flashcard-inner');
+            isFlipped = false;
+            cardInner.classList.remove('rotate-y-180');
+
+            setTimeout(() => {
+                document.getElementById('card-front').textContent = flashcards[currentCardIndex].front;
+                document.getElementById('card-back').textContent = flashcards[currentCardIndex].back;
+                document.getElementById('card-counter').textContent = `Kort ${currentCardIndex + 1} av ${flashcards.length}`;
+            }, 150);
+        }
+
+        function flipCard() {
+            const cardInner = document.getElementById('flashcard-inner');
+            isFlipped = !isFlipped;
+            if (isFlipped) {
+                cardInner.classList.add('rotate-y-180');
+            } else {
+                cardInner.classList.remove('rotate-y-180');
+            }
+        }
+
+        function nextCard() {
+            currentCardIndex = (currentCardIndex + 1) % flashcards.length;
+            renderCard();
+        }
+
+        function prevCard() {
+            currentCardIndex = (currentCardIndex - 1 + flashcards.length) % flashcards.length;
+            renderCard();
+        }
+
+        function shuffleCards() {
+            for (let i = flashcards.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [flashcards[i], flashcards[j]] = [flashcards[j], flashcards[i]];
+            }
+            currentCardIndex = 0;
+            renderCard();
+        }
+
+        // --- QUIZ-FUNKTIONER ---
+        function renderQuizQuestion() {
+            answeredCurrent = false;
+            const q = quizData[currentQuizIndex];
+
+            document.getElementById('quiz-progress-text').textContent = `Fråga ${currentQuizIndex + 1} av ${quizData.length}`;
+            document.getElementById('quiz-score-text').textContent = `Poäng: ${score}`;
+            document.getElementById('quiz-progress-bar').style.width = `${((currentQuizIndex + 1) / quizData.length) * 100}%`;
+            document.getElementById('quiz-question').textContent = q.question;
+
+            const optionsContainer = document.getElementById('quiz-options');
+            optionsContainer.innerHTML = '';
+
+            q.options.forEach((opt, idx) => {
+                const btn = document.createElement('button');
+                btn.className = "w-full text-left p-4 rounded-xl bg-slate-800/80 hover:bg-slate-800 border border-slate-700 text-slate-200 font-medium transition-all flex items-center gap-3";
+                btn.innerHTML = `<span class="w-7 h-7 rounded-lg bg-slate-700 text-slate-300 flex items-center justify-center text-xs font-bold shrink-0">${String.fromCharCode(65 + idx)}</span> <span>${opt}</span>`;
+                btn.onclick = () => selectAnswer(idx, btn);
+                optionsContainer.appendChild(btn);
+            });
+
+            document.getElementById('quiz-feedback').classList.add('hidden');
+            document.getElementById('quiz-next-btn').classList.add('hidden');
+        }
+
+        function selectAnswer(selectedIndex, btnElement) {
+            if (answeredCurrent) return;
+            answeredCurrent = true;
+
+            const q = quizData[currentQuizIndex];
+            const allButtons = document.getElementById('quiz-options').children;
+            const feedbackBox = document.getElementById('quiz-feedback');
+            const feedbackTitle = document.getElementById('quiz-feedback-title');
+            const feedbackText = document.getElementById('quiz-feedback-text');
+
+            // Lås alla knappar och visa rätt/fel
+            for (let i = 0; i < allButtons.length; i++) {
+                allButtons[i].disabled = true;
+                allButtons[i].classList.remove('hover:bg-slate-800');
+                if (i === q.correct) {
+                    allButtons[i].classList.remove('bg-slate-800/80', 'border-slate-700');
+                    allButtons[i].classList.add('bg-emerald-900/50', 'border-emerald-500', 'text-emerald-100');
+                }
+            }
+
+            if (selectedIndex === q.correct) {
+                score++;
+                document.getElementById('quiz-score-text').textContent = `Poäng: ${score}`;
+                feedbackBox.className = "mt-6 p-4 rounded-xl border bg-emerald-950/60 border-emerald-500/50 text-sm leading-relaxed";
+                feedbackTitle.className = "font-bold mb-1 text-emerald-400";
+                feedbackTitle.textContent = "✅ Rätt svar!";
+            } else {
+                btnElement.classList.remove('bg-slate-800/80', 'border-slate-700');
+                btnElement.classList.add('bg-rose-900/50', 'border-rose-500', 'text-rose-100');
+                feedbackBox.className = "mt-6 p-4 rounded-xl border bg-rose-950/60 border-rose-500/50 text-sm leading-relaxed";
+                feedbackTitle.className = "font-bold mb-1 text-rose-400";
+                feedbackTitle.textContent = "❌ Inte riktigt rätt";
+            }
+
+            feedbackText.textContent = q.explanation;
+            feedbackBox.classList.remove('hidden');
+
+            const nextBtn = document.getElementById('quiz-next-btn');
+            nextBtn.textContent = currentQuizIndex === quizData.length - 1 ? "Se resultat 🏆" : "Nästa fråga →";
+            nextBtn.classList.remove('hidden');
+        }
+
+        function nextQuestion() {
+            currentQuizIndex++;
+            if (currentQuizIndex < quizData.length) {
+                renderQuizQuestion();
+            } else {
+                showQuizResult();
+            }
+        }
+
+        function showQuizResult() {
+            document.getElementById('quiz-box').classList.add('hidden');
+            const resultBox = document.getElementById('quiz-result');
+            resultBox.classList.remove('hidden');
+
+            document.getElementById('result-score').textContent = `Du fick ${score} av ${quizData.length} rätt!`;
+
+            const emoji = document.getElementById('result-emoji');
+            const msg = document.getElementById('result-message');
+
+            if (score >= 9) {
+                emoji.textContent = "🚀🌟";
+                msg.textContent = "Helt fantastiskt! Du är en riktig rymdexpert och är mer än redo för provet!";
+            } else if (score >= 6) {
+                emoji.textContent = "👍🪐";
+                msg.textContent = "Bra jobbat! Du har koll på det mesta. Kika gärna igenom flashcardsen för att sätta de sista detaljerna.";
+            } else {
+                emoji.textContent = "📚🔭";
+                msg.textContent = "Bra kämpat! Läs igenom sammanfattningen under 'Läs & Lär' och testa sedan quizet igen så kommer poängen skjuta i höjden!";
+            }
+        }
+
+        function restartQuiz() {
+            currentQuizIndex = 0;
+            score = 0;
+            document.getElementById('quiz-result').classList.add('hidden');
+            document.getElementById('quiz-box').classList.remove('hidden');
+            renderQuizQuestion();
+        }
+
+        // Initiera vid sidladdning
+        window.onload = function() {
+            renderCard();
+            renderQuizQuestion();
+        };
+    </script>
+</body>
+</html>

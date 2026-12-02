@@ -1,0 +1,24 @@
+# plugga
+
+Studieportaler för elever, publicerat på **https://sibbamala.com/plugga**.
+
+Publicerad statisk webbplats. Innehållet speglas av portföljvärden (vm106) från
+detta publika repo och serveras under prefixet `/plugga/`.
+
+## Struktur
+
+```
+hosting.yaml               # vm106-hostkonfiguration (static, name=plugga)
+index.html                 # hubbsida: https://sibbamala.com/plugga/
+fysik/universum/index.html # Universum, åk 7: https://sibbamala.com/plugga/fysik/universum/
+```
+
+En mapp `X/Y/` i repot serveras på `sibbamala.com/plugga/X/Y/` (nginx slår upp
+`index.html` i mappen). Lägg till ett nytt ämne som en ny mapp och länka in den i
+`index.html`.
+
+## publicering
+
+Repo:t är publikt. Reconcilern på VM350 upptäcker det automatiskt, speglar de
+publicerbara filerna (`*.html`, assets) till `apps/plugga` och serverar det.
+Endast webbfiler serveras publikt — `hosting.yaml` och denna README serveras inte.

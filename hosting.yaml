@@ -1,0 +1,14 @@
+{
+  "_comment": [
+    "vm106 hosting config -- strict JSON, no yaml. Commit at repo root.",
+    "Public static site served at https://sibbamala.com/plugga",
+    "Nested pages under the repo are served under the same prefix, e.g.",
+    "fysik/universum/index.html -> https://sibbamala.com/plugga/fysik/universum/"
+  ],
+  "name": "plugga",
+  "type": "static",
+  "root": "apps/plugga",
+  "title": "Plugga",
+  "description": "Studieportaler för elever – fysik och mer.",
+  "tags": ["skola", "fysik", "studieportal"]
+}
