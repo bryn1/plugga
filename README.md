@@ -14,6 +14,8 @@ fysik/index.html           # fysiksamling: https://sibbamala.com/plugga/fysik/
 fysik/universum/index.html # Universum, åk 7: https://sibbamala.com/plugga/fysik/universum/
 fysik/atomfysik/index.html # Atomfysik: https://sibbamala.com/plugga/fysik/atomfysik/
 fysik/ljud/index.html      # Ljud (Akustik): https://sibbamala.com/plugga/fysik/ljud/
+fysik/ljus/index.html      # Ljus (Optik): https://sibbamala.com/plugga/fysik/ljus/
+fysik/rorelse-och-kraft/index.html # Rörelse & Kraft: https://sibbamala.com/plugga/fysik/rorelse-och-kraft/
 ```
 
 En mapp `X/Y/` i repot serveras på `sibbamala.com/plugga/X/Y/` (nginx slår upp
