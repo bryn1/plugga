@@ -10,7 +10,9 @@ detta publika repo och serveras under prefixet `/plugga/`.
 ```
 hosting.yaml               # vm106-hostkonfiguration (static, name=plugga)
 index.html                 # hubbsida: https://sibbamala.com/plugga/
+fysik/index.html           # fysiksamling: https://sibbamala.com/plugga/fysik/
 fysik/universum/index.html # Universum, åk 7: https://sibbamala.com/plugga/fysik/universum/
+fysik/atomfysik/index.html # Atomfysik: https://sibbamala.com/plugga/fysik/atomfysik/
 ```
 
 En mapp `X/Y/` i repot serveras på `sibbamala.com/plugga/X/Y/` (nginx slår upp
