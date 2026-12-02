@@ -1,0 +1,2031 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fysiklabbet: Ljus & Optik – Studieportal</title>
+    <!-- Laddar Tailwind CSS för modern, responsiv design -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Laddar Google Font 'Inter' för hög läsbarhet -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome för pedagogiska ikoner -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+            color: #0f172a;
+        }
+        /* Custom styles för 3D-kortvändning (Flashcards) */
+        .perspective-1000 {
+            perspective: 1000px;
+        }
+        .transform-style-3d {
+            transform-style: preserve-3d;
+            transition: transform 0.6s cubic-bezier(0.4, 0.2, 0.2, 1);
+        }
+        .backface-hidden {
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+        }
+        .rotate-y-180 {
+            transform: rotateY(180deg);
+        }
+        /* Anpassad scrollbar och stil för range sliders */
+        input[type=range] {
+            -webkit-appearance: none;
+            background: transparent;
+        }
+        input[type=range]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            height: 22px;
+            width: 22px;
+            border-radius: 50%;
+            background: #ffffff;
+            border: 3px solid #3b82f6;
+            cursor: pointer;
+            margin-top: -8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+        }
+        input[type=range]::-webkit-slider-runnable-track {
+            width: 100%;
+            height: 6px;
+            cursor: pointer;
+            background: #cbd5e1;
+            border-radius: 999px;
+        }
+        /* Spektrum-slider speciell bakgrund */
+        #wavelength-slider::-webkit-slider-runnable-track {
+            background: linear-gradient(to right, 
+                #1e1b4b 0%,     /* UV */
+                #4c1d95 25%,    /* UV -> Violett */
+                #7c3aed 32%,    /* Violett 400nm */
+                #2563eb 42%,    /* Blå 470nm */
+                #10b981 52%,    /* Grön 530nm */
+                #eab308 60%,    /* Gul 580nm */
+                #f97316 67%,    /* Orange 610nm */
+                #dc2626 75%,    /* Röd 700nm */
+                #7f1d1d 85%,    /* IR */
+                #1e293b 100%    /* Djup IR */
+            );
+            height: 12px;
+        }
+        #wavelength-slider::-webkit-slider-thumb {
+            margin-top: -5px;
+            border-color: #0f172a;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <!-- Toppmeny / Navigation -->
+    <header class="bg-slate-900 text-white sticky top-0 z-50 shadow-lg">
+        <div class="max-w-6xl mx-auto px-4 py-3 flex flex-col md:flex-row justify-between items-center gap-3">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-amber-400 via-rose-500 to-indigo-600 flex items-center justify-center shadow-md">
+                    <i class="fa-solid fa-sun text-white text-xl"></i>
+                </div>
+                <div>
+                    <h1 class="font-bold text-lg md:text-xl tracking-tight">Fysiklabbet: Ljus & Optik</h1>
+                    <p class="text-xs text-slate-400">Interaktiv studieportal inför provet</p>
+                </div>
+            </div>
+            
+            <!-- Flikmeny -->
+            <nav class="flex flex-wrap justify-center gap-1 sm:gap-2 bg-slate-800 p-1.5 rounded-xl w-full md:w-auto">
+                <button onclick="switchTab('fakta')" id="tab-fakta" class="nav-btn active px-3 py-2 rounded-lg text-sm font-medium transition-all bg-blue-600 text-white shadow">
+                    <i class="fa-solid fa-book-open mr-1.5"></i>Fakta
+                </button>
+                <button onclick="switchTab('labb')" id="tab-labb" class="nav-btn px-3 py-2 rounded-lg text-sm font-medium text-slate-300 hover:text-white hover:bg-slate-700 transition-all">
+                    <i class="fa-solid fa-flask mr-1.5"></i>Interaktivt Labb
+                </button>
+                <button onclick="switchTab('flashcards')" id="tab-flashcards" class="nav-btn px-3 py-2 rounded-lg text-sm font-medium text-slate-300 hover:text-white hover:bg-slate-700 transition-all">
+                    <i class="fa-solid fa-layer-group mr-1.5"></i>Flashcards
+                </button>
+                <button onclick="switchTab('quiz')" id="tab-quiz" class="nav-btn px-3 py-2 rounded-lg text-sm font-medium text-slate-300 hover:text-white hover:bg-slate-700 transition-all">
+                    <i class="fa-solid fa-bolt mr-1.5"></i>Snabbquiz
+                </button>
+                <button onclick="switchTab('prov')" id="tab-prov" class="nav-btn px-3 py-2 rounded-lg text-sm font-medium text-slate-300 hover:text-white hover:bg-slate-700 transition-all">
+                    <i class="fa-solid fa-file-pen mr-1.5"></i>Övningsprov
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Huvudinnehåll -->
+    <main class="flex-grow max-w-6xl w-full mx-auto px-4 py-6 md:py-8">
+
+        <!-- ========================================== -->
+        <!-- FLIK 1: FAKTA & SAMMANFATTNING             -->
+        <!-- ========================================== -->
+        <section id="section-fakta" class="tab-section space-y-8">
+            <div class="bg-gradient-to-r from-blue-600 to-indigo-700 rounded-2xl p-6 md:p-8 text-white shadow-md">
+                <h2 class="text-2xl md:text-3xl font-bold mb-2">Vad behöver du kunna inför provet?</h2>
+                <p class="text-blue-100 max-w-3xl text-sm md:text-base">
+                    Här är allt samlat som du behöver ha koll på. Läs igenom delarna i lugn och ro, testa sedan dina kunskaper i det interaktiva labbet och övningsprovet!
+                </p>
+            </div>
+
+            <!-- Grid med faktakort -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                
+                <!-- Kort 1: Grunderna om ljus -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 hover:shadow-md transition-shadow">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center font-bold text-lg">
+                            <i class="fa-solid fa-lightbulb"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-800">1. Ljusets grunder & hastighet</h3>
+                    </div>
+                    <ul class="space-y-3 text-slate-600 text-sm md:text-base leading-relaxed">
+                        <li><strong class="text-slate-800">Rätlinjig utbredning:</strong> Ljus färdas alltid rakt fram i ett och samma ämne. Det är därför det bildas <strong>skuggor</strong> bakom föremål som blockerar ljuset.</li>
+                        <li><strong class="text-slate-800">Enorm hastighet:</strong> I vakuum (och nästan lika fort i luft) färdas ljuset med <strong>300 000 km/s</strong> (300 miljoner meter per sekund). I tätare ämnen som vatten och glas går det långsammare.</li>
+                        <li><strong class="text-slate-800">Hur vi ser:</strong> För att vi ska se något måste ljus nå våra ögon. Antingen från en <em>ljuskälla</em> (sol, lampa, skärm) eller genom att ljus <em>reflekteras</em> (studsar) mot ett föremål.</li>
+                        <li><strong class="text-slate-800">Skarpa vs mjuka skuggor:</strong> En liten, punktformad ljuskälla ger en skarp skugga. En stor eller utspridd ljuskälla (t.ex. molnig himmel) ger en mjuk, suddig skugga.</li>
+                    </ul>
+                </div>
+
+                <!-- Kort 2: Färger & Spektrum -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 hover:shadow-md transition-shadow">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-purple-100 text-purple-600 flex items-center justify-center font-bold text-lg">
+                            <i class="fa-solid fa-rainbow"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-800">2. Färger, absorption & spektrum</h3>
+                    </div>
+                    <ul class="space-y-3 text-slate-600 text-sm md:text-base leading-relaxed">
+                        <li><strong class="text-slate-800">Vitt ljus = alla färger:</strong> Solljus ser vitt ut men är en blandning av regnbågens alla färger. Ett <em>prisma</em> (eller vattendroppar) kan dela upp ljuset i ett <strong>spektrum</strong> (rött, orange, gult, grönt, blått, indigo, violett).</li>
+                        <li><strong class="text-slate-800">Varför saker har färg:</strong> När vitt ljus träffar t.ex. ett grönt blad <em>absorberas</em> (fångas upp) alla färger utom grönt, som <em>reflekteras</em> till våra ögon. En svart yta absorberar allt ljus (och blir varm), medan en vit reflekterar allt.</li>
+                        <li><strong class="text-slate-800">Elektromagnetisk strålning:</strong> Synligt ljus är vågor med våglängder mellan ca <strong>400 nm (violett)</strong> och <strong>700 nm (rött)</strong>.</li>
+                        <li><strong class="text-slate-800">Osynligt ljus:</strong> Kortare våglängd än violett ger <em>ultraviolett (UV) strålning</em> (ger solbränna, stoppas delvis av ozonskiktet). Längre våglängd än rött ger <em>infraröd (IR) strålning</em> (värmestrålning).</li>
+                    </ul>
+                </div>
+
+                <!-- Kort 3: Reflektion & Speglar -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 hover:shadow-md transition-shadow">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-cyan-100 text-cyan-600 flex items-center justify-center font-bold text-lg">
+                            <i class="fa-solid fa-arrows-left-right-to-line"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-800">3. Reflektionslagen & Speglar</h3>
+                    </div>
+                    <ul class="space-y-3 text-slate-600 text-sm md:text-base leading-relaxed">
+                        <li><strong class="text-slate-800">Reflektionslagen:</strong> När en ljusstråle träffar en blank yta är <strong>infallsvinkeln alltid lika stor som reflektionsvinkeln</strong>. Vinklarna mäts alltid mot <em>normalen</em> (en tänkt linje vinkelrätt, 90°, mot ytan).</li>
+                        <li><strong class="text-slate-800">Plan spegel:</strong> Ger en rättvänd men <em>spegelvänd skenbild</em> som verkar befinna sig lika långt bakom spegeln som föremålet är framför.</li>
+                        <li><strong class="text-slate-800">Konkav spegel (buktar inåt):</strong> Samlar parallella ljusstrålar i en <strong>brännpunkt (fokus)</strong>. Används i sminkspeglar (förstorar på nära håll), ficklampors reflektorer och solugnar.</li>
+                        <li><strong class="text-slate-800">Konvex spegel (buktar utåt):</strong> Sprider ljuset och ger en <em>förminskad bild</em>, men man ser ett mycket bredare område. Perfekt som backspegel på bilar och i skymda gatukorsningar.</li>
+                    </ul>
+                </div>
+
+                <!-- Kort 4: Brytning, Totalreflektion & Linser -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 hover:shadow-md transition-shadow">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center font-bold text-lg">
+                            <i class="fa-solid fa-glasses"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-800">4. Brytning, Linser & Polarisering</h3>
+                    </div>
+                    <ul class="space-y-3 text-slate-600 text-sm md:text-base leading-relaxed">
+                        <li><strong class="text-slate-800">Ljusets brytning:</strong> När ljus byter ämne ändras hastigheten och strålen bryts. Från <em>tunnare till tätare</em> (luft → vatten) bryts ljuset <strong>mot normalen</strong>. Från <em>tätare till tunnare</em> (vatten → luft) bryts det <strong>från normalen</strong>.</li>
+                        <li><strong class="text-slate-800">Totalreflektion & Fiberoptik:</strong> Om ljus i vatten/glas träffar gränsen mot luft med tillräckligt stor vinkel (över ca 49° för vatten) kommer inget ljus ut – allt reflekteras inåt. Detta används i <strong>fiberoptik</strong> för supersnabbt internet!</li>
+                        <li><strong class="text-slate-800">Konvex vs Konkav lins:</strong> En <em>konvex lins</em> (tjockast på mitten, samlingslins) samlar ljus till en brännpunkt och korrigerar <strong>översynthet</strong>. En <em>konkav lins</em> (tunnast på mitten, spridningslins) sprider ljuset och korrigerar <strong>närsynthet</strong> (lång ögonglob).</li>
+                        <li><strong class="text-slate-800">Polariserat ljus & Laser:</strong> Vanligt ljus svänger åt alla håll, medan <em>polariserat ljus</em> bara svänger i en riktning (används i polaroidglasögon mot solreflexer). <em>Laser</em> är koncentrerat ljus med exakt samma våglängd (används vid t.ex. ögonoperationer och streckkodsläsare).</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- FLIK 2: INTERAKTIVT LABB                   -->
+        <!-- ========================================== -->
+        <section id="section-labb" class="tab-section hidden space-y-10">
+            
+            <div class="bg-slate-800 text-white rounded-2xl p-6 shadow-md">
+                <h2 class="text-2xl font-bold mb-1">Interaktivt Optiklabb</h2>
+                <p class="text-slate-300 text-sm">Experimentera med våglängder, polarisationsfilter och ljusets brytning mellan luft och vatten.</p>
+            </div>
+
+            <!-- LABB 1: VÅGLÄNGD, FÄRGER, IR & UV -->
+            <div class="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-slate-200">
+                <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-6">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-indigo-600 bg-indigo-50 px-2.5 py-1 rounded-md">Experiment 1</span>
+                        <h3 class="text-xl md:text-2xl font-bold text-slate-800 mt-1">Elektromagnetiska spektrumet: Färger, UV & IR</h3>
+                    </div>
+                    <div class="bg-slate-100 px-4 py-2 rounded-xl text-right">
+                        <span class="text-xs text-slate-500 block">Vald våglängd</span>
+                        <span id="wavelength-value" class="text-2xl font-extrabold text-slate-900">550 nm</span>
+                    </div>
+                </div>
+
+                <!-- Reglage för våglängd -->
+                <div class="mb-6">
+                    <div class="flex justify-between text-xs font-semibold text-slate-500 mb-2">
+                        <span>← Kortare våglängd (Mer energi / UV)</span>
+                        <span>Synligt ljus (400–700 nm)</span>
+                        <span>Längre våglängd (Mindre energi / IR) →</span>
+                    </div>
+                    <input type="range" id="wavelength-slider" min="250" max="950" value="550" class="w-full">
+                </div>
+
+                <!-- Canvas & Info-panel -->
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-center">
+                    <div class="lg:col-span-2 bg-slate-950 rounded-xl p-4 relative overflow-hidden border border-slate-800">
+                        <canvas id="wave-canvas" class="w-full h-48 block"></canvas>
+                        <div id="wave-overlay-badge" class="absolute top-3 left-3 px-3 py-1 rounded-full text-xs font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/40">
+                            Synligt ljus (Grönt)
+                        </div>
+                    </div>
+                    
+                    <div id="wave-info-box" class="bg-slate-50 p-5 rounded-xl border border-slate-200 h-full flex flex-col justify-center">
+                        <h4 id="wave-title" class="font-bold text-lg text-slate-800 mb-2">Grönt ljus (ca 550 nm)</h4>
+                        <p id="wave-desc" class="text-sm text-slate-600 leading-relaxed mb-3">
+                            Detta ljus ligger mitt i det synliga spektrumet. Våra ögon är som allra känsligast för gröngula nyanser i dagsljus.
+                        </p>
+                        <div class="text-xs bg-white p-3 rounded-lg border border-slate-200 text-slate-700">
+                            <strong>Exempel/Användning:</strong> <span id="wave-usage">Växter reflekterar grönt ljus och absorberar rött och blått för fotosyntesen.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- LABB 2: POLARISERAT VS OPOLARISERAT LJUS -->
+            <div class="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-slate-200">
+                <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-6">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-cyan-600 bg-cyan-50 px-2.5 py-1 rounded-md">Experiment 2</span>
+                        <h3 class="text-xl md:text-2xl font-bold text-slate-800 mt-1">Polariserat och opolariserat ljus</h3>
+                    </div>
+                    
+                    <!-- Kontroller för polarisation -->
+                    <div class="flex flex-wrap items-center gap-3 bg-slate-100 p-2 rounded-xl">
+                        <span class="text-xs font-semibold text-slate-600 pl-2">Filter 2 vinkel:</span>
+                        <button onclick="setPolarizerAngle(0)" class="px-3 py-1.5 text-xs font-bold rounded-lg bg-white shadow-sm hover:bg-blue-50 text-slate-800">0° (Parallellt)</button>
+                        <button onclick="setPolarizerAngle(45)" class="px-3 py-1.5 text-xs font-bold rounded-lg bg-white shadow-sm hover:bg-blue-50 text-slate-800">45° (Halvt)</button>
+                        <button onclick="setPolarizerAngle(90)" class="px-3 py-1.5 text-xs font-bold rounded-lg bg-white shadow-sm hover:bg-blue-50 text-slate-800">90° (Korsat)</button>
+                    </div>
+                </div>
+
+                <div class="mb-4 flex items-center gap-4">
+                    <label for="polarizer-slider" class="text-sm font-medium text-slate-700 whitespace-nowrap">Vrid Filter 2 (<span id="pol-angle-text" class="font-bold text-blue-600">0°</span>):</label>
+                    <input type="range" id="polarizer-slider" min="0" max="90" value="0" class="w-full max-w-md">
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-center">
+                    <div class="lg:col-span-2 bg-slate-900 rounded-xl p-2 border border-slate-800">
+                        <canvas id="polarizer-canvas" class="w-full h-64 block"></canvas>
+                    </div>
+                    <div class="bg-slate-50 p-5 rounded-xl border border-slate-200 space-y-3">
+                        <h4 class="font-bold text-slate-800">Vad händer på bilden?</h4>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            <strong>1. Opolariserat ljus (vänster):</strong> Ljus från en lampa eller solen svänger i alla möjliga riktningar samtidigt.
+                        </p>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            <strong>2. Efter Filter 1 (mitten):</strong> Filtret fungerar som ett galler som bara släpper igenom vågor som svänger lodrätt. Ljuset är nu <em>polariserat</em>!
+                        </p>
+                        <p id="pol-status-text" class="text-sm font-medium text-emerald-700 bg-emerald-50 p-3 rounded-lg border border-emerald-200">
+                            <strong>3. Efter Filter 2 (höger):</strong> Eftersom gallret står i 0° släpps det polariserade ljuset igenom obehindrat!
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- LABB 3: LJUSETS BRYTNING (LUFT / VATTEN) & TOTALREFLEKTION -->
+            <div class="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-slate-200">
+                <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-6">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-blue-600 bg-blue-50 px-2.5 py-1 rounded-md">Experiment 3</span>
+                        <h3 class="text-xl md:text-2xl font-bold text-slate-800 mt-1">Ljusets brytning & Totalreflektion (Luft ↔ Vatten)</h3>
+                    </div>
+
+                    <!-- Riktning: Luft->Vatten eller Vatten->Luft -->
+                    <div class="flex bg-slate-100 p-1 rounded-xl">
+                        <button id="btn-air-water" onclick="setRefractionMode('air-to-water')" class="px-3 py-2 text-xs sm:text-sm font-bold rounded-lg bg-blue-600 text-white shadow transition-all">
+                            Luft → Vatten
+                        </button>
+                        <button id="btn-water-air" onclick="setRefractionMode('water-to-air')" class="px-3 py-2 text-xs sm:text-sm font-bold rounded-lg text-slate-600 hover:text-slate-900 transition-all">
+                            Vatten → Luft (Totalreflektion)
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Reglage för infallsvinkel -->
+                <div class="mb-6 flex flex-col sm:flex-row sm:items-center gap-4">
+                    <label for="angle-slider" class="text-sm font-medium text-slate-700 whitespace-nowrap">
+                        Infallsvinkel mot normalen: <span id="incidence-angle-val" class="font-bold text-blue-600 text-lg">35°</span>
+                    </label>
+                    <input type="range" id="angle-slider" min="0" max="85" value="35" class="w-full max-w-md">
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-center">
+                    <div class="lg:col-span-2 rounded-xl overflow-hidden border border-slate-300 shadow-inner">
+                        <canvas id="refraction-canvas" class="w-full h-72 block"></canvas>
+                    </div>
+
+                    <div class="bg-slate-50 p-5 rounded-xl border border-slate-200 space-y-3">
+                        <h4 class="font-bold text-slate-800">Mätvärden & Förklaring</h4>
+                        <div class="grid grid-cols-2 gap-2 text-center">
+                            <div class="bg-white p-2.5 rounded-lg border border-slate-200">
+                                <span class="text-xs text-slate-500 block">Infallsvinkel</span>
+                                <span id="stat-inc" class="font-bold text-lg text-rose-600">35°</span>
+                            </div>
+                            <div class="bg-white p-2.5 rounded-lg border border-slate-200">
+                                <span class="text-xs text-slate-500 block">Brytningsvinkel</span>
+                                <span id="stat-ref" class="font-bold text-lg text-blue-600">25.5°</span>
+                            </div>
+                        </div>
+                        <p id="refraction-explanation" class="text-sm text-slate-600 leading-relaxed pt-2">
+                            Ljuset går från ett <strong>tunnare ämne (luft)</strong> till ett <strong>tätare ämne (vatten)</strong>. Eftersom ljuset saktar ner i vattnet bryts strålen <strong>mot normalen</strong> (brytningsvinkeln blir mindre än infallsvinkeln).
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- LABB 4: SPEGLAR & LINSER (PLAN, KONKAV, KONVEX) -->
+            <div class="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-slate-200">
+                <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-6">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-amber-600 bg-amber-50 px-2.5 py-1 rounded-md">Experiment 4</span>
+                        <h3 class="text-xl md:text-2xl font-bold text-slate-800 mt-1">Speglar & Linser: Plan, Konkav & Konvex</h3>
+                    </div>
+
+                    <!-- Väljare mellan Speglar och Linser -->
+                    <div class="flex flex-wrap gap-1.5 bg-slate-100 p-1.5 rounded-xl">
+                        <button onclick="setOpticsType('plane-mirror')" id="opt-btn-plane-mirror" class="opt-btn px-3 py-1.5 text-xs font-bold rounded-lg bg-blue-600 text-white shadow transition-all">
+                            Plan spegel
+                        </button>
+                        <button onclick="setOpticsType('concave-mirror')" id="opt-btn-concave-mirror" class="opt-btn px-3 py-1.5 text-xs font-bold rounded-lg text-slate-600 hover:text-slate-900 transition-all">
+                            Konkav spegel
+                        </button>
+                        <button onclick="setOpticsType('convex-mirror')" id="opt-btn-convex-mirror" class="opt-btn px-3 py-1.5 text-xs font-bold rounded-lg text-slate-600 hover:text-slate-900 transition-all">
+                            Konvex spegel
+                        </button>
+                        <button onclick="setOpticsType('convex-lens')" id="opt-btn-convex-lens" class="opt-btn px-3 py-1.5 text-xs font-bold rounded-lg text-slate-600 hover:text-slate-900 transition-all">
+                            Konvex lins
+                        </button>
+                        <button onclick="setOpticsType('concave-lens')" id="opt-btn-concave-lens" class="opt-btn px-3 py-1.5 text-xs font-bold rounded-lg text-slate-600 hover:text-slate-900 transition-all">
+                            Konkav lins
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Reglage för vinkel / brännvidd -->
+                <div class="mb-6 flex flex-col sm:flex-row sm:items-center gap-4">
+                    <label for="optics-slider" id="optics-slider-label" class="text-sm font-medium text-slate-700 whitespace-nowrap">
+                        Infallsvinkel mot spegeln: <span id="optics-slider-val" class="font-bold text-blue-600 text-lg">25°</span>
+                    </label>
+                    <input type="range" id="optics-slider" min="0" max="60" value="25" class="w-full max-w-md">
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-center">
+                    <div class="lg:col-span-2 bg-slate-900 rounded-xl overflow-hidden border border-slate-800 shadow-inner">
+                        <canvas id="optics-canvas" class="w-full h-72 block"></canvas>
+                    </div>
+
+                    <div class="bg-slate-50 p-5 rounded-xl border border-slate-200 space-y-3">
+                        <h4 id="optics-title" class="font-bold text-lg text-slate-800">Plan spegel</h4>
+                        <p id="optics-desc" class="text-sm text-slate-600 leading-relaxed">
+                            En helt platt spegel reflekterar ljuset enligt <strong>reflektionslagen</strong>: infallsvinkeln är alltid lika stor som reflektionsvinkeln. Parallella strålar fortsätter att vara parallella efter reflektionen.
+                        </p>
+                        <div class="text-xs bg-white p-3 rounded-lg border border-slate-200 text-slate-700">
+                            <strong>Användning & Bild:</strong> <span id="optics-usage">Ger en rättvänd, spegelvänd skenbild lika långt bakom spegeln som föremålet står framför. Används i badrumsspeglar och periskop.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- ========================================== -->
+        <!-- FLIK 3: FLASHCARDS                         -->
+        <!-- ========================================== -->
+        <section id="section-flashcards" class="tab-section hidden max-w-2xl mx-auto space-y-6">
+            <div class="text-center">
+                <span class="text-xs font-bold uppercase tracking-wider text-purple-600 bg-purple-50 px-3 py-1 rounded-full">Begreppsträning</span>
+                <h2 class="text-2xl font-bold text-slate-800 mt-2">Vändbara Flashcards</h2>
+                <p class="text-sm text-slate-600 mt-1">Klicka på kortet för att vända det och se förklaringen.</p>
+            </div>
+
+            <!-- Korthållare med 3D-flip -->
+            <div class="perspective-1000 h-64 sm:h-72 cursor-pointer" onclick="flipCard()">
+                <div id="flashcard-inner" class="relative w-full h-full transform-style-3d shadow-lg rounded-2xl">
+                    <!-- Framsida -->
+                    <div class="backface-hidden absolute inset-0 bg-white border-2 border-slate-200 rounded-2xl p-6 flex flex-col items-center justify-center text-center">
+                        <span class="text-xs font-semibold text-slate-400 uppercase tracking-widest mb-3">Begrepp</span>
+                        <h3 id="card-front-text" class="text-2xl sm:text-3xl font-extrabold text-slate-800">Normal</h3>
+                        <span class="mt-6 text-xs text-blue-600 font-medium flex items-center gap-1">
+                            <i class="fa-solid fa-rotate"></i> Klicka för att vända
+                        </span>
+                    </div>
+                    <!-- Baksida -->
+                    <div class="backface-hidden rotate-y-180 absolute inset-0 bg-gradient-to-br from-blue-600 to-indigo-700 text-white rounded-2xl p-6 sm:p-8 flex flex-col items-center justify-center text-center">
+                        <span class="text-xs font-semibold text-blue-200 uppercase tracking-widest mb-3">Förklaring</span>
+                        <p id="card-back-text" class="text-base sm:text-lg font-medium leading-relaxed">
+                            En tänkt linje som ritas vinkelrätt (90°) mot ytan där en ljusstråle träffar.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Navigeringsknappar för flashcards -->
+            <div class="flex items-center justify-between bg-white p-4 rounded-2xl border border-slate-200 shadow-sm">
+                <button onclick="prevCard()" class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold text-sm transition-all">
+                    <i class="fa-solid fa-arrow-left mr-1"></i> Föregående
+                </button>
+                
+                <div class="flex items-center gap-3">
+                    <span id="card-counter" class="text-sm font-bold text-slate-600">Kort 1 av 16</span>
+                    <button onclick="shuffleFlashcards()" title="Blanda korten" class="p-2.5 rounded-xl bg-purple-50 hover:bg-purple-100 text-purple-600 transition-all">
+                        <i class="fa-solid fa-shuffle"></i>
+                    </button>
+                </div>
+
+                <button onclick="nextCard()" class="px-4 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm transition-all">
+                    Nästa <i class="fa-solid fa-arrow-right ml-1"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- FLIK 4: SNABBQUIZ                          -->
+        <!-- ========================================== -->
+        <section id="section-quiz" class="tab-section hidden max-w-2xl mx-auto">
+            <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200">
+                <div id="quiz-container">
+                    <div class="flex justify-between items-center mb-6 pb-4 border-b border-slate-100">
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-amber-600 bg-amber-50 px-2.5 py-1 rounded-md">Snabbquiz</span>
+                            <h2 class="text-xl font-bold text-slate-800 mt-1" id="quiz-progress">Fråga 1 av 10</h2>
+                        </div>
+                        <div class="text-right">
+                            <span class="text-xs text-slate-500 block">Poäng</span>
+                            <span id="quiz-score" class="text-xl font-extrabold text-blue-600">0</span>
+                        </div>
+                    </div>
+
+                    <h3 id="quiz-question" class="text-lg sm:text-xl font-bold text-slate-800 mb-6 leading-snug">
+                        Laddar fråga...
+                    </h3>
+
+                    <div id="quiz-options" class="space-y-3">
+                        <!-- Alternativ genereras via JS -->
+                    </div>
+
+                    <div id="quiz-feedback" class="hidden mt-6 p-4 rounded-xl text-sm leading-relaxed">
+                        <!-- Feedback visas här -->
+                    </div>
+
+                    <div class="mt-6 flex justify-end">
+                        <button id="quiz-next-btn" onclick="nextQuizQuestion()" class="hidden px-6 py-3 rounded-xl bg-blue-600 text-white font-semibold hover:bg-blue-700 shadow transition-all">
+                            Nästa fråga <i class="fa-solid fa-arrow-right ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Resultatskärm för Quiz -->
+                <div id="quiz-result" class="hidden text-center py-6 space-y-5">
+                    <div class="w-20 h-20 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center text-4xl mx-auto">
+                        <i class="fa-solid fa-trophy"></i>
+                    </div>
+                    <h2 class="text-2xl font-extrabold text-slate-800">Quizet är klart!</h2>
+                    <p id="quiz-final-text" class="text-lg text-slate-600">Du fick 8 av 10 rätt!</p>
+                    <button onclick="restartQuiz()" class="px-6 py-3 rounded-xl bg-blue-600 text-white font-semibold hover:bg-blue-700 shadow transition-all">
+                        <i class="fa-solid fa-rotate-right mr-1.5"></i> Spela igen
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- FLIK 5: ÖVNINGSPROV (MED EGNA SVG-BILDER)  -->
+        <!-- ========================================== -->
+        <section id="section-prov" class="tab-section hidden max-w-4xl mx-auto space-y-8">
+            <div class="bg-slate-900 text-white rounded-2xl p-6 sm:p-8 shadow-md">
+                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 px-3 py-1 rounded-full">Övningsprov – Fysik Åk 9</span>
+                        <h2 class="text-2xl sm:text-3xl font-bold mt-2">Träningsprov: Ljus & Optik</h2>
+                        <p class="text-slate-300 text-sm mt-1">Testa dina kunskaper med bildfrågor, begreppskoppling och resonemang. Du får rättning och facit direkt när du lämnar in!</p>
+                    </div>
+                    <div class="bg-slate-800 px-4 py-3 rounded-xl border border-slate-700 text-center shrink-0">
+                        <span class="text-xs text-slate-400 block">Maxpoäng</span>
+                        <span class="text-2xl font-extrabold text-white">16 p</span>
+                    </div>
+                </div>
+            </div>
+
+            <form id="practice-exam-form" onsubmit="gradeExam(event)" class="space-y-6">
+
+                <!-- UPPGIFT 1: BILDANALYS - SIKTLINJE & HINDER (Egen SVG) -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
+                    <div class="flex justify-between items-start mb-3">
+                        <h3 class="font-bold text-lg text-slate-800">Uppgift 1: Vem ser fyren? (2 p)</h3>
+                        <span class="text-xs font-semibold bg-slate-100 text-slate-600 px-2.5 py-1 rounded-md">Rätlinjig utbredning</span>
+                    </div>
+                    <p class="text-sm text-slate-600 mb-4">
+                        Tre båtar (A, B och C) ligger på havet utanför en klippö. På ön står en lysande fyr. Vilken eller vilka av båtarna kan se fyrens ljus?
+                    </p>
+                    
+                    <!-- Egen SVG-illustration för Uppgift 1 -->
+                    <div class="bg-sky-50 rounded-xl p-4 mb-4 border border-sky-200 flex justify-center">
+                        <svg viewBox="0 0 500 220" class="w-full max-w-lg h-auto">
+                            <!-- Himmel & Hav -->
+                            <rect x="0" y="0" width="500" height="160" fill="#e0f2fe"/>
+                            <rect x="0" y="160" width="500" height="60" fill="#0284c7"/>
+                            <!-- Fyr till vänster -->
+                            <rect x="35" y="120" width="30" height="40" fill="#64748b"/>
+                            <polygon points="40,120 60,120 56,65 44,65" fill="#ef4444"/>
+                            <rect x="44" y="90" width="12" height="10" fill="#ffffff"/>
+                            <rect x="43" y="55" width="14" height="10" fill="#fef08a" stroke="#ca8a04" stroke-width="1.5"/>
+                            <polygon points="41,55 59,55 50,45" fill="#1e293b"/>
+                            <!-- Ljussken runt fyren -->
+                            <circle cx="50" cy="60" r="14" fill="#fef08a" opacity="0.5"/>
+                            <!-- Hög klippö i mitten som blockerar -->
+                            <polygon points="150,160 185,75 230,70 265,160" fill="#475569"/>
+                            <polygon points="185,75 230,70 215,95 190,90" fill="#64748b"/>
+                            <!-- Båt A (bakom klippan, lågt) -->
+                            <g transform="translate(290, 145)">
+                                <polygon points="0,15 35,15 30,23 5,23" fill="#f8fafc" stroke="#334155"/>
+                                <line x1="17" y1="15" x2="17" y2="2" stroke="#334155" stroke-width="2"/>
+                                <text x="12" y="38" font-size="13" font-weight="bold" fill="#ffffff">Båt A</text>
+                            </g>
+                            <!-- Båt B (längre bort, precis i siktlinjen) -->
+                            <g transform="translate(375, 145)">
+                                <polygon points="0,15 35,15 30,23 5,23" fill="#f8fafc" stroke="#334155"/>
+                                <line x1="17" y1="15" x2="17" y2="2" stroke="#334155" stroke-width="2"/>
+                                <text x="12" y="38" font-size="13" font-weight="bold" fill="#ffffff">Båt B</text>
+                            </g>
+                            <!-- Båt C (längst till höger, högt upp över siktlinjen) -->
+                            <g transform="translate(445, 145)">
+                                <polygon points="0,15 35,15 30,23 5,23" fill="#f8fafc" stroke="#334155"/>
+                                <line x1="17" y1="15" x2="17" y2="2" stroke="#334155" stroke-width="2"/>
+                                <text x="12" y="38" font-size="13" font-weight="bold" fill="#ffffff">Båt C</text>
+                            </g>
+                            <!-- Hjälplinje (subtil rutnätskänsla) -->
+                            <line x1="50" y1="60" x2="462" y2="152" stroke="#94a3b8" stroke-dasharray="4,4" stroke-width="1"/>
+                        </svg>
+                    </div>
+
+                    <div class="space-y-2">
+                        <label class="flex items-center gap-3 p-3 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer">
+                            <input type="radio" name="q1" value="A" class="w-4 h-4 text-blue-600">
+                            <span class="text-sm font-medium text-slate-700">Endast Båt A och Båt B</span>
+                        </label>
+                        <label class="flex items-center gap-3 p-3 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer">
+                            <input type="radio" name="q1" value="B" class="w-4 h-4 text-blue-600">
+                            <span class="text-sm font-medium text-slate-700">Endast Båt C (och precis i överkant på Båt B)</span>
+                        </label>
+                        <label class="flex items-center gap-3 p-3 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer">
+                            <input type="radio" name="q1" value="C" class="w-4 h-4 text-blue-600">
+                            <span class="text-sm font-medium text-slate-700">Alla tre båtarna eftersom ljus böjer sig runt klippan</span>
+                        </label>
+                    </div>
+                    <div id="feedback-q1" class="hidden mt-3 p-3 rounded-xl text-sm"></div>
+                </div>
+
+                <!-- UPPGIFT 2: BILDANALYS - REFLEKTIONSLAGEN (Egen SVG) -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
+                    <div class="flex justify-between items-start mb-3">
+                        <h3 class="font-bold text-lg text-slate-800">Uppgift 2: Vinklar vid en plan spegel (2 p)</h3>
+                        <span class="text-xs font-semibold bg-slate-100 text-slate-600 px-2.5 py-1 rounded-md">Reflektionslagen</span>
+                    </div>
+                    <p class="text-sm text-slate-600 mb-4">
+                        En laserstråle träffar en plan spegel. Vinkeln mellan själva <strong>spegelytan</strong> och den inkommande laserstrålen är <strong>30°</strong> (se bilden). Hur stor blir <strong>reflektionsvinkeln</strong>?
+                    </p>
+
+                    <!-- Egen SVG-illustration för Uppgift 2 -->
+                    <div class="bg-slate-50 rounded-xl p-4 mb-4 border border-slate-200 flex justify-center">
+                        <svg viewBox="0 0 400 180" class="w-full max-w-md h-auto">
+                            <!-- Spegel -->
+                            <rect x="40" y="140" width="320" height="12" fill="#94a3b8"/>
+                            <line x1="40" y1="140" x2="360" y2="140" stroke="#0284c7" stroke-width="3"/>
+                            <!-- Normalen -->
+                            <line x1="200" y1="20" x2="200" y2="140" stroke="#64748b" stroke-dasharray="5,5" stroke-width="2"/>
+                            <text x="206" y="32" font-size="12" fill="#475569" font-weight="bold">Normal (90°)</text>
+                            <!-- Inkommande stråle (30 grader mot ytan = 60 grader mot normalen) -->
+                            <line x1="70" y1="65" x2="200" y2="140" stroke="#ef4444" stroke-width="3"/>
+                            <polygon points="145,108 133,107 139,98" fill="#ef4444"/>
+                            <!-- Vinkelbåge 30 grader -->
+                            <path d="M 140,140 A 60,60 0 0,1 148,110" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+                            <text x="112" y="132" font-size="13" font-weight="bold" fill="#0f172a">30°</text>
+                            <!-- Reflekterad stråle -->
+                            <line x1="200" y1="140" x2="330" y2="65" stroke="#ef4444" stroke-width="3" stroke-dasharray="3,2"/>
+                            <text x="215" y="100" font-size="13" font-weight="bold" fill="#dc2626">Reflektionsvinkel = ?</text>
+                        </svg>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                        <label class="flex items-center gap-3 p-3 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer">
+                            <input type="radio" name="q2" value="30" class="w-4 h-4 text-blue-600">
+                            <span class="text-sm font-medium text-slate-700">30°</span>
+                        </label>
+                        <label class="flex items-center gap-3 p-3 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer">
+                            <input type="radio" name="q2" value="60" class="w-4 h-4 text-blue-600">
+                            <span class="text-sm font-medium text-slate-700">60°</span>
+                        </label>
+                        <label class="flex items-center gap-3 p-3 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer">
+                            <input type="radio" name="q2" value="90" class="w-4 h-4 text-blue-600">
+                            <span class="text-sm font-medium text-slate-700">90°</span>
+                        </label>
+                    </div>
+                    <div id="feedback-q2" class="hidden mt-3 p-3 rounded-xl text-sm"></div>
+                </div>
+
+                <!-- UPPGIFT 3: BILDANALYS - LINSER & SYNFEL (Egen SVG) -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
+                    <div class="flex justify-between items-start mb-3">
+                        <h3 class="font-bold text-lg text-slate-800">Uppgift 3: Vilken lins är det? (2 p)</h3>
+                        <span class="text-xs font-semibold bg-slate-100 text-slate-600 px-2.5 py-1 rounded-md">Linser & Ögat</span>
+                    </div>
+                    <p class="text-sm text-slate-600 mb-4">
+                        Titta på bilden nedan där parallella ljusstrålar passerar genom en glaslins. Vad kallas denna typ av lins och vilket synfel kan den korrigera?
+                    </p>
+
+                    <!-- Egen SVG-illustration för Uppgift 3 (Konvex lins) -->
+                    <div class="bg-slate-50 rounded-xl p-4 mb-4 border border-slate-200 flex justify-center">
+                        <svg viewBox="0 0 420 160" class="w-full max-w-md h-auto">
+                            <!-- Optisk axel -->
+                            <line x1="20" y1="80" x2="400" y2="80" stroke="#cbd5e1" stroke-dasharray="4,4"/>
+                            <!-- Konvex lins -->
+                            <path d="M 180,20 Q 210,80 180,140 Q 150,80 180,20 Z" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/>
+                            <!-- Ljusstrålar -->
+                            <line x1="30" y1="40" x2="180" y2="40" stroke="#f59e0b" stroke-width="2.5"/>
+                            <line x1="180" y1="40" x2="340" y2="95" stroke="#f59e0b" stroke-width="2.5"/>
+                            
+                            <line x1="30" y1="80" x2="340" y2="80" stroke="#f59e0b" stroke-width="2.5"/>
+                            
+                            <line x1="30" y1="120" x2="180" y2="120" stroke="#f59e0b" stroke-width="2.5"/>
+                            <line x1="180" y1="120" x2="340" y2="65" stroke="#f59e0b" stroke-width="2.5"/>
+                            <!-- Brännpunkt -->
+                            <circle cx="297" cy="80" r="4" fill="#dc2626"/>
+                            <text x="285" y="105" font-size="12" font-weight="bold" fill="#dc2626">Fokus</text>
+                        </svg>
+                    </div>
+
+                    <div class="space-y-2">
+                        <label class="flex items-center gap-3 p-3 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer">
+                            <input type="radio" name="q3" value="A" class="w-4 h-4 text-blue-600">
+                            <span class="text-sm font-medium text-slate-700">Konvex lins (samlingslins) – korrigerar översynthet</span>
+                        </label>
+                        <label class="flex items-center gap-3 p-3 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer">
+                            <input type="radio" name="q3" value="B" class="w-4 h-4 text-blue-600">
+                            <span class="text-sm font-medium text-slate-700">Konkav lins (spridningslins) – korrigerar närsynthet</span>
+                        </label>
+                        <label class="flex items-center gap-3 p-3 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer">
+                            <input type="radio" name="q3" value="C" class="w-4 h-4 text-blue-600">
+                            <span class="text-sm font-medium text-slate-700">Konvex lins (spridningslins) – korrigerar närsynthet</span>
+                        </label>
+                    </div>
+                    <div id="feedback-q3" class="hidden mt-3 p-3 rounded-xl text-sm"></div>
+                </div>
+
+                <!-- UPPGIFT 4: PARA IHOP BEGREPP (4 p) -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
+                    <div class="flex justify-between items-start mb-3">
+                        <h3 class="font-bold text-lg text-slate-800">Uppgift 4: Para ihop rätt förklaring (4 p)</h3>
+                        <span class="text-xs font-semibold bg-slate-100 text-slate-600 px-2.5 py-1 rounded-md">Begreppsförståelse</span>
+                    </div>
+                    <p class="text-sm text-slate-600 mb-4">Välj rätt begrepp i rullgardinsmenyn för varje beskrivning.</p>
+
+                    <div class="space-y-4">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 p-3 bg-slate-50 rounded-xl border border-slate-200">
+                            <span class="text-sm text-slate-700 font-medium">1. Osynlig strålning med kortare våglängd än violett ljus som kan ge solbränna.</span>
+                            <select name="q4_1" class="p-2 rounded-lg border border-slate-300 bg-white text-sm font-semibold text-slate-800 shrink-0">
+                                <option value="">-- Välj begrepp --</option>
+                                <option value="ir">Infraröd strålning (IR)</option>
+                                <option value="uv">Ultraviolett strålning (UV)</option>
+                                <option value="pol">Polariserat ljus</option>
+                                <option value="tot">Totalreflektion</option>
+                            </select>
+                        </div>
+
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 p-3 bg-slate-50 rounded-xl border border-slate-200">
+                            <span class="text-sm text-slate-700 font-medium">2. Ljusvågor som svänger i en enda riktning, vilket utnyttjas i vissa solglasögon.</span>
+                            <select name="q4_2" class="p-2 rounded-lg border border-slate-300 bg-white text-sm font-semibold text-slate-800 shrink-0">
+                                <option value="">-- Välj begrepp --</option>
+                                <option value="ir">Infraröd strålning (IR)</option>
+                                <option value="uv">Ultraviolett strålning (UV)</option>
+                                <option value="pol">Polariserat ljus</option>
+                                <option value="tot">Totalreflektion</option>
+                            </select>
+                        </div>
+
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 p-3 bg-slate-50 rounded-xl border border-slate-200">
+                            <span class="text-sm text-slate-700 font-medium">3. När allt ljus studsar tillbaka inuti en glasfiber istället för att gå ut i luften.</span>
+                            <select name="q4_3" class="p-2 rounded-lg border border-slate-300 bg-white text-sm font-semibold text-slate-800 shrink-0">
+                                <option value="">-- Välj begrepp --</option>
+                                <option value="ir">Infraröd strålning (IR)</option>
+                                <option value="uv">Ultraviolett strålning (UV)</option>
+                                <option value="pol">Polariserat ljus</option>
+                                <option value="tot">Totalreflektion</option>
+                            </select>
+                        </div>
+
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 p-3 bg-slate-50 rounded-xl border border-slate-200">
+                            <span class="text-sm text-slate-700 font-medium">4. Osynlig värmestrålning med längre våglängd än rött ljus.</span>
+                            <select name="q4_4" class="p-2 rounded-lg border border-slate-300 bg-white text-sm font-semibold text-slate-800 shrink-0">
+                                <option value="">-- Välj begrepp --</option>
+                                <option value="ir">Infraröd strålning (IR)</option>
+                                <option value="uv">Ultraviolett strålning (UV)</option>
+                                <option value="pol">Polariserat ljus</option>
+                                <option value="tot">Totalreflektion</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div id="feedback-q4" class="hidden mt-3 p-3 rounded-xl text-sm"></div>
+                </div>
+
+                <!-- UPPGIFT 5: FÄRGER & ABSORPTION (2 p) -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
+                    <div class="flex justify-between items-start mb-3">
+                        <h3 class="font-bold text-lg text-slate-800">Uppgift 5: Varför ser en citron gul ut? (2 p)</h3>
+                        <span class="text-xs font-semibold bg-slate-100 text-slate-600 px-2.5 py-1 rounded-md">Färg & Absorption</span>
+                    </div>
+                    <p class="text-sm text-slate-600 mb-4">
+                        Du belyser en gul citron med vitt solljus. Vad händer med ljusets olika färger när de träffar citronens skal?
+                    </p>
+                    <div class="space-y-2">
+                        <label class="flex items-center gap-3 p-3 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer">
+                            <input type="radio" name="q5" value="A" class="w-4 h-4 text-blue-600">
+                            <span class="text-sm font-medium text-slate-700">Citronen absorberar gult ljus och reflekterar alla andra färger.</span>
+                        </label>
+                        <label class="flex items-center gap-3 p-3 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer">
+                            <input type="radio" name="q5" value="B" class="w-4 h-4 text-blue-600">
+                            <span class="text-sm font-medium text-slate-700">Citronen reflekterar gult ljus och absorberar övriga färger.</span>
+                        </label>
+                        <label class="flex items-center gap-3 p-3 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer">
+                            <input type="radio" name="q5" value="C" class="w-4 h-4 text-blue-600">
+                            <span class="text-sm font-medium text-slate-700">Citronen sänder ut eget gult ljus som en ljuskälla.</span>
+                        </label>
+                    </div>
+                    <div id="feedback-q5" class="hidden mt-3 p-3 rounded-xl text-sm"></div>
+                </div>
+
+                <!-- UPPGIFT 6: RESONEMANGSFRÅGA - FISK I VATTNET (4 p) -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
+                    <div class="flex justify-between items-start mb-3">
+                        <h3 class="font-bold text-lg text-slate-800">Uppgift 6: Förklara med fysikbegrepp (4 p)</h3>
+                        <span class="text-xs font-semibold bg-amber-100 text-amber-800 px-2.5 py-1 rounded-md">Resonemang (C/A-nivå)</span>
+                    </div>
+                    <p class="text-sm text-slate-600 mb-3">
+                        Tänk dig att du står vid en brygga och tittar ner på en sten som ligger på botten i vattnet. Varför ser stenen ut att ligga närmare ytan (och lite förskjuten) jämfört med var den egentligen ligger?
+                    </p>
+                    <p class="text-xs text-slate-500 mb-3">
+                        <em>Tips: Försök få med begreppen <strong>tätare/tunnare ämne</strong>, <strong>hastighet</strong>, <strong>bryts från normalen</strong> och <strong>hjärnan/ögat</strong> i ditt svar.</em>
+                    </p>
+                    <textarea id="q6-text" rows="4" placeholder="Skriv ditt svar här..." class="w-full p-3.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 text-sm text-slate-800"></textarea>
+                    <div id="feedback-q6" class="hidden mt-3 p-4 rounded-xl text-sm bg-blue-50 border border-blue-200 text-slate-800"></div>
+                </div>
+
+                <!-- Lämna in-knapp -->
+                <div class="flex flex-col sm:flex-row items-center justify-between gap-4 bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+                    <p class="text-sm text-slate-600">Kontrollera att du svarat på alla frågor innan du rättar provet.</p>
+                    <button type="submit" class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-emerald-600 text-white font-bold hover:bg-emerald-700 shadow-md transition-all flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-check-double"></i> Rätta mitt prov
+                    </button>
+                </div>
+
+            </form>
+
+            <!-- Resultatbox efter rättning -->
+            <div id="exam-result-banner" class="hidden bg-slate-900 text-white rounded-2xl p-6 sm:p-8 shadow-xl text-center space-y-3">
+                <h3 class="text-2xl font-extrabold">Resultat på övningsprovet</h3>
+                <div class="text-4xl font-black text-emerald-400" id="exam-total-score">0 / 16 poäng</div>
+                <p id="exam-grade-feedback" class="text-slate-300 max-w-xl mx-auto text-sm sm:text-base"></p>
+                <div class="pt-2">
+                    <button onclick="resetExam()" class="px-5 py-2.5 rounded-xl bg-slate-700 hover:bg-slate-600 text-white text-sm font-semibold transition-all">
+                        Gör om provet
+                    </button>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Sidfot -->
+    <footer class="bg-slate-100 border-t border-slate-200 py-6 mt-12">
+        <div class="max-w-6xl mx-auto px-4 text-center text-xs text-slate-500">
+            Fysiklabbet: Ljus & Optik • Skapad för att hjälpa elever förstå våglängder, brytning, reflektion och optik.
+        </div>
+    </footer>
+
+    <!-- ========================================== -->
+    <!-- JAVASCRIPT FÖR INTERAKTIVITET & SIMULERING -->
+    <!-- ========================================== -->
+    <script>
+        // --- 1. FLIKHANTERING ---
+        function switchTab(tabName) {
+            // Dölj alla sektioner
+            document.querySelectorAll('.tab-section').forEach(sec => sec.classList.add('hidden'));
+            // Återställ alla knappar
+            document.querySelectorAll('.nav-btn').forEach(btn => {
+                btn.classList.remove('bg-blue-600', 'text-white', 'shadow');
+                btn.classList.add('text-slate-300', 'hover:text-white', 'hover:bg-slate-700');
+            });
+
+            // Visa vald sektion
+            document.getElementById('section-' + tabName).classList.remove('hidden');
+            // Markera vald knapp
+            const activeBtn = document.getElementById('tab-' + tabName);
+            activeBtn.classList.remove('text-slate-300', 'hover:text-white', 'hover:bg-slate-700');
+            activeBtn.classList.add('bg-blue-600', 'text-white', 'shadow');
+
+            // Om labbet öppnas, rita om canvases så storleken blir rätt
+            if (tabName === 'labb') {
+                resizeCanvases();
+            }
+        }
+
+        // --- 2. EXPERIMENT 1: VÅGLÄNGD, FÄRGER, UV & IR ---
+        const waveCanvas = document.getElementById('wave-canvas');
+        const waveCtx = waveCanvas.getContext('2d');
+        const wavelengthSlider = document.getElementById('wavelength-slider');
+        let wavePhase = 0;
+
+        function getSpectrumData(nm) {
+            if (nm < 380) {
+                return {
+                    color: '#a855f7', // Visualiseras som glödande lila i labbet
+                    glow: 'rgba(168, 85, 247, 0.6)',
+                    badge: 'Osynligt: Ultraviolett strålning (UV)',
+                    badgeClass: 'bg-purple-500/20 text-purple-300 border-purple-500/40',
+                    title: `Ultraviolett strålning (${nm} nm)`,
+                    desc: 'UV-strålning har kortare våglängd och mer energi än synligt ljus. Våra ögon kan inte se den, men huden reagerar genom att bilda pigment (solbränna).',
+                    usage: 'Jordens ozonskikt stoppar den farligaste UV-strålningen. Används även för att sterilisera utrustning och avslöja äkta sedlar.'
+                };
+            } else if (nm < 450) {
+                return {
+                    color: '#8b5cf6',
+                    glow: 'rgba(139, 92, 246, 0.6)',
+                    badge: 'Synligt ljus: Violett',
+                    badgeClass: 'bg-violet-500/20 text-violet-300 border-violet-500/40',
+                    title: `Violett ljus (${nm} nm)`,
+                    desc: 'Det mest energirika synliga ljuset med de kortaste våglängderna som ögat kan uppfatta.',
+                    usage: 'Bryts allra mest när vitt ljus passerar genom ett glasprisma eller en regndroppe.'
+                };
+            } else if (nm < 495) {
+                return {
+                    color: '#3b82f6',
+                    glow: 'rgba(59, 130, 246, 0.6)',
+                    badge: 'Synligt ljus: Blått',
+                    badgeClass: 'bg-blue-500/20 text-blue-300 border-blue-500/40',
+                    title: `Blått ljus (${nm} nm)`,
+                    desc: 'Kortvågigt synligt ljus. I jordens atmosfär sprids blått solljus åt alla håll, vilket gör att himlen ser blå ut.',
+                    usage: 'Används i moderna LED-skärmar och är viktigt för att styra vår dygnsrytm.'
+                };
+            } else if (nm < 570) {
+                return {
+                    color: '#10b981',
+                    glow: 'rgba(16, 185, 129, 0.6)',
+                    badge: 'Synligt ljus: Grönt',
+                    badgeClass: 'bg-emerald-500/20 text-emerald-300 border-emerald-500/40',
+                    title: `Grönt ljus (${nm} nm)`,
+                    desc: 'Ligger mitt i det synliga spektrumet. Människans öga är extra känsligt för just gröna nyanser.',
+                    usage: 'Blad och gräs ser gröna ut eftersom klorofyllet reflekterar grönt ljus och absorberar rött och blått.'
+                };
+            } else if (nm < 590) {
+                return {
+                    color: '#eab308',
+                    glow: 'rgba(234, 179, 8, 0.6)',
+                    badge: 'Synligt ljus: Gult',
+                    badgeClass: 'bg-yellow-500/20 text-yellow-300 border-yellow-500/40',
+                    title: `Gult ljus (${nm} nm)`,
+                    desc: 'Ett mycket tydligt ljus för ögat med medellång våglängd.',
+                    usage: 'Används ofta i varningsskyltar och gatubelysning eftersom det syns tydligt i dimma och mörker.'
+                };
+            } else if (nm < 620) {
+                return {
+                    color: '#f97316',
+                    glow: 'rgba(249, 115, 22, 0.6)',
+                    badge: 'Synligt ljus: Orange',
+                    badgeClass: 'bg-orange-500/20 text-orange-300 border-orange-500/40',
+                    title: `Orange ljus (${nm} nm)`,
+                    desc: 'Längre våglängd än gult ljus. Vid solnedgången måste solljuset färdas långt genom atmosfären och då når främst orange och rött fram.',
+                    usage: 'Reflekteras av t.ex. morötter och apelsiner.'
+                };
+            } else if (nm <= 750) {
+                return {
+                    color: '#ef4444',
+                    glow: 'rgba(239, 68, 68, 0.6)',
+                    badge: 'Synligt ljus: Rött',
+                    badgeClass: 'bg-red-500/20 text-red-300 border-red-500/40',
+                    title: `Rött ljus (${nm} nm)`,
+                    desc: 'Det synliga ljus som har längst våglängd och minst energi. Bryts minst i ett prisma.',
+                    usage: 'Används i bromsljus och trafikljus eftersom rött ljus tränger igenom dimma och dis bra.'
+                };
+            } else {
+                return {
+                    color: '#f43f5e',
+                    glow: 'rgba(244, 63, 94, 0.4)',
+                    badge: 'Osynligt: Infraröd strålning (IR)',
+                    badgeClass: 'bg-rose-500/20 text-rose-300 border-rose-500/40',
+                    title: `Infraröd strålning / Värmestrålning (${nm} nm)`,
+                    desc: 'IR-strålning har längre våglängd än rött ljus. Vi kan inte se den med ögonen, men vi känner den som värme mot huden.',
+                    usage: 'Används i värmekameror, fjärrkontroller till TV och värmelampor. Alla varma föremål (även du!) sänder ut IR-strålning.'
+                };
+            }
+        }
+
+        function updateWaveUI() {
+            const nm = parseInt(wavelengthSlider.value);
+            document.getElementById('wavelength-value').textContent = nm + ' nm';
+            const data = getSpectrumData(nm);
+            
+            const badge = document.getElementById('wave-overlay-badge');
+            badge.textContent = data.badge;
+            badge.className = `absolute top-3 left-3 px-3 py-1 rounded-full text-xs font-bold border ${data.badgeClass}`;
+            
+            document.getElementById('wave-title').textContent = data.title;
+            document.getElementById('wave-desc').textContent = data.desc;
+            document.getElementById('wave-usage').textContent = data.usage;
+        }
+
+        wavelengthSlider.addEventListener('input', updateWaveUI);
+
+        function drawWaveAnimation() {
+            if (!document.getElementById('section-labb').classList.contains('hidden')) {
+                const w = waveCanvas.width;
+                const h = waveCanvas.height;
+                const nm = parseInt(wavelengthSlider.value);
+                const data = getSpectrumData(nm);
+
+                waveCtx.clearRect(0, 0, w, h);
+
+                // Rita mittlinje (jämviktsläge)
+                waveCtx.strokeStyle = 'rgba(255,255,255,0.12)';
+                waveCtx.lineWidth = 1;
+                waveCtx.beginPath();
+                waveCtx.moveTo(0, h / 2);
+                waveCtx.lineTo(w, h / 2);
+                waveCtx.stroke();
+
+                // Beräkna visuell våglängd på skärmen baserat på nm (250nm -> tätare vågor, 950nm -> glesare vågor)
+                const visualWavelength = (nm / 950) * 140 + 25;
+                const amplitude = h * 0.32;
+
+                // Rita själva ljuspulsen
+                waveCtx.strokeStyle = data.color;
+                waveCtx.lineWidth = 4;
+                waveCtx.shadowBlur = 15;
+                waveCtx.shadowColor = data.glow;
+                
+                // Streckad linje om osynligt (UV eller IR) för pedagogisk tydlighet
+                if (nm < 380 || nm > 750) {
+                    waveCtx.setLineDash([8, 6]);
+                } else {
+                    waveCtx.setLineDash([]);
+                }
+
+                waveCtx.beginPath();
+                for (let x = 0; x < w; x++) {
+                    const y = h / 2 + Math.sin((x / visualWavelength) * Math.PI * 2 - wavePhase) * amplitude;
+                    if (x === 0) waveCtx.moveTo(x, y);
+                    else waveCtx.lineTo(x, y);
+                }
+                waveCtx.stroke();
+                waveCtx.setLineDash([]);
+                waveCtx.shadowBlur = 0;
+
+                // Rita våglängdsmarkering (avstånd mellan två vågberg)
+                const peak1X = ((wavePhase / (Math.PI * 2)) % 1) * visualWavelength + visualWavelength * 1.25;
+                const peak2X = peak1X + visualWavelength;
+                if (peak2X < w - 20) {
+                    const yTop = h / 2 - amplitude - 12;
+                    waveCtx.strokeStyle = '#94a3b8';
+                    waveCtx.lineWidth = 1.5;
+                    waveCtx.beginPath();
+                    waveCtx.moveTo(peak1X, yTop);
+                    waveCtx.lineTo(peak2X, yTop);
+                    waveCtx.moveTo(peak1X, yTop - 4);
+                    waveCtx.lineTo(peak1X, yTop + 4);
+                    waveCtx.moveTo(peak2X, yTop - 4);
+                    waveCtx.lineTo(peak2X, yTop + 4);
+                    waveCtx.stroke();
+
+                    waveCtx.fillStyle = '#cbd5e1';
+                    waveCtx.font = '11px Inter, sans-serif';
+                    waveCtx.textAlign = 'center';
+                    waveCtx.fillText('Våglängd (λ)', (peak1X + peak2X) / 2, yTop - 6);
+                }
+
+                wavePhase += 0.08;
+            }
+            requestAnimationFrame(drawWaveAnimation);
+        }
+
+        // --- 3. EXPERIMENT 2: POLARISERAT LJUS ---
+        const polCanvas = document.getElementById('polarizer-canvas');
+        const polCtx = polCanvas.getContext('2d');
+        const polSlider = document.getElementById('polarizer-slider');
+        let polPhase = 0;
+
+        function setPolarizerAngle(angle) {
+            polSlider.value = angle;
+            updatePolarizerUI();
+        }
+
+        function updatePolarizerUI() {
+            const angle = parseInt(polSlider.value);
+            document.getElementById('pol-angle-text').textContent = angle + '°';
+            const statusText = document.getElementById('pol-status-text');
+
+            if (angle < 15) {
+                statusText.className = 'text-sm font-medium text-emerald-700 bg-emerald-50 p-3 rounded-lg border border-emerald-200';
+                statusText.innerHTML = '<strong>3. Efter Filter 2 (0°):</strong> Gallren är parallella. Nästan allt polariserat ljus släpps igenom!';
+            } else if (angle < 75) {
+                statusText.className = 'text-sm font-medium text-amber-800 bg-amber-50 p-3 rounded-lg border border-amber-200';
+                statusText.innerHTML = `<strong>3. Efter Filter 2 (${angle}°):</strong> Filtret är vridet snett. En del av ljuset blockeras och strålen blir svagare.`;
+            } else {
+                statusText.className = 'text-sm font-medium text-rose-800 bg-rose-50 p-3 rounded-lg border border-rose-200';
+                statusText.innerHTML = `<strong>3. Efter Filter 2 (${angle}°):</strong> Filtren är korsade (90°)! Det lodräta ljuset stoppas helt – det blir mörkt bakom filtret.`;
+            }
+        }
+
+        polSlider.addEventListener('input', updatePolarizerUI);
+
+        function drawPolarizerAnimation() {
+            if (!document.getElementById('section-labb').classList.contains('hidden')) {
+                const w = polCanvas.width;
+                const h = polCanvas.height;
+                const angleDeg = parseInt(polSlider.value);
+                const angleRad = (angleDeg * Math.PI) / 180;
+                // Malus lag: Intensiteten efter filter 2 är cos^2(theta)
+                const transmission = Math.pow(Math.cos(angleRad), 2);
+
+                polCtx.clearRect(0, 0, w, h);
+
+                const f1X = w * 0.36;
+                const f2X = w * 0.68;
+                const centerY = h * 0.52;
+
+                // Etiketter
+                polCtx.fillStyle = '#94a3b8';
+                polCtx.font = 'bold 11px Inter, sans-serif';
+                polCtx.textAlign = 'center';
+                polCtx.fillText('Opolariserat ljus', w * 0.18, 22);
+                polCtx.fillText('Filter 1 (Lodrätt)', f1X, 22);
+                polCtx.fillText('Polariserat', w * 0.52, 22);
+                polCtx.fillText(`Filter 2 (${angleDeg}°)`, f2X, 22);
+                polCtx.fillText('Resultat', w * 0.85, 22);
+
+                // Central optisk axel
+                polCtx.strokeStyle = 'rgba(255,255,255,0.15)';
+                polCtx.beginPath();
+                polCtx.moveTo(20, centerY);
+                polCtx.lineTo(w - 20, centerY);
+                polCtx.stroke();
+
+                // 1. Opolariserade vågor (Före Filter 1) - ritar både lodrätt och vågrätt/snett
+                // Vågrät/sned komponent (som kommer stoppas)
+                polCtx.strokeStyle = 'rgba(56, 189, 248, 0.7)'; // Ljusblå
+                polCtx.lineWidth = 2;
+                polCtx.beginPath();
+                for (let x = 20; x < f1X; x++) {
+                    const y = centerY + Math.sin(x * 0.08 - polPhase) * 28 + Math.cos(x * 0.08 - polPhase) * 14;
+                    if (x === 20) polCtx.moveTo(x, y);
+                    else polCtx.lineTo(x, y);
+                }
+                polCtx.stroke();
+
+                // Lodrät komponent (gul)
+                polCtx.strokeStyle = '#facc15';
+                polCtx.lineWidth = 3;
+                polCtx.beginPath();
+                for (let x = 20; x < f1X; x++) {
+                    const y = centerY + Math.sin(x * 0.08 - polPhase) * 36;
+                    if (x === 20) polCtx.moveTo(x, y);
+                    else polCtx.lineTo(x, y);
+                }
+                polCtx.stroke();
+
+                // Rita Filter 1 (Lodrätt galler)
+                drawFilterPlate(polCtx, f1X, centerY, 0);
+
+                // 2. Polariserat ljus (Mellan Filter 1 och Filter 2) - endast lodrätt!
+                polCtx.strokeStyle = '#facc15';
+                polCtx.lineWidth = 3;
+                polCtx.beginPath();
+                for (let x = f1X; x < f2X; x++) {
+                    const y = centerY + Math.sin(x * 0.08 - polPhase) * 36;
+                    if (x === f1X) polCtx.moveTo(x, y);
+                    else polCtx.lineTo(x, y);
+                }
+                polCtx.stroke();
+
+                // Rita Filter 2 (Vridbart galler)
+                drawFilterPlate(polCtx, f2X, centerY, angleDeg);
+
+                // 3. Ljus efter Filter 2 (Amplitud beror på vinkeln)
+                if (transmission > 0.02) {
+                    polCtx.strokeStyle = `rgba(250, 204, 21, ${Math.max(0.15, transmission)})`;
+                    polCtx.lineWidth = 3 * Math.sqrt(transmission) + 0.5;
+                    polCtx.beginPath();
+                    for (let x = f2X; x < w - 20; x++) {
+                        const y = centerY + Math.sin(x * 0.08 - polPhase) * (36 * transmission);
+                        if (x === f2X) polCtx.moveTo(x, y);
+                        else polCtx.lineTo(x, y);
+                    }
+                    polCtx.stroke();
+                } else {
+                    // Visar att ljuset är blockerat
+                    polCtx.fillStyle = '#ef4444';
+                    polCtx.font = 'bold 12px Inter, sans-serif';
+                    polCtx.fillText('Ljus blockerat!', w * 0.84, centerY - 10);
+                }
+
+                polPhase += 0.07;
+            }
+            requestAnimationFrame(drawPolarizerAnimation);
+        }
+
+        function drawFilterPlate(ctx, x, y, angleDeg) {
+            ctx.save();
+            ctx.translate(x, y);
+            // Filterram
+            ctx.fillStyle = 'rgba(148, 163, 184, 0.25)';
+            ctx.strokeStyle = '#cbd5e1';
+            ctx.lineWidth = 2;
+            ctx.beginPath();
+            ctx.roundRect(-14, -55, 28, 110, 6);
+            ctx.fill();
+            ctx.stroke();
+
+            // Gallerlinjer som visar vinkeln
+            ctx.strokeStyle = angleDeg > 70 ? '#f87171' : '#38bdf8';
+            ctx.lineWidth = 1.5;
+            if (angleDeg < 30) {
+                // Lodräta springor
+                for (let dx = -6; dx <= 6; dx += 6) {
+                    ctx.beginPath();
+                    ctx.moveTo(dx, -45);
+                    ctx.lineTo(dx, 45);
+                    ctx.stroke();
+                }
+            } else if (angleDeg < 70) {
+                // Sneda springor
+                for (let dy = -35; dy <= 35; dy += 14) {
+                    ctx.beginPath();
+                    ctx.moveTo(-8, dy - 6);
+                    ctx.lineTo(8, dy + 6);
+                    ctx.stroke();
+                }
+            } else {
+                // Vågräta springor (korsat)
+                for (let dy = -40; dy <= 40; dy += 10) {
+                    ctx.beginPath();
+                    ctx.moveTo(-10, dy);
+                    ctx.lineTo(10, dy);
+                    ctx.stroke();
+                }
+            }
+            ctx.restore();
+        }
+
+        // --- 4. EXPERIMENT 3: LJUSETS BRYTNING & TOTALREFLEKTION ---
+        const refCanvas = document.getElementById('refraction-canvas');
+        const refCtx = refCanvas.getContext('2d');
+        const angleSlider = document.getElementById('angle-slider');
+        let refractionMode = 'air-to-water'; // 'air-to-water' eller 'water-to-air'
+
+        function setRefractionMode(mode) {
+            refractionMode = mode;
+            const btnAW = document.getElementById('btn-air-water');
+            const btnWA = document.getElementById('btn-water-air');
+
+            if (mode === 'air-to-water') {
+                btnAW.className = 'px-3 py-2 text-xs sm:text-sm font-bold rounded-lg bg-blue-600 text-white shadow transition-all';
+                btnWA.className = 'px-3 py-2 text-xs sm:text-sm font-bold rounded-lg text-slate-600 hover:text-slate-900 transition-all';
+            } else {
+                btnWA.className = 'px-3 py-2 text-xs sm:text-sm font-bold rounded-lg bg-blue-600 text-white shadow transition-all';
+                btnAW.className = 'px-3 py-2 text-xs sm:text-sm font-bold rounded-lg text-slate-600 hover:text-slate-900 transition-all';
+            }
+            drawRefractionScene();
+        }
+
+        angleSlider.addEventListener('input', drawRefractionScene);
+
+        function drawRefractionScene() {
+            const w = refCanvas.width;
+            const h = refCanvas.height;
+            const incDeg = parseInt(angleSlider.value);
+            document.getElementById('incidence-angle-val').textContent = incDeg + '°';
+            document.getElementById('stat-inc').textContent = incDeg + '°';
+
+            const midX = w / 2;
+            const midY = h / 2;
+
+            refCtx.clearRect(0, 0, w, h);
+
+            // Bakgrund: Luft (överst) och Vatten (nederst)
+            refCtx.fillStyle = '#f0f9ff'; // Luft
+            refCtx.fillRect(0, 0, w, midY);
+
+            refCtx.fillStyle = '#bae6fd'; // Vatten
+            refCtx.fillRect(0, midY, w, midY);
+
+            // Vattenyta
+            refCtx.strokeStyle = '#0284c7';
+            refCtx.lineWidth = 2.5;
+            refCtx.beginPath();
+            refCtx.moveTo(0, midY);
+            refCtx.lineTo(w, midY);
+            refCtx.stroke();
+
+            // Etiketter för medier
+            refCtx.fillStyle = '#0369a1';
+            refCtx.font = 'bold 13px Inter, sans-serif';
+            refCtx.textAlign = 'left';
+            refCtx.fillText('LUFT (Tunnare ämne, n = 1,00)', 14, 24);
+            refCtx.fillText('VATTEN (Tätare ämne, n = 1,33)', 14, midY + 24);
+
+            // Normalen (vinkelrät linje genom träffpunkten)
+            refCtx.strokeStyle = '#475569';
+            refCtx.setLineDash([6, 5]);
+            refCtx.lineWidth = 1.5;
+            refCtx.beginPath();
+            refCtx.moveTo(midX, 15);
+            refCtx.lineTo(midX, h - 15);
+            refCtx.stroke();
+            refCtx.setLineDash([]);
+
+            refCtx.fillStyle = '#475569';
+            refCtx.font = '11px Inter, sans-serif';
+            refCtx.fillText('Normal', midX + 6, 24);
+
+            // Snells lag: n1 * sin(theta1) = n2 * sin(theta2)
+            const nAir = 1.00;
+            const nWater = 1.333;
+            const incRad = (incDeg * Math.PI) / 180;
+            const rayLen = Math.min(w, h) * 0.45;
+
+            const expBox = document.getElementById('refraction-explanation');
+            const statRef = document.getElementById('stat-ref');
+
+            if (refractionMode === 'air-to-water') {
+                // Inkommande från övre vänstra kvadranten (Luft)
+                const startX = midX - Math.sin(incRad) * rayLen;
+                const startY = midY - Math.cos(incRad) * rayLen;
+
+                // Rita inkommande stråle
+                drawArrowLine(refCtx, startX, startY, midX, midY, '#e11d48', 3.5);
+
+                // Beräkna bruten stråle i vatten
+                const sinRef = (nAir / nWater) * Math.sin(incRad);
+                const refRad = Math.asin(sinRef);
+                const refDeg = (refRad * 180) / Math.PI;
+
+                const endX = midX + Math.sin(refRad) * rayLen;
+                const endY = midY + Math.cos(refRad) * rayLen;
+
+                // Rita bruten stråle
+                drawArrowLine(refCtx, midX, midY, endX, endY, '#2563eb', 3.5);
+
+                // Svag reflektion vid ytan
+                const reflX = midX + Math.sin(incRad) * (rayLen * 0.7);
+                const reflY = midY - Math.cos(incRad) * (rayLen * 0.7);
+                refCtx.strokeStyle = 'rgba(225, 29, 72, 0.25)';
+                refCtx.lineWidth = 2;
+                refCtx.beginPath();
+                refCtx.moveTo(midX, midY);
+                refCtx.lineTo(reflX, reflY);
+                refCtx.stroke();
+
+                statRef.textContent = refDeg.toFixed(1) + '°';
+                statRef.className = 'font-bold text-lg text-blue-600';
+                expBox.innerHTML = `Ljuset går från ett <strong>tunnare ämne (luft)</strong> till ett <strong>tätare ämne (vatten)</strong>. Ljuset saktar ner och bryts <strong>mot normalen</strong> (${incDeg}° → ${refDeg.toFixed(1)}°).`;
+
+            } else {
+                // Vatten -> Luft (Inkommande från nedre vänstra kvadranten)
+                const startX = midX - Math.sin(incRad) * rayLen;
+                const startY = midY + Math.cos(incRad) * rayLen;
+
+                // Rita inkommande stråle i vatten
+                drawArrowLine(refCtx, startX, startY, midX, midY, '#e11d48', 3.5);
+
+                const sinRef = (nWater / nAir) * Math.sin(incRad);
+
+                if (sinRef <= 1.0) {
+                    // Vanlig brytning ut i luften (från normalen)
+                    const refRad = Math.asin(sinRef);
+                    const refDeg = (refRad * 180) / Math.PI;
+
+                    const endX = midX + Math.sin(refRad) * rayLen;
+                    const endY = midY - Math.cos(refRad) * rayLen;
+
+                    drawArrowLine(refCtx, midX, midY, endX, endY, '#2563eb', 3.5);
+
+                    statRef.textContent = refDeg.toFixed(1) + '°';
+                    statRef.className = 'font-bold text-lg text-blue-600';
+                    expBox.innerHTML = `Ljuset går från <strong>tätare (vatten)</strong> till <strong>tunnare (luft)</strong> och bryts <strong>från normalen</strong> (${incDeg}° → ${refDeg.toFixed(1)}°). Öka vinkeln över 48,6° för att se totalreflektion!`;
+                } else {
+                    // TOTALREFLEKTION! (Infallsvinkel > 48.6 grader)
+                    const endX = midX + Math.sin(incRad) * rayLen;
+                    const endY = midY + Math.cos(incRad) * rayLen;
+
+                    drawArrowLine(refCtx, midX, midY, endX, endY, '#dc2626', 4);
+
+                    statRef.textContent = 'Totalreflektion!';
+                    statRef.className = 'font-bold text-sm text-rose-600 pt-1';
+                    expBox.innerHTML = `<span class="text-rose-700 font-bold">TOTALREFLEKTION!</span> Infallsvinkeln (${incDeg}°) är större än gränsvinkeln (48,6°). Inget ljus kommer ut i luften – allt studsar tillbaka ner i vattnet (reflektionsvinkel = ${incDeg}°).`;
+                }
+            }
+        }
+
+        function drawArrowLine(ctx, x1, y1, x2, y2, color, width) {
+            ctx.strokeStyle = color;
+            ctx.fillStyle = color;
+            ctx.lineWidth = width;
+            ctx.beginPath();
+            ctx.moveTo(x1, y1);
+            ctx.lineTo(x2, y2);
+            ctx.stroke();
+
+            // Pilspets i mitten av strålen
+            const midX = (x1 + x2) / 2;
+            const midY = (y1 + y2) / 2;
+            const angle = Math.atan2(y2 - y1, x2 - x1);
+            const headLen = 10;
+
+            ctx.beginPath();
+            ctx.moveTo(midX, midY);
+            ctx.lineTo(midX - headLen * Math.cos(angle - Math.PI / 6), midY - headLen * Math.sin(angle - Math.PI / 6));
+            ctx.lineTo(midX - headLen * Math.cos(angle + Math.PI / 6), midY - headLen * Math.sin(angle + Math.PI / 6));
+            ctx.closePath();
+            ctx.fill();
+        }
+
+        // --- 4B. EXPERIMENT 4: SPEGLAR & LINSER ---
+        const optCanvas = document.getElementById('optics-canvas');
+        const optCtx = optCanvas.getContext('2d');
+        const optSlider = document.getElementById('optics-slider');
+        let currentOpticsType = 'plane-mirror';
+
+        const opticsInfo = {
+            'plane-mirror': {
+                title: 'Plan spegel',
+                label: 'Infallsvinkel mot normalen:',
+                min: 0, max: 60, val: 25, unit: '°',
+                desc: 'En helt platt spegel reflekterar ljuset enligt <strong>reflektionslagen</strong>: infallsvinkeln är alltid lika stor som reflektionsvinkeln. Parallella strålar fortsätter att vara parallella.',
+                usage: 'Ger en spegelvänd skenbild lika långt bakom spegeln som du står framför. Används i vanlig väggspegel och periskop.'
+            },
+            'concave-mirror': {
+                title: 'Konkav spegel (buktar inåt)',
+                label: 'Brännvidd (avstånd till fokus):',
+                min: 80, max: 220, val: 140, unit: ' mm',
+                desc: 'En konkav spegel buktar inåt (som insidan av en sked). Den <strong>samlar parallella ljusstrålar</strong> i en brännpunkt (fokus) framför spegeln.',
+                usage: 'Används i sminkspeglar (förstorar på nära håll), ficklampors reflektorer, strålkastare och solugnar.'
+            },
+            'convex-mirror': {
+                title: 'Konvex spegel (buktar utåt)',
+                label: 'Brännvidd (virtuellt fokus):',
+                min: 80, max: 220, val: 130, unit: ' mm',
+                desc: 'En konvex spegel buktar utåt (som utsidan av en sked). Den <strong>sprider parallella ljusstrålar</strong> så att de ser ut att komma från en brännpunkt bakom spegeln.',
+                usage: 'Ger en förminskad bild men ett mycket bredare synfält. Perfekt som backspegel på fordon och i skymda gatukorsningar.'
+            },
+            'convex-lens': {
+                title: 'Konvex lins (Samlingslins)',
+                label: 'Brännvidd (linsens styrka):',
+                min: 90, max: 230, val: 150, unit: ' mm',
+                desc: 'Tjockast på mitten. Ljuset bryts två gånger (in i och ut ur glaset) så att parallella strålar <strong>samlas i en brännpunkt (fokus)</strong> bakom linsen.',
+                usage: 'Används i förstoringsglas (lupp), kameror, projektorer samt glasögon för att korrigera <strong>översynthet</strong>.'
+            },
+            'concave-lens': {
+                title: 'Konkav lins (Spridningslins)',
+                label: 'Brännvidd (virtuellt fokus):',
+                min: 90, max: 230, val: 140, unit: ' mm',
+                desc: 'Tunnast på mitten. Linsen <strong>sprider parallella ljusstrålar</strong> utåt så att de ser ut att stråla ut från en brännpunkt framför linsen.',
+                usage: 'Används i glasögon för att korrigera <strong>närsynthet</strong> (lång ögonglob) samt i titthål i ytterdörrar.'
+            }
+        };
+
+        function setOpticsType(type) {
+            currentOpticsType = type;
+            document.querySelectorAll('.opt-btn').forEach(btn => {
+                btn.classList.remove('bg-blue-600', 'text-white', 'shadow');
+                btn.classList.add('text-slate-600', 'hover:text-slate-900');
+            });
+            const activeBtn = document.getElementById('opt-btn-' + type);
+            activeBtn.classList.remove('text-slate-600', 'hover:text-slate-900');
+            activeBtn.classList.add('bg-blue-600', 'text-white', 'shadow');
+
+            const info = opticsInfo[type];
+            optSlider.min = info.min;
+            optSlider.max = info.max;
+            optSlider.value = info.val;
+
+            document.getElementById('optics-title').textContent = info.title;
+            document.getElementById('optics-desc').innerHTML = info.desc;
+            document.getElementById('optics-usage').innerHTML = info.usage;
+
+            updateOpticsUI();
+        }
+
+        function updateOpticsUI() {
+            const info = opticsInfo[currentOpticsType];
+            const val = optSlider.value;
+            document.getElementById('optics-slider-label').innerHTML = `${info.label} <span id="optics-slider-val" class="font-bold text-blue-600 text-lg">${val}${info.unit}</span>`;
+            drawOpticsScene();
+        }
+
+        optSlider.addEventListener('input', updateOpticsUI);
+
+        function drawOpticsScene() {
+            if (!optCanvas || optCanvas.width === 0) return;
+            const w = optCanvas.width;
+            const h = optCanvas.height;
+            const midY = h / 2;
+            const val = parseFloat(optSlider.value);
+
+            optCtx.clearRect(0, 0, w, h);
+
+            // Optisk axel (streckad mittlinje)
+            optCtx.strokeStyle = 'rgba(148, 163, 184, 0.25)';
+            optCtx.setLineDash([5, 5]);
+            optCtx.lineWidth = 1.5;
+            optCtx.beginPath();
+            optCtx.moveTo(20, midY);
+            optCtx.lineTo(w - 20, midY);
+            optCtx.stroke();
+            optCtx.setLineDash([]);
+
+            const rayOffsets = [-75, -38, 0, 38, 75];
+
+            if (currentOpticsType === 'plane-mirror') {
+                const mirrorX = w * 0.72;
+                const angleRad = (val * Math.PI) / 180;
+
+                // Rita plan spegel
+                optCtx.strokeStyle = '#38bdf8';
+                optCtx.lineWidth = 5;
+                optCtx.beginPath();
+                optCtx.moveTo(mirrorX, 30);
+                optCtx.lineTo(mirrorX, h - 30);
+                optCtx.stroke();
+
+                // Skraffering bakom spegeln
+                optCtx.strokeStyle = '#64748b';
+                optCtx.lineWidth = 1.5;
+                for (let y = 35; y < h - 30; y += 14) {
+                    optCtx.beginPath();
+                    optCtx.moveTo(mirrorX, y);
+                    optCtx.lineTo(mirrorX + 10, y + 8);
+                    optCtx.stroke();
+                }
+
+                // Rita 3 parallella strålar som träffar spegeln med vinkeln val
+                [-55, 0, 55].forEach(offsetY => {
+                    const hitY = midY + offsetY;
+                    const len = mirrorX - 40;
+                    const startX = 40;
+                    const startY = hitY - Math.tan(angleRad) * len;
+
+                    // Inkommande stråle
+                    drawArrowLine(optCtx, startX, startY, mirrorX, hitY, '#facc15', 2.5);
+
+                    // Reflekterad stråle
+                    const endX = 40;
+                    const endY = hitY + Math.tan(angleRad) * len;
+                    drawArrowLine(optCtx, mirrorX, hitY, endX, endY, '#38bdf8', 2.5);
+                });
+
+                // Rita normalen vid mittstrålen
+                optCtx.strokeStyle = '#94a3b8';
+                optCtx.setLineDash([4, 4]);
+                optCtx.beginPath();
+                optCtx.moveTo(mirrorX - 110, midY);
+                optCtx.lineTo(mirrorX, midY);
+                optCtx.stroke();
+                optCtx.setLineDash([]);
+                optCtx.fillStyle = '#cbd5e1';
+                optCtx.font = '11px Inter, sans-serif';
+                optCtx.fillText(`Normal (i = r = ${val}°)`, mirrorX - 125, midY - 8);
+
+            } else if (currentOpticsType === 'concave-mirror') {
+                const mirrorX = w * 0.76;
+                const focalLen = (val / 220) * (w * 0.45);
+                const focusX = mirrorX - focalLen;
+                const curveDepth = (240 - val) * 0.16;
+
+                // Rita konkav spegel (buktar inåt åt höger)
+                optCtx.strokeStyle = '#38bdf8';
+                optCtx.lineWidth = 5;
+                optCtx.beginPath();
+                optCtx.moveTo(mirrorX - curveDepth, 30);
+                optCtx.quadraticCurveTo(mirrorX + curveDepth, midY, mirrorX - curveDepth, h - 30);
+                optCtx.stroke();
+
+                // Rita strålar som samlas i brännpunkten
+                rayOffsets.forEach(dy => {
+                    const hitY = midY + dy;
+                    // Approximera träffpunkt på kurvan
+                    const t = (hitY - 30) / (h - 60);
+                    const hitX = (1 - t) * (1 - t) * (mirrorX - curveDepth) + 2 * (1 - t) * t * (mirrorX + curveDepth) + t * t * (mirrorX - curveDepth);
+
+                    // Inkommande parallell stråle
+                    drawArrowLine(optCtx, 30, hitY, hitX, hitY, '#facc15', 2.5);
+
+                    // Reflekterad stråle genom brännpunkten och vidare
+                    const dx = focusX - hitX;
+                    const slopeY = (midY - hitY) / dx;
+                    const endX = 30;
+                    const endY = hitY + slopeY * (endX - hitX);
+                    drawArrowLine(optCtx, hitX, hitY, endX, endY, '#38bdf8', 2.5);
+                });
+
+                drawFocusPoint(optCtx, focusX, midY, 'Brännpunkt (Fokus)');
+
+            } else if (currentOpticsType === 'convex-mirror') {
+                const mirrorX = w * 0.65;
+                const focalLen = (val / 220) * (w * 0.35);
+                const focusX = mirrorX + focalLen;
+                const curveDepth = (240 - val) * 0.16;
+
+                // Rita konvex spegel (buktar utåt mot vänster)
+                optCtx.strokeStyle = '#38bdf8';
+                optCtx.lineWidth = 5;
+                optCtx.beginPath();
+                optCtx.moveTo(mirrorX + curveDepth, 30);
+                optCtx.quadraticCurveTo(mirrorX - curveDepth, midY, mirrorX + curveDepth, h - 30);
+                optCtx.stroke();
+
+                rayOffsets.forEach(dy => {
+                    const hitY = midY + dy;
+                    const t = (hitY - 30) / (h - 60);
+                    const hitX = (1 - t) * (1 - t) * (mirrorX + curveDepth) + 2 * (1 - t) * t * (mirrorX - curveDepth) + t * t * (mirrorX + curveDepth);
+
+                    // Inkommande parallell stråle
+                    drawArrowLine(optCtx, 30, hitY, hitX, hitY, '#facc15', 2.5);
+
+                    // Streckad förlängning bakom spegeln till virtuella brännpunkten
+                    optCtx.strokeStyle = 'rgba(56, 189, 248, 0.35)';
+                    optCtx.setLineDash([4, 4]);
+                    optCtx.lineWidth = 1.5;
+                    optCtx.beginPath();
+                    optCtx.moveTo(hitX, hitY);
+                    optCtx.lineTo(focusX, midY);
+                    optCtx.stroke();
+                    optCtx.setLineDash([]);
+
+                    // Reflekterad stråle som sprids utåt
+                    const slopeY = (hitY - midY) / (hitX - focusX);
+                    const endX = 30;
+                    const endY = hitY + slopeY * (endX - hitX);
+                    drawArrowLine(optCtx, hitX, hitY, endX, endY, '#38bdf8', 2.5);
+                });
+
+                drawFocusPoint(optCtx, focusX, midY, 'Virtuell brännpunkt');
+
+            } else if (currentOpticsType === 'convex-lens') {
+                const lensX = w * 0.44;
+                const focalLen = (val / 230) * (w * 0.44);
+                const focusX = lensX + focalLen;
+                const bulge = (250 - val) * 0.15 + 10;
+
+                // Rita konvex lins (tjockast på mitten)
+                optCtx.fillStyle = 'rgba(56, 189, 248, 0.28)';
+                optCtx.strokeStyle = '#38bdf8';
+                optCtx.lineWidth = 2.5;
+                optCtx.beginPath();
+                optCtx.moveTo(lensX, 25);
+                optCtx.quadraticCurveTo(lensX + bulge, midY, lensX, h - 25);
+                optCtx.quadraticCurveTo(lensX - bulge, midY, lensX, 25);
+                optCtx.fill();
+                optCtx.stroke();
+
+                rayOffsets.forEach(dy => {
+                    const hitY = midY + dy;
+                    // Inkommande parallell stråle
+                    drawArrowLine(optCtx, 25, hitY, lensX, hitY, '#facc15', 2.5);
+
+                    // Bruten stråle genom brännpunkten till höger
+                    const slopeY = (midY - hitY) / (focusX - lensX);
+                    const endX = w - 25;
+                    const endY = hitY + slopeY * (endX - lensX);
+                    drawArrowLine(optCtx, lensX, hitY, endX, endY, '#38bdf8', 2.5);
+                });
+
+                drawFocusPoint(optCtx, focusX, midY, 'Brännpunkt (Fokus)');
+
+            } else if (currentOpticsType === 'concave-lens') {
+                const lensX = w * 0.52;
+                const focalLen = (val / 230) * (w * 0.38);
+                const focusX = lensX - focalLen;
+                // Ju kortare brännvidd (lägre val), desto mer inbuktad (tunnare på mitten) är linsen
+                const halfEdge = 20;
+                const centerHalf = Math.max(3, (val / 230) * 12);
+
+                // Rita konkav lins (alltid tydligt tunnast på mitten)
+                optCtx.fillStyle = 'rgba(56, 189, 248, 0.28)';
+                optCtx.strokeStyle = '#38bdf8';
+                optCtx.lineWidth = 2.5;
+                optCtx.beginPath();
+                optCtx.moveTo(lensX - halfEdge, 25);
+                optCtx.lineTo(lensX + halfEdge, 25);
+                optCtx.quadraticCurveTo(lensX + centerHalf, midY, lensX + halfEdge, h - 25);
+                optCtx.lineTo(lensX - halfEdge, h - 25);
+                optCtx.quadraticCurveTo(lensX - centerHalf, midY, lensX - halfEdge, 25);
+                optCtx.fill();
+                optCtx.stroke();
+
+                rayOffsets.forEach(dy => {
+                    const hitY = midY + dy;
+                    // Inkommande parallell stråle från vänster
+                    drawArrowLine(optCtx, 25, hitY, lensX, hitY, '#facc15', 2.5);
+
+                    // Streckad förlängning bakåt från linsen till den virtuella brännpunkten framför linsen
+                    optCtx.strokeStyle = 'rgba(56, 189, 248, 0.4)';
+                    optCtx.setLineDash([4, 4]);
+                    optCtx.lineWidth = 1.5;
+                    optCtx.beginPath();
+                    optCtx.moveTo(focusX, midY);
+                    optCtx.lineTo(lensX, hitY);
+                    optCtx.stroke();
+                    optCtx.setLineDash([]);
+
+                    // Bruten stråle som sprids utåt (uppåt ovanför axeln, nedåt nedanför axeln)
+                    const slopeY = (hitY - midY) / (lensX - focusX);
+                    const endX = w - 25;
+                    const endY = hitY + slopeY * (endX - lensX);
+                    drawArrowLine(optCtx, lensX, hitY, endX, endY, '#38bdf8', 2.5);
+                });
+
+                drawFocusPoint(optCtx, focusX, midY, 'Virtuell brännpunkt');
+            }
+        }
+
+        function drawFocusPoint(ctx, x, y, label) {
+            ctx.fillStyle = '#f43f5e';
+            ctx.beginPath();
+            ctx.arc(x, y, 5, 0, Math.PI * 2);
+            ctx.fill();
+
+            ctx.fillStyle = '#fda4af';
+            ctx.font = 'bold 11px Inter, sans-serif';
+            ctx.textAlign = 'center';
+            ctx.fillText(label, x, y + 20);
+        }
+
+        // --- 5. FLASHCARDS LOGIK ---
+        let flashcards = [
+            { front: "Normal", back: "En tänkt linje som ritas vinkelrätt (90°) mot ytan där en ljusstråle träffar. Alla vinklar mäts mot normalen." },
+            { front: "Reflektionslagen", back: "Infallsvinkeln är alltid lika stor som reflektionsvinkeln när ljus studsar mot en blank yta." },
+            { front: "Konkav spegel", back: "En spegel som buktar inåt (som insidan av en sked). Samlar parallella ljusstrålar i en brännpunkt." },
+            { front: "Konvex spegel", back: "En spegel som buktar utåt. Sprider ljuset och ger en förminskad bild med brett synfält (t.ex. backspegel)." },
+            { front: "Brännpunkt (Fokus)", back: "Den punkt där parallella ljusstrålar möts efter att ha passerat en konvex lins eller reflekterats i en konkav spegel." },
+            { front: "Konvex lins", back: "En lins som är tjockast på mitten (samlingslins). Används i förstoringsglas och för att korrigera översynthet." },
+            { front: "Konkav lins", back: "En lins som är tunnast på mitten (spridningslins). Används i glasögon för att korrigera närsynthet." },
+            { front: "Totalreflektion", back: "När ljus går från ett tätare till ett tunnare ämne med stor vinkel och allt ljus studsar tillbaka inåt. Grunden för fiberoptik." },
+            { front: "Fiberoptik", back: "Tunna glastrådar där ljussignaler studsar fram med hjälp av totalreflektion för att skicka data (internet) med ljusets hastighet." },
+            { front: "Absorption", back: "När ett föremål fångar upp ljus. En grön tröja absorberar alla färger utom grönt, som den reflekterar." },
+            { front: "Spektrum", back: "Uppdelningen av vitt ljus i regnbågens färger (från violett med kort våglängd till rött med lång våglängd)." },
+            { front: "Ultraviolett strålning (UV)", back: "Osynlig elektromagnetisk strålning med kortare våglängd än violett ljus. Ger solbränna och stoppas delvis av ozonskiktet." },
+            { front: "Infraröd strålning (IR)", back: "Osynlig värmestrålning med längre våglängd än rött ljus. Används i fjärrkontroller och värmekameror." },
+            { front: "Polariserat ljus", back: "Ljus vars vågor svänger i en enda riktning (istället för åt alla håll). Polaroidglasögon blockerar horisontellt polariserade solreflexer." },
+            { front: "Laser", back: "Koncentrerat och energirikt ljus som består av en enda våglängd (en enda ren färg) där alla vågor svänger i takt." },
+            { front: "Ljusets hastighet", back: "Ca 300 000 km/s i vakuum och luft. I vatten och glas går ljuset långsammare." }
+        ];
+
+        let currentCardIdx = 0;
+        let isCardFlipped = false;
+
+        function renderFlashcard() {
+            const inner = document.getElementById('flashcard-inner');
+            const frontEl = document.getElementById('card-front-text');
+            const backEl = document.getElementById('card-back-text');
+            const counterEl = document.getElementById('card-counter');
+            if (!inner || !frontEl || !backEl || !counterEl) return;
+
+            if (isCardFlipped) {
+                inner.classList.remove('rotate-y-180');
+                isCardFlipped = false;
+            }
+            setTimeout(() => {
+                frontEl.textContent = flashcards[currentCardIdx].front;
+                backEl.textContent = flashcards[currentCardIdx].back;
+                counterEl.textContent = `Kort ${currentCardIdx + 1} av ${flashcards.length}`;
+            }, 120);
+        }
+
+        function flipCard() {
+            const inner = document.getElementById('flashcard-inner');
+            isCardFlipped = !isCardFlipped;
+            if (isCardFlipped) inner.classList.add('rotate-y-180');
+            else inner.classList.remove('rotate-y-180');
+        }
+
+        function nextCard() {
+            currentCardIdx = (currentCardIdx + 1) % flashcards.length;
+            renderFlashcard();
+        }
+
+        function prevCard() {
+            currentCardIdx = (currentCardIdx - 1 + flashcards.length) % flashcards.length;
+            renderFlashcard();
+        }
+
+        function shuffleFlashcards() {
+            for (let i = flashcards.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [flashcards[i], flashcards[j]] = [flashcards[j], flashcards[i]];
+            }
+            currentCardIdx = 0;
+            renderFlashcard();
+        }
+
+        // --- 6. SNABBQUIZ LOGIK ---
+        const quizQuestions = [
+            {
+                q: "Hur snabbt färdas ljuset i vakuum?",
+                options: ["300 m/s", "30 000 km/s", "300 000 km/s", "3 000 000 km/s"],
+                correct: 2,
+                exp: "Rätt! Ljuset färdas med otroliga 300 000 km/s (vilket motsvarar ca 7,5 varv runt jorden på en enda sekund)."
+            },
+            {
+                q: "Vad händer med en ljusstråle när den går från luft (tunnare) ner i vatten (tätare)?",
+                options: ["Den bryts mot normalen", "Den bryts från normalen", "Den fortsätter helt rakt fram", "Den ökar sin hastighet"],
+                correct: 0,
+                exp: "Rätt! I vatten går ljuset långsammare än i luft, vilket gör att strålen bryts inåt mot normalen."
+            },
+            {
+                q: "Vilken färg i det synliga spektrumet har kortast våglängd och mest energi?",
+                options: ["Rött", "Grönt", "Gult", "Violett"],
+                correct: 3,
+                exp: "Rätt! Violett ljus ligger runt 400 nm och har kortast våglängd av de synliga färgerna. Direkt efter kommer osynlig UV-strålning."
+            },
+            {
+                q: "Varför använder man en konvex spegel som backspegel på fordon?",
+                options: ["Den förstorar bilarna bakom", "Den ger ett större synfält så man ser ett bredare område", "Den tar bort all bländning", "Den samlar ljuset i en brännpunkt"],
+                correct: 1,
+                exp: "Rätt! En konvex spegel buktar utåt och sprider ljuset, vilket ger en förminskad bild men ett mycket bredare synfält."
+            },
+            {
+                q: "Vilket fenomen utnyttjas i optiska fibrer för att skicka internet-signaler?",
+                options: ["Polarisering", "Totalreflektion", "Absorption", "Skenbilder"],
+                correct: 1,
+                exp: "Rätt! Ljuset träffar fiberns insida med så stor vinkel att totalreflektion uppstår – allt ljus studsar vidare utan att läcka ut."
+            },
+            {
+                q: "En person är närsynt (har för lång ögonglob). Vilken lins behövs i glasögonen?",
+                options: ["Konvex lins (samlingslins)", "Plan lins", "Konkav lins (spridningslins)", "Prisma"],
+                correct: 2,
+                exp: "Rätt! Vid närsynthet bryts ljuset för tidigt framför näthinnan. En konkav spridningslins sprider strålarna lite innan de når ögat så bilden hamnar rätt."
+            },
+            {
+                q: "Vad skiljer polariserat ljus från vanligt ljus från en glödlampa?",
+                options: ["Polariserat ljus har bara en våglängd", "Polariserat ljus svänger bara i en enda riktning", "Polariserat ljus färdas långsammare", "Polariserat ljus är osynligt"],
+                correct: 1,
+                exp: "Rätt! Vanligt ljus svänger i alla riktningar, medan polariserat ljus filtrerats så att vågorna bara svänger i ett plan."
+            },
+            {
+                q: "Vad kallas den osynliga strålning som har något längre våglängd än rött ljus?",
+                options: ["Ultraviolett strålning (UV)", "Röntgenstrålning", "Infraröd strålning (IR)", "Gammastrålning"],
+                correct: 2,
+                exp: "Rätt! Infraröd (IR) strålning upplever vi som värme och används i t.ex. värmekameror och fjärrkontroller."
+            },
+            {
+                q: "Om en ljusstråle träffar en spegel med infallsvinkeln 42°, hur stor är reflektionsvinkeln?",
+                options: ["42°", "48°", "84°", "90°"],
+                correct: 0,
+                exp: "Rätt! Enligt reflektionslagen är reflektionsvinkeln alltid lika stor som infallsvinkeln (42°)."
+            },
+            {
+                q: "Varför blir en svart bil mycket varmare i solen än en vit bil?",
+                options: ["Svart färg reflekterar allt solljus", "Svart färg absorberar nästan allt ljus och omvandlar det till värme", "Svart färg släpper igenom UV-strålning", "Vit färg skapar kyla"],
+                correct: 1,
+                exp: "Rätt! En svart yta absorberar alla våglängder i solljuset, vilket gör att strålningsenergin blir till värme."
+            }
+        ];
+
+        let quizIdx = 0;
+        let quizScore = 0;
+        let quizAnswered = false;
+
+        function loadQuizQuestion() {
+            quizAnswered = false;
+            const qObj = quizQuestions[quizIdx];
+            document.getElementById('quiz-progress').textContent = `Fråga ${quizIdx + 1} av ${quizQuestions.length}`;
+            document.getElementById('quiz-question').textContent = qObj.q;
+            document.getElementById('quiz-feedback').classList.add('hidden');
+            document.getElementById('quiz-next-btn').classList.add('hidden');
+
+            const optionsDiv = document.getElementById('quiz-options');
+            optionsDiv.innerHTML = '';
+
+            qObj.options.forEach((opt, i) => {
+                const btn = document.createElement('button');
+                btn.className = 'w-full text-left p-4 rounded-xl border border-slate-200 hover:border-blue-400 hover:bg-blue-50/50 font-medium text-slate-700 transition-all flex items-center justify-between';
+                btn.innerHTML = `<span>${opt}</span>`;
+                btn.onclick = () => selectQuizOption(i, btn);
+                optionsDiv.appendChild(btn);
+            });
+        }
+
+        function selectQuizOption(selectedIdx, btnElement) {
+            if (quizAnswered) return;
+            quizAnswered = true;
+
+            const qObj = quizQuestions[quizIdx];
+            const allBtns = document.getElementById('quiz-options').children;
+            const feedback = document.getElementById('quiz-feedback');
+
+            if (selectedIdx === qObj.correct) {
+                quizScore++;
+                document.getElementById('quiz-score').textContent = quizScore;
+                btnElement.classList.remove('border-slate-200', 'hover:bg-blue-50/50');
+                btnElement.classList.add('bg-emerald-50', 'border-emerald-500', 'text-emerald-900', 'font-bold');
+                btnElement.innerHTML += '<i class="fa-solid fa-circle-check text-emerald-600 text-lg"></i>';
+                
+                feedback.className = 'mt-6 p-4 rounded-xl text-sm bg-emerald-50 border border-emerald-200 text-emerald-900';
+                feedback.textContent = qObj.exp;
+            } else {
+                btnElement.classList.remove('border-slate-200', 'hover:bg-blue-50/50');
+                btnElement.classList.add('bg-rose-50', 'border-rose-500', 'text-rose-900');
+                btnElement.innerHTML += '<i class="fa-solid fa-circle-xmark text-rose-600 text-lg"></i>';
+
+                // Markera rätt svar
+                const rightBtn = allBtns[qObj.correct];
+                rightBtn.classList.add('bg-emerald-50', 'border-emerald-500', 'text-emerald-900', 'font-bold');
+                rightBtn.innerHTML += '<i class="fa-solid fa-circle-check text-emerald-600 text-lg"></i>';
+
+                feedback.className = 'mt-6 p-4 rounded-xl text-sm bg-rose-50 border border-rose-200 text-rose-900';
+                feedback.textContent = "Inte riktigt! " + qObj.exp;
+            }
+
+            document.getElementById('quiz-next-btn').classList.remove('hidden');
+        }
+
+        function nextQuizQuestion() {
+            quizIdx++;
+            if (quizIdx < quizQuestions.length) {
+                loadQuizQuestion();
+            } else {
+                document.getElementById('quiz-container').classList.add('hidden');
+                document.getElementById('quiz-result').classList.remove('hidden');
+                document.getElementById('quiz-final-text').textContent = `Du fick ${quizScore} av ${quizQuestions.length} poäng!`;
+            }
+        }
+
+        function restartQuiz() {
+            quizIdx = 0;
+            quizScore = 0;
+            document.getElementById('quiz-score').textContent = '0';
+            document.getElementById('quiz-result').classList.add('hidden');
+            document.getElementById('quiz-container').classList.remove('hidden');
+            loadQuizQuestion();
+        }
+
+        // --- 7. ÖVNINGSPROV RÄTTNING ---
+        function gradeExam(event) {
+            event.preventDefault();
+            let totalScore = 0;
+
+            // Fråga 1 (2p)
+            const q1 = document.querySelector('input[name="q1"]:checked')?.value;
+            const fb1 = document.getElementById('feedback-q1');
+            fb1.classList.remove('hidden');
+            if (q1 === 'B') {
+                totalScore += 2;
+                fb1.className = 'mt-3 p-3 rounded-xl text-sm bg-emerald-50 border border-emerald-200 text-emerald-900';
+                fb1.innerHTML = '<strong>Rätt (2/2 p)!</strong> Ljus rör sig alltid rätlinjigt. Klippan blockerar ljuset för Båt A, medan strålen precis når masttoppen på Båt B och lyser rakt på Båt C.';
+            } else {
+                fb1.className = 'mt-3 p-3 rounded-xl text-sm bg-rose-50 border border-rose-200 text-rose-900';
+                fb1.innerHTML = '<strong>Fel (0/2 p).</strong> Rätt svar är <em>Endast Båt C (och precis i överkant på Båt B)</em>. Följ den streckade siktlinjen från fyren över klippans topp – allt under linjen ligger i skugga.';
+            }
+
+            // Fråga 2 (2p)
+            const q2 = document.querySelector('input[name="q2"]:checked')?.value;
+            const fb2 = document.getElementById('feedback-q2');
+            fb2.classList.remove('hidden');
+            if (q2 === '60') {
+                totalScore += 2;
+                fb2.className = 'mt-3 p-3 rounded-xl text-sm bg-emerald-50 border border-emerald-200 text-emerald-900';
+                fb2.innerHTML = '<strong>Rätt (2/2 p)!</strong> Normalen är 90° mot spegeln. Om vinkeln mot ytan är 30°, blir infallsvinkeln mot normalen 90° - 30° = 60°. Då blir reflektionsvinkeln också 60°!';
+            } else {
+                fb2.className = 'mt-3 p-3 rounded-xl text-sm bg-rose-50 border border-rose-200 text-rose-900';
+                fb2.innerHTML = '<strong>Fel (0/2 p).</strong> Rätt svar är <strong>60°</strong>. En vanlig fälla! Vinklar mäts alltid mot normalen (90° - 30° = 60°), inte mot spegelytan.';
+            }
+
+            // Fråga 3 (2p)
+            const q3 = document.querySelector('input[name="q3"]:checked')?.value;
+            const fb3 = document.getElementById('feedback-q3');
+            fb3.classList.remove('hidden');
+            if (q3 === 'A') {
+                totalScore += 2;
+                fb3.className = 'mt-3 p-3 rounded-xl text-sm bg-emerald-50 border border-emerald-200 text-emerald-900';
+                fb3.innerHTML = '<strong>Rätt (2/2 p)!</strong> Linsen är tjockast på mitten (konvex samlingslins) och bryter ihop ljuset mot brännpunkten. Den används vid översynthet.';
+            } else {
+                fb3.className = 'mt-3 p-3 rounded-xl text-sm bg-rose-50 border border-rose-200 text-rose-900';
+                fb3.innerHTML = '<strong>Fel (0/2 p).</strong> Rätt svar är <em>Konvex lins (samlingslins) – korrigerar översynthet</em>.';
+            }
+
+            // Fråga 4 (4p - 1p per rätt)
+            const f4_1 = document.querySelector('select[name="q4_1"]').value;
+            const f4_2 = document.querySelector('select[name="q4_2"]').value;
+            const f4_3 = document.querySelector('select[name="q4_3"]').value;
+            const f4_4 = document.querySelector('select[name="q4_4"]').value;
+            let q4Score = 0;
+            if (f4_1 === 'uv') q4Score++;
+            if (f4_2 === 'pol') q4Score++;
+            if (f4_3 === 'tot') q4Score++;
+            if (f4_4 === 'ir') q4Score++;
+            totalScore += q4Score;
+
+            const fb4 = document.getElementById('feedback-q4');
+            fb4.classList.remove('hidden');
+            fb4.className = q4Score === 4 
+                ? 'mt-3 p-3 rounded-xl text-sm bg-emerald-50 border border-emerald-200 text-emerald-900'
+                : 'mt-3 p-3 rounded-xl text-sm bg-amber-50 border border-amber-200 text-amber-900';
+            fb4.innerHTML = `<strong>Du fick ${q4Score}/4 poäng på begreppen.</strong> Rätt ordning: 1. Ultraviolett strålning (UV), 2. Polariserat ljus, 3. Totalreflektion, 4. Infraröd strålning (IR).`;
+
+            // Fråga 5 (2p)
+            const q5 = document.querySelector('input[name="q5"]:checked')?.value;
+            const fb5 = document.getElementById('feedback-q5');
+            fb5.classList.remove('hidden');
+            if (q5 === 'B') {
+                totalScore += 2;
+                fb5.className = 'mt-3 p-3 rounded-xl text-sm bg-emerald-50 border border-emerald-200 text-emerald-900';
+                fb5.innerHTML = '<strong>Rätt (2/2 p)!</strong> Ett föremål har den färg som det reflekterar till våra ögon, medan övriga färger absorberas.';
+            } else {
+                fb5.className = 'mt-3 p-3 rounded-xl text-sm bg-rose-50 border border-rose-200 text-rose-900';
+                fb5.innerHTML = '<strong>Fel (0/2 p).</strong> Rätt svar är att citronen <em>reflekterar gult ljus och absorberar övriga färger</em>.';
+            }
+
+            // Fråga 6 (4p - Nyckelordskontroll + Mönstersvar)
+            const q6Text = document.getElementById('q6-text').value.toLowerCase();
+            let q6Score = 0;
+            if (q6Text.includes('bryt') || q6Text.includes('riktning')) q6Score++;
+            if (q6Text.includes('normalen')) q6Score++;
+            if (q6Text.includes('tät') || q6Text.includes('tunn') || q6Text.includes('hastighet') || q6Text.includes('snabb')) q6Score++;
+            if (q6Text.includes('hjärna') || q6Text.includes('öga') || q6Text.includes('rakt')) q6Score++;
+            totalScore += q6Score;
+
+            const fb6 = document.getElementById('feedback-q6');
+            fb6.classList.remove('hidden');
+            fb6.innerHTML = `
+                <div class="font-bold text-blue-900 mb-1">Automatisk bedömning av nyckelbegrepp: ${q6Score}/4 poäng</div>
+                <p class="mb-2">Jämför ditt svar med mönstersvaret nedan:</p>
+                <div class="bg-white p-3 rounded-lg border border-blue-200 text-slate-700">
+                    <strong>Mönstersvar:</strong> När ljuset från stenen går från vattnet (tätare ämne) ut i luften (tunnare ämne) ökar ljusets hastighet och strålen <strong>bryts från normalen</strong>. Eftersom våra ögon och hjärna alltid utgår från att ljuset har färdats helt rakt fram, luras vi att tro att stenen ligger högre upp och längre bort än den egentligen gör.
+                </div>
+            `;
+
+            // Visa totalresultat
+            const resultBanner = document.getElementById('exam-result-banner');
+            resultBanner.classList.remove('hidden');
+            document.getElementById('exam-total-score').textContent = `${totalScore} / 16 poäng`;
+            
+            const gradeText = document.getElementById('exam-grade-feedback');
+            if (totalScore >= 14) {
+                gradeText.textContent = "Fantastiskt jobbat! Du har superkoll på både begrepp, vinklar och fysikaliska förklaringar inför provet.";
+            } else if (totalScore >= 10) {
+                gradeText.textContent = "Bra jobbat! Du har koll på grunderna. Läs igenom förklaringarna på de frågor du missade och testa labbet för att finslipa detaljerna.";
+            } else {
+                gradeText.textContent = "Bra start! Gå tillbaka till Fakta-fliken och Flashcards för att träna in begreppen, och gör sedan om provet.";
+            }
+
+            resultBanner.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function resetExam() {
+            document.getElementById('practice-exam-form').reset();
+            document.getElementById('exam-result-banner').classList.add('hidden');
+            for (let i = 1; i <= 6; i++) {
+                document.getElementById('feedback-q' + i).classList.add('hidden');
+            }
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // --- 8. RESPONSIV HANTERING AV CANVASES ---
+        function resizeCanvases() {
+            [waveCanvas, polCanvas, refCanvas, optCanvas].forEach(canvas => {
+                if (canvas && canvas.parentElement) {
+                    const rect = canvas.parentElement.getBoundingClientRect();
+                    if (rect.width > 0) {
+                        canvas.width = rect.width - 16;
+                    }
+                }
+            });
+            drawRefractionScene();
+            drawOpticsScene();
+        }
+
+        window.addEventListener('resize', resizeCanvases);
+
+        // Initiering vid sidladdning
+        window.onload = function() {
+            updateWaveUI();
+            updatePolarizerUI();
+            setOpticsType('plane-mirror');
+            resizeCanvases();
+            renderFlashcard();
+            loadQuizQuestion();
+            
+            // Starta animationsloopar
+            drawWaveAnimation();
+            drawPolarizerAnimation();
+        };
+    </script>
+</body>
+</html>
