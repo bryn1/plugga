@@ -13,6 +13,7 @@ index.html                 # hubbsida: https://sibbamala.com/plugga/
 fysik/index.html           # fysiksamling: https://sibbamala.com/plugga/fysik/
 fysik/universum/index.html # Universum, åk 7: https://sibbamala.com/plugga/fysik/universum/
 fysik/atomfysik/index.html # Atomfysik: https://sibbamala.com/plugga/fysik/atomfysik/
+fysik/ljud/index.html      # Ljud (Akustik): https://sibbamala.com/plugga/fysik/ljud/
 ```
 
 En mapp `X/Y/` i repot serveras på `sibbamala.com/plugga/X/Y/` (nginx slår upp
