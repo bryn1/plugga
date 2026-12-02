@@ -232,44 +232,284 @@
                 </article>
             </div>
 
-            <!-- Viktiga ord-sektion (Exakt från dokumentet) -->
-            <div class="bg-slate-900/90 border border-slate-800 rounded-2xl p-6 shadow-xl">
-                <h3 class="text-xl font-bold text-pink-300 mb-4 flex items-center gap-2">
-                    <span>📚</span> Viktiga ord & begrepp att kunna utantill
-                </h3>
+            <!-- Visuellt begreppsgalleri (Illustrationer för alla begrepp) -->
+            <div class="bg-slate-900/90 border border-slate-800 rounded-2xl p-6 shadow-xl space-y-6">
+                <div>
+                    <h3 class="text-xl font-bold text-indigo-300 flex items-center gap-2">
+                        <span>🖼️</span> Begreppsbilder & Illustrationer
+                    </h3>
+                    <p class="text-xs sm:text-sm text-slate-400 mt-1">
+                        Här ser du tydliga bilder som förklarar alla delar ur dina begreppsblad: planeterna, solen, stjärnors liv, världsbilder och himlakroppar.
+                    </p>
+                </div>
+
+                <!-- Rad 1: Solsystemet & Solens anatomi -->
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                    <!-- Illustration: Hela Solsystemet -->
+                    <div class="bg-slate-950/90 border border-slate-800 rounded-xl p-4 flex flex-col justify-between">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-sm font-bold text-purple-300">Solsystemet & Asteroidbältet</span>
+                            <span class="text-[11px] bg-slate-800 text-slate-300 px-2 py-0.5 rounded-md">Stenplaneter vs Gasjättar</span>
+                        </div>
+                        <svg viewBox="0 0 520 175" class="w-full h-auto rounded-lg bg-[#050811]">
+                            <!-- Solen till vänster -->
+                            <circle cx="-15" cy="88" r="48" fill="url(#sunGrad)"/>
+                            <defs>
+                                <radialGradient id="sunGrad">
+                                    <stop offset="60%" stop-color="#fde047"/>
+                                    <stop offset="90%" stop-color="#f59e0b"/>
+                                    <stop offset="100%" stop-color="#ea580c" stop-opacity="0"/>
+                                </radialGradient>
+                            </defs>
+                            <text x="6" y="158" fill="#fde047" font-size="10" font-weight="bold">Solen</text>
+
+                            <!-- 4 Stenplaneter -->
+                            <!-- Merkurius -->
+                            <circle cx="52" cy="88" r="3.5" fill="#9ca3af"/>
+                            <text x="40" y="68" fill="#cbd5e1" font-size="8.5">Merkurius</text>
+                            <!-- Venus -->
+                            <circle cx="78" cy="88" r="5.5" fill="#fcd34d"/>
+                            <text x="67" y="112" fill="#cbd5e1" font-size="8.5">Venus</text>
+                            <!-- Jorden -->
+                            <circle cx="108" cy="88" r="6" fill="#3b82f6"/>
+                            <circle cx="109" cy="86" r="2.5" fill="#22c55e"/>
+                            <text x="96" y="68" fill="#93c5fd" font-size="8.5" font-weight="bold">Jorden</text>
+                            <!-- Mars -->
+                            <circle cx="138" cy="88" r="4.5" fill="#ef4444"/>
+                            <text x="128" y="112" fill="#fca5a5" font-size="8.5">Mars</text>
+
+                            <!-- Asteroidbältet -->
+                            <g fill="#94a3b8" opacity="0.85">
+                                <circle cx="163" cy="30" r="1.5"/><circle cx="167" cy="48" r="2.2"/><circle cx="161" cy="65" r="1.3"/>
+                                <circle cx="166" cy="82" r="2.5"/><circle cx="162" cy="99" r="1.8"/><circle cx="168" cy="116" r="2"/>
+                                <circle cx="164" cy="135" r="1.4"/><circle cx="169" cy="150" r="2.1"/>
+                            </g>
+                            <text x="165" y="18" fill="#94a3b8" font-size="8" text-anchor="middle">Asteroidbältet</text>
+
+                            <!-- 4 Gasjättar -->
+                            <!-- Jupiter -->
+                            <circle cx="215" cy="88" r="22" fill="#d97706"/>
+                            <ellipse cx="215" cy="83" rx="21" ry="3" fill="#fef3c7" opacity="0.45"/>
+                            <ellipse cx="215" cy="93" rx="20" ry="3.5" fill="#92400e" opacity="0.6"/>
+                            <ellipse cx="222" cy="95" rx="5" ry="3" fill="#dc2626"/>
+                            <text x="215" y="54" fill="#fcd34d" font-size="9.5" font-weight="bold" text-anchor="middle">Jupiter</text>
+
+                            <!-- Saturnus -->
+                            <ellipse cx="295" cy="88" rx="34" ry="8" fill="none" stroke="#fde68a" stroke-width="3.5" opacity="0.75" transform="rotate(-18 295 88)"/>
+                            <circle cx="295" cy="88" r="16" fill="#eab308"/>
+                            <text x="295" y="124" fill="#fef08a" font-size="9.5" font-weight="bold" text-anchor="middle">Saturnus</text>
+
+                            <!-- Uranus -->
+                            <circle cx="365" cy="88" r="11" fill="#38bdf8"/>
+                            <ellipse cx="365" cy="88" rx="3" ry="17" fill="none" stroke="#bae6fd" stroke-width="1" opacity="0.6"/>
+                            <text x="365" y="64" fill="#7dd3fc" font-size="9" text-anchor="middle">Uranus</text>
+
+                            <!-- Neptunus -->
+                            <circle cx="420" cy="88" r="10.5" fill="#2563eb"/>
+                            <text x="420" y="114" fill="#60a5fa" font-size="9" text-anchor="middle">Neptunus</text>
+
+                            <!-- Pluto (dvärgplanet) -->
+                            <circle cx="475" cy="88" r="3" fill="#cbd5e1"/>
+                            <text x="475" y="75" fill="#94a3b8" font-size="8" text-anchor="middle">(Pluto)</text>
+                            <text x="475" y="103" fill="#64748b" font-size="7" text-anchor="middle">Dvärgplanet</text>
+                        </svg>
+                    </div>
+
+                    <!-- Illustration: Solens uppbyggnad (Kärna, Solfläckar, Protuberans) -->
+                    <div class="bg-slate-950/90 border border-slate-800 rounded-xl p-4 flex flex-col justify-between">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-sm font-bold text-amber-300">Solen: Fusion, Solfläckar & Protuberans</span>
+                            <span class="text-[11px] bg-slate-800 text-slate-300 px-2 py-0.5 rounded-md">Väte (H) → Helium (He)</span>
+                        </div>
+                        <svg viewBox="0 0 520 175" class="w-full h-auto rounded-lg bg-[#050811]">
+                            <!-- Protuberans (utbrott till höger) -->
+                            <path d="M 218 55 Q 275 30 265 88 Q 258 125 222 110" fill="none" stroke="#f97316" stroke-width="5" stroke-linecap="round"/>
+                            <path d="M 220 62 Q 260 45 253 88 Q 248 115 222 103" fill="none" stroke="#fde047" stroke-width="2" stroke-linecap="round"/>
+                            <!-- Partiklar mot jorden -->
+                            <circle cx="285" cy="75" r="2" fill="#fb923c"/><circle cx="305" cy="85" r="1.5" fill="#fde047"/><circle cx="320" cy="70" r="2" fill="#f97316"/>
+                            <text x="276" y="42" fill="#fb923c" font-size="9.5" font-weight="bold">Protuberans</text>
+                            <text x="276" y="54" fill="#cbd5e1" font-size="8">(Partiklar → skapar norrsken)</text>
+
+                            <!-- Solens yta -->
+                            <circle cx="160" cy="88" r="65" fill="#f59e0b"/>
+                            <!-- Solens kärna (genomskärning) -->
+                            <circle cx="160" cy="88" r="26" fill="#fef9c3" stroke="#ea580c" stroke-width="2"/>
+                            <text x="160" y="86" fill="#9a3412" font-size="8" font-weight="bold" text-anchor="middle">Kärna</text>
+                            <text x="160" y="96" fill="#9a3412" font-size="7.5" text-anchor="middle">15 milj °C</text>
+
+                            <!-- Solfläckar -->
+                            <circle cx="122" cy="65" r="4.5" fill="#451a03"/>
+                            <circle cx="130" cy="73" r="3" fill="#451a03"/>
+                            <line x1="85" y1="45" x2="118" y2="63" stroke="#94a3b8" stroke-width="1"/>
+                            <text x="12" y="42" fill="#fde68a" font-size="9.5" font-weight="bold">Solfläckar</text>
+                            <text x="12" y="54" fill="#cbd5e1" font-size="8">(Mindre varma områden)</text>
+
+                            <!-- Yttemperatur -->
+                            <line x1="78" y1="125" x2="105" y2="112" stroke="#94a3b8" stroke-width="1"/>
+                            <text x="12" y="130" fill="#fcd34d" font-size="9.5" font-weight="bold">Ytan: ca 6 000 °C</text>
+                            <text x="12" y="142" fill="#cbd5e1" font-size="8">(Gör att solen ser gul ut)</text>
+
+                            <!-- Fusion-ruta -->
+                            <rect x="345" y="95" width="162" height="65" rx="8" fill="#1e293b" stroke="#f59e0b" stroke-opacity="0.5"/>
+                            <text x="426" y="113" fill="#fde047" font-size="9.5" font-weight="bold" text-anchor="middle">Fusion i kärnan:</text>
+                            <text x="426" y="128" fill="#f8fafc" font-size="9" text-anchor="middle">Väte (H) + Väte (H) → Helium</text>
+                            <text x="426" y="144" fill="#94a3b8" font-size="8" text-anchor="middle">Bildar ämnen upp till Järn (26)</text>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Rad 2: Världsbilderna & Ljusets hastighet -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <!-- Geocentrisk -->
+                    <div class="bg-slate-950/90 border border-slate-800 rounded-xl p-4">
+                        <h4 class="text-sm font-bold text-indigo-300 mb-2">Geocentrisk världsbild</h4>
+                        <svg viewBox="0 0 240 130" class="w-full h-auto rounded-lg bg-[#050811]">
+                            <circle cx="120" cy="65" r="32" fill="none" stroke="#475569" stroke-dasharray="3 3"/>
+                            <circle cx="120" cy="65" r="52" fill="none" stroke="#475569" stroke-dasharray="3 3"/>
+                            <!-- Jorden i mitten -->
+                            <circle cx="120" cy="65" r="12" fill="#3b82f6"/>
+                            <circle cx="122" cy="62" r="5" fill="#22c55e"/>
+                            <text x="120" y="90" fill="#93c5fd" font-size="9" font-weight="bold" text-anchor="middle">Jorden i centrum</text>
+                            <!-- Solen kretsar runt -->
+                            <circle cx="172" cy="65" r="8" fill="#facc15"/>
+                            <text x="198" y="68" fill="#fde047" font-size="8.5">Solen</text>
+                        </svg>
+                    </div>
+
+                    <!-- Heliocentrisk -->
+                    <div class="bg-slate-950/90 border border-slate-800 rounded-xl p-4">
+                        <h4 class="text-sm font-bold text-amber-300 mb-2">Heliocentrisk världsbild</h4>
+                        <svg viewBox="0 0 240 130" class="w-full h-auto rounded-lg bg-[#050811]">
+                            <circle cx="120" cy="65" r="34" fill="none" stroke="#475569" stroke-dasharray="3 3"/>
+                            <circle cx="120" cy="65" r="52" fill="none" stroke="#475569" stroke-dasharray="3 3"/>
+                            <!-- Solen i mitten -->
+                            <circle cx="120" cy="65" r="14" fill="#facc15"/>
+                            <text x="120" y="91" fill="#fde047" font-size="9" font-weight="bold" text-anchor="middle">Solen i centrum</text>
+                            <!-- Jorden kretsar runt -->
+                            <circle cx="154" cy="65" r="6" fill="#3b82f6"/>
+                            <text x="182" y="68" fill="#93c5fd" font-size="8.5">Jorden</text>
+                        </svg>
+                    </div>
+
+                    <!-- Big Bang & Ljusår -->
+                    <div class="bg-slate-950/90 border border-slate-800 rounded-xl p-4">
+                        <h4 class="text-sm font-bold text-pink-300 mb-2">Big Bang & Ljusets fart</h4>
+                        <svg viewBox="0 0 240 130" class="w-full h-auto rounded-lg bg-[#050811]">
+                            <!-- Big bang explosion -->
+                            <circle cx="48" cy="52" r="22" fill="#ec4899" opacity="0.25"/>
+                            <circle cx="48" cy="52" r="12" fill="#f472b6" opacity="0.6"/>
+                            <circle cx="48" cy="52" r="5" fill="#ffffff"/>
+                            <line x1="48" y1="52" x2="82" y2="28" stroke="#f472b6" stroke-width="1.5"/>
+                            <line x1="48" y1="52" x2="88" y2="52" stroke="#f472b6" stroke-width="1.5"/>
+                            <line x1="48" y1="52" x2="80" y2="76" stroke="#f472b6" stroke-width="1.5"/>
+                            <text x="48" y="92" fill="#f9a8d4" font-size="9" font-weight="bold" text-anchor="middle">Big Bang</text>
+                            <text x="48" y="104" fill="#94a3b8" font-size="7.5" text-anchor="middle">Utvidgas</text>
+
+                            <!-- Ljusstråle -->
+                            <line x1="115" y1="45" x2="225" y2="45" stroke="#38bdf8" stroke-width="3"/>
+                            <polygon points="225,45 216,40 216,50" fill="#38bdf8"/>
+                            <text x="170" y="34" fill="#7dd3fc" font-size="9" font-weight="bold" text-anchor="middle">300 000 km/s</text>
+                            <text x="170" y="64" fill="#e2e8f0" font-size="8.5" text-anchor="middle">1 ljusår = sträckan</text>
+                            <text x="170" y="76" fill="#e2e8f0" font-size="8.5" text-anchor="middle">ljuset går på 1 år</text>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Rad 3: Viktiga ord som visuella kort (Nebulosa, Supernova, Komet, Meteor vs Meteorit, Asteroid/Dvärgplanet) -->
                 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-sm">
-                    <div class="bg-slate-800/60 p-4 rounded-xl border border-slate-700/70">
+                    <!-- Nebulosa -->
+                    <div class="bg-slate-950/90 border border-slate-800 rounded-xl p-4 flex flex-col">
+                        <svg viewBox="0 0 200 95" class="w-full h-24 rounded-lg bg-[#050811] mb-3">
+                            <ellipse cx="100" cy="48" rx="65" ry="28" fill="#8b5cf6" opacity="0.3"/>
+                            <ellipse cx="110" cy="44" rx="45" ry="20" fill="#ec4899" opacity="0.35"/>
+                            <ellipse cx="88" cy="52" rx="35" ry="16" fill="#3b82f6" opacity="0.4"/>
+                            <circle cx="95" cy="46" r="2.5" fill="#ffffff"/>
+                            <circle cx="112" cy="50" r="2" fill="#fde047"/>
+                            <circle cx="82" cy="42" r="1.8" fill="#ffffff"/>
+                        </svg>
                         <h4 class="font-bold text-indigo-300 mb-1">Nebulosa</h4>
                         <p class="text-slate-300 text-xs leading-relaxed">Stora gasmoln i rymden – här föds nya stjärnor.</p>
                     </div>
-                    <div class="bg-slate-800/60 p-4 rounded-xl border border-slate-700/70">
-                        <h4 class="font-bold text-pink-300 mb-1">Big Bang</h4>
-                        <p class="text-slate-300 text-xs leading-relaxed">Så kallas universums uppkomst (när allt började utvidgas).</p>
-                    </div>
-                    <div class="bg-slate-800/60 p-4 rounded-xl border border-slate-700/70">
+
+                    <!-- Supernova -->
+                    <div class="bg-slate-950/90 border border-slate-800 rounded-xl p-4 flex flex-col">
+                        <svg viewBox="0 0 200 95" class="w-full h-24 rounded-lg bg-[#050811] mb-3">
+                            <circle cx="100" cy="48" r="36" fill="#f59e0b" opacity="0.2"/>
+                            <circle cx="100" cy="48" r="22" fill="#fde047" opacity="0.45"/>
+                            <line x1="100" y1="8" x2="100" y2="88" stroke="#fef08a" stroke-width="2"/>
+                            <line x1="60" y1="48" x2="140" y2="48" stroke="#fef08a" stroke-width="2"/>
+                            <line x1="72" y1="20" x2="128" y2="76" stroke="#fb923c" stroke-width="1.5"/>
+                            <line x1="128" y1="20" x2="72" y2="76" stroke="#fb923c" stroke-width="1.5"/>
+                            <circle cx="100" cy="48" r="8" fill="#ffffff"/>
+                        </svg>
                         <h4 class="font-bold text-amber-300 mb-1">Supernova</h4>
-                        <p class="text-slate-300 text-xs leading-relaxed">En mycket stor ljusstark stjärna (som exploderar och skapar tunga grundämnen som guld och silver).</p>
+                        <p class="text-slate-300 text-xs leading-relaxed">En mycket stor ljusstark stjärna som exploderar (skapar guld & silver).</p>
                     </div>
-                    <div class="bg-slate-800/60 p-4 rounded-xl border border-slate-700/70">
-                        <h4 class="font-bold text-slate-200 mb-1">Asteroid</h4>
-                        <p class="text-slate-300 text-xs leading-relaxed">Små stenar och stora klippblock i rymden (finns t.ex. i asteroidbältet).</p>
-                    </div>
-                    <div class="bg-slate-800/60 p-4 rounded-xl border border-slate-700/70">
-                        <h4 class="font-bold text-purple-300 mb-1">Dvärgplanet</h4>
-                        <p class="text-slate-300 text-xs leading-relaxed">En mycket stor asteroid (t.ex. Pluto).</p>
-                    </div>
-                    <div class="bg-slate-800/60 p-4 rounded-xl border border-slate-700/70">
+
+                    <!-- Komet -->
+                    <div class="bg-slate-950/90 border border-slate-800 rounded-xl p-4 flex flex-col">
+                        <svg viewBox="0 0 200 95" class="w-full h-24 rounded-lg bg-[#050811] mb-3">
+                            <!-- Svans -->
+                            <polygon points="55,58 175,20 165,48" fill="#38bdf8" opacity="0.35"/>
+                            <polygon points="55,58 165,30 155,44" fill="#bae6fd" opacity="0.6"/>
+                            <!-- Is- och snöboll -->
+                            <circle cx="55" cy="58" r="11" fill="#e0f2fe"/>
+                            <circle cx="52" cy="55" r="3" fill="#7dd3fc"/>
+                        </svg>
                         <h4 class="font-bold text-cyan-300 mb-1">Komet</h4>
-                        <p class="text-slate-300 text-xs leading-relaxed">En stor is- och snöboll som kretsar runt solen i en oval bana och får en svans nära solen.</p>
+                        <p class="text-slate-300 text-xs leading-relaxed">En stor is- och snöboll i oval bana runt solen, får svans nära solen.</p>
                     </div>
-                    <div class="bg-slate-800/60 p-4 rounded-xl border border-emerald-500/30">
-                        <h4 class="font-bold text-emerald-300 mb-1">Meteor</h4>
-                        <p class="text-slate-300 text-xs leading-relaxed">En asteroid som brinner upp i atmosfären, s.k. stjärnfall. <em>Minnesregel: “ej oss når”.</em></p>
+
+                    <!-- Asteroid & Dvärgplanet -->
+                    <div class="bg-slate-950/90 border border-slate-800 rounded-xl p-4 flex flex-col">
+                        <svg viewBox="0 0 200 95" class="w-full h-24 rounded-lg bg-[#050811] mb-3">
+                            <!-- Dvärgplanet -->
+                            <circle cx="135" cy="48" r="22" fill="#94a3b8"/>
+                            <circle cx="128" cy="42" r="4" fill="#64748b"/>
+                            <circle cx="142" cy="54" r="5" fill="#64748b"/>
+                            <text x="135" y="84" fill="#cbd5e1" font-size="8.5" text-anchor="middle">Dvärgplanet</text>
+                            <!-- Asteroid -->
+                            <polygon points="42,42 56,35 68,45 62,60 45,58" fill="#78716c"/>
+                            <text x="55" y="84" fill="#a8a29e" font-size="8.5" text-anchor="middle">Asteroid</text>
+                        </svg>
+                        <h4 class="font-bold text-purple-300 mb-1">Asteroid & Dvärgplanet</h4>
+                        <p class="text-slate-300 text-xs leading-relaxed">Asteroid = stenar/klippblock. Dvärgplanet = en mycket stor asteroid (t.ex. Pluto).</p>
                     </div>
-                    <div class="bg-slate-800/60 p-4 rounded-xl border border-rose-500/30">
-                        <h4 class="font-bold text-rose-300 mb-1">Meteorit</h4>
-                        <p class="text-slate-300 text-xs leading-relaxed">Större sten som slår ner på jorden och bildar en krater. <em>Minnesregel: “ända hit”.</em></p>
+                </div>
+
+                <!-- Rad 4: Meteor vs Meteorit (Jämförelsebild) -->
+                <div class="bg-slate-950/90 border border-slate-800 rounded-xl p-4">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-2">
+                        <h4 class="text-sm font-bold text-emerald-300">Skillnaden mellan Meteor och Meteorit</h4>
+                        <span class="text-xs text-slate-400">Kom ihåg ramsan: <strong>“ej oss når”</strong> vs <strong>“ända hit”</strong></span>
                     </div>
+                    <svg viewBox="0 0 600 135" class="w-full h-auto rounded-lg bg-[#050811]">
+                        <!-- Atmosfärslager -->
+                        <path d="M 0 55 Q 300 35 600 55 L 600 105 L 0 105 Z" fill="#1e3a8a" opacity="0.35"/>
+                        <text x="14" y="42" fill="#60a5fa" font-size="9">Jordens atmosfär</text>
+
+                        <!-- Jordytan -->
+                        <rect x="0" y="102" width="600" height="33" fill="#14532d"/>
+                        <text x="14" y="122" fill="#86efac" font-size="9.5" font-weight="bold">Jordytan</text>
+
+                        <!-- VÄNSTER: METEOR (Brinner upp i atmosfären) -->
+                        <line x1="110" y1="12" x2="175" y2="68" stroke="#fbbf24" stroke-width="4" stroke-linecap="round"/>
+                        <circle cx="175" cy="68" r="4" fill="#ffffff"/>
+                        <!-- Gnistor som slocknar -->
+                        <circle cx="184" cy="74" r="1.5" fill="#f97316"/>
+                        <circle cx="180" cy="79" r="1" fill="#fde047"/>
+                        <text x="195" y="64" fill="#6ee7b7" font-size="11" font-weight="bold">METEOR (Stjärnfall)</text>
+                        <text x="195" y="79" fill="#cbd5e1" font-size="9.5">Brinner upp i atmosfären → “ej oss når”</text>
+
+                        <!-- HÖGER: METEORIT (Slår ner och bildar krater) -->
+                        <line x1="390" y1="10" x2="465" y2="102" stroke="#f43f5e" stroke-width="5" stroke-linecap="round"/>
+                        <!-- Krater i marken -->
+                        <path d="M 445 102 Q 465 118 485 102" fill="#050811" stroke="#a8a29e" stroke-width="2"/>
+                        <circle cx="465" cy="105" r="5" fill="#78716c"/>
+                        <text x="488" y="64" fill="#fda4af" font-size="11" font-weight="bold">METEORIT</text>
+                        <text x="488" y="79" fill="#cbd5e1" font-size="9.5">Slår ner & gör en krater</text>
+                        <text x="488" y="93" fill="#fda4af" font-size="9.5" font-weight="bold">→ “ända hit”</text>
+                    </svg>
                 </div>
             </div>
         </section>
