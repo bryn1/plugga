@@ -1,0 +1,1700 @@
+<!DOCTYPE html>
+<html lang="sv" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fysiklabbet – Kraft, Rörelse & Mekanik</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome för ikoner -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            500: '#3b82f6',
+                            600: '#2563eb',
+                            700: '#1d4ed8',
+                            900: '#1e3a8a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Anpassade stilar för 3D-kort (Flashcards) och smidiga övergångar */
+        .perspective-1000 {
+            perspective: 1000px;
+        }
+        .transform-style-3d {
+            transform-style: preserve-3d;
+            transition: transform 0.6s cubic-bezier(0.4, 0.2, 0.2, 1);
+        }
+        .backface-hidden {
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+        }
+        .rotate-y-180 {
+            transform: rotateY(180deg);
+        }
+        canvas {
+            touch-action: none;
+        }
+        /* Dölj scrollbar i horisontell meny men behåll funktionalitet */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-brand-500 selection:text-white">
+
+    <!-- Toppnavigering -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logotyp -->
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-600 to-indigo-700 flex items-center justify-center text-white shadow-md">
+                        <i class="fa-solid fa-atom text-xl"></i>
+                    </div>
+                    <div>
+                        <span class="font-extrabold text-xl tracking-tight text-slate-900">Fysik<span class="text-brand-600">Labbet</span></span>
+                        <span class="hidden sm:inline-block ml-2 text-xs font-semibold px-2 py-0.5 rounded-full bg-brand-50 text-brand-700 border border-brand-200">Åk 7–9</span>
+                    </div>
+                </div>
+
+                <!-- Navigeringsflikar -->
+                <nav class="flex space-x-1 sm:space-x-2 overflow-x-auto no-scrollbar py-2" id="main-nav">
+                    <button onclick="switchTab('labb')" data-tab="labb" class="nav-btn active px-3 sm:px-4 py-2 rounded-xl text-sm font-semibold transition-all flex items-center gap-2 bg-brand-600 text-white shadow-sm">
+                        <i class="fa-solid fa-flask"></i> <span>Interaktivt Labb</span>
+                    </button>
+                    <button onclick="switchTab('fakta')" data-tab="fakta" class="nav-btn px-3 sm:px-4 py-2 rounded-xl text-sm font-semibold text-slate-600 hover:bg-slate-100 transition-all flex items-center gap-2">
+                        <i class="fa-solid fa-book-open"></i> <span>Faktabank</span>
+                    </button>
+                    <button onclick="switchTab('flashcards')" data-tab="flashcards" class="nav-btn px-3 sm:px-4 py-2 rounded-xl text-sm font-semibold text-slate-600 hover:bg-slate-100 transition-all flex items-center gap-2">
+                        <i class="fa-solid fa-layer-group"></i> <span>Flashcards</span>
+                    </button>
+                    <button onclick="switchTab('quiz')" data-tab="quiz" class="nav-btn px-3 sm:px-4 py-2 rounded-xl text-sm font-semibold text-slate-600 hover:bg-slate-100 transition-all flex items-center gap-2">
+                        <i class="fa-solid fa-bolt"></i> <span>Snabbquiz</span>
+                    </button>
+                    <button onclick="switchTab('prov')" data-tab="prov" class="nav-btn px-3 sm:px-4 py-2 rounded-xl text-sm font-semibold text-slate-600 hover:bg-slate-100 transition-all flex items-center gap-2">
+                        <i class="fa-solid fa-file-signature"></i> <span>Övningsprov</span>
+                    </button>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Huvudinnehåll -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+
+        <!-- ========================================== -->
+        <!-- SEKTION 1: INTERAKTIVT LABB (SIMULERINGAR) -->
+        <!-- ========================================== -->
+        <section id="tab-labb" class="tab-content space-y-6">
+            <div class="bg-gradient-to-r from-slate-900 via-brand-900 to-indigo-900 rounded-3xl p-6 sm:p-8 text-white shadow-xl">
+                <div class="max-w-3xl">
+                    <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight mb-2">Utforska Kraft & Rörelse i praktiken</h1>
+                    <p class="text-brand-100 text-sm sm:text-base">Välj ett experiment nedan för att laborera med friktion, acceleration, tröghet, gravitation och mekanikens gyllene regel.</p>
+                </div>
+
+                <!-- Sub-meny för simuleringar -->
+                <div class="flex flex-wrap gap-2 mt-6" id="sim-selector">
+                    <button onclick="selectSim('sim-friktion')" data-sim="sim-friktion" class="sim-btn active px-4 py-2.5 rounded-xl text-sm font-semibold bg-white text-slate-900 shadow-md transition-all flex items-center gap-2">
+                        <i class="fa-solid fa-person-skiing text-brand-600"></i> Kraft, Friktion & Acceleration
+                    </button>
+                    <button onclick="selectSim('sim-troghet')" data-sim="sim-troghet" class="sim-btn px-4 py-2.5 rounded-xl text-sm font-semibold bg-white/10 text-white hover:bg-white/20 transition-all flex items-center gap-2">
+                        <i class="fa-solid fa-car-burst text-amber-400"></i> Tröghetslagen (Krocktest)
+                    </button>
+                    <button onclick="selectSim('sim-gravitation')" data-sim="sim-gravitation" class="sim-btn px-4 py-2.5 rounded-xl text-sm font-semibold bg-white/10 text-white hover:bg-white/20 transition-all flex items-center gap-2">
+                        <i class="fa-solid fa-earth-americas text-emerald-400"></i> Gravitation & Fritt fall
+                    </button>
+                    <button onclick="selectSim('sim-gyllene')" data-sim="sim-gyllene" class="sim-btn px-4 py-2.5 rounded-xl text-sm font-semibold bg-white/10 text-white hover:bg-white/20 transition-all flex items-center gap-2">
+                        <i class="fa-solid fa-scale-balanced text-purple-400"></i> Mekanikens gyllene regel
+                    </button>
+                </div>
+            </div>
+
+            <!-- SIMULERING 1: KRAFT, FRIKTION & ACCELERATION (F = m * a) -->
+            <div id="sim-friktion" class="sim-panel bg-white rounded-3xl shadow-sm border border-slate-200 p-6">
+                <div class="flex flex-col lg:flex-row gap-6">
+                    <!-- Canvas-område -->
+                    <div class="w-full lg:w-2/3 flex flex-col">
+                        <div class="flex justify-between items-center mb-3">
+                            <h2 class="text-xl font-bold text-slate-900">1. Kraft, Friktion & Acceleration (F<sub>res</sub> = m · a)</h2>
+                            <button onclick="resetFriktionSim()" class="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold transition">
+                                <i class="fa-solid fa-rotate-right mr-1"></i> Återställ
+                            </button>
+                        </div>
+                        <div class="relative w-full h-72 sm:h-80 bg-slate-100 rounded-2xl overflow-hidden border border-slate-200">
+                            <canvas id="canvas-friktion" class="w-full h-full block"></canvas>
+                            <!-- Live mätvärden overlay -->
+                            <div class="absolute top-3 left-3 bg-white/90 backdrop-blur px-3 py-2 rounded-xl border border-slate-200 text-xs space-y-1 shadow-sm">
+                                <div><span class="text-slate-500">Hastighet (v):</span> <strong id="f-val-v" class="text-brand-600 font-mono">0.0 m/s</strong></div>
+                                <div><span class="text-slate-500">Acceleration (a):</span> <strong id="f-val-a" class="text-emerald-600 font-mono">0.00 m/s²</strong></div>
+                                <div><span class="text-slate-500">Resultantkraft (F<sub>res</sub>):</span> <strong id="f-val-fres" class="text-slate-900 font-mono">0 N</strong></div>
+                            </div>
+                        </div>
+                        <p class="text-xs text-slate-500 mt-2">
+                            <i class="fa-solid fa-circle-info text-brand-500 mr-1"></i> <strong>Tips:</strong> Testa att dra i reglaget för dragkraft. Om dragkraften är mindre än den maximala vilofriktionen står lådan stilla (jämvikt)!
+                        </p>
+                    </div>
+
+                    <!-- Kontroller -->
+                    <div class="w-full lg:w-1/3 bg-slate-50 rounded-2xl p-5 border border-slate-200 space-y-5">
+                        <div>
+                            <div class="flex justify-between text-sm font-semibold mb-1">
+                                <label for="slider-dragkraft">Dragkraft (F<sub>drag</sub>)</label>
+                                <span id="label-dragkraft" class="text-brand-600 font-mono">0 N</span>
+                            </div>
+                            <input type="range" id="slider-dragkraft" min="-500" max="500" step="10" value="0" class="w-full accent-brand-600 cursor-pointer">
+                            <div class="flex justify-between text-[11px] text-slate-400 mt-1">
+                                <span>-500 N (Vänster)</span>
+                                <button onclick="document.getElementById('slider-dragkraft').value=0; updateFriktionControls();" class="text-brand-600 font-semibold hover:underline">Släpp (0 N)</button>
+                                <span>+500 N (Höger)</span>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between text-sm font-semibold mb-1">
+                                <label for="slider-massa">Lådans massa (m)</label>
+                                <span id="label-massa" class="text-slate-700 font-mono">50 kg</span>
+                            </div>
+                            <input type="range" id="slider-massa" min="10" max="150" step="5" value="50" class="w-full accent-slate-700 cursor-pointer">
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-semibold mb-2">Underlag (Friktionskoefficient μ)</label>
+                            <div class="grid grid-cols-3 gap-2">
+                                <button onclick="setSurface('is', 0.05)" class="surface-btn px-2 py-2 rounded-xl border text-xs font-semibold bg-white border-slate-200 hover:border-brand-500 transition">
+                                    ❄️ Blankis<br><span class="text-[10px] text-slate-400">μ = 0,05</span>
+                                </button>
+                                <button onclick="setSurface('tra', 0.30)" class="surface-btn active px-2 py-2 rounded-xl border-2 border-brand-600 bg-brand-50 text-brand-800 text-xs font-semibold transition">
+                                    🪵 Trägolv<br><span class="text-[10px] text-brand-600">μ = 0,30</span>
+                                </button>
+                                <button onclick="setSurface('asfalt', 0.70)" class="surface-btn px-2 py-2 rounded-xl border text-xs font-semibold bg-white border-slate-200 hover:border-brand-500 transition">
+                                    🛣️ Asfalt<br><span class="text-[10px] text-slate-400">μ = 0,70</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="p-3.5 bg-white rounded-xl border border-slate-200 text-xs text-slate-600 leading-relaxed">
+                            <strong class="text-slate-900 block mb-1">Fysiken bakom:</strong>
+                            Friktionskraften beror på underlagets skrovlighet och hur tungt föremålet trycker mot marken (F<sub>f</sub> = μ · m · g). När dragkraften är större än friktionen uppstår en <strong>resultantkraft</strong> som ger acceleration enligt Newtons 2:a lag (a = F<sub>res</sub> / m).
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SIMULERING 2: TRÖGHETSLAGEN (NEWTONS 1:A LAG) -->
+            <div id="sim-troghet" class="sim-panel hidden bg-white rounded-3xl shadow-sm border border-slate-200 p-6">
+                <div class="flex flex-col lg:flex-row gap-6">
+                    <div class="w-full lg:w-2/3 flex flex-col">
+                        <div class="flex justify-between items-center mb-3">
+                            <h2 class="text-xl font-bold text-slate-900">2. Tröghetslagen i trafiken (Newtons 1:a lag)</h2>
+                            <span id="troghet-status" class="px-3 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800">Redo för test</span>
+                        </div>
+                        <div class="relative w-full h-72 sm:h-80 bg-slate-100 rounded-2xl overflow-hidden border border-slate-200">
+                            <canvas id="canvas-troghet" class="w-full h-full block"></canvas>
+                        </div>
+                        <p class="text-xs text-slate-500 mt-2">
+                            <i class="fa-solid fa-triangle-exclamation text-amber-500 mr-1"></i> <strong>Observera:</strong> Krockdockan och paketet på taket har samma hastighet som bilen. Vad händer när bilen träffar betonghindret?
+                        </p>
+                    </div>
+
+                    <div class="w-full lg:w-1/3 bg-slate-50 rounded-2xl p-5 border border-slate-200 space-y-5">
+                        <div>
+                            <div class="flex justify-between text-sm font-semibold mb-1">
+                                <label for="slider-bilfart">Bilens hastighet</label>
+                                <span id="label-bilfart" class="text-brand-600 font-mono">50 km/h (13.9 m/s)</span>
+                            </div>
+                            <input type="range" id="slider-bilfart" min="20" max="110" step="10" value="50" class="w-full accent-brand-600 cursor-pointer">
+                        </div>
+
+                        <div class="flex items-center justify-between p-3.5 bg-white rounded-xl border border-slate-200">
+                            <div>
+                                <span class="text-sm font-bold text-slate-900 block">Bilbälte på dockan</span>
+                                <span class="text-xs text-slate-500">Håller fast dockan i sätet vid krock</span>
+                            </div>
+                            <label class="relative inline-flex items-center cursor-pointer">
+                                <input type="checkbox" id="toggle-balte" class="sr-only peer" checked>
+                                <div class="w-11 h-6 bg-slate-300 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-slate-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-emerald-500"></div>
+                            </label>
+                        </div>
+
+                        <div class="flex gap-2">
+                            <button onclick="startTroghetTest()" class="flex-1 py-3 px-4 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-sm shadow-md transition flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-play"></i> Kör krocktest
+                            </button>
+                            <button onclick="resetTroghetSim()" class="py-3 px-4 rounded-xl bg-slate-200 hover:bg-slate-300 text-slate-800 font-bold text-sm transition">
+                                <i class="fa-solid fa-rotate-right"></i>
+                            </button>
+                        </div>
+
+                        <div class="p-3.5 bg-white rounded-xl border border-slate-200 text-xs text-slate-600 leading-relaxed">
+                            <strong class="text-slate-900 block mb-1">Varför flyger paketet iväg?</strong>
+                            Enligt <strong>tröghetslagen</strong> vill alla föremål fortsätta rakt fram med samma hastighet tills en kraft bromsar dem. Hindret stoppar bilen, men ingen kraft bromsar det lösa paketet på taket – eller en obältad passagerare!
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SIMULERING 3: GRAVITATION & FRITT FALL -->
+            <div id="sim-gravitation" class="sim-panel hidden bg-white rounded-3xl shadow-sm border border-slate-200 p-6">
+                <div class="flex flex-col lg:flex-row gap-6">
+                    <div class="w-full lg:w-2/3 flex flex-col">
+                        <div class="flex justify-between items-center mb-3">
+                            <h2 class="text-xl font-bold text-slate-900">3. Gravitation, Tyngd & Fritt fall</h2>
+                            <span id="grav-planet-badge" class="px-3 py-1 rounded-full text-xs font-bold bg-brand-100 text-brand-800">Jorden (g = 9,82 m/s²)</span>
+                        </div>
+                        <div class="relative w-full h-72 sm:h-80 bg-slate-900 rounded-2xl overflow-hidden border border-slate-700">
+                            <canvas id="canvas-gravitation" class="w-full h-full block"></canvas>
+                        </div>
+                        <p class="text-xs text-slate-500 mt-2">
+                            <i class="fa-solid fa-feather text-brand-500 mr-1"></i> <strong>Testa:</strong> Släpp bowlingklotet (10 kg) och fjädern (0,01 kg) samtidigt – både med luftmotstånd och i vakuum!
+                        </p>
+                    </div>
+
+                    <div class="w-full lg:w-1/3 bg-slate-50 rounded-2xl p-5 border border-slate-200 space-y-5">
+                        <div>
+                            <label class="block text-sm font-semibold mb-2">Välj himlakropp</label>
+                            <div class="grid grid-cols-3 gap-2">
+                                <button onclick="setPlanet('jorden', 9.82, '#1e293b')" class="planet-btn active px-2 py-2 rounded-xl border-2 border-brand-600 bg-brand-50 text-brand-800 text-xs font-semibold transition">
+                                    🌍 Jorden<br><span class="text-[10px]">9,82 m/s²</span>
+                                </button>
+                                <button onclick="setPlanet('manen', 1.62, '#0f172a')" class="planet-btn px-2 py-2 rounded-xl border border-slate-200 bg-white text-xs font-semibold hover:border-brand-500 transition">
+                                    🌕 Månen<br><span class="text-[10px] text-slate-400">1,62 m/s²</span>
+                                </button>
+                                <button onclick="setPlanet('jupiter', 24.79, '#451a03')" class="planet-btn px-2 py-2 rounded-xl border border-slate-200 bg-white text-xs font-semibold hover:border-brand-500 transition">
+                                    🪐 Jupiter<br><span class="text-[10px] text-slate-400">24,8 m/s²</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center justify-between p-3.5 bg-white rounded-xl border border-slate-200">
+                            <div>
+                                <span class="text-sm font-bold text-slate-900 block">Vakuum (inget luftmotstånd)</span>
+                                <span class="text-xs text-slate-500">Tar bort all luft i fallröret</span>
+                            </div>
+                            <label class="relative inline-flex items-center cursor-pointer">
+                                <input type="checkbox" id="toggle-vakuum" class="sr-only peer" onchange="resetGravitationSim()">
+                                <div class="w-11 h-6 bg-slate-300 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-slate-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-purple-600"></div>
+                            </label>
+                        </div>
+
+                        <div class="bg-white p-3 rounded-xl border border-slate-200 text-xs space-y-1">
+                            <div class="font-bold text-slate-800 mb-1">Massa vs. Tyngd på vald planet:</div>
+                            <div class="flex justify-between"><span>Bowlingklot (10 kg):</span> <strong id="tyngd-klot" class="text-brand-600 font-mono">98,2 N</strong></div>
+                            <div class="flex justify-between"><span>Fjäder (0,01 kg):</span> <strong id="tyngd-fjader" class="text-brand-600 font-mono">0,10 N</strong></div>
+                        </div>
+
+                        <div class="flex gap-2">
+                            <button onclick="startGravitationDrop()" class="flex-1 py-3 px-4 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-sm shadow-md transition flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-arrow-down"></i> Släpp föremålen
+                            </button>
+                            <button onclick="resetGravitationSim()" class="py-3 px-4 rounded-xl bg-slate-200 hover:bg-slate-300 text-slate-800 font-bold text-sm transition">
+                                <i class="fa-solid fa-rotate-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SIMULERING 4: MEKANIKENS GYLLENE REGEL (LUTANDE PLAN & HÄVSTÅNG) -->
+            <div id="sim-gyllene" class="sim-panel hidden bg-white rounded-3xl shadow-sm border border-slate-200 p-6">
+                <div class="flex flex-col lg:flex-row gap-6">
+                    <div class="w-full lg:w-2/3 flex flex-col">
+                        <div class="flex justify-between items-center mb-3">
+                            <h2 class="text-xl font-bold text-slate-900">4. Mekanikens gyllene regel (Lutande planet)</h2>
+                            <span class="px-3 py-1 rounded-full text-xs font-bold bg-purple-100 text-purple-800">W = F · s</span>
+                        </div>
+                        <div class="relative w-full h-72 sm:h-80 bg-slate-100 rounded-2xl overflow-hidden border border-slate-200">
+                            <canvas id="canvas-gyllene" class="w-full h-full block"></canvas>
+                        </div>
+                        <p class="text-xs text-slate-500 mt-2">
+                            <i class="fa-solid fa-lightbulb text-amber-500 mr-1"></i> <strong>"Det man vinner i kraft, förlorar man i väg."</strong> Ändra rampens längd och se hur dragkraften minskar medan sträckan ökar – arbetet (W) förblir exakt lika stort!
+                        </p>
+                    </div>
+
+                    <div class="w-full lg:w-1/3 bg-slate-50 rounded-2xl p-5 border border-slate-200 space-y-5">
+                        <div>
+                            <div class="flex justify-between text-sm font-semibold mb-1">
+                                <label for="slider-ramp">Rampens längd (s)</label>
+                                <span id="label-ramp" class="text-purple-600 font-mono">4.0 m</span>
+                            </div>
+                            <input type="range" id="slider-ramp" min="2" max="8" step="0.5" value="4" class="w-full accent-purple-600 cursor-pointer" oninput="updateGylleneCalc()">
+                            <div class="flex justify-between text-[11px] text-slate-400 mt-1">
+                                <span>Brant (2 m)</span>
+                                <span>Flack (8 m)</span>
+                            </div>
+                        </div>
+
+                        <div class="bg-white p-4 rounded-xl border border-slate-200 space-y-2.5 text-xs">
+                            <div class="text-slate-500">Vi ska lyfta en tunna på <strong>100 kg</strong> (tyngd 1000 N) upp på ett lastbilsflak som är <strong>2,0 meter</strong> högt (utan friktion).</div>
+                            <hr class="border-slate-100">
+                            <div class="flex justify-between items-center">
+                                <span class="text-slate-600">Lyfta rakt upp (2,0 m):</span>
+                                <span class="font-mono font-bold text-slate-900">1000 N</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="text-slate-600">Dra uppför rampen (<span id="calc-s">4.0</span> m):</span>
+                                <span id="calc-f" class="font-mono font-bold text-purple-600 text-sm">500 N</span>
+                            </div>
+                            <div class="flex justify-between items-center pt-2 border-t border-slate-100">
+                                <span class="font-bold text-slate-900">Utförd energimängd / Arbete (W):</span>
+                                <span class="font-mono font-bold text-emerald-600 text-sm">2000 Nm (J)</span>
+                            </div>
+                        </div>
+
+                        <div class="p-3.5 bg-purple-50 rounded-xl border border-purple-200 text-xs text-purple-900 leading-relaxed">
+                            <strong>Slutsats:</strong> Genom att göra vägen dubbelt så lång (4 m istället för 2 m) halveras kraften som krävs (500 N istället för 1000 N). Men produkten F · s (arbetet) är alltid <strong>2000 Joule</strong>!
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- SEKTION 2: FAKTABANK & BEGREPP             -->
+        <!-- ========================================== -->
+        <section id="tab-fakta" class="tab-content hidden space-y-6">
+            <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm">
+                <div class="max-w-3xl mb-6">
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-2">Faktabank: Kraft, Rörelse & Mekanik</h2>
+                    <p class="text-slate-600 text-sm sm:text-base">Här hittar du tydliga förklaringar av alla centrala begrepp, formler och Newtons tre rörelselagar inför provet.</p>
+                </div>
+
+                <!-- Formelsamling & Räknetrianglar -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
+                    <div class="bg-gradient-to-br from-brand-50 to-blue-100/50 p-5 rounded-2xl border border-brand-200">
+                        <div class="text-xs font-bold uppercase tracking-wider text-brand-700 mb-1">Hastighet, Sträcka & Tid</div>
+                        <div class="text-2xl font-extrabold text-slate-900 font-mono mb-2">s = v · t</div>
+                        <p class="text-xs text-slate-600 mb-3"><strong>s</strong> = sträcka (m), <strong>v</strong> = hastighet (m/s), <strong>t</strong> = tid (s).</p>
+                        <div class="bg-white/80 p-2.5 rounded-xl text-xs font-semibold text-slate-700 flex items-center justify-between">
+                            <span>Omvandling:</span>
+                            <span class="font-mono text-brand-700">1 m/s = 3,6 km/h</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-gradient-to-br from-emerald-50 to-teal-100/50 p-5 rounded-2xl border border-emerald-200">
+                        <div class="text-xs font-bold uppercase tracking-wider text-emerald-700 mb-1">Newtons andra lag</div>
+                        <div class="text-2xl font-extrabold text-slate-900 font-mono mb-2">F = m · a</div>
+                        <p class="text-xs text-slate-600 mb-3"><strong>F</strong> = kraft (N), <strong>m</strong> = massa (kg), <strong>a</strong> = acceleration (m/s²).</p>
+                        <div class="bg-white/80 p-2.5 rounded-xl text-xs font-semibold text-slate-700 flex items-center justify-between">
+                            <span>Tyngdkraft på jorden:</span>
+                            <span class="font-mono text-emerald-700">F = m · 9,82</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-gradient-to-br from-purple-50 to-indigo-100/50 p-5 rounded-2xl border border-purple-200">
+                        <div class="text-xs font-bold uppercase tracking-wider text-purple-700 mb-1">Arbete & Gyllene regeln</div>
+                        <div class="text-2xl font-extrabold text-slate-900 font-mono mb-2">W = F · s</div>
+                        <p class="text-xs text-slate-600 mb-3"><strong>W</strong> = arbete (Nm eller Joule), <strong>F</strong> = kraft (N), <strong>s</strong> = sträcka (m).</p>
+                        <div class="bg-white/80 p-2.5 rounded-xl text-xs font-semibold text-slate-700 flex items-center justify-between">
+                            <span>Enkel maskin:</span>
+                            <span class="font-mono text-purple-700">F₁ · s₁ = F₂ · s₂</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Faktakort i rutnät -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- Kort 1: Kraft och Newtons lagar -->
+                    <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50/50 space-y-3">
+                        <div class="flex items-center gap-3">
+                            <span class="w-10 h-10 rounded-xl bg-brand-100 text-brand-600 flex items-center justify-center font-bold text-lg"><i class="fa-solid fa-arrows-left-right"></i></span>
+                            <h3 class="text-lg font-bold text-slate-900">Kraft & Newtons tre lagar</h3>
+                        </div>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            En <strong>kraft</strong> mäts i enheten <strong>Newton (N)</strong> med en <em>dynamometer</em> och kan ändra ett föremåls fart, riktning eller form. En kraft ritas alltid som en pil (vektor) som visar både storlek och riktning.
+                        </p>
+                        <ul class="text-sm text-slate-700 space-y-2 pt-1">
+                            <li><strong>1. Tröghetslagen:</strong> Ett föremål förblir i vila eller i likformig rörelse rakt fram om summan av alla krafter är noll (jämvikt).</li>
+                            <li><strong>2. Accelerationslagen:</strong> Ju större kraft och ju mindre massa, desto större blir accelerationen (F = m · a).</li>
+                            <li><strong>3. Kraft och motkraft:</strong> Om du trycker på en vägg med 50 N, trycker väggen tillbaka på dig med exakt 50 N i motsatt riktning.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Kort 2: Rörelse & Acceleration -->
+                    <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50/50 space-y-3">
+                        <div class="flex items-center gap-3">
+                            <span class="w-10 h-10 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center font-bold text-lg"><i class="fa-solid fa-gauge-high"></i></span>
+                            <h3 class="text-lg font-bold text-slate-900">Rörelse, Acceleration & Retardation</h3>
+                        </div>
+                        <ul class="text-sm text-slate-700 space-y-2">
+                            <li><strong>Likformig rörelse:</strong> Konstant hastighet i en spikrak linje (t.ex. ett tåg på rak räls i 100 km/h).</li>
+                            <li><strong>Olikformig rörelse:</strong> När hastigheten ändras eller föremålet svänger (byter riktning).</li>
+                            <li><strong>Acceleration:</strong> Hur mycket hastigheten ökar varje sekund. Mäts i <strong>m/s²</strong>.</li>
+                            <li><strong>Retardation:</strong> Negativ acceleration – alltså när hastigheten minskar (t.ex. när en bil bromsar).</li>
+                            <li><strong>Centripetalkraft:</strong> Den kraft som riktas inåt mot cirkelns mitt och håller kvar en bil i en kurva eller månen i sin bana runt jorden.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Kort 3: Friktion -->
+                    <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50/50 space-y-3">
+                        <div class="flex items-center gap-3">
+                            <span class="w-10 h-10 rounded-xl bg-rose-100 text-rose-600 flex items-center justify-center font-bold text-lg"><i class="fa-solid fa-fire"></i></span>
+                            <h3 class="text-lg font-bold text-slate-900">Friktion i vardagen</h3>
+                        </div>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            <strong>Friktion</strong> är en bromsande kraft som uppstår eftersom alla ytor har mikroskopiska ojämnheter som hakar i varandra. När friktion uppstår omvandlas rörelseenergi till <strong>värme</strong>.
+                        </p>
+                        <div class="grid grid-cols-2 gap-3 pt-1 text-xs">
+                            <div class="bg-white p-3 rounded-xl border border-slate-200">
+                                <strong class="text-emerald-700 block mb-1">Öka friktion (Säkerhet):</strong>
+                                Vinterdäck, sandning av isiga vägar, mönstrade skosulor, gymnastikmagnesium.
+                            </div>
+                            <div class="bg-white p-3 rounded-xl border border-slate-200">
+                                <strong class="text-brand-700 block mb-1">Minska friktion (Energi/Fart):</strong>
+                                Kullager i hjul, smörjolja i motorer, valla under skidor, strömlinjeformad design.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Kort 4: Gravitation & Mekanikens gyllene regel -->
+                    <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50/50 space-y-3">
+                        <div class="flex items-center gap-3">
+                            <span class="w-10 h-10 rounded-xl bg-purple-100 text-purple-600 flex items-center justify-center font-bold text-lg"><i class="fa-solid fa-earth-europe"></i></span>
+                            <h3 class="text-lg font-bold text-slate-900">Gravitation & Gyllene regeln</h3>
+                        </div>
+                        <ul class="text-sm text-slate-700 space-y-2">
+                            <li><strong>Massa vs. Tyngd:</strong> Din <em>massa</em> (kg) är mängden materia och är alltid densamma. Din <em>tyngd</em> (N) är dragningskraften och varierar beroende på planet.</li>
+                            <li><strong>Fritt fall:</strong> Utan luftmotstånd (i vakuum) accelererar alla föremål lika snabbt mot marken (9,82 m/s² på jorden) oavsett massa.</li>
+                            <li><strong>Tyngdpunkt & Stödyta:</strong> Ett föremål står stabilt om det har låg tyngdpunkt och bred stödyta (så att lodlinjen från tyngdpunkten hamnar innanför stödytan).</li>
+                            <li><strong>Mekanikens gyllene regel:</strong> Enkla maskiner (hävstång, lutande plan, block) minskar kraften du behöver använda, men du måste dra en motsvarande längre sträcka.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- SEKTION 3: FLASHCARDS                      -->
+        <!-- ========================================== -->
+        <section id="tab-flashcards" class="tab-content hidden space-y-6">
+            <div class="max-w-2xl mx-auto bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm text-center">
+                <h2 class="text-2xl font-extrabold text-slate-900 mb-1">Träna begrepp med Flashcards</h2>
+                <p class="text-sm text-slate-500 mb-6">Klicka på kortet för att vända det och se förklaringen.</p>
+
+                <!-- Korträknare & Progress -->
+                <div class="flex items-center justify-between text-xs font-bold text-slate-500 mb-2">
+                    <span id="fc-counter">Kort 1 av 15</span>
+                    <span id="fc-category" class="px-2.5 py-0.5 rounded-full bg-brand-50 text-brand-700">Kraft</span>
+                </div>
+                <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden mb-6">
+                    <div id="fc-progress" class="h-full bg-brand-600 transition-all duration-300" style="width: 6.6%"></div>
+                </div>
+
+                <!-- 3D Flip Card -->
+                <div class="perspective-1000 w-full h-64 sm:h-72 cursor-pointer mb-6" onclick="flipFlashcard()">
+                    <div id="fc-card-inner" class="relative w-full h-full transform-style-3d">
+                        <!-- Framsida -->
+                        <div class="absolute inset-0 backface-hidden bg-gradient-to-br from-slate-900 to-brand-900 text-white rounded-3xl p-8 flex flex-col items-center justify-center shadow-lg border border-slate-700">
+                            <span class="text-xs uppercase tracking-widest text-brand-300 font-semibold mb-3">Begrepp</span>
+                            <h3 id="fc-front" class="text-2xl sm:text-3xl font-extrabold">Tröghet</h3>
+                            <span class="mt-6 text-xs text-slate-400 flex items-center gap-1.5"><i class="fa-solid fa-rotate"></i> Klicka för att vända</span>
+                        </div>
+                        <!-- Baksida -->
+                        <div class="absolute inset-0 backface-hidden rotate-y-180 bg-brand-50 text-slate-900 rounded-3xl p-8 flex flex-col items-center justify-center shadow-lg border-2 border-brand-200">
+                            <span class="text-xs uppercase tracking-widest text-brand-600 font-bold mb-3">Förklaring</span>
+                            <p id="fc-back" class="text-base sm:text-lg font-medium leading-relaxed text-slate-800">
+                                Föremåls naturliga motstånd mot att ändra sin rörelse (fart eller riktning). Beskrivs i Newtons 1:a lag.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kontroller -->
+                <div class="flex items-center justify-center gap-3">
+                    <button onclick="prevFlashcard()" class="px-5 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm transition flex items-center gap-2">
+                        <i class="fa-solid fa-arrow-left"></i> Föregående
+                    </button>
+                    <button onclick="shuffleFlashcards()" class="px-4 py-3 rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-800 font-bold text-sm transition" title="Blanda kort">
+                        <i class="fa-solid fa-shuffle"></i>
+                    </button>
+                    <button onclick="nextFlashcard()" class="px-5 py-3 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-sm shadow-md transition flex items-center gap-2">
+                        Nästa <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- SEKTION 4: SNABBQUIZ (DIREKT RÄTTNING)      -->
+        <!-- ========================================== -->
+        <section id="tab-quiz" class="tab-content hidden space-y-6">
+            <div class="max-w-3xl mx-auto bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm">
+                <div class="flex justify-between items-center mb-6">
+                    <div>
+                        <h2 class="text-2xl font-extrabold text-slate-900">Snabbquiz: Testa dina kunskaper</h2>
+                        <p class="text-sm text-slate-500">10 snabba frågor med omedelbar förklaring efter varje svar.</p>
+                    </div>
+                    <div class="text-right">
+                        <span class="text-xs font-bold text-slate-400 uppercase block">Poäng</span>
+                        <span id="quiz-score" class="text-2xl font-extrabold text-brand-600">0 / 10</span>
+                    </div>
+                </div>
+
+                <div id="quiz-container" class="space-y-6">
+                    <!-- Quiz-frågor genereras via JS -->
+                </div>
+
+                <div id="quiz-result" class="hidden mt-8 p-6 rounded-2xl bg-gradient-to-r from-brand-600 to-indigo-700 text-white text-center space-y-3">
+                    <h3 class="text-2xl font-extrabold" id="quiz-final-title">Snyggt jobbat!</h3>
+                    <p id="quiz-final-text" class="text-brand-100 text-sm">Du fick 8 av 10 rätt.</p>
+                    <button onclick="initQuiz()" class="mt-2 px-6 py-2.5 rounded-xl bg-white text-brand-700 font-bold text-sm shadow hover:bg-brand-50 transition">
+                        Gör om quizet
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- SEKTION 5: ÖVNINGSPROV (E- TILL A-NIVÅ)     -->
+        <!-- ========================================== -->
+        <section id="tab-prov" class="tab-content hidden space-y-6">
+            <div class="max-w-4xl mx-auto bg-white rounded-3xl p-6 sm:p-10 border border-slate-200 shadow-sm">
+                <div class="border-b border-slate-200 pb-6 mb-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                    <div>
+                        <span class="px-3 py-1 rounded-full bg-indigo-100 text-indigo-800 text-xs font-bold uppercase tracking-wider">Fysik Åk 7–9</span>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">Övningsprov: Kraft och Rörelse</h2>
+                        <p class="text-sm text-slate-600 mt-1">Provet består av tre delar: Flervalsfrågor, Räkneuppgifter och Resonemangsuppgifter (C/A-nivå) med bedömningsmatris.</p>
+                    </div>
+                    <button onclick="resetExam()" class="self-start px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold transition">
+                        <i class="fa-solid fa-rotate-right mr-1"></i> Rensa prov
+                    </button>
+                </div>
+
+                <form id="exam-form" onsubmit="gradeExam(event)" class="space-y-10">
+                    <!-- DEL 1: FLERVALSFRÅGOR -->
+                    <div class="space-y-6">
+                        <h3 class="text-lg font-extrabold text-slate-900 flex items-center gap-2 border-l-4 border-brand-600 pl-3">
+                            Del 1: Flervalsfrågor (5 poäng)
+                        </h3>
+
+                        <!-- Fråga 1 -->
+                        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3" id="exam-q1">
+                            <p class="font-bold text-slate-900 text-sm">1. En bil kör 120 km på exakt 2 timmar. Vilken har bilens medelhastighet varit?</p>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm">
+                                <label class="flex items-center gap-2 p-2.5 rounded-xl bg-white border border-slate-200 cursor-pointer hover:border-brand-400">
+                                    <input type="radio" name="eq1" value="a" class="accent-brand-600"> A. 30 km/h
+                                </label>
+                                <label class="flex items-center gap-2 p-2.5 rounded-xl bg-white border border-slate-200 cursor-pointer hover:border-brand-400">
+                                    <input type="radio" name="eq1" value="b" class="accent-brand-600"> B. 60 km/h
+                                </label>
+                                <label class="flex items-center gap-2 p-2.5 rounded-xl bg-white border border-slate-200 cursor-pointer hover:border-brand-400">
+                                    <input type="radio" name="eq1" value="c" class="accent-brand-600"> C. 120 km/h
+                                </label>
+                                <label class="flex items-center gap-2 p-2.5 rounded-xl bg-white border border-slate-200 cursor-pointer hover:border-brand-400">
+                                    <input type="radio" name="eq1" value="d" class="accent-brand-600"> D. 240 km/h
+                                </label>
+                            </div>
+                            <div class="exam-feedback hidden text-xs p-3 rounded-xl"></div>
+                        </div>
+
+                        <!-- Fråga 2 -->
+                        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3" id="exam-q2">
+                            <p class="font-bold text-slate-900 text-sm">2. Vad händer med din massa respektive din tyngd om du reser till månen?</p>
+                            <div class="grid grid-cols-1 gap-2 text-sm">
+                                <label class="flex items-center gap-2 p-2.5 rounded-xl bg-white border border-slate-200 cursor-pointer hover:border-brand-400">
+                                    <input type="radio" name="eq2" value="a" class="accent-brand-600"> A. Din massa minskar till en sjättedel, men din tyngd är densamma.
+                                </label>
+                                <label class="flex items-center gap-2 p-2.5 rounded-xl bg-white border border-slate-200 cursor-pointer hover:border-brand-400">
+                                    <input type="radio" name="eq2" value="b" class="accent-brand-600"> B. Både din massa och din tyngd blir noll.
+                                </label>
+                                <label class="flex items-center gap-2 p-2.5 rounded-xl bg-white border border-slate-200 cursor-pointer hover:border-brand-400">
+                                    <input type="radio" name="eq2" value="c" class="accent-brand-600"> C. Din massa är exakt densamma, men din tyngd minskar till en sjättedel.
+                                </label>
+                                <label class="flex items-center gap-2 p-2.5 rounded-xl bg-white border border-slate-200 cursor-pointer hover:border-brand-400">
+                                    <input type="radio" name="eq2" value="d" class="accent-brand-600"> D. Din massa ökar eftersom det är vakuum.
+                                </label>
+                            </div>
+                            <div class="exam-feedback hidden text-xs p-3 rounded-xl"></div>
+                        </div>
+
+                        <!-- Fråga 3 -->
+                        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3" id="exam-q3">
+                            <p class="font-bold text-slate-900 text-sm">3. Vilken kraft håller kvar en bil på vägen i en kurva (riktad inåt mot cirkelns mitt)?</p>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm">
+                                <label class="flex items-center gap-2 p-2.5 rounded-xl bg-white border border-slate-200 cursor-pointer hover:border-brand-400">
+                                    <input type="radio" name="eq3" value="a" class="accent-brand-600"> A. Centrifugalkraft
+                                </label>
+                                <label class="flex items-center gap-2 p-2.5 rounded-xl bg-white border border-slate-200 cursor-pointer hover:border-brand-400">
+                                    <input type="radio" name="eq3" value="b" class="accent-brand-600"> B. Centripetalkraft
+                                </label>
+                                <label class="flex items-center gap-2 p-2.5 rounded-xl bg-white border border-slate-200 cursor-pointer hover:border-brand-400">
+                                    <input type="radio" name="eq3" value="c" class="accent-brand-600"> C. Normalkraft
+                                </label>
+                                <label class="flex items-center gap-2 p-2.5 rounded-xl bg-white border border-slate-200 cursor-pointer hover:border-brand-400">
+                                    <input type="radio" name="eq3" value="d" class="accent-brand-600"> D. Lyftkraft
+                                </label>
+                            </div>
+                            <div class="exam-feedback hidden text-xs p-3 rounded-xl"></div>
+                        </div>
+
+                        <!-- Fråga 4 -->
+                        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3" id="exam-q4">
+                            <p class="font-bold text-slate-900 text-sm">4. Enligt mekanikens gyllene regel – vad händer om du använder en tre gånger så lång ramp för att rulla upp en låda på ett flak?</p>
+                            <div class="grid grid-cols-1 gap-2 text-sm">
+                                <label class="flex items-center gap-2 p-2.5 rounded-xl bg-white border border-slate-200 cursor-pointer hover:border-brand-400">
+                                    <input type="radio" name="eq4" value="a" class="accent-brand-600"> A. Du behöver bara en tredjedel så stor kraft, och arbetet blir en tredjedel så stort.
+                                </label>
+                                <label class="flex items-center gap-2 p-2.5 rounded-xl bg-white border border-slate-200 cursor-pointer hover:border-brand-400">
+                                    <input type="radio" name="eq4" value="b" class="accent-brand-600"> B. Du behöver tre gånger så stor kraft, men sparar tid.
+                                </label>
+                                <label class="flex items-center gap-2 p-2.5 rounded-xl bg-white border border-slate-200 cursor-pointer hover:border-brand-400">
+                                    <input type="radio" name="eq4" value="c" class="accent-brand-600"> C. Du behöver bara en tredjedel så stor kraft, men arbetet (energin) är lika stort.
+                                </label>
+                            </div>
+                            <div class="exam-feedback hidden text-xs p-3 rounded-xl"></div>
+                        </div>
+
+                        <!-- Fråga 5 -->
+                        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3" id="exam-q5">
+                            <p class="font-bold text-slate-900 text-sm">5. Vilket föremål har störst stabilitet och är svårast att välta?</p>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm">
+                                <label class="flex items-center gap-2 p-2.5 rounded-xl bg-white border border-slate-200 cursor-pointer hover:border-brand-400">
+                                    <input type="radio" name="eq5" value="a" class="accent-brand-600"> A. Liten stödyta och hög tyngdpunkt
+                                </label>
+                                <label class="flex items-center gap-2 p-2.5 rounded-xl bg-white border border-slate-200 cursor-pointer hover:border-brand-400">
+                                    <input type="radio" name="eq5" value="b" class="accent-brand-600"> B. Stor stödyta och låg tyngdpunkt
+                                </label>
+                                <label class="flex items-center gap-2 p-2.5 rounded-xl bg-white border border-slate-200 cursor-pointer hover:border-brand-400">
+                                    <input type="radio" name="eq5" value="c" class="accent-brand-600"> C. Stor stödyta och hög tyngdpunkt
+                                </label>
+                                <label class="flex items-center gap-2 p-2.5 rounded-xl bg-white border border-slate-200 cursor-pointer hover:border-brand-400">
+                                    <input type="radio" name="eq5" value="d" class="accent-brand-600"> D. Liten stödyta och låg tyngdpunkt
+                                </label>
+                            </div>
+                            <div class="exam-feedback hidden text-xs p-3 rounded-xl"></div>
+                        </div>
+                    </div>
+
+                    <!-- DEL 2: RÄKNEUPPGIFTER (AUTO-RÄTTNING) -->
+                    <div class="space-y-6">
+                        <h3 class="text-lg font-extrabold text-slate-900 flex items-center gap-2 border-l-4 border-emerald-600 pl-3">
+                            Del 2: Räkneuppgifter (3 poäng)
+                        </h3>
+
+                        <!-- Räkneuppgift 1 -->
+                        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3" id="exam-q6">
+                            <p class="font-bold text-slate-900 text-sm">6. En moped kör i högsta tillåtna hastighet, 45 km/h. Hur många meter per sekund (m/s) motsvarar det?</p>
+                            <div class="flex items-center gap-3">
+                                <input type="number" step="0.1" id="eq6-input" placeholder="T.ex. 10.5" class="w-40 px-4 py-2 rounded-xl border border-slate-300 bg-white text-sm font-mono focus:outline-none focus:border-brand-600">
+                                <span class="text-sm font-bold text-slate-600">m/s</span>
+                            </div>
+                            <div class="exam-feedback hidden text-xs p-3 rounded-xl"></div>
+                        </div>
+
+                        <!-- Räkneuppgift 2 -->
+                        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3" id="exam-q7">
+                            <p class="font-bold text-slate-900 text-sm">7. En cyklist håller en jämn hastighet på 6 m/s. Hur många meter hinner cyklisten på 30 sekunder?</p>
+                            <div class="flex items-center gap-3">
+                                <input type="number" step="1" id="eq7-input" placeholder="Svar i meter" class="w-40 px-4 py-2 rounded-xl border border-slate-300 bg-white text-sm font-mono focus:outline-none focus:border-brand-600">
+                                <span class="text-sm font-bold text-slate-600">meter</span>
+                            </div>
+                            <div class="exam-feedback hidden text-xs p-3 rounded-xl"></div>
+                        </div>
+
+                        <!-- Räkneuppgift 3 -->
+                        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3" id="exam-q8">
+                            <p class="font-bold text-slate-900 text-sm">8. Du trycker en kundvagn med massan 20 kg så att den accelererar med 1,5 m/s². Hur stor resultantkraft (F) verkar på kundvagnen?</p>
+                            <div class="flex items-center gap-3">
+                                <input type="number" step="0.1" id="eq8-input" placeholder="Svar i Newton" class="w-40 px-4 py-2 rounded-xl border border-slate-300 bg-white text-sm font-mono focus:outline-none focus:border-brand-600">
+                                <span class="text-sm font-bold text-slate-600">N (Newton)</span>
+                            </div>
+                            <div class="exam-feedback hidden text-xs p-3 rounded-xl"></div>
+                        </div>
+                    </div>
+
+                    <!-- DEL 3: RESONEMANGSUPPGIFTER (SJÄLVRÄTTNING MED FACIT) -->
+                    <div class="space-y-6">
+                        <h3 class="text-lg font-extrabold text-slate-900 flex items-center gap-2 border-l-4 border-purple-600 pl-3">
+                            Del 3: Utvecklade resonemangsuppgifter (C/A-nivå)
+                        </h3>
+                        <p class="text-xs text-slate-500">Skriv dina svar i rutorna nedan. När du rättar provet visas exempelsvar på E-, C- och A-nivå så att du kan jämföra ditt resonemang.</p>
+
+                        <!-- Resonemang 1 -->
+                        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
+                            <p class="font-bold text-slate-900 text-sm">9. Hastighet, tröghet och säkerhet:</p>
+                            <p class="text-xs text-slate-600">Du sitter i en bil som kör i 70 km/h och föraren tvärbromsar plötsligt. Beskriv vad som händer med din kropp och förklara varför med hjälp av begreppet <strong>tröghet</strong>. Förklara också varför det är livsfarligt att ha lösa tunga föremål på hatthyllan.</p>
+                            <textarea rows="3" placeholder="Skriv ditt resonemang här..." class="w-full p-3 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:border-brand-600"></textarea>
+                            <div class="exam-rubric hidden p-4 rounded-xl bg-purple-50 border border-purple-200 text-xs space-y-2 text-slate-800">
+                                <div class="font-bold text-purple-900">Facit & Bedömningsstöd:</div>
+                                <p><strong>E-nivå:</strong> Kroppen fortsätter framåt när bilen stannar på grund av tröghet. Lösa saker kan flyga framåt och träffa någon.</p>
+                                <p><strong>C/A-nivå:</strong> Enligt <em>tröghetslagen (Newtons 1:a lag)</em> strävar alla föremål med massa efter att behålla sin hastighet och riktning tills en yttre kraft bromsar dem. Bromsarna stoppar bilen, men din kropp och lösa föremål på hatthyllan fortsätter i 70 km/h tills bilbältet (eller nacken på passageraren i framsätet) utövar en bromsande motkraft.</p>
+                            </div>
+                        </div>
+
+                        <!-- Resonemang 2 -->
+                        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
+                            <p class="font-bold text-slate-900 text-sm">10. Friktion i vardagen:</p>
+                            <p class="text-xs text-slate-600">Friktion beskrivs ofta som något som bromsar. Ge ett exempel på när vi vill <strong>öka</strong> friktionen och ett exempel på när vi vill <strong>minska</strong> den. Förklara hur man gör praktiskt och varför det är viktigt ur ett säkerhets- eller energiperspektiv.</p>
+                            <textarea rows="3" placeholder="Skriv ditt resonemang här..." class="w-full p-3 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:border-brand-600"></textarea>
+                            <div class="exam-rubric hidden p-4 rounded-xl bg-purple-50 border border-purple-200 text-xs space-y-2 text-slate-800">
+                                <div class="font-bold text-purple-900">Facit & Bedömningsstöd:</div>
+                                <p><strong>Öka friktion:</strong> T.ex. vinterdäck med mönster/dubbar eller att sanda en isig trottoar. De skrovliga ytorna hakar i varandra och ökar greppet, vilket minskar bromssträckan och förhindrar olyckor (säkerhet).</p>
+                                <p><strong>Minska friktion:</strong> T.ex. kullager och smörjolja i en cykelkedja eller bilmotor. Oljan lägger sig som en hinna mellan metallytorna så att mindre rörelseenergi går förlorad som onödig värme, vilket sparar bränsle/energi och minskar slitage.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Rätta prov-knapp -->
+                    <div class="pt-4 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+                        <button type="submit" class="w-full sm:w-auto px-8 py-3.5 rounded-2xl bg-brand-600 hover:bg-brand-700 text-white font-extrabold text-base shadow-lg transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-check-double"></i> Rätta övningsprovet
+                        </button>
+                        <div id="exam-summary" class="hidden px-5 py-3 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-900 font-bold text-sm">
+                            <!-- Resultat fylls i här -->
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Sidfot -->
+    <footer class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 text-center text-xs text-slate-400 border-t border-slate-200 mt-12">
+        <p>FysikLabbet – Interaktivt läromedel för Kraft, Rörelse & Mekanik (Lgr22 Åk 7–9).</p>
+    </footer>
+
+    <!-- JAVASCRIPT FÖR ALLA INTERAKTIVA DELAR -->
+    <script>
+        /* =========================================================
+           1. FLIKHANTERING (NAVIGATION)
+           ========================================================= */
+        function switchTab(tabId) {
+            // Dölj alla sektioner
+            document.querySelectorAll('.tab-content').forEach(el => el.classList.add('hidden'));
+            // Visa vald sektion
+            document.getElementById('tab-' + tabId).classList.remove('hidden');
+
+            // Uppdatera knappstilar
+            document.querySelectorAll('.nav-btn').forEach(btn => {
+                if (btn.dataset.tab === tabId) {
+                    btn.classList.add('active', 'bg-brand-600', 'text-white', 'shadow-sm');
+                    btn.classList.remove('text-slate-600', 'hover:bg-slate-100');
+                } else {
+                    btn.classList.remove('active', 'bg-brand-600', 'text-white', 'shadow-sm');
+                    btn.classList.add('text-slate-600', 'hover:bg-slate-100');
+                }
+            });
+
+            // Om vi går tillbaka till labbet, uppdatera canvas-storlekar
+            if (tabId === 'labb') {
+                resizeAllCanvases();
+            }
+        }
+
+        function selectSim(simId) {
+            document.querySelectorAll('.sim-panel').forEach(el => el.classList.add('hidden'));
+            document.getElementById(simId).classList.remove('hidden');
+
+            document.querySelectorAll('.sim-btn').forEach(btn => {
+                if (btn.dataset.sim === simId) {
+                    btn.classList.add('active', 'bg-white', 'text-slate-900', 'shadow-md');
+                    btn.classList.remove('bg-white/10', 'text-white');
+                } else {
+                    btn.classList.remove('active', 'bg-white', 'text-slate-900', 'shadow-md');
+                    btn.classList.add('bg-white/10', 'text-white');
+                }
+            });
+            resizeAllCanvases();
+        }
+
+        /* =========================================================
+           2. SIMULERING 1: KRAFT, FRIKTION & ACCELERATION
+           ========================================================= */
+        const fState = {
+            x: 100,
+            v: 0,
+            a: 0,
+            fDrag: 0,
+            massa: 50,
+            mu: 0.30,
+            surfaceName: 'tra',
+            g: 9.82
+        };
+
+        const fCanvas = document.getElementById('canvas-friktion');
+        const fCtx = fCanvas.getContext('2d');
+
+        document.getElementById('slider-dragkraft').addEventListener('input', updateFriktionControls);
+        document.getElementById('slider-massa').addEventListener('input', updateFriktionControls);
+
+        function updateFriktionControls() {
+            fState.fDrag = parseFloat(document.getElementById('slider-dragkraft').value);
+            fState.massa = parseFloat(document.getElementById('slider-massa').value);
+            document.getElementById('label-dragkraft').textContent = fState.fDrag + ' N';
+            document.getElementById('label-massa').textContent = fState.massa + ' kg';
+        }
+
+        function setSurface(name, mu) {
+            fState.surfaceName = name;
+            fState.mu = mu;
+            document.querySelectorAll('.surface-btn').forEach(btn => {
+                btn.classList.remove('active', 'border-2', 'border-brand-600', 'bg-brand-50', 'text-brand-800');
+                btn.classList.add('border', 'border-slate-200', 'bg-white');
+            });
+            event.currentTarget.classList.remove('border', 'border-slate-200', 'bg-white');
+            event.currentTarget.classList.add('active', 'border-2', 'border-brand-600', 'bg-brand-50', 'text-brand-800');
+        }
+
+        function resetFriktionSim() {
+            fState.x = fCanvas.width / 2 - 40;
+            fState.v = 0;
+            fState.a = 0;
+            document.getElementById('slider-dragkraft').value = 0;
+            updateFriktionControls();
+        }
+
+        function updateFriktionPhysics(dt) {
+            const normalKraft = fState.massa * fState.g;
+            const maxFriktion = fState.mu * normalKraft;
+            let fFriktion = 0;
+            let fRes = 0;
+
+            if (Math.abs(fState.v) < 0.05) {
+                // Lådan står stilla (vilofriktion)
+                fState.v = 0;
+                if (Math.abs(fState.fDrag) <= maxFriktion) {
+                    fFriktion = -fState.fDrag;
+                    fRes = 0;
+                } else {
+                    fFriktion = -Math.sign(fState.fDrag) * maxFriktion;
+                    fRes = fState.fDrag + fFriktion;
+                }
+            } else {
+                // Lådan rör sig (glidfriktion motverkar alltid rörelseriktningen)
+                fFriktion = -Math.sign(fState.v) * maxFriktion;
+                fRes = fState.fDrag + fFriktion;
+            }
+
+            fState.a = fRes / fState.massa;
+            const prevV = fState.v;
+            fState.v += fState.a * dt;
+
+            // Stoppa om friktionen bromsar ner hastigheten förbi noll utan dragkraft
+            if (fState.fDrag === 0 && Math.sign(prevV) !== Math.sign(fState.v)) {
+                fState.v = 0;
+                fState.a = 0;
+            }
+
+            // Uppdatera position (skala 1 m = 35 px)
+            fState.x += fState.v * 35 * dt;
+
+            // Wrap-around på skärmen så lådan inte försvinner
+            if (fState.x > fCanvas.width + 40) fState.x = -80;
+            if (fState.x < -80) fState.x = fCanvas.width + 40;
+
+            // Uppdatera UI
+            document.getElementById('f-val-v').textContent = fState.v.toFixed(1) + ' m/s';
+            document.getElementById('f-val-a').textContent = fState.a.toFixed(2) + ' m/s²';
+            document.getElementById('f-val-fres').textContent = Math.round(fRes) + ' N';
+
+            return { fFriktion, fRes };
+        }
+
+        function drawArrow(ctx, fromX, fromY, toX, toY, color, label) {
+            if (Math.abs(toX - fromX) < 4) return;
+            const headlen = 10;
+            const angle = Math.atan2(toY - fromY, toX - fromX);
+            ctx.save();
+            ctx.strokeStyle = color;
+            ctx.fillStyle = color;
+            ctx.lineWidth = 4;
+            ctx.beginPath();
+            ctx.moveTo(fromX, fromY);
+            ctx.lineTo(toX, toY);
+            ctx.stroke();
+
+            ctx.beginPath();
+            ctx.moveTo(toX, toY);
+            ctx.lineTo(toX - headlen * Math.cos(angle - Math.PI / 6), toY - headlen * Math.sin(angle - Math.PI / 6));
+            ctx.lineTo(toX - headlen * Math.cos(angle + Math.PI / 6), toY - headlen * Math.sin(angle + Math.PI / 6));
+            ctx.closePath();
+            ctx.fill();
+
+            if (label) {
+                ctx.font = 'bold 12px Inter, sans-serif';
+                ctx.textAlign = 'center';
+                ctx.fillText(label, (fromX + toX) / 2, fromY - 10);
+            }
+            ctx.restore();
+        }
+
+        function drawFriktionScene(forces) {
+            const w = fCanvas.width;
+            const h = fCanvas.height;
+            fCtx.clearRect(0, 0, w, h);
+
+            const groundY = h - 55;
+
+            // Rita underlag beroende på val
+            if (fState.surfaceName === 'is') {
+                fCtx.fillStyle = '#bae6fd';
+            } else if (fState.surfaceName === 'tra') {
+                fCtx.fillStyle = '#d97706';
+            } else {
+                fCtx.fillStyle = '#334155';
+            }
+            fCtx.fillRect(0, groundY, w, 55);
+
+            // Avståndsmarkeringar på marken
+            fCtx.fillStyle = 'rgba(255,255,255,0.4)';
+            for (let gx = 0; gx < w; gx += 40) {
+                fCtx.fillRect(gx, groundY + 6, 15, 3);
+            }
+
+            // Rita lådan (storlek anpassas lite efter massa)
+            const boxSize = 55 + (fState.massa / 150) * 35;
+            const boxY = groundY - boxSize;
+
+            fCtx.fillStyle = '#2563eb';
+            fCtx.beginPath();
+            fCtx.roundRect(fState.x, boxY, boxSize, boxSize, 10);
+            fCtx.fill();
+            fCtx.strokeStyle = '#1e3a8a';
+            fCtx.lineWidth = 2;
+            fCtx.stroke();
+
+            // Text på lådan
+            fCtx.fillStyle = '#ffffff';
+            fCtx.font = 'bold 13px Inter, sans-serif';
+            fCtx.textAlign = 'center';
+            fCtx.fillText(fState.massa + ' kg', fState.x + boxSize / 2, boxY + boxSize / 2 + 5);
+
+            // Rita kraftpilar (vektorer)
+            const centerX = fState.x + boxSize / 2;
+            const centerY = boxY + boxSize / 2;
+            const scale = 0.28; // px per Newton
+
+            // Dragkraft (Grön)
+            if (fState.fDrag !== 0) {
+                const startX = fState.fDrag > 0 ? fState.x + boxSize : fState.x;
+                drawArrow(fCtx, startX, centerY, startX + fState.fDrag * scale, centerY, '#16a34a', `F_drag: ${Math.abs(fState.fDrag)} N`);
+            }
+
+            // Friktionskraft (Röd) vid markytan
+            if (Math.abs(forces.fFriktion) > 1) {
+                drawArrow(fCtx, centerX, groundY - 6, centerX + forces.fFriktion * scale, groundY - 6, '#dc2626', `F_friktion: ${Math.round(Math.abs(forces.fFriktion))} N`);
+            }
+        }
+
+        /* =========================================================
+           3. SIMULERING 2: TRÖGHETSLAGEN (KROCKTEST)
+           ========================================================= */
+        const tCanvas = document.getElementById('canvas-troghet');
+        const tCtx = tCanvas.getContext('2d');
+
+        const tState = {
+            running: false,
+            crashed: false,
+            carX: 40,
+            pkgX: 65,
+            pkgY: 0,
+            pkgVx: 0,
+            pkgVy: 0,
+            dummyOffset: 0,
+            dummyVx: 0,
+            speedKmh: 50
+        };
+
+        document.getElementById('slider-bilfart').addEventListener('input', function() {
+            tState.speedKmh = parseInt(this.value);
+            const ms = (tState.speedKmh / 3.6).toFixed(1);
+            document.getElementById('label-bilfart').textContent = `${tState.speedKmh} km/h (${ms} m/s)`;
+            if (!tState.running && !tState.crashed) drawTroghetScene();
+        });
+
+        function resetTroghetSim() {
+            tState.running = false;
+            tState.crashed = false;
+            tState.carX = 40;
+            tState.pkgX = 65;
+            tState.pkgY = 0;
+            tState.pkgVx = 0;
+            tState.pkgVy = 0;
+            tState.dummyOffset = 0;
+            tState.dummyVx = 0;
+            const badge = document.getElementById('troghet-status');
+            badge.textContent = 'Redo för test';
+            badge.className = 'px-3 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800';
+            drawTroghetScene();
+        }
+
+        function startTroghetTest() {
+            resetTroghetSim();
+            tState.running = true;
+            const badge = document.getElementById('troghet-status');
+            badge.textContent = 'Körning pågår...';
+            badge.className = 'px-3 py-1 rounded-full text-xs font-bold bg-brand-100 text-brand-800';
+        }
+
+        function updateTroghetPhysics(dt) {
+            const wallX = tCanvas.width - 65;
+            const carWidth = 130;
+            const pxPerSec = (tState.speedKmh / 3.6) * 14;
+
+            if (tState.running && !tState.crashed) {
+                tState.carX += pxPerSec * dt;
+                tState.pkgX = tState.carX + 35;
+
+                // Kontrollera krock med betongvägg
+                if (tState.carX + carWidth >= wallX) {
+                    tState.carX = wallX - carWidth;
+                    tState.crashed = true;
+                    tState.running = false;
+                    tState.pkgVx = pxPerSec;
+                    tState.pkgVy = -40;
+                    const hasBelt = document.getElementById('toggle-balte').checked;
+                    tState.dummyVx = hasBelt ? 0 : pxPerSec * 0.9;
+
+                    const badge = document.getElementById('troghet-status');
+                    badge.textContent = hasBelt ? 'Krock! Bältet räddade dockan' : 'Krock! Dockan flög framåt!';
+                    badge.className = hasBelt
+                        ? 'px-3 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-800'
+                        : 'px-3 py-1 rounded-full text-xs font-bold bg-rose-100 text-rose-800';
+                }
+            } else if (tState.crashed) {
+                // Paketet på taket fortsätter framåt p.g.a. tröghet tills det träffar marken
+                const groundY = tCanvas.height - 45;
+                const startPkgY = groundY - 68;
+                if (startPkgY + tState.pkgY < groundY - 18) {
+                    tState.pkgX += tState.pkgVx * dt;
+                    tState.pkgVy += 450 * dt; // gravitation neråt
+                    tState.pkgY += tState.pkgVy * dt;
+                }
+                // Obältad docka flyger framåt in i rutan
+                if (tState.dummyVx > 0 && tState.dummyOffset < 42) {
+                    tState.dummyOffset += tState.dummyVx * dt;
+                }
+            }
+        }
+
+        function drawTroghetScene() {
+            const w = tCanvas.width;
+            const h = tCanvas.height;
+            tCtx.clearRect(0, 0, w, h);
+
+            const groundY = h - 45;
+            const wallX = w - 65;
+
+            // Väg
+            tCtx.fillStyle = '#334155';
+            tCtx.fillRect(0, groundY, w, 45);
+            tCtx.fillStyle = '#f8fafc';
+            for (let x = 10; x < w; x += 50) tCtx.fillRect(x, groundY + 20, 25, 4);
+
+            // Betongvägg (hinder)
+            tCtx.fillStyle = '#94a3b8';
+            tCtx.fillRect(wallX, groundY - 110, 35, 110);
+            tCtx.strokeStyle = '#475569';
+            tCtx.lineWidth = 2;
+            tCtx.strokeRect(wallX, groundY - 110, 35, 110);
+
+            // Bilkaross
+            const carY = groundY - 50;
+            tCtx.fillStyle = '#2563eb';
+            tCtx.beginPath();
+            tCtx.roundRect(tState.carX, carY, 130, 36, 8);
+            tCtx.fill();
+
+            // Kupé / Tak
+            tCtx.fillStyle = '#93c5fd';
+            tCtx.beginPath();
+            tCtx.roundRect(tState.carX + 25, carY - 24, 75, 26, 6);
+            tCtx.fill();
+
+            // Krockdocka inne i bilen
+            const dummyX = tState.carX + 68 + tState.dummyOffset;
+            tCtx.fillStyle = '#f59e0b';
+            tCtx.beginPath();
+            tCtx.arc(dummyX, carY - 11, 7, 0, Math.PI * 2); // huvud
+            tCtx.fill();
+            tCtx.fillRect(dummyX - 4, carY - 4, 8, 12); // kropp
+
+            // Bilbälte ritas om det är på
+            if (document.getElementById('toggle-balte').checked) {
+                tCtx.strokeStyle = '#1e293b';
+                tCtx.lineWidth = 3;
+                tCtx.beginPath();
+                tCtx.moveTo(tState.carX + 60, carY - 6);
+                tCtx.lineTo(dummyX + 4, carY + 6);
+                tCtx.stroke();
+            }
+
+            // Hjul
+            tCtx.fillStyle = '#0f172a';
+            tCtx.beginPath();
+            tCtx.arc(tState.carX + 28, groundY - 10, 12, 0, Math.PI * 2);
+            tCtx.arc(tState.carX + 102, groundY - 10, 12, 0, Math.PI * 2);
+            tCtx.fill();
+
+            // Löst paket på biltaket
+            const pkgDrawY = (carY - 42) + tState.pkgY;
+            tCtx.fillStyle = '#dc2626';
+            tCtx.beginPath();
+            tCtx.roundRect(tState.pkgX, pkgDrawY, 26, 18, 4);
+            tCtx.fill();
+        }
+
+        /* =========================================================
+           4. SIMULERING 3: GRAVITATION & FRITT FALL
+           ========================================================= */
+        const gCanvas = document.getElementById('canvas-gravitation');
+        const gCtx = gCanvas.getContext('2d');
+
+        const gState = {
+            dropping: false,
+            g: 9.82,
+            planet: 'Jorden',
+            bg: '#1e293b',
+            ballY: 40,
+            ballV: 0,
+            featherY: 40,
+            featherV: 0
+        };
+
+        function setPlanet(name, gVal, bgColor) {
+            gState.g = gVal;
+            gState.bg = bgColor;
+            const title = name === 'jorden' ? 'Jorden' : (name === 'manen' ? 'Månen' : 'Jupiter');
+            document.getElementById('grav-planet-badge').textContent = `${title} (g = ${gVal.toString().replace('.', ',')} m/s²)`;
+            document.getElementById('tyngd-klot').textContent = (10 * gVal).toFixed(1).replace('.', ',') + ' N';
+            document.getElementById('tyngd-fjader').textContent = (0.01 * gVal).toFixed(2).replace('.', ',') + ' N';
+
+            document.querySelectorAll('.planet-btn').forEach(btn => {
+                btn.classList.remove('active', 'border-2', 'border-brand-600', 'bg-brand-50', 'text-brand-800');
+                btn.classList.add('border', 'border-slate-200', 'bg-white');
+            });
+            event.currentTarget.classList.remove('border', 'border-slate-200', 'bg-white');
+            event.currentTarget.classList.add('active', 'border-2', 'border-brand-600', 'bg-brand-50', 'text-brand-800');
+            resetGravitationSim();
+        }
+
+        function resetGravitationSim() {
+            gState.dropping = false;
+            gState.ballY = 45;
+            gState.ballV = 0;
+            gState.featherY = 45;
+            gState.featherV = 0;
+            drawGravitationScene();
+        }
+
+        function startGravitationDrop() {
+            resetGravitationSim();
+            gState.dropping = true;
+        }
+
+        function updateGravitationPhysics(dt) {
+            if (!gState.dropping) return;
+            const floorY = gCanvas.height - 35;
+            const isVacuum = document.getElementById('toggle-vakuum').checked;
+            const scale = 18; // pixlar per meter
+
+            // Bowlingklot (nästan opåverkat av luftmotstånd)
+            if (gState.ballY < floorY - 18) {
+                gState.ballV += gState.g * dt;
+                gState.ballY += gState.ballV * scale * dt;
+                if (gState.ballY >= floorY - 18) gState.ballY = floorY - 18;
+            }
+
+            // Fjäder (påverkas kraftigt av luftmotstånd om inte vakuum är valt)
+            if (gState.featherY < floorY - 12) {
+                if (isVacuum) {
+                    gState.featherV += gState.g * dt;
+                } else {
+                    // Gränshastighet i luft p.g.a. stort luftmotstånd
+                    const terminalV = 1.4 * (gState.g / 9.82);
+                    gState.featherV += (gState.g - (gState.featherV / terminalV) * gState.g) * dt;
+                }
+                gState.featherY += gState.featherV * scale * dt;
+                if (gState.featherY >= floorY - 12) gState.featherY = floorY - 12;
+            }
+        }
+
+        function drawGravitationScene() {
+            const w = gCanvas.width;
+            const h = gCanvas.height;
+            gCtx.fillStyle = gState.bg;
+            gCtx.fillRect(0, 0, w, h);
+
+            const isVacuum = document.getElementById('toggle-vakuum').checked;
+            if (isVacuum) {
+                gCtx.fillStyle = 'rgba(168, 85, 247, 0.12)';
+                gCtx.fillRect(w * 0.15, 20, w * 0.7, h - 55);
+                gCtx.strokeStyle = 'rgba(192, 132, 252, 0.5)';
+                gCtx.strokeRect(w * 0.15, 20, w * 0.7, h - 55);
+                gCtx.fillStyle = '#d8b4fe';
+                gCtx.font = 'bold 11px Inter, sans-serif';
+                gCtx.textAlign = 'center';
+                gCtx.fillText('VAKUUMKAMMARE (INGEN LUFT)', w / 2, 38);
+            }
+
+            // Markyta
+            const floorY = h - 35;
+            gCtx.fillStyle = '#475569';
+            gCtx.fillRect(0, floorY, w, 35);
+
+            // Bowlingklot (vänster)
+            const klotX = w * 0.35;
+            gCtx.fillStyle = '#38bdf8';
+            gCtx.beginPath();
+            gCtx.arc(klotX, gState.ballY, 18, 0, Math.PI * 2);
+            gCtx.fill();
+            gCtx.fillStyle = '#0f172a';
+            gCtx.font = 'bold 10px Inter, sans-serif';
+            gCtx.textAlign = 'center';
+            gCtx.fillText('10 kg', klotX, gState.ballY + 3);
+
+            // Fjäder (höger)
+            const fjaderX = w * 0.65;
+            gCtx.fillStyle = '#fde047';
+            gCtx.beginPath();
+            gCtx.ellipse(fjaderX, gState.featherY, 16, 6, -0.2, 0, Math.PI * 2);
+            gCtx.fill();
+            gCtx.fillStyle = '#fef08a';
+            gCtx.font = '11px Inter, sans-serif';
+            gCtx.fillText('Fjäder (10 g)', fjaderX, gState.featherY - 12);
+        }
+
+        /* =========================================================
+           5. SIMULERING 4: MEKANIKENS GYLLENE REGEL
+           ========================================================= */
+        const gyCanvas = document.getElementById('canvas-gyllene');
+        const gyCtx = gyCanvas.getContext('2d');
+
+        function updateGylleneCalc() {
+            const s = parseFloat(document.getElementById('slider-ramp').value);
+            const h = 2.0; // höjd 2 m
+            const tyngd = 1000; // 1000 N (100 kg)
+            const kraft = Math.round((tyngd * h) / s);
+
+            document.getElementById('label-ramp').textContent = s.toFixed(1) + ' m';
+            document.getElementById('calc-s').textContent = s.toFixed(1);
+            document.getElementById('calc-f').textContent = kraft + ' N';
+            drawGylleneScene(s, kraft);
+        }
+
+        function drawGylleneScene(rampLength = 4.0, force = 500) {
+            if (!gyCanvas) return;
+            const w = gyCanvas.width;
+            const h = gyCanvas.height;
+            gyCtx.clearRect(0, 0, w, h);
+
+            const groundY = h - 40;
+            const platformW = 95;
+            const platformH = 85;
+            const platformX = w - platformW - 25;
+
+            // Mark
+            gyCtx.fillStyle = '#cbd5e1';
+            gyCtx.fillRect(0, groundY, w, 40);
+
+            // Lastbilsflak / Avsats
+            gyCtx.fillStyle = '#475569';
+            gyCtx.fillRect(platformX, groundY - platformH, platformW, platformH);
+            gyCtx.fillStyle = '#ffffff';
+            gyCtx.font = 'bold 11px Inter, sans-serif';
+            gyCtx.textAlign = 'center';
+            gyCtx.fillText('Höjd: 2,0 m', platformX + platformW / 2, groundY - platformH / 2);
+
+            // Rampens startpunkt beror på rampLength (2m till 8m)
+            const maxRampPx = platformX - 35;
+            const rampPx = (rampLength / 8) * maxRampPx;
+            const startX = platformX - rampPx;
+
+            // Rita lutande planet
+            gyCtx.fillStyle = '#e9d5ff';
+            gyCtx.strokeStyle = '#9333ea';
+            gyCtx.lineWidth = 3;
+            gyCtx.beginPath();
+            gyCtx.moveTo(startX, groundY);
+            gyCtx.lineTo(platformX, groundY - platformH);
+            gyCtx.lineTo(platformX, groundY);
+            gyCtx.closePath();
+            gyCtx.fill();
+            gyCtx.stroke();
+
+            // Rita tunnan mitt på rampen
+            const midX = (startX + platformX) / 2;
+            const midY = (groundY + (groundY - platformH)) / 2;
+            const angle = Math.atan2(-platformH, rampPx);
+
+            gyCtx.save();
+            gyCtx.translate(midX, midY);
+            gyCtx.rotate(angle);
+            gyCtx.fillStyle = '#7e22ce';
+            gyCtx.beginPath();
+            gyCtx.roundRect(-20, -34, 40, 32, 6);
+            gyCtx.fill();
+            gyCtx.fillStyle = '#ffffff';
+            gyCtx.font = 'bold 10px Inter, sans-serif';
+            gyCtx.fillText('100 kg', 0, -14);
+
+            // Dragkraftspil uppför rampen
+            drawArrow(gyCtx, 20, -18, 20 + (force / 1000) * 90, -18, '#16a34a', `F = ${force} N`);
+            gyCtx.restore();
+
+            // Sträcketikett längs rampen
+            gyCtx.fillStyle = '#581c87';
+            gyCtx.font = 'bold 12px Inter, sans-serif';
+            gyCtx.fillText(`Sträcka s = ${rampLength.toFixed(1)} m`, midX, groundY - 12);
+        }
+
+        /* =========================================================
+           6. HUVUDLOOP & RESPONSIV CANVAS-HANTERING
+           ========================================================= */
+        function resizeAllCanvases() {
+            [fCanvas, tCanvas, gCanvas, gyCanvas].forEach(c => {
+                if (c && c.parentElement && c.parentElement.clientWidth > 0) {
+                    c.width = c.parentElement.clientWidth;
+                    c.height = c.parentElement.clientHeight;
+                }
+            });
+            drawTroghetScene();
+            drawGravitationScene();
+            updateGylleneCalc();
+        }
+
+        let lastTime = performance.now();
+        function mainAnimationLoop(now) {
+            const dt = Math.min((now - lastTime) / 1000, 0.05);
+            lastTime = now;
+
+            // Uppdatera och rita aktiv simulering
+            if (!document.getElementById('sim-friktion').classList.contains('hidden')) {
+                const forces = updateFriktionPhysics(dt);
+                drawFriktionScene(forces);
+            }
+            if (!document.getElementById('sim-troghet').classList.contains('hidden')) {
+                updateTroghetPhysics(dt);
+                drawTroghetScene();
+            }
+            if (!document.getElementById('sim-gravitation').classList.contains('hidden')) {
+                updateGravitationPhysics(dt);
+                drawGravitationScene();
+            }
+
+            requestAnimationFrame(mainAnimationLoop);
+        }
+
+        /* =========================================================
+           7. FLASHCARDS DATA & LOGIK
+           ========================================================= */
+        const flashcardsData = [
+            { cat: 'Kraft', front: 'Newton (N)', back: 'Enheten för kraft. Ett äpple på 100 gram dras mot jorden med tyngdkraften ca 1 N.' },
+            { cat: 'Kraft', front: 'Dynamometer', back: 'Ett mätinstrument med en fjäder som används för att mäta hur stor en kraft är i Newton.' },
+            { cat: 'Newtons lagar', front: 'Tröghetslagen (Newtons 1:a lag)', back: 'Föremåls motstånd mot att ändra sin rörelse. Ett föremål fortsätter rakt fram med konstant fart om inga krafter påverkar det.' },
+            { cat: 'Newtons lagar', front: 'Newtons 2:a lag (F = m · a)', back: 'Ju större kraft och ju mindre massa ett föremål har, desto snabbare accelererar det.' },
+            { cat: 'Newtons lagar', front: 'Kraft och motkraft (Newtons 3:e lag)', back: 'Varje kraft har en lika stor men motriktad motkraft (t.ex. när du trycker handen mot en vägg).' },
+            { cat: 'Rörelse', front: 'Likformig rörelse', back: 'En rörelse med helt konstant hastighet i en rät linje.' },
+            { cat: 'Rörelse', front: 'Acceleration', back: 'När hastigheten ökar per tidsenhet. Mäts i m/s².' },
+            { cat: 'Rörelse', front: 'Retardation', back: 'När hastigheten minskar (inbromsning), dvs. negativ acceleration.' },
+            { cat: 'Rörelse', front: 'Centripetalkraft', back: 'Den kraft som drar ett föremål inåt mot mitten i en cirkelrörelse (t.ex. i en kurva).' },
+            { cat: 'Friktion', front: 'Friktion', back: 'En bromsande kraft som uppstår när två ojämna ytor gnids mot varandra. Omvandlar rörelseenergi till värme.' },
+            { cat: 'Gravitation', front: 'Massa vs. Tyngd', back: 'Massa (kg) är mängden materia och är alltid densamma. Tyngd (N) är dragningskraften och varierar beroende på planet.' },
+            { cat: 'Gravitation', front: 'Fritt fall', back: 'Ett fall där endast tyngdkraften verkar (inget luftmotstånd). I vakuum faller en fjäder och en sten lika snabbt!' },
+            { cat: 'Stabilitet', front: 'Tyngdpunkt & Stödyta', back: 'Ett föremål är stabilt när det har låg tyngdpunkt och bred stödyta så att lodlinjen faller innanför stödytan.' },
+            { cat: 'Mekanik', front: 'Mekanikens gyllene regel', back: '"Det man vinner i kraft, förlorar man i väg." Enkla maskiner minskar kraften men kräver en längre sträcka.' },
+            { cat: 'Formler', front: 'Omvandla m/s och km/h', back: 'Talet 3,6! Multiplicera m/s med 3,6 för att få km/h. Dividera km/h med 3,6 för att få m/s.' }
+        ];
+
+        let fcIndex = 0;
+        let fcFlipped = false;
+
+        function renderFlashcard() {
+            const card = flashcardsData[fcIndex];
+            document.getElementById('fc-front').textContent = card.front;
+            document.getElementById('fc-back').textContent = card.back;
+            document.getElementById('fc-category').textContent = card.cat;
+            document.getElementById('fc-counter').textContent = `Kort ${fcIndex + 1} av ${flashcardsData.length}`;
+            document.getElementById('fc-progress').style.width = `${((fcIndex + 1) / flashcardsData.length) * 100}%`;
+
+            if (fcFlipped) {
+                document.getElementById('fc-card-inner').classList.remove('rotate-y-180');
+                fcFlipped = false;
+            }
+        }
+
+        function flipFlashcard() {
+            fcFlipped = !fcFlipped;
+            document.getElementById('fc-card-inner').classList.toggle('rotate-y-180', fcFlipped);
+        }
+
+        function nextFlashcard() {
+            fcIndex = (fcIndex + 1) % flashcardsData.length;
+            renderFlashcard();
+        }
+
+        function prevFlashcard() {
+            fcIndex = (fcIndex - 1 + flashcardsData.length) % flashcardsData.length;
+            renderFlashcard();
+        }
+
+        function shuffleFlashcards() {
+            for (let i = flashcardsData.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [flashcardsData[i], flashcardsData[j]] = [flashcardsData[j], flashcardsData[i]];
+            }
+            fcIndex = 0;
+            renderFlashcard();
+        }
+
+        /* =========================================================
+           8. SNABBQUIZ DATA & LOGIK
+           ========================================================= */
+        const quizQuestions = [
+            {
+                q: 'Vilken enhet mäts kraft i?',
+                options: ['Kilogram (kg)', 'Newton (N)', 'Joule (J)', 'Meter per sekund (m/s)'],
+                correct: 1,
+                exp: 'Kraft mäts i Newton (N), uppkallat efter Isaac Newton.'
+            },
+            {
+                q: 'När bussen plötsligt bromsar in åker du framåt i sätet. Vilken fysikalisk lag förklarar detta?',
+                options: ['Mekanikens gyllene regel', 'Gravitationslagen', 'Tröghetslagen (Newtons 1:a lag)', 'Centripetalkraften'],
+                correct: 2,
+                exp: 'Tröghetslagen säger att din kropp vill fortsätta framåt med bussens tidigare hastighet.'
+            },
+            {
+                q: 'Vad blir 20 m/s omvandlat till km/h?',
+                options: ['20 km/h', '5,5 km/h', '72 km/h', '200 km/h'],
+                correct: 2,
+                exp: '20 m/s · 3,6 = 72 km/h.'
+            },
+            {
+                q: 'Du släpper en hammare och en fjäder samtidigt i vakuum på månen. Vilken landar först?',
+                options: ['Hammaren landar först', 'Fjädern landar först', 'De landar exakt samtidigt', 'Ingen av dem faller'],
+                correct: 2,
+                exp: 'I vakuum finns inget luftmotstånd, så alla föremål accelererar lika snabbt oavsett massa!'
+            },
+            {
+                q: 'En bok ligger helt stilla på ett bord. Vad gäller för krafterna som verkar på boken?',
+                options: ['Det verkar inga krafter alls', 'Tyngdkraften är större än normalkraften', 'Krafterna är lika stora och motriktade (jämvikt)', 'Friktionen drar boken uppåt'],
+                correct: 2,
+                exp: 'Tyngdkraften neråt och bordets normalkraft uppåt tar ut varandra – det råder jämvikt.'
+            },
+            {
+                q: 'Vad kallas den kraft som uppstår när två ojämna ytor gnids mot varandra?',
+                options: ['Tröghet', 'Friktion', 'Retardation', 'Acceleration'],
+                correct: 1,
+                exp: 'Friktion bromsar rörelsen och omvandlar rörelseenergi till värme.'
+            },
+            {
+                q: 'Varför har en Formel 1-bil extremt låg tyngdpunkt och bred hjulbas (stor stödyta)?',
+                options: ['För att den ska väga mer', 'För att öka stabiliteten och inte välta i kurvor', 'För att minska friktionen mot asfalten', 'För att motverka gravitationen'],
+                correct: 1,
+                exp: 'Låg tyngdpunkt och stor stödyta gör att lodlinjen stannar innanför hjulen även i skarpa kurvor.'
+            },
+            {
+                q: 'Vad innebär mekanikens gyllene regel?',
+                options: ['Kraften är alltid lika med massan', 'Det man vinner i kraft, förlorar man i väg', 'Alla föremål faller med 9,82 m/s²', 'Friktionen är alltid noll i vakuum'],
+                correct: 1,
+                exp: 'Med en hävstång eller ramp krävs mindre kraft, men du måste dra en längre sträcka.'
+            },
+            {
+                q: 'Vilket av följande är ett exempel på retardation?',
+                options: ['En bil ökar farten från 50 till 90 km/h', 'Ett tåg kör i exakt 100 km/h', 'En cyklist bromsar in inför ett rödljus', 'En sten ligger stilla på marken'],
+                correct: 2,
+                exp: 'Retardation betyder att hastigheten minskar (inbromsning).'
+            },
+            {
+                q: 'Om du väger 60 kg på jorden, vad är din ungefärliga tyngd i Newton på jorden?',
+                options: ['6 N', '60 N', '600 N', '6000 N'],
+                correct: 2,
+                exp: 'Tyngden F = m · g ≈ 60 kg · 10 m/s² = 600 N (exakt 589 N).'
+            }
+        ];
+
+        let quizScore = 0;
+        let quizAnswered = 0;
+
+        function initQuiz() {
+            quizScore = 0;
+            quizAnswered = 0;
+            document.getElementById('quiz-score').textContent = `0 / ${quizQuestions.length}`;
+            document.getElementById('quiz-result').classList.add('hidden');
+            const container = document.getElementById('quiz-container');
+            container.innerHTML = '';
+
+            quizQuestions.forEach((item, qIdx) => {
+                const card = document.createElement('div');
+                card.className = 'p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3';
+                card.id = `q-card-${qIdx}`;
+
+                let buttonsHtml = '';
+                item.options.forEach((opt, oIdx) => {
+                    buttonsHtml += `
+                        <button onclick="answerQuiz(${qIdx}, ${oIdx}, this)" class="q-opt-${qIdx} w-full text-left p-3 rounded-xl bg-white border border-slate-200 hover:border-brand-500 text-sm font-medium transition flex items-center justify-between">
+                            <span>${opt}</span>
+                            <span class="status-icon"></span>
+                        </button>
+                    `;
+                });
+
+                card.innerHTML = `
+                    <div class="font-bold text-slate-900 text-sm"><span class="text-brand-600 mr-1">${qIdx + 1}.</span> ${item.q}</div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${buttonsHtml}</div>
+                    <div id="q-exp-${qIdx}" class="hidden text-xs p-3 rounded-xl bg-brand-50 text-brand-900 border border-brand-200"></div>
+                `;
+                container.appendChild(card);
+            });
+        }
+
+        function answerQuiz(qIdx, selectedIdx, btnEl) {
+            const buttons = document.querySelectorAll(`.q-opt-${qIdx}`);
+            // Inaktivera alla knappar på denna fråga
+            buttons.forEach(b => b.disabled = true);
+
+            const item = quizQuestions[qIdx];
+            const isCorrect = selectedIdx === item.correct;
+            quizAnswered++;
+
+            if (isCorrect) {
+                quizScore++;
+                btnEl.classList.remove('bg-white', 'border-slate-200');
+                btnEl.classList.add('bg-emerald-100', 'border-emerald-500', 'text-emerald-900', 'font-bold');
+                btnEl.querySelector('.status-icon').innerHTML = '<i class="fa-solid fa-circle-check text-emerald-600"></i>';
+            } else {
+                btnEl.classList.remove('bg-white', 'border-slate-200');
+                btnEl.classList.add('bg-rose-100', 'border-rose-500', 'text-rose-900');
+                btnEl.querySelector('.status-icon').innerHTML = '<i class="fa-solid fa-circle-xmark text-rose-600"></i>';
+
+                // Markera rätt svar
+                const correctBtn = buttons[item.correct];
+                correctBtn.classList.remove('bg-white', 'border-slate-200');
+                correctBtn.classList.add('bg-emerald-50', 'border-emerald-400', 'text-emerald-900', 'font-bold');
+            }
+
+            const expEl = document.getElementById(`q-exp-${qIdx}`);
+            expEl.innerHTML = `<strong>${isCorrect ? 'Rätt!' : 'Tyvärr fel.'}</strong> ${item.exp}`;
+            expEl.classList.remove('hidden');
+
+            document.getElementById('quiz-score').textContent = `${quizScore} / ${quizQuestions.length}`;
+
+            if (quizAnswered === quizQuestions.length) {
+                const resEl = document.getElementById('quiz-result');
+                document.getElementById('quiz-final-text').textContent = `Du fick ${quizScore} av ${quizQuestions.length} poäng!`;
+                resEl.classList.remove('hidden');
+            }
+        }
+
+        /* =========================================================
+           9. ÖVNINGSPROV RÄTTNING
+           ========================================================= */
+        function gradeExam(e) {
+            e.preventDefault();
+            let points = 0;
+            const maxPoints = 8; // 5 flerval + 3 räkneuppgifter
+
+            const mcAnswers = {
+                eq1: { ans: 'b', text: 'Rätt svar: B (60 km/h). v = s / t = 120 km / 2 h = 60 km/h.' },
+                eq2: { ans: 'c', text: 'Rätt svar: C. Massan (kg) ändras aldrig, men tyngden (N) blir 6 ggr mindre.' },
+                eq3: { ans: 'b', text: 'Rätt svar: B (Centripetalkraft). Den riktas alltid inåt mot cirkelns mitt.' },
+                eq4: { ans: 'c', text: 'Rätt svar: C. Kraften minskar till en tredjedel, men arbetet (F · s) är oförändrat.' },
+                eq5: { ans: 'b', text: 'Rätt svar: B. Stor stödyta och låg tyngdpunkt ger störst stabilitet.' }
+            };
+
+            Object.keys(mcAnswers).forEach((name, idx) => {
+                const selected = document.querySelector(`input[name="${name}"]:checked`);
+                const box = document.getElementById(`exam-q${idx + 1}`);
+                const fb = box.querySelector('.exam-feedback');
+                fb.classList.remove('hidden', 'bg-emerald-100', 'text-emerald-900', 'bg-rose-100', 'text-rose-900');
+
+                if (selected && selected.value === mcAnswers[name].ans) {
+                    points++;
+                    fb.classList.add('bg-emerald-100', 'text-emerald-900');
+                    fb.innerHTML = `<i class="fa-solid fa-check mr-1"></i> <strong>1/1 p:</strong> ${mcAnswers[name].text}`;
+                } else {
+                    fb.classList.add('bg-rose-100', 'text-rose-900');
+                    fb.innerHTML = `<i class="fa-solid fa-xmark mr-1"></i> <strong>0/1 p:</strong> ${mcAnswers[name].text}`;
+                }
+            });
+
+            // Räkneuppgift 6: 45 / 3.6 = 12.5
+            const v6 = parseFloat(document.getElementById('eq6-input').value);
+            const fb6 = document.getElementById('exam-q6').querySelector('.exam-feedback');
+            fb6.classList.remove('hidden', 'bg-emerald-100', 'text-emerald-900', 'bg-rose-100', 'text-rose-900');
+            if (!isNaN(v6) && Math.abs(v6 - 12.5) <= 0.2) {
+                points++;
+                fb6.classList.add('bg-emerald-100', 'text-emerald-900');
+                fb6.innerHTML = '<i class="fa-solid fa-check mr-1"></i> <strong>1/1 p:</strong> Rätt! 45 km/h / 3,6 = 12,5 m/s.';
+            } else {
+                fb6.classList.add('bg-rose-100', 'text-rose-900');
+                fb6.innerHTML = '<i class="fa-solid fa-xmark mr-1"></i> <strong>0/1 p:</strong> Rätt svar är 12,5 m/s (45 / 3,6 = 12,5).';
+            }
+
+            // Räkneuppgift 7: 6 * 30 = 180
+            const v7 = parseFloat(document.getElementById('eq7-input').value);
+            const fb7 = document.getElementById('exam-q7').querySelector('.exam-feedback');
+            fb7.classList.remove('hidden', 'bg-emerald-100', 'text-emerald-900', 'bg-rose-100', 'text-rose-900');
+            if (!isNaN(v7) && v7 === 180) {
+                points++;
+                fb7.classList.add('bg-emerald-100', 'text-emerald-900');
+                fb7.innerHTML = '<i class="fa-solid fa-check mr-1"></i> <strong>1/1 p:</strong> Rätt! s = v · t = 6 m/s · 30 s = 180 meter.';
+            } else {
+                fb7.classList.add('bg-rose-100', 'text-rose-900');
+                fb7.innerHTML = '<i class="fa-solid fa-xmark mr-1"></i> <strong>0/1 p:</strong> Rätt svar är 180 meter (6 · 30 = 180).';
+            }
+
+            // Räkneuppgift 8: 20 * 1.5 = 30
+            const v8 = parseFloat(document.getElementById('eq8-input').value);
+            const fb8 = document.getElementById('exam-q8').querySelector('.exam-feedback');
+            fb8.classList.remove('hidden', 'bg-emerald-100', 'text-emerald-900', 'bg-rose-100', 'text-rose-900');
+            if (!isNaN(v8) && v8 === 30) {
+                points++;
+                fb8.classList.add('bg-emerald-100', 'text-emerald-900');
+                fb8.innerHTML = '<i class="fa-solid fa-check mr-1"></i> <strong>1/1 p:</strong> Rätt! F = m · a = 20 kg · 1,5 m/s² = 30 N.';
+            } else {
+                fb8.classList.add('bg-rose-100', 'text-rose-900');
+                fb8.innerHTML = '<i class="fa-solid fa-xmark mr-1"></i> <strong>0/1 p:</strong> Rätt svar är 30 N (F = 20 · 1,5 = 30).';
+            }
+
+            // Visa bedömningsstöd för Del 3
+            document.querySelectorAll('.exam-rubric').forEach(el => el.classList.remove('hidden'));
+
+            const summary = document.getElementById('exam-summary');
+            summary.innerHTML = `Resultat Del 1 & 2: ${points} / ${maxPoints} poäng. Jämför dina text-svar i Del 3 med facit nedan!`;
+            summary.classList.remove('hidden');
+        }
+
+        function resetExam() {
+            document.getElementById('exam-form').reset();
+            document.querySelectorAll('.exam-feedback, .exam-rubric').forEach(el => el.classList.add('hidden'));
+            document.getElementById('exam-summary').classList.add('hidden');
+        }
+
+        /* =========================================================
+           INITIERING VID SIDLADDNING
+           ========================================================= */
+        window.addEventListener('resize', resizeAllCanvases);
+        window.onload = function() {
+            resizeAllCanvases();
+            resetFriktionSim();
+            resetTroghetSim();
+            resetGravitationSim();
+            updateGylleneCalc();
+            renderFlashcard();
+            initQuiz();
+            requestAnimationFrame(mainAnimationLoop);
+        };
+    </script>
+</body>
+</html>
