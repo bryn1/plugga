@@ -6,38 +6,12 @@
     <title>Fysik: Tryck i gas, vätska & fasta material</title>
     <!-- Laddar Tailwind CSS för modern och responsiv design -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Laddar Google Font: Inter -->
+    <!-- Inter används av sidans canvas-etiketter (ctx.font); brödtexten är Nunito (assets/plugga.css). -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <!-- Laddar FontAwesome för ikoner -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
-        body {
-            font-family: 'Inter', sans-serif;
-            background-color: #f8fafc;
-            color: #0f172a;
-        }
-        /* Anpassad styling för 3D-vändbara Flashcards */
-        .perspective-1000 {
-            perspective: 1000px;
-        }
-        .transform-style-3d {
-            transform-style: preserve-3d;
-            transition: transform 0.6s cubic-bezier(0.4, 0.2, 0.2, 1);
-        }
-        .backface-hidden {
-            backface-visibility: hidden;
-        }
-        .rotate-y-180 {
-            transform: rotateY(180deg);
-        }
-        /* Dölj scrollbar i nav-menyn på mobil men behåll scrollfunktion */
-        .no-scrollbar::-webkit-scrollbar {
-            display: none;
-        }
-        .no-scrollbar {
-            -ms-overflow-style: none;
-            scrollbar-width: none;
-        }
+        /* Flip- och scrollbar-reglerna ligger nu i assets/portal.css. */
         /* Pulserande animation för viktiga tips */
         @keyframes subtlePulse {
             0%, 100% { transform: scale(1); }
@@ -46,7 +20,7 @@
         .animate-subtle {
             animation: subtlePulse 3s infinite ease-in-out;
         }
-    </style>
+        </style>
     <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../../assets/plugga.css">
     <link rel="stylesheet" href="../../assets/portal.css">

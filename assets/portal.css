@@ -109,3 +109,83 @@ select option { color: #0c1a2e; background: #fff; }   /* native popup follows th
 input::placeholder, textarea::placeholder { color: var(--faint) !important; }
 input[type="checkbox"], input[type="radio"] { accent-color: var(--sky); }
 input[type="range"] { accent-color: var(--amber); }
+
+/* ── Portal repeat rules hoisted out of the nine inline <style> blocks (MC 13055).
+   Each rule below appeared byte-identical on several portals (docs/clean-code-audit.md
+   P2-3); they are now defined once here and deleted from the pages. A page keeps
+   only genuinely page-specific CSS. ── */
+
+/* 3D flashcard world — the six flip-card portals. The 0.6s flip easing equals the
+   value four of them declared inline; ljud overrides --flip-transition in its own
+   block to keep the tailwind transition its flip element already had. */
+.perspective-1000 { perspective: 1000px; }
+.transform-style-3d {
+  transform-style: preserve-3d;
+  transition: transform var(--flip-transition, 0.6s cubic-bezier(0.4, 0.2, 0.2, 1));
+}
+.backface-hidden { backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.rotate-y-180 { transform: rotateY(180deg); }
+
+/* Horizontal nav rails that must scroll without showing a scrollbar. */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* Graph-paper backdrop behind the three matte portals' visuals. */
+.grid-bg {
+  background-size: 20px 20px;
+  background-image:
+    linear-gradient(to right, rgba(148, 163, 184, 0.15) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.15) 1px, transparent 1px);
+}
+
+/* ── Range-slider base, defined once (was re-declared on ljus, brak1, skala,
+   vinklar1 with per-page values). A page draws its own slider by setting the
+   --range-* variables; the fallbacks are `revert`, so portals whose sliders are
+   UA-native are untouched — a literal track height here would shrink every
+   native slider by 8 px (measured on tryck). ── */
+input[type="range"] {
+  -webkit-appearance: var(--range-appearance, auto);
+  appearance: var(--range-appearance, auto);
+}
+input[type="range"]::-webkit-slider-runnable-track {
+  height: var(--range-track-h, revert);
+  background: var(--range-track-bg, revert);
+  border-radius: var(--range-track-radius, revert);
+}
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: var(--range-thumb-appearance, revert);
+  appearance: var(--range-thumb-appearance, revert);
+  height: var(--range-thumb-h, revert);
+  width: var(--range-thumb-w, revert);
+  border-radius: var(--range-thumb-radius, revert);
+  background: var(--range-thumb-bg, revert);
+  border: var(--range-thumb-border, revert);
+  margin-top: var(--range-thumb-mt, revert);
+  box-shadow: var(--range-thumb-shadow, revert);
+  transition: var(--range-thumb-transition, revert);
+}
+input[type="range"]::-webkit-slider-thumb:hover {
+  transform: var(--range-thumb-hover-transform, revert);
+}
+
+/* Shared draw of the three matte portals' coloured sliders (their inline blocks
+   were identical); each page keeps only its own track colours. */
+.slider-rose, .slider-teal, .slider-blue, .slider-emerald, .slider-purple, .slider-amber {
+  --range-appearance: none;
+  --range-track-h: 8px;
+  --range-track-radius: 999px;
+  --range-thumb-appearance: none;
+  --range-thumb-h: 22px;
+  --range-thumb-w: 22px;
+  --range-thumb-radius: 50%;
+  --range-thumb-bg: #ffffff;
+  --range-thumb-border: 3px solid currentColor;
+  --range-thumb-mt: -7px;
+  --range-thumb-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  --range-thumb-transition: transform 0.15s ease;
+  --range-thumb-hover-transform: scale(1.15);
+  cursor: pointer;
+}
+/* The amber colour pair is used by two portals (brak1, vinklar1); the track
+   colour rides --range-track-bg so the shared base rule paints it. */
+.slider-amber { color: #d97706; --range-track-bg: #fde68a; }

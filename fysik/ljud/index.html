@@ -6,31 +6,17 @@
     <title>Studieportal: Akustik & Ljud (Fysik)</title>
     <!-- Tailwind CSS för modern och responsiv design -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Font: Inter -->
+    <!-- Inter används av sidans canvas-etiketter (ctx.font); brödtexten är Nunito (assets/plugga.css). -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <!-- Lucide Icons -->
     <script src="https://unpkg.com/lucide@latest"></script>
     <style>
-        body {
-            font-family: 'Inter', sans-serif;
-            background-color: #f8fafc;
-            color: #0f172a;
-        }
-        /* 3D-kortvändning för Flashcards */
-        .perspective-1000 {
-            perspective: 1000px;
-        }
-        .transform-style-3d {
-            transform-style: preserve-3d;
-        }
-        .backface-hidden {
-            backface-visibility: hidden;
-        }
-        .rotate-y-180 {
-            transform: rotateY(180deg);
-        }
+        /* De delade flip-reglerna ligger nu i assets/portal.css. Vändelementet
+           (#fc-inner) har tailwind transition-transform duration-500 — variabeln
+           håller samma värde oberoende av hur portal.css hamnar i kastaden. */
+        .transform-style-3d { --flip-transition: 0.5s cubic-bezier(0.4, 0, 0.2, 1); }
         /* Mjuk animation för flikbyten */
         .fade-in {
             animation: fadeIn 0.25s ease-out forwards;
@@ -39,7 +25,7 @@
             from { opacity: 0; transform: translateY(6px); }
             to { opacity: 1; transform: translateY(0); }
         }
-    </style>
+        </style>
     <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../../assets/plugga.css">
     <link rel="stylesheet" href="../../assets/portal.css">

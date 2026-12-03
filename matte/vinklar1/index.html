@@ -6,56 +6,13 @@
     <title>Vinklar – Interaktiv Matematik (X 3.3)</title>
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Inter -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <!-- Font Awesome för ikoner -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
-        body {
-            font-family: 'Inter', sans-serif;
-            background-color: #f8fafc;
-            color: #0f172a;
-        }
-        /* Anpassad styling för range-sliders */
-        input[type="range"] {
-            -webkit-appearance: none;
-            appearance: none;
-            background: transparent;
-            cursor: pointer;
-        }
-        input[type="range"]::-webkit-slider-runnable-track {
-            height: 8px;
-            border-radius: 999px;
-        }
-        input[type="range"]::-webkit-slider-thumb {
-            -webkit-appearance: none;
-            appearance: none;
-            height: 22px;
-            width: 22px;
-            border-radius: 50%;
-            background: #ffffff;
-            border: 3px solid currentColor;
-            margin-top: -7px;
-            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
-            transition: transform 0.15s ease;
-        }
-        input[type="range"]::-webkit-slider-thumb:hover {
-            transform: scale(1.15);
-        }
-        .slider-purple::-webkit-slider-runnable-track { background: #ddd6fe; }
-        .slider-purple { color: #7c3aed; }
-
-        .slider-amber::-webkit-slider-runnable-track { background: #fde68a; }
-        .slider-amber { color: #d97706; }
-
-        /* Rutnät i bakgrunden */
-        .grid-bg {
-            background-size: 20px 20px;
-            background-image: 
-                linear-gradient(to right, rgba(148, 163, 184, 0.15) 1px, transparent 1px),
-                linear-gradient(to bottom, rgba(148, 163, 184, 0.15) 1px, transparent 1px);
-        }
-    </style>
+        /* Sliderbas, amber-par och rutnät ligger nu i assets/portal.css.
+           Spårfärgen är unik för vinklar1 — egen regel med eget värde. */
+        .slider-purple { color: #7c3aed; --range-track-bg: #ddd6fe; }
+        </style>
     <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../../assets/plugga.css">
     <link rel="stylesheet" href="../../assets/portal.css">

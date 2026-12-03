@@ -6,7 +6,7 @@
     <title>Fysiklabbet – Kraft, Rörelse & Mekanik</title>
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Inter -->
+    <!-- Inter används av sidans canvas-etiketter (ctx.font); brödtexten är Nunito (assets/plugga.css). -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <!-- Font Awesome för ikoner -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -32,33 +32,11 @@
         }
     </script>
     <style>
-        /* Anpassade stilar för 3D-kort (Flashcards) och smidiga övergångar */
-        .perspective-1000 {
-            perspective: 1000px;
-        }
-        .transform-style-3d {
-            transform-style: preserve-3d;
-            transition: transform 0.6s cubic-bezier(0.4, 0.2, 0.2, 1);
-        }
-        .backface-hidden {
-            backface-visibility: hidden;
-            -webkit-backface-visibility: hidden;
-        }
-        .rotate-y-180 {
-            transform: rotateY(180deg);
-        }
+        /* Flip- och scrollbar-reglerna ligger nu i assets/portal.css. */
         canvas {
             touch-action: none;
         }
-        /* Dölj scrollbar i horisontell meny men behåll funktionalitet */
-        .no-scrollbar::-webkit-scrollbar {
-            display: none;
-        }
-        .no-scrollbar {
-            -ms-overflow-style: none;
-            scrollbar-width: none;
-        }
-    </style>
+        </style>
     <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../../assets/plugga.css">
     <link rel="stylesheet" href="../../assets/portal.css">
