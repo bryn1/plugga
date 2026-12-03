@@ -1,0 +1,1746 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fysik: Tryck i gas, vätska & fasta material</title>
+    <!-- Laddar Tailwind CSS för modern och responsiv design -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Laddar Google Font: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Laddar FontAwesome för ikoner -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+            color: #0f172a;
+        }
+        /* Anpassad styling för 3D-vändbara Flashcards */
+        .perspective-1000 {
+            perspective: 1000px;
+        }
+        .transform-style-3d {
+            transform-style: preserve-3d;
+            transition: transform 0.6s cubic-bezier(0.4, 0.2, 0.2, 1);
+        }
+        .backface-hidden {
+            backface-visibility: hidden;
+        }
+        .rotate-y-180 {
+            transform: rotateY(180deg);
+        }
+        /* Dölj scrollbar i nav-menyn på mobil men behåll scrollfunktion */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        /* Pulserande animation för viktiga tips */
+        @keyframes subtlePulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.02); }
+        }
+        .animate-subtle {
+            animation: subtlePulse 3s infinite ease-in-out;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <!-- Toppmeny / Header -->
+    <header class="bg-gradient-to-r from-blue-700 via-indigo-700 to-blue-800 text-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between py-4 gap-4">
+                <div class="flex items-center justify-between">
+                    <div class="flex items-center gap-3">
+                        <div class="bg-white/20 p-2.5 rounded-xl backdrop-blur-sm">
+                            <i class="fa-solid fa-gauge-high text-2xl text-cyan-300"></i>
+                        </div>
+                        <div>
+                            <h1 class="text-xl sm:text-2xl font-extrabold tracking-tight">Fysiklabbet: Tryck</h1>
+                            <p class="text-xs sm:text-sm text-blue-200">Träna inför provet</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Navigeringsflikar -->
+                <nav class="flex overflow-x-auto no-scrollbar gap-1.5 sm:gap-2 pb-1 md:pb-0" id="main-nav">
+                    <button onclick="switchTab('fakta')" data-tab="fakta" class="nav-btn active flex items-center gap-2 px-3.5 py-2 rounded-xl text-sm font-semibold whitespace-nowrap transition-all bg-white text-blue-800 shadow-sm">
+                        <i class="fa-solid fa-book-open"></i> Fakta
+                    </button>
+                    <button onclick="switchTab('labb')" data-tab="labb" class="nav-btn flex items-center gap-2 px-3.5 py-2 rounded-xl text-sm font-semibold whitespace-nowrap transition-all text-blue-100 hover:bg-white/15">
+                        <i class="fa-solid fa-flask"></i> Simuleringar
+                    </button>
+                    <button onclick="switchTab('formler')" data-tab="formler" class="nav-btn flex items-center gap-2 px-3.5 py-2 rounded-xl text-sm font-semibold whitespace-nowrap transition-all text-blue-100 hover:bg-white/15">
+                        <i class="fa-solid fa-calculator"></i> Formel & Enheter
+                    </button>
+                    <button onclick="switchTab('flashcards')" data-tab="flashcards" class="nav-btn flex items-center gap-2 px-3.5 py-2 rounded-xl text-sm font-semibold whitespace-nowrap transition-all text-blue-100 hover:bg-white/15">
+                        <i class="fa-solid fa-layer-group"></i> Flashcards
+                    </button>
+                    <button onclick="switchTab('quiz')" data-tab="quiz" class="nav-btn flex items-center gap-2 px-3.5 py-2 rounded-xl text-sm font-semibold whitespace-nowrap transition-all text-blue-100 hover:bg-white/15">
+                        <i class="fa-solid fa-bolt"></i> Snabbquiz
+                    </button>
+                    <button onclick="switchTab('prov')" data-tab="prov" class="nav-btn flex items-center gap-2 px-3.5 py-2 rounded-xl text-sm font-semibold whitespace-nowrap transition-all text-blue-100 hover:bg-white/15">
+                        <i class="fa-solid fa-file-pen"></i> Övningsprov
+                    </button>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Huvudinnehåll -->
+    <main class="flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
+
+        <!-- ========================================================= -->
+        <!-- FLIK 1: FAKTA & BILDSTÖD                                  -->
+        <!-- ========================================================= -->
+        <section id="tab-fakta" class="tab-content space-y-8">
+            <!-- Introduktionsbanner -->
+            <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200 flex flex-col lg:flex-row items-center gap-6">
+                <div class="flex-1 space-y-3">
+                    <span class="inline-block px-3 py-1 bg-blue-100 text-blue-800 text-xs font-bold uppercase tracking-wider rounded-full">Kunskapsöversikt</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Vad är egentligen tryck?</h2>
+                    <p class="text-slate-600 leading-relaxed">
+                        Inom fysiken handlar <strong>tryck</strong> om hur mycket kraft som pressar mot en viss yta. Samma kraft kan ge ett jättehögt tryck om ytan är liten (som spetsen på en häftstift), eller ett lågt tryck om ytan är stor (som ett par breda skidor i snö).
+                    </p>
+                    <div class="bg-amber-50 border-l-4 border-amber-500 p-4 rounded-r-xl text-sm text-amber-900">
+                        <strong><i class="fa-solid fa-lightbulb text-amber-500 mr-1"></i> Provtips:</strong> Blanda inte ihop <em>kraft</em> (mäts i Newton, N) och <em>tryck</em> (mäts i Pascal, Pa). Din tyngd (kraften) ändras inte när du tar på dig skidor, men trycket mot snön minskar!
+                    </div>
+                </div>
+                <!-- Visuell SVG-illustration: Kraft vs Yta -->
+                <div class="w-full lg:w-96 bg-slate-50 rounded-2xl p-4 border border-slate-200 flex flex-col items-center">
+                    <svg viewBox="0 0 300 170" class="w-full h-auto">
+                        <!-- Snötäcke -->
+                        <rect x="10" y="120" width="280" height="40" rx="6" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="2"/>
+                        <text x="150" y="145" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">MJUK SNÖ</text>
+                        
+                        <!-- Vänster: Sko (liten yta, sjunker djupt) -->
+                        <g transform="translate(45, 20)">
+                            <text x="35" y="12" font-size="11" font-weight="bold" fill="#dc2626" text-anchor="middle">Liten yta = Högt tryck</text>
+                            <!-- Kraftpil -->
+                            <line x1="35" y1="22" x2="35" y2="55" stroke="#ef4444" stroke-width="3"/>
+                            <polygon points="35,62 29,52 41,52" fill="#ef4444"/>
+                            <text x="58" y="42" font-size="10" fill="#ef4444" font-weight="bold">F = 600 N</text>
+                            <!-- Sko som sjunkit ner i snön -->
+                            <rect x="20" y="65" width="30" height="75" rx="4" fill="#334155"/>
+                            <rect x="15" y="130" width="45" height="12" rx="3" fill="#1e293b"/>
+                        </g>
+
+                        <!-- Höger: Skida (stor yta, flyter ovanpå) -->
+                        <g transform="translate(175, 20)">
+                            <text x="45" y="12" font-size="11" font-weight="bold" fill="#16a34a" text-anchor="middle">Stor yta = Lågt tryck</text>
+                            <!-- Kraftpil -->
+                            <line x1="45" y1="22" x2="45" y2="55" stroke="#ef4444" stroke-width="3"/>
+                            <polygon points="45,62 39,52 51,52" fill="#ef4444"/>
+                            <text x="68" y="42" font-size="10" fill="#ef4444" font-weight="bold">F = 600 N</text>
+                            <!-- Ben + Skida ovanpå snön -->
+                            <rect x="30" y="65" width="30" height="50" rx="4" fill="#334155"/>
+                            <path d="M 0,115 Q -8,115 -10,108 L -5,108 Q -3,112 5,112 L 95,112 Q 103,112 105,108 L 110,108 Q 108,115 100,115 Z" fill="#2563eb"/>
+                        </g>
+                    </svg>
+                    <span class="text-xs text-slate-500 mt-1 text-center">Samma person (600 N) ger helt olika tryck beroende på kontaktytan.</span>
+                </div>
+            </div>
+
+            <!-- 3 Huvudområden: Fasta material, Vätskor, Gaser -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Kort 1: Fasta material -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-orange-100 text-orange-600 flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-hammer"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">1. Tryck i fasta material</h3>
+                        <p class="text-sm text-slate-600 mb-4 leading-relaxed">
+                            I fasta föremål verkar trycket i den riktning som kraften pressar. Genom att ändra <strong>arean (ytan)</strong> kan vi styra trycket:
+                        </p>
+                        <ul class="text-sm text-slate-700 space-y-2 mb-4">
+                            <li class="flex items-start gap-2">
+                                <i class="fa-solid fa-check text-orange-500 mt-1"></i>
+                                <span><strong>Öka trycket (liten yta):</strong> Vass kniv, spikspets, nål eller skridskoskena skär lätt igenom material.</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fa-solid fa-check text-orange-500 mt-1"></i>
+                                <span><strong>Minska trycket (stor yta):</strong> Skidor, snöskor, breda traktordäck och ryggsäckens breda axelremmar fördelar tyngden.</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="bg-orange-50 p-3 rounded-xl text-xs font-medium text-orange-900">
+                        Formel: <strong>Tryck (p) = Kraft (F) / Area (A)</strong>
+                    </div>
+                </div>
+
+                <!-- Kort 2: Vätskor -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-cyan-100 text-cyan-600 flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-water"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">2. Tryck i vätskor</h3>
+                        <p class="text-sm text-slate-600 mb-4 leading-relaxed">
+                            Vatten är tungt (1 liter väger 1 kg). Ju djupare ner i en vätska du befinner dig, desto mer vätska ligger ovanför och pressar på dig.
+                        </p>
+                        <ul class="text-sm text-slate-700 space-y-2 mb-4">
+                            <li class="flex items-start gap-2">
+                                <i class="fa-solid fa-check text-cyan-500 mt-1"></i>
+                                <span><strong>Djupet avgör:</strong> Vattentrycket ökar med ca 100 hPa (0,1 bar) för varje meter neråt. Det gör ont i öronen vid dykning!</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fa-solid fa-check text-cyan-500 mt-1"></i>
+                                <span><strong>Trycker åt alla håll:</strong> Vätsketryck verkar inte bara nedåt, utan lika starkt åt sidorna och uppåt.</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fa-solid fa-check text-cyan-500 mt-1"></i>
+                                <span><strong>Archimedes princip:</strong> Lyftkraften uppåt är lika stor som tyngden av den undanträngda vätskan.</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="bg-cyan-50 p-3 rounded-xl text-xs font-medium text-cyan-900">
+                        <strong>Kommunicerande kärl:</strong> Vatten når alltid samma nivå i ihopkopplade rör (används i vattentorn!).
+                    </div>
+                </div>
+
+                <!-- Kort 3: Gaser & Lufttryck -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-indigo-100 text-indigo-600 flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-wind"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">3. Tryck i gaser & luft</h3>
+                        <p class="text-sm text-slate-600 mb-4 leading-relaxed">
+                            Gasmolekyler susar runt i hög fart och krockar ständigt med allt de möter. Dessutom väger jordens 10 mil tjocka <strong>atmosfär</strong> en hel del!
+                        </p>
+                        <ul class="text-sm text-slate-700 space-y-2 mb-4">
+                            <li class="flex items-start gap-2">
+                                <i class="fa-solid fa-check text-indigo-500 mt-1"></i>
+                                <span><strong>Normalt lufttryck:</strong> Vid havsytan är trycket ca <strong>1 013 hPa</strong> (101 300 Pa). Högre upp på berg är lufttrycket lägre.</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fa-solid fa-check text-indigo-500 mt-1"></i>
+                                <span><strong>Temperatur & mängd:</strong> Värme gör att molekyler rör sig snabbare &rarr; högre tryck. Fler molekyler i ett däck &rarr; övertryck.</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fa-solid fa-check text-indigo-500 mt-1"></i>
+                                <span><strong>Vakuum:</strong> Helt lufttomt rum utan molekyler (tryck = 0 Pa).</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="bg-indigo-50 p-3 rounded-xl text-xs font-medium text-indigo-900">
+                        <strong>Väder:</strong> Högtryck (&gt;1013 hPa) = soligt & klart. Lågtryck (&lt;1013 hPa) = moln & regn.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bildstöd för viktiga begrepp (SVG-kort) -->
+            <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-6">
+                    <div>
+                        <h3 class="text-xl sm:text-2xl font-bold text-slate-900"><i class="fa-solid fa-images text-blue-600 mr-2"></i>Bildstöd: Centrala begrepp & fenomen</h3>
+                        <p class="text-sm text-slate-500">Visuella förklaringar av de viktigaste fenomenen som brukar komma på provet.</p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Bildstöd 1: Kommunicerande kärl & Vattentorn -->
+                    <div class="border border-slate-200 rounded-xl p-4 bg-slate-50/50 hover:shadow-md transition-shadow">
+                        <svg viewBox="0 0 260 140" class="w-full h-36 bg-white rounded-lg border border-slate-100 mb-3">
+                            <!-- Torn -->
+                            <rect x="25" y="15" width="35" height="35" rx="4" fill="#94a3b8"/>
+                            <rect x="37" y="50" width="11" height="75" fill="#cbd5e1"/>
+                            <!-- Vatten i torn och rör -->
+                            <rect x="27" y="25" width="31" height="23" fill="#38bdf8"/>
+                            <path d="M 40,48 L 40,120 L 220,120 L 220,65" fill="none" stroke="#0284c7" stroke-width="6"/>
+                            <!-- Nivålinje -->
+                            <line x1="15" y1="25" x2="245" y2="25" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="4"/>
+                            <text x="145" y="20" font-size="9" fill="#ef4444" font-weight="bold">Vattenytans höjd i tornet</text>
+                            <!-- Hus -->
+                            <polygon points="155,75 195,45 235,75" fill="#f97316"/>
+                            <rect x="165" y="75" width="60" height="50" fill="#fed7aa"/>
+                            <!-- Kran -->
+                            <circle cx="220" cy="65" r="4" fill="#0369a1"/>
+                            <text x="195" y="105" font-size="9" fill="#334155" text-anchor="middle">Kranen är lägre</text>
+                        </svg>
+                        <h4 class="font-bold text-slate-900 text-base">Kommunicerande kärl</h4>
+                        <p class="text-xs text-slate-600 mt-1">Vatten strävar efter att nå samma nivå i alla ihopkopplade rör. Därför byggs vattentorn högt upp så att vattnet trycks ut ur kranarna i husen.</p>
+                    </div>
+
+                    <!-- Bildstöd 2: Magdeburgska halvkloten & Sugpropp -->
+                    <div class="border border-slate-200 rounded-xl p-4 bg-slate-50/50 hover:shadow-md transition-shadow">
+                        <svg viewBox="0 0 260 140" class="w-full h-36 bg-white rounded-lg border border-slate-100 mb-3">
+                            <!-- Halvklot -->
+                            <path d="M 130,30 A 40,40 0 0,0 130,110 Z" fill="#d97706" stroke="#92400e" stroke-width="2"/>
+                            <path d="M 132,30 A 40,40 0 0,1 132,110 Z" fill="#f59e0b" stroke="#92400e" stroke-width="2"/>
+                            <text x="131" y="73" font-size="9" fill="#ffffff" font-weight="bold" text-anchor="middle">VAKUUM</text>
+                            <!-- Lufttryckspilar utifrån -->
+                            <line x1="50" y1="50" x2="85" y2="55" stroke="#2563eb" stroke-width="3"/>
+                            <polygon points="90,56 80,50 80,60" fill="#2563eb"/>
+                            <line x1="50" y1="90" x2="85" y2="85" stroke="#2563eb" stroke-width="3"/>
+                            <polygon points="90,84 80,80 80,90" fill="#2563eb"/>
+                            
+                            <line x1="210" y1="50" x2="175" y2="55" stroke="#2563eb" stroke-width="3"/>
+                            <polygon points="170,56 180,50 180,60" fill="#2563eb"/>
+                            <line x1="210" y1="90" x2="175" y2="85" stroke="#2563eb" stroke-width="3"/>
+                            <polygon points="170,84 180,80 180,90" fill="#2563eb"/>
+                            <text x="130" y="130" font-size="9" fill="#1d4ed8" font-weight="bold" text-anchor="middle">Lufttrycket utifrån pressar ihop!</text>
+                        </svg>
+                        <h4 class="font-bold text-slate-900 text-base">Vakuum & Lufttryck</h4>
+                        <p class="text-xs text-slate-600 mt-1">När luften pumpas ur (Magdeburgska halvkloten) eller pressas ut (sugpropp) skapas undertryck/vakuum. Det är det <strong>omgivande lufttrycket</strong> som trycker ihop dem!</p>
+                    </div>
+
+                    <!-- Bildstöd 3: Flygplansvinge (Bernoulli) -->
+                    <div class="border border-slate-200 rounded-xl p-4 bg-slate-50/50 hover:shadow-md transition-shadow">
+                        <svg viewBox="0 0 260 140" class="w-full h-36 bg-white rounded-lg border border-slate-100 mb-3">
+                            <!-- Vingprofil -->
+                            <path d="M 60,75 C 80,45 160,55 210,75 C 160,82 80,85 60,75 Z" fill="#64748b"/>
+                            <!-- Luftström över (snabb) -->
+                            <path d="M 30,65 C 80,35 160,42 230,68" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="6,3"/>
+                            <text x="135" y="34" font-size="9" fill="#0284c7" font-weight="bold" text-anchor="middle">Snabb luft = Lågt tryck</text>
+                            <!-- Luftström under (långsammare) -->
+                            <path d="M 30,85 L 230,85" fill="none" stroke="#94a3b8" stroke-width="2"/>
+                            <text x="135" y="102" font-size="9" fill="#475569" font-weight="bold" text-anchor="middle">Långsammare luft = Högre tryck</text>
+                            <!-- Lyftkraft -->
+                            <line x1="135" y1="128" x2="135" y2="90" stroke="#16a34a" stroke-width="4"/>
+                            <polygon points="135,84 128,94 142,94" fill="#16a34a"/>
+                            <text x="185" y="122" font-size="10" fill="#16a34a" font-weight="bold">LYFTKRAFT</text>
+                        </svg>
+                        <h4 class="font-bold text-slate-900 text-base">Flygplansvingen & Lyftkraft</h4>
+                        <p class="text-xs text-slate-600 mt-1">Vingens kupade ovansida gör att luften strömmar snabbare där, vilket ger <strong>lägre tryck</strong> ovanpå. Det högre trycket under vingen lyfter planet.</p>
+                    </div>
+
+                    <!-- Bildstöd 4: Archimedes princip & Varmluftsballong -->
+                    <div class="border border-slate-200 rounded-xl p-4 bg-slate-50/50 hover:shadow-md transition-shadow">
+                        <svg viewBox="0 0 260 140" class="w-full h-36 bg-white rounded-lg border border-slate-100 mb-3">
+                            <!-- Vattenbägare -->
+                            <rect x="40" y="45" width="80" height="80" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/>
+                            <!-- Kloss i vatten -->
+                            <rect x="65" y="65" width="30" height="30" fill="#f97316"/>
+                            <!-- Lyftkraft -->
+                            <line x1="80" y1="65" x2="80" y2="35" stroke="#16a34a" stroke-width="3"/>
+                            <polygon points="80,28 75,38 85,38" fill="#16a34a"/>
+                            <text x="80" y="22" font-size="8" fill="#16a34a" font-weight="bold" text-anchor="middle">Lyftkraft</text>
+                            
+                            <!-- Varmluftsballong -->
+                            <circle cx="195" cy="55" r="30" fill="#ef4444"/>
+                            <rect x="188" y="92" width="14" height="12" fill="#78350f"/>
+                            <line x1="185" y1="82" x2="189" y2="92" stroke="#334155"/>
+                            <line x1="205" y1="82" x2="201" y2="92" stroke="#334155"/>
+                            <text x="195" y="53" font-size="8" fill="#ffffff" font-weight="bold" text-anchor="middle">Varm luft</text>
+                            <text x="195" y="63" font-size="7" fill="#fee2e2" text-anchor="middle">(Låg densitet)</text>
+                            <text x="195" y="122" font-size="8" fill="#475569" text-anchor="middle">Stiger i kall tät luft</text>
+                        </svg>
+                        <h4 class="font-bold text-slate-900 text-base">Archimedes princip & Densitet</h4>
+                        <p class="text-xs text-slate-600 mt-1">Lyftkraften är lika stor som tyngden av den undanträngda vätskan/gasen. Varm luft har <strong>lägre densitet</strong> än kall luft och stiger därför uppåt.</p>
+                    </div>
+
+                    <!-- Bildstöd 5: Mätinstrument (Barometer & Manometer) -->
+                    <div class="border border-slate-200 rounded-xl p-4 bg-slate-50/50 hover:shadow-md transition-shadow">
+                        <svg viewBox="0 0 260 140" class="w-full h-36 bg-white rounded-lg border border-slate-100 mb-3">
+                            <!-- Barometer -->
+                            <circle cx="70" cy="60" r="35" fill="#f8fafc" stroke="#334155" stroke-width="3"/>
+                            <line x1="70" y1="60" x2="90" y2="42" stroke="#dc2626" stroke-width="2.5"/>
+                            <circle cx="70" cy="60" r="3" fill="#334155"/>
+                            <text x="70" y="112" font-size="10" font-weight="bold" fill="#0f172a" text-anchor="middle">Barometer</text>
+                            <text x="70" y="125" font-size="8" fill="#64748b" text-anchor="middle">Mäter lufttryck</text>
+
+                            <!-- Manometer -->
+                            <circle cx="190" cy="55" r="30" fill="#f8fafc" stroke="#0284c7" stroke-width="3"/>
+                            <rect x="186" y="85" width="8" height="15" fill="#64748b"/>
+                            <line x1="190" y1="55" x2="208" y2="45" stroke="#0284c7" stroke-width="2.5"/>
+                            <text x="190" y="112" font-size="10" font-weight="bold" fill="#0f172a" text-anchor="middle">Manometer</text>
+                            <text x="190" y="125" font-size="8" fill="#64748b" text-anchor="middle">Mäter tryck i däck/rör</text>
+                        </svg>
+                        <h4 class="font-bold text-slate-900 text-base">Barometer vs Manometer</h4>
+                        <p class="text-xs text-slate-600 mt-1"><strong>Barometern</strong> mäter det fria lufttrycket i atmosfären (väder). <strong>Manometern</strong> kopplas in för att mäta tryck inuti slutna behållare som cykeldäck.</p>
+                    </div>
+
+                    <!-- Bildstöd 6: Höjd och Djup -->
+                    <div class="border border-slate-200 rounded-xl p-4 bg-slate-50/50 hover:shadow-md transition-shadow">
+                        <svg viewBox="0 0 260 140" class="w-full h-36 bg-white rounded-lg border border-slate-100 mb-3">
+                            <!-- Berg -->
+                            <polygon points="20,90 75,20 130,90" fill="#64748b"/>
+                            <polygon points="75,20 58,42 92,42" fill="#f8fafc"/>
+                            <text x="75" y="14" font-size="8" fill="#dc2626" font-weight="bold" text-anchor="middle">Högt berg: Lågt lufttryck</text>
+                            <!-- Hav -->
+                            <rect x="130" y="90" width="120" height="45" fill="#0284c7"/>
+                            <line x1="10" y1="90" x2="250" y2="90" stroke="#0369a1" stroke-width="2"/>
+                            <text x="190" y="83" font-size="8" fill="#0f172a" font-weight="bold" text-anchor="middle">Havsyta: 1013 hPa</text>
+                            <text x="190" y="122" font-size="8" fill="#ffffff" font-weight="bold" text-anchor="middle">Djupt hav: Högt vattentryck</text>
+                        </svg>
+                        <h4 class="font-bold text-slate-900 text-base">Höjd över & djup under havet</h4>
+                        <p class="text-xs text-slate-600 mt-1">Ju högre upp du kommer, desto mindre luft finns ovanför dig (lägre tryck &rarr; chipspåsen sväller). Ju djupare du dyker, desto mer vatten trycker på (högre tryck).</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- FLIK 2: INTERAKTIVA SIMULERINGAR                          -->
+        <!-- ========================================================= -->
+        <section id="tab-labb" class="tab-content hidden space-y-6">
+            <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
+                <h2 class="text-2xl font-extrabold text-slate-900 mb-2">Interaktiva Fysiksimuleringar</h2>
+                <p class="text-slate-600 text-sm mb-6">Välj ett labb nedan och dra i reglagen för att se hur trycket förändras i fasta material, vätskor och gaser.</p>
+
+                <!-- Sub-flikar för de tre simuleringarna -->
+                <div class="flex flex-wrap gap-2 mb-6 border-b border-slate-200 pb-4">
+                    <button onclick="switchSim('solid')" id="sim-btn-solid" class="sim-tab-btn px-4 py-2.5 rounded-xl text-sm font-bold bg-orange-600 text-white shadow-sm transition-all">
+                        <i class="fa-solid fa-cube mr-1.5"></i> 1. Fasta material (Tryck & Area)
+                    </button>
+                    <button onclick="switchSim('liquid')" id="sim-btn-liquid" class="sim-tab-btn px-4 py-2.5 rounded-xl text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all">
+                        <i class="fa-solid fa-water mr-1.5"></i> 2. Vätskor (Djup & Vattenstrålar)
+                    </button>
+                    <button onclick="switchSim('gas')" id="sim-btn-gas" class="sim-tab-btn px-4 py-2.5 rounded-xl text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all">
+                        <i class="fa-solid fa-atom mr-1.5"></i> 3. Gas (Molekyler, Värme & Volym)
+                    </button>
+                </div>
+
+                <!-- SIMULERING 1: FASTA MATERIAL (TRYCK = KRAFT / AREA) -->
+                <div id="sim-solid" class="sim-panel grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+                    <div class="lg:col-span-5 space-y-5 bg-slate-50 p-5 rounded-2xl border border-slate-200">
+                        <h3 class="font-bold text-lg text-slate-900">Tegelstenen & Skumgummit</h3>
+                        <p class="text-xs text-slate-600">Testa att ändra tyngden (kraften) och kontaktytan (arean) för att se hur djupt föremålet sjunker ner i det mjuka underlaget.</p>
+                        
+                        <div>
+                            <div class="flex justify-between text-sm font-semibold mb-1">
+                                <label for="solid-force">Kraft / Tyngd (F):</label>
+                                <span class="text-orange-600 font-bold"><span id="solid-force-val">20</span> N</span>
+                            </div>
+                            <input type="range" id="solid-force" min="10" max="100" step="5" value="20" class="w-full accent-orange-600 cursor-pointer" oninput="updateSolidSim()">
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between text-sm font-semibold mb-1">
+                                <label for="solid-area">Kontaktyta / Area (A):</label>
+                                <span class="text-blue-600 font-bold"><span id="solid-area-val">0.05</span> m²</span>
+                            </div>
+                            <input type="range" id="solid-area" min="0.01" max="0.20" step="0.01" value="0.05" class="w-full accent-blue-600 cursor-pointer" oninput="updateSolidSim()">
+                            <div class="flex gap-2 mt-2">
+                                <button onclick="setBrickPreset(25, 0.02)" class="text-xs bg-white border border-slate-300 hover:bg-slate-100 px-2.5 py-1 rounded-lg font-medium">Tegelsten på högkant</button>
+                                <button onclick="setBrickPreset(25, 0.10)" class="text-xs bg-white border border-slate-300 hover:bg-slate-100 px-2.5 py-1 rounded-lg font-medium">Tegelsten platt</button>
+                            </div>
+                        </div>
+
+                        <div class="bg-white p-4 rounded-xl border border-slate-200 space-y-1">
+                            <div class="text-xs text-slate-500 uppercase font-bold">Uträkning: p = F / A</div>
+                            <div class="text-2xl font-extrabold text-slate-900"><span id="solid-pressure-val">400</span> Pa</div>
+                            <div class="text-xs font-medium text-slate-600" id="solid-feedback">Måttligt tryck mot underlaget.</div>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-7 bg-slate-900 rounded-2xl p-4 flex flex-col items-center justify-center relative">
+                        <canvas id="canvas-solid" class="w-full h-72 rounded-xl bg-slate-800"></canvas>
+                        <p class="text-xs text-slate-400 mt-2">Ju högre tryck (Pa), desto djupare trycks underlaget ihop.</p>
+                    </div>
+                </div>
+
+                <!-- SIMULERING 2: VÄTSKOR (DJUP & VATTENTRYCK) -->
+                <div id="sim-liquid" class="sim-panel hidden grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+                    <div class="lg:col-span-5 space-y-5 bg-slate-50 p-5 rounded-2xl border border-slate-200">
+                        <h3 class="font-bold text-lg text-slate-900">Dykaren & Vattentanken</h3>
+                        <p class="text-xs text-slate-600">Se hur vattentrycket ökar med djupet. Observera även de tre hålen i tanken till höger – var sprutar vattnet längst?</p>
+                        
+                        <div>
+                            <div class="flex justify-between text-sm font-semibold mb-1">
+                                <label for="liquid-depth">Dykarens djup under ytan:</label>
+                                <span class="text-cyan-700 font-bold"><span id="liquid-depth-val">5</span> meter</span>
+                            </div>
+                            <input type="range" id="liquid-depth" min="0" max="30" step="1" value="5" class="w-full accent-cyan-600 cursor-pointer" oninput="updateLiquidSim()">
+                        </div>
+
+                        <div class="bg-white p-4 rounded-xl border border-slate-200 space-y-2">
+                            <div class="flex justify-between text-xs">
+                                <span class="text-slate-500">Lufttryck vid ytan:</span>
+                                <span class="font-semibold">1 013 hPa</span>
+                            </div>
+                            <div class="flex justify-between text-xs">
+                                <span class="text-slate-500">Vattnets eget tryck:</span>
+                                <span class="font-semibold text-cyan-700">+<span id="liquid-water-p">500</span> hPa</span>
+                            </div>
+                            <hr class="border-slate-100">
+                            <div class="flex justify-between items-baseline">
+                                <span class="text-xs font-bold uppercase text-slate-700">Totalt tryck på dykaren:</span>
+                                <span class="text-xl font-extrabold text-cyan-700"><span id="liquid-total-p">1 513</span> hPa</span>
+                            </div>
+                            <p class="text-xs text-slate-600 pt-1" id="liquid-ear-msg">På 5 meters djup känns trycket tydligt mot trumhinnorna – dykaren behöver tryckutjämna!</p>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-7 bg-slate-900 rounded-2xl p-4 flex flex-col items-center justify-center">
+                        <canvas id="canvas-liquid" class="w-full h-72 rounded-xl bg-slate-800"></canvas>
+                        <p class="text-xs text-slate-400 mt-2">Vattnet sprutar längst från det nedersta hålet eftersom vattentrycket är störst nära botten.</p>
+                    </div>
+                </div>
+
+                <!-- SIMULERING 3: GAS (PARTIKELMODELLEN) -->
+                <div id="sim-gas" class="sim-panel hidden grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+                    <div class="lg:col-span-5 space-y-4 bg-slate-50 p-5 rounded-2xl border border-slate-200">
+                        <h3 class="font-bold text-lg text-slate-900">Gasmolekyler i behållare</h3>
+                        <p class="text-xs text-slate-600">Tryck i en gas skapas när molekyler krockar med väggarna. Testa att värma behållaren, pumpa in mer luft eller trycka ihop kolven!</p>
+                        
+                        <div>
+                            <div class="flex justify-between text-sm font-semibold mb-1">
+                                <label for="gas-temp">Temperatur:</label>
+                                <span class="text-red-600 font-bold"><span id="gas-temp-val">20</span> °C</span>
+                            </div>
+                            <input type="range" id="gas-temp" min="-30" max="100" step="5" value="20" class="w-full accent-red-500 cursor-pointer" oninput="updateGasParams()">
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between text-sm font-semibold mb-1">
+                                <label for="gas-count">Antal luftmolekyler (Pumpa):</label>
+                                <span class="text-indigo-600 font-bold"><span id="gas-count-val">35</span> st</span>
+                            </div>
+                            <input type="range" id="gas-count" min="10" max="90" step="5" value="35" class="w-full accent-indigo-600 cursor-pointer" oninput="updateGasParams()">
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between text-sm font-semibold mb-1">
+                                <label for="gas-vol">Behållarens volym:</label>
+                                <span class="text-emerald-600 font-bold"><span id="gas-vol-val">100</span> %</span>
+                            </div>
+                            <input type="range" id="gas-vol" min="45" max="100" step="5" value="100" class="w-full accent-emerald-600 cursor-pointer" oninput="updateGasParams()">
+                        </div>
+
+                        <div class="bg-white p-3.5 rounded-xl border border-slate-200 flex items-center justify-between">
+                            <div>
+                                <div class="text-xs text-slate-500 font-bold uppercase">Manometern visar</div>
+                                <div class="text-xl font-extrabold text-indigo-700"><span id="gas-pressure-readout">1 013</span> hPa</div>
+                            </div>
+                            <span id="gas-status-badge" class="px-3 py-1 rounded-full text-xs font-bold bg-green-100 text-green-800">Normaltryck</span>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-7 bg-slate-900 rounded-2xl p-4 flex flex-col items-center justify-center">
+                        <canvas id="canvas-gas" class="w-full h-72 rounded-xl bg-slate-950"></canvas>
+                        <p class="text-xs text-slate-400 mt-2">Fler kollisioner och högre hastighet mot väggarna = högre tryck!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- FLIK 3: FORMEL & ENHETSLABBET (EXTRA TILLÄGG)             -->
+        <!-- ========================================================= -->
+        <section id="tab-formler" class="tab-content hidden space-y-6">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <!-- Formel-triangeln & kalkylator -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 space-y-5">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-purple-100 text-purple-700 flex items-center justify-center font-bold">
+                            <i class="fa-solid fa-triangle-exclamation"></i>
+                        </div>
+                        <div>
+                            <h2 class="text-xl font-extrabold text-slate-900">Formeltriangeln: p = F / A</h2>
+                            <p class="text-xs text-slate-500">Lär dig räkna ut tryck, kraft eller area.</p>
+                        </div>
+                    </div>
+
+                    <!-- SVG Triangel -->
+                    <div class="flex justify-center py-2">
+                        <svg viewBox="0 0 240 160" class="w-60 h-40">
+                            <polygon points="120,10 20,150 220,150" fill="#f3e8ff" stroke="#7e22ce" stroke-width="3"/>
+                            <line x1="70" y1="80" x2="170" y2="80" stroke="#7e22ce" stroke-width="2.5"/>
+                            <line x1="120" y1="80" x2="120" y2="150" stroke="#7e22ce" stroke-width="2.5"/>
+                            <text x="120" y="60" font-size="22" font-weight="bold" fill="#581c87" text-anchor="middle">F</text>
+                            <text x="85" y="128" font-size="22" font-weight="bold" fill="#581c87" text-anchor="middle">p</text>
+                            <text x="155" y="128" font-size="22" font-weight="bold" fill="#581c87" text-anchor="middle">A</text>
+                        </svg>
+                    </div>
+
+                    <div class="grid grid-cols-3 gap-2 text-center text-xs">
+                        <div class="bg-slate-50 p-2.5 rounded-xl border border-slate-200">
+                            <div class="font-bold text-purple-800 text-sm">p = F / A</div>
+                            <div class="text-slate-600 mt-1">Tryck (Pa)</div>
+                        </div>
+                        <div class="bg-slate-50 p-2.5 rounded-xl border border-slate-200">
+                            <div class="font-bold text-purple-800 text-sm">F = p · A</div>
+                            <div class="text-slate-600 mt-1">Kraft (N)</div>
+                        </div>
+                        <div class="bg-slate-50 p-2.5 rounded-xl border border-slate-200">
+                            <div class="font-bold text-purple-800 text-sm">A = F / p</div>
+                            <div class="text-slate-600 mt-1">Area (m²)</div>
+                        </div>
+                    </div>
+
+                    <div class="bg-purple-50 p-4 rounded-xl border border-purple-200 space-y-3">
+                        <h3 class="font-bold text-sm text-purple-950">Interaktiv räkneövning</h3>
+                        <p class="text-sm text-purple-900" id="math-problem-text">En låda väger 400 N och har bottenarean 0,5 m². Hur stort tryck utövar lådan mot golvet?</p>
+                        <div class="flex gap-2">
+                            <input type="number" id="math-user-answer" placeholder="Svar i Pa..." class="flex-1 px-3 py-2 rounded-xl border border-purple-300 text-sm focus:outline-none focus:ring-2 focus:ring-purple-500">
+                            <button onclick="checkMathProblem()" class="bg-purple-700 hover:bg-purple-800 text-white px-4 py-2 rounded-xl text-sm font-bold transition-colors">Rätta</button>
+                            <button onclick="generateMathProblem()" class="bg-white hover:bg-purple-100 text-purple-800 border border-purple-300 px-3 py-2 rounded-xl text-sm font-semibold" title="Ny uppgift"><i class="fa-solid fa-rotate"></i></button>
+                        </div>
+                        <div id="math-feedback" class="text-xs font-semibold hidden"></div>
+                    </div>
+                </div>
+
+                <!-- Enhetsomvandlare -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 space-y-5">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center font-bold">
+                            <i class="fa-solid fa-arrow-right-arrow-left"></i>
+                        </div>
+                        <div>
+                            <h2 class="text-xl font-extrabold text-slate-900">Enheter för tryck</h2>
+                            <p class="text-xs text-slate-500">Skriv in ett värde nedan för att se hur enheterna hänger ihop.</p>
+                        </div>
+                    </div>
+
+                    <div class="space-y-3">
+                        <div>
+                            <label class="text-xs font-bold text-slate-700 uppercase">Skriv in tryck i Pascal (Pa):</label>
+                            <input type="number" id="unit-pa-input" value="101300" oninput="convertUnits()" class="w-full mt-1 px-4 py-2.5 rounded-xl border border-slate-300 text-lg font-bold text-slate-900 focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
+                            <div class="bg-emerald-50 p-4 rounded-xl border border-emerald-200">
+                                <div class="text-xs text-emerald-700 font-bold">Hektopascal (hPa)</div>
+                                <div class="text-xl font-extrabold text-emerald-950 mt-1" id="unit-hpa">1 013</div>
+                                <div class="text-[11px] text-emerald-700 mt-1">1 hPa = 100 Pa (Väder)</div>
+                            </div>
+                            <div class="bg-blue-50 p-4 rounded-xl border border-blue-200">
+                                <div class="text-xs text-blue-700 font-bold">Kilopascal (kPa)</div>
+                                <div class="text-xl font-extrabold text-blue-950 mt-1" id="unit-kpa">101,3</div>
+                                <div class="text-[11px] text-blue-700 mt-1">1 kPa = 1 000 Pa (Däck)</div>
+                            </div>
+                            <div class="bg-amber-50 p-4 rounded-xl border border-amber-200">
+                                <div class="text-xs text-amber-700 font-bold">Bar</div>
+                                <div class="text-xl font-extrabold text-amber-950 mt-1" id="unit-bar">1,01</div>
+                                <div class="text-[11px] text-amber-700 mt-1">1 bar = 100 000 Pa</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 text-xs text-slate-700 space-y-1.5">
+                        <div class="font-bold text-slate-900"><i class="fa-solid fa-circle-info text-blue-600 mr-1"></i> Minnesregler till provet:</div>
+                        <p>• <strong>1 Pascal (Pa)</strong> = 1 Newton per kvadratmeter (1 N/m²). Ungefär trycket av en skiva ost på en smörgås!</p>
+                        <p>• <strong>Hekto (h)</strong> betyder hundra. Alltså är 1 hPa = 100 Pa.</p>
+                        <p>• <strong>Normalt lufttryck</strong> vid havsytan är 1 013 hPa = 101 300 Pa ≈ 1 bar.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- FLIK 4: FLASHCARDS (BEGREPPSTRÄNING)                      -->
+        <!-- ========================================================= -->
+        <section id="tab-flashcards" class="tab-content hidden space-y-6">
+            <div class="max-w-2xl mx-auto bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200 text-center">
+                <span class="inline-block px-3 py-1 bg-indigo-100 text-indigo-800 text-xs font-bold rounded-full mb-2">Begreppsträning</span>
+                <h2 class="text-2xl font-extrabold text-slate-900">Flashcards: Begrepp & Förklaringar</h2>
+                <p class="text-sm text-slate-500 mt-1 mb-6">Klicka på kortet för att vända det. Träna tills du kan alla 14 nyckelbegrepp utantill!</p>
+
+                <!-- Kortcontainer -->
+                <div class="perspective-1000 w-full h-64 sm:h-72 cursor-pointer mx-auto" onclick="flipCard()">
+                    <div id="flashcard-inner" class="relative w-full h-full transform-style-3d shadow-md rounded-2xl">
+                        <!-- Framsida -->
+                        <div class="absolute inset-0 backface-hidden bg-gradient-to-br from-blue-600 to-indigo-700 text-white rounded-2xl p-6 flex flex-col items-center justify-center">
+                            <span class="text-xs uppercase tracking-widest text-blue-200 font-bold mb-3" id="fc-category">BEGREPP</span>
+                            <h3 class="text-2xl sm:text-3xl font-extrabold" id="fc-front">Atmosfär</h3>
+                            <p class="text-xs text-blue-200 mt-6"><i class="fa-solid fa-hand-pointer mr-1"></i> Klicka för att se förklaring</p>
+                        </div>
+                        <!-- Baksida -->
+                        <div class="absolute inset-0 backface-hidden rotate-y-180 bg-slate-50 border-2 border-indigo-600 text-slate-900 rounded-2xl p-6 flex flex-col items-center justify-center">
+                            <span class="text-xs uppercase tracking-widest text-indigo-600 font-bold mb-2">FÖRKLARING</span>
+                            <p class="text-base sm:text-lg font-medium leading-relaxed" id="fc-back">Det cirka 10 mil (100 km) tjocka luftlager som omger jorden och skapar ett lufttryck genom sin tyngd.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kontroller -->
+                <div class="flex items-center justify-between mt-6 gap-3">
+                    <button onclick="prevCard()" class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-semibold text-sm transition-colors">
+                        <i class="fa-solid fa-arrow-left mr-1"></i> Föregående
+                    </button>
+                    <div class="text-sm font-bold text-slate-600">
+                        Kort <span id="fc-index">1</span> av <span id="fc-total">14</span>
+                    </div>
+                    <button onclick="nextCard()" class="px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-sm transition-colors">
+                        Nästa <i class="fa-solid fa-arrow-right ml-1"></i>
+                    </button>
+                </div>
+
+                <div class="mt-4 pt-4 border-t border-slate-100 flex justify-center">
+                    <button onclick="shuffleCards()" class="text-xs font-semibold text-slate-500 hover:text-indigo-600 flex items-center gap-1.5">
+                        <i class="fa-solid fa-shuffle"></i> Blanda kortleken
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- FLIK 5: SNABBQUIZ (OMARBETADE FRÅGOR FRÅN PROVEN)         -->
+        <!-- ========================================================= -->
+        <section id="tab-quiz" class="tab-content hidden space-y-6">
+            <div class="max-w-3xl mx-auto bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 border-b border-slate-100 mb-6">
+                    <div>
+                        <span class="inline-block px-3 py-1 bg-amber-100 text-amber-800 text-xs font-bold rounded-full mb-1">Interaktivt Quiz</span>
+                        <h2 class="text-2xl font-extrabold text-slate-900">Testa dina kunskaper!</h2>
+                    </div>
+                    <div class="bg-slate-100 px-4 py-2 rounded-xl text-sm font-bold text-slate-700">
+                        Fråga <span id="quiz-q-num">1</span> / <span id="quiz-q-total">10</span> • Rätt: <span id="quiz-score" class="text-green-600">0</span>
+                    </div>
+                </div>
+
+                <!-- Quiz-vy -->
+                <div id="quiz-container" class="space-y-6">
+                    <h3 class="text-lg sm:text-xl font-bold text-slate-900 leading-snug" id="quiz-question">Laddar fråga...</h3>
+                    
+                    <div class="space-y-3" id="quiz-options">
+                        <!-- Svarsalternativ genereras med JS -->
+                    </div>
+
+                    <!-- Förklaringsruta efter svar -->
+                    <div id="quiz-explanation" class="hidden p-4 rounded-xl text-sm leading-relaxed"></div>
+
+                    <div class="flex justify-end pt-2">
+                        <button id="quiz-next-btn" onclick="nextQuizQuestion()" class="hidden px-6 py-3 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm shadow-sm transition-all">
+                            Nästa fråga <i class="fa-solid fa-arrow-right ml-1.5"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Slutskärm för Quiz -->
+                <div id="quiz-result" class="hidden text-center py-8 space-y-4">
+                    <div class="w-16 h-16 bg-yellow-100 text-yellow-600 rounded-full flex items-center justify-center text-3xl mx-auto">
+                        <i class="fa-solid fa-award"></i>
+                    </div>
+                    <h3 class="text-2xl font-extrabold text-slate-900">Quizet är klart!</h3>
+                    <p class="text-slate-600">Du fick <strong class="text-blue-600 text-xl" id="quiz-final-score">0</strong> av <strong id="quiz-final-total">10</strong> rätt.</p>
+                    <p class="text-sm text-slate-500 max-w-md mx-auto" id="quiz-final-feedback"></p>
+                    <button onclick="restartQuiz()" class="mt-4 px-6 py-3 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm">
+                        <i class="fa-solid fa-rotate-right mr-1.5"></i> Gör om quizet (blandade frågor)
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- FLIK 6: ÖVNINGSPROV (MED SJÄLVRÄTTNING & SKRIVCOACH)       -->
+        <!-- ========================================================= -->
+        <section id="tab-prov" class="tab-content hidden space-y-6">
+            <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200">
+                <div class="border-b border-slate-200 pb-5 mb-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
+                    <div>
+                        <span class="inline-block px-3 py-1 bg-rose-100 text-rose-800 text-xs font-bold rounded-full mb-1">Träningsprov • Fysik</span>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Övningsprov: Tryck i luft, vätska & fasta material</h2>
+                        <p class="text-sm text-slate-600 mt-1">Upplagt precis som ett riktigt prov med flervalsfrågor, begreppskoppling och skrivuppgifter – med nya scenarier så att du verkligen tränar på att förstå!</p>
+                    </div>
+                    <div class="bg-slate-900 text-white px-5 py-3 rounded-2xl text-center shrink-0">
+                        <div class="text-xs text-slate-400 uppercase font-bold">Totalpoäng</div>
+                        <div class="text-2xl font-extrabold text-cyan-400"><span id="exam-total-score">0</span> / 20 p</div>
+                    </div>
+                </div>
+
+                <!-- DEL 1: FLERVALSFRÅGOR (5p) -->
+                <div class="space-y-6 mb-10">
+                    <h3 class="text-lg font-extrabold text-slate-900 bg-slate-100 px-4 py-2.5 rounded-xl border-l-4 border-blue-600">
+                        Del 1: Flervalsfrågor (5 poäng)
+                    </h3>
+                    <div id="exam-part1" class="space-y-5">
+                        <!-- Genereras via JS -->
+                    </div>
+                </div>
+
+                <!-- DEL 2: KOPPLA IHOP BEGREPP (6p) -->
+                <div class="space-y-4 mb-10">
+                    <h3 class="text-lg font-extrabold text-slate-900 bg-slate-100 px-4 py-2.5 rounded-xl border-l-4 border-indigo-600">
+                        Del 2: Koppla ihop rätt förklaring med begrepp (6 poäng)
+                    </h3>
+                    <p class="text-sm text-slate-600">Välj rätt begrepp i rullgardinsmenyn för varje beskrivning.</p>
+                    <div id="exam-part2" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <!-- Genereras via JS -->
+                    </div>
+                </div>
+
+                <!-- DEL 3: RESONEMANGS- & SKRIVUPPGIFTER MED SJÄLVRÄTTNING (9p) -->
+                <div class="space-y-6 mb-8">
+                    <h3 class="text-lg font-extrabold text-slate-900 bg-slate-100 px-4 py-2.5 rounded-xl border-l-4 border-emerald-600">
+                        Del 3: Skrivuppgifter & Resonemang (9 poäng)
+                    </h3>
+                    <p class="text-sm text-slate-600">Skriv ditt svar i rutan först! Klicka sedan på <strong>"Visa facit & checklista"</strong> för att se vilka fysikaliska begrepp som ger full poäng.</p>
+                    <div id="exam-part3" class="space-y-6">
+                        <!-- Genereras via JS -->
+                    </div>
+                </div>
+
+                <!-- Rätta hela provet-knapp -->
+                <div class="bg-blue-50 border border-blue-200 rounded-2xl p-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+                    <div>
+                        <h4 class="font-bold text-blue-950 text-lg">Färdig med övningsprovet?</h4>
+                        <p class="text-sm text-blue-800">Klicka på knappen för att rätta Del 1 och Del 2 automatiskt samt summera dina självrättade poäng i Del 3.</p>
+                    </div>
+                    <div class="flex gap-3">
+                        <button onclick="resetExam()" class="px-4 py-3 rounded-xl bg-white border border-blue-300 text-blue-800 font-bold text-sm hover:bg-blue-100 transition-colors">
+                            Nollställ
+                        </button>
+                        <button onclick="gradeExam()" class="px-6 py-3 rounded-xl bg-blue-700 hover:bg-blue-800 text-white font-bold text-sm shadow-md transition-all">
+                            <i class="fa-solid fa-check-double mr-1.5"></i> Rätta mitt prov
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Resultatbox efter rättning -->
+                <div id="exam-result-banner" class="hidden mt-6 p-6 rounded-2xl bg-slate-900 text-white space-y-2">
+                    <h4 class="text-xl font-extrabold text-cyan-400" id="exam-grade-title">Resultat</h4>
+                    <p class="text-sm text-slate-300" id="exam-grade-msg"></p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-slate-200 py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 text-center text-xs text-slate-500">
+            Fysik • Träningsportal för området Tryck • Skapad för att öva begrepp, simuleringar och problemlösning.
+        </div>
+    </footer>
+
+    <!-- ========================================================= -->
+    <!-- JAVASCRIPT: ALL LOGIK, SIMULERINGAR, QUIZ & ÖVNINGSPROV   -->
+    <!-- ========================================================= -->
+    <script>
+        // --- FLIKNAVIGERING ---
+        function switchTab(tabId) {
+            // Dölj alla flikar
+            document.querySelectorAll('.tab-content').forEach(el => el.classList.add('hidden'));
+            // Visa vald flik
+            document.getElementById('tab-' + tabId).classList.remove('hidden');
+
+            // Uppdatera aktiv knapp i menyn
+            document.querySelectorAll('.nav-btn').forEach(btn => {
+                if (btn.dataset.tab === tabId) {
+                    btn.classList.remove('text-blue-100', 'hover:bg-white/15');
+                    btn.classList.add('bg-white', 'text-blue-800', 'shadow-sm');
+                } else {
+                    btn.classList.add('text-blue-100', 'hover:bg-white/15');
+                    btn.classList.remove('bg-white', 'text-blue-800', 'shadow-sm');
+                }
+            });
+
+            // Om simuleringar öppnas, rita om canvas så storleken stämmer
+            if (tabId === 'labb') {
+                setTimeout(() => {
+                    updateSolidSim();
+                    updateLiquidSim();
+                    initGasParticles();
+                }, 50);
+            }
+        }
+
+        // =========================================================
+        // 1. SIMULERINGAR (FASTA MATERIAL, VÄTSKA, GAS)
+        // =========================================================
+        function switchSim(simType) {
+            document.querySelectorAll('.sim-panel').forEach(p => p.classList.add('hidden'));
+            document.querySelectorAll('.sim-panel').forEach(p => p.classList.remove('grid'));
+            
+            const activePanel = document.getElementById('sim-' + simType);
+            activePanel.classList.remove('hidden');
+            activePanel.classList.add('grid');
+
+            // Uppdatera knappfärger
+            const colors = {
+                solid: 'bg-orange-600 text-white shadow-sm',
+                liquid: 'bg-cyan-600 text-white shadow-sm',
+                gas: 'bg-indigo-600 text-white shadow-sm'
+            };
+            ['solid', 'liquid', 'gas'].forEach(type => {
+                const btn = document.getElementById('sim-btn-' + type);
+                if (type === simType) {
+                    btn.className = `sim-tab-btn px-4 py-2.5 rounded-xl text-sm font-bold transition-all ${colors[type]}`;
+                } else {
+                    btn.className = 'sim-tab-btn px-4 py-2.5 rounded-xl text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all';
+                }
+            });
+
+            setTimeout(() => {
+                if (simType === 'solid') updateSolidSim();
+                if (simType === 'liquid') updateLiquidSim();
+                if (simType === 'gas') initGasParticles();
+            }, 30);
+        }
+
+        // --- SIMULERING 1: FASTA MATERIAL ---
+        function setBrickPreset(force, area) {
+            document.getElementById('solid-force').value = force;
+            document.getElementById('solid-area').value = area;
+            updateSolidSim();
+        }
+
+        function updateSolidSim() {
+            const F = parseFloat(document.getElementById('solid-force').value);
+            const A = parseFloat(document.getElementById('solid-area').value);
+            const P = Math.round(F / A);
+
+            document.getElementById('solid-force-val').innerText = F;
+            document.getElementById('solid-area-val').innerText = A.toFixed(2);
+            document.getElementById('solid-pressure-val').innerText = P.toLocaleString('sv-SE');
+
+            const feedback = document.getElementById('solid-feedback');
+            if (P > 3000) {
+                feedback.innerText = "Mycket högt tryck! Föremålet sjunker djupt ner i underlaget.";
+                feedback.className = "text-xs font-bold text-red-600";
+            } else if (P > 800) {
+                feedback.innerText = "Medelhögt tryck. Underlaget trycks ihop en bit.";
+                feedback.className = "text-xs font-bold text-orange-600";
+            } else {
+                feedback.innerText = "Lågt tryck! Den stora ytan fördelar tyngden väl.";
+                feedback.className = "text-xs font-bold text-emerald-600";
+            }
+
+            // Rita Canvas
+            const canvas = document.getElementById('canvas-solid');
+            if (!canvas) return;
+            const ctx = canvas.getContext('2d');
+            canvas.width = canvas.clientWidth;
+            canvas.height = canvas.clientHeight;
+
+            const w = canvas.width;
+            const h = canvas.height;
+            ctx.clearRect(0, 0, w, h);
+
+            // Beräkna hur djupt den sjunker (max 65px)
+            const sink = Math.min(65, (P / 5000) * 65);
+            const blockWidth = Math.max(24, (A / 0.20) * (w * 0.55));
+            const blockHeight = 45 + (F / 100) * 35;
+            const foamTop = h * 0.62;
+            const blockX = (w - blockWidth) / 2;
+            const blockY = foamTop - blockHeight + sink;
+
+            // Rita skumgummi/snö med intryckning
+            ctx.fillStyle = '#38bdf8';
+            ctx.beginPath();
+            ctx.moveTo(0, foamTop);
+            ctx.lineTo(blockX - 15, foamTop);
+            ctx.quadraticCurveTo(blockX, foamTop + sink, blockX + 5, foamTop + sink);
+            ctx.lineTo(blockX + blockWidth - 5, foamTop + sink);
+            ctx.quadraticCurveTo(blockX + blockWidth, foamTop + sink, blockX + blockWidth + 15, foamTop);
+            ctx.lineTo(w, foamTop);
+            ctx.lineTo(w, h);
+            ctx.lineTo(0, h);
+            ctx.closePath();
+            ctx.fill();
+
+            // Rita klossen
+            ctx.fillStyle = '#f97316';
+            ctx.strokeStyle = '#c2410c';
+            ctx.lineWidth = 3;
+            ctx.beginPath();
+            ctx.roundRect(blockX, blockY, blockWidth, blockHeight, 6);
+            ctx.fill();
+            ctx.stroke();
+
+            // Text på kloss
+            ctx.fillStyle = '#ffffff';
+            ctx.font = 'bold 13px Inter';
+            ctx.textAlign = 'center';
+            ctx.fillText(`${F} N`, w / 2, blockY + blockHeight / 2 + 5);
+
+            // Kraftpil uppifrån
+            const arrowTop = Math.max(15, blockY - 45);
+            ctx.strokeStyle = '#ef4444';
+            ctx.lineWidth = 4;
+            ctx.beginPath();
+            ctx.moveTo(w / 2, arrowTop);
+            ctx.lineTo(w / 2, blockY - 6);
+            ctx.stroke();
+
+            ctx.fillStyle = '#ef4444';
+            ctx.beginPath();
+            ctx.moveTo(w / 2, blockY - 2);
+            ctx.lineTo(w / 2 - 7, blockY - 12);
+            ctx.lineTo(w / 2 + 7, blockY - 12);
+            ctx.closePath();
+            ctx.fill();
+        }
+
+        // --- SIMULERING 2: VÄTSKOR ---
+        function updateLiquidSim() {
+            const depth = parseInt(document.getElementById('liquid-depth').value);
+            const waterP = depth * 100; // 100 hPa per meter
+            const totalP = 1013 + waterP;
+
+            document.getElementById('liquid-depth-val').innerText = depth;
+            document.getElementById('liquid-water-p').innerText = waterP.toLocaleString('sv-SE');
+            document.getElementById('liquid-total-p').innerText = totalP.toLocaleString('sv-SE');
+
+            const earMsg = document.getElementById('liquid-ear-msg');
+            if (depth === 0) {
+                earMsg.innerText = "Vid vattenytan påverkas du bara av det normala lufttrycket (1 013 hPa).";
+            } else if (depth <= 10) {
+                earMsg.innerText = `På ${depth} meters djup har trycket ökat rejält. Det trycker mot trumhinnorna!`;
+            } else {
+                earMsg.innerText = `På ${depth} meters djup är vattentrycket mer än dubbelt så högt som lufttrycket vid ytan!`;
+            }
+
+            const canvas = document.getElementById('canvas-liquid');
+            if (!canvas) return;
+            const ctx = canvas.getContext('2d');
+            canvas.width = canvas.clientWidth;
+            canvas.height = canvas.clientHeight;
+
+            const w = canvas.width;
+            const h = canvas.height;
+            ctx.clearRect(0, 0, w, h);
+
+            // Rita vattenytan
+            const waterTop = 40;
+            const gradient = ctx.createLinearGradient(0, waterTop, 0, h);
+            gradient.addColorStop(0, '#0ea5e9');
+            gradient.addColorStop(1, '#0369a1');
+            ctx.fillStyle = gradient;
+            ctx.fillRect(0, waterTop, w, h - waterTop);
+
+            // Rita vattentank till vänster med 3 hål (visar att trycket ökar med djupet)
+            const tankX = 25;
+            const tankW = 70;
+            const tankBottom = h - 25;
+            ctx.fillStyle = 'rgba(255,255,255,0.15)';
+            ctx.strokeStyle = '#e0f2fe';
+            ctx.lineWidth = 2;
+            ctx.strokeRect(tankX, waterTop, tankW, tankBottom - waterTop);
+
+            // 3 vattenstrålar från tanken
+            const holes = [0.25, 0.55, 0.85];
+            holes.forEach((ratio, idx) => {
+                const hy = waterTop + (tankBottom - waterTop) * ratio;
+                const reach = 40 + idx * 55; // Nedersta strålen sprutar längst!
+                ctx.strokeStyle = '#bae6fd';
+                ctx.lineWidth = 3;
+                ctx.beginPath();
+                ctx.moveTo(tankX + tankW, hy);
+                ctx.quadraticCurveTo(tankX + tankW + reach * 0.6, hy, tankX + tankW + reach, tankBottom);
+                ctx.stroke();
+            });
+
+            ctx.fillStyle = '#ffffff';
+            ctx.font = '11px Inter';
+            ctx.fillText('Vattenstrålar', tankX + 5, tankBottom + 15);
+
+            // Rita dykaren till höger baserat på djup (0-30m)
+            const diverX = w * 0.68;
+            const diverY = waterTop + 15 + (depth / 30) * (h - waterTop - 55);
+
+            // Djup-linje
+            ctx.strokeStyle = 'rgba(255,255,255,0.4)';
+            ctx.setLineDash([4, 4]);
+            ctx.beginPath();
+            ctx.moveTo(diverX, waterTop);
+            ctx.lineTo(diverX, diverY);
+            ctx.stroke();
+            ctx.setLineDash([]);
+
+            // Dykare (enkel ikon/figur)
+            ctx.fillStyle = '#facc15';
+            ctx.beginPath();
+            ctx.arc(diverX, diverY, 14, 0, Math.PI * 2);
+            ctx.fill();
+            // Cyklop
+            ctx.fillStyle = '#0f172a';
+            ctx.fillRect(diverX - 9, diverY - 5, 18, 7);
+
+            // Tryckpilar mot dykaren från alla håll (storlek beror på djup)
+            const arrowLen = 10 + (depth / 30) * 25;
+            ctx.strokeStyle = '#ef4444';
+            ctx.lineWidth = 2.5;
+            const dirs = [[0, -1], [0, 1], [-1, 0], [1, 0]];
+            dirs.forEach(([dx, dy]) => {
+                const startX = diverX + dx * (20 + arrowLen);
+                const startY = diverY + dy * (20 + arrowLen);
+                const endX = diverX + dx * 18;
+                const endY = diverY + dy * 18;
+                ctx.beginPath();
+                ctx.moveTo(startX, startY);
+                ctx.lineTo(endX, endY);
+                ctx.stroke();
+            });
+
+            ctx.fillStyle = '#ffffff';
+            ctx.font = 'bold 12px Inter';
+            ctx.fillText(`${depth} m djup`, diverX + 25, diverY + 4);
+        }
+
+        // --- SIMULERING 3: GASMOLEKYLER (ANIMERAD CANVAS) ---
+        let gasParticles = [];
+        let gasAnimId = null;
+
+        function initGasParticles() {
+            const count = parseInt(document.getElementById('gas-count').value);
+            gasParticles = [];
+            for (let i = 0; i < count; i++) {
+                gasParticles.push({
+                    x: Math.random() * 200 + 30,
+                    y: Math.random() * 200 + 30,
+                    vx: (Math.random() - 0.5) * 2,
+                    vy: (Math.random() - 0.5) * 2
+                });
+            }
+            updateGasParams();
+            if (!gasAnimId) animateGas();
+        }
+
+        function updateGasParams() {
+            const temp = parseInt(document.getElementById('gas-temp').value);
+            const targetCount = parseInt(document.getElementById('gas-count').value);
+            const vol = parseInt(document.getElementById('gas-vol').value);
+
+            document.getElementById('gas-temp-val').innerText = temp;
+            document.getElementById('gas-count-val').innerText = targetCount;
+            document.getElementById('gas-vol-val').innerText = vol;
+
+            // Justera antal partiklar smidigt
+            while (gasParticles.length < targetCount) {
+                gasParticles.push({
+                    x: 40 + Math.random() * 100,
+                    y: 40 + Math.random() * 150,
+                    vx: (Math.random() - 0.5) * 2,
+                    vy: (Math.random() - 0.5) * 2
+                });
+            }
+            while (gasParticles.length > targetCount) {
+                gasParticles.pop();
+            }
+
+            // Beräkna simulerat tryck (normalvärde: temp=20, count=35, vol=100 => 1013 hPa)
+            const kelvinRatio = (temp + 273) / 293;
+            const countRatio = targetCount / 35;
+            const volRatio = 100 / vol;
+            const simPressure = Math.round(1013 * kelvinRatio * countRatio * volRatio);
+
+            document.getElementById('gas-pressure-readout').innerText = simPressure.toLocaleString('sv-SE');
+            const badge = document.getElementById('gas-status-badge');
+            if (simPressure > 1350) {
+                badge.innerText = "Kraftigt övertryck!";
+                badge.className = "px-3 py-1 rounded-full text-xs font-bold bg-red-100 text-red-800";
+            } else if (simPressure < 800) {
+                badge.innerText = "Undertryck";
+                badge.className = "px-3 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-800";
+            } else {
+                badge.innerText = "Normalt tryck";
+                badge.className = "px-3 py-1 rounded-full text-xs font-bold bg-green-100 text-green-800";
+            }
+        }
+
+        function animateGas() {
+            const canvas = document.getElementById('canvas-gas');
+            if (!canvas || document.getElementById('tab-labb').classList.contains('hidden')) {
+                gasAnimId = null;
+                return;
+            }
+            const ctx = canvas.getContext('2d');
+            if (canvas.width !== canvas.clientWidth) {
+                canvas.width = canvas.clientWidth;
+                canvas.height = canvas.clientHeight;
+            }
+
+            const w = canvas.width;
+            const h = canvas.height;
+            const temp = parseInt(document.getElementById('gas-temp').value);
+            const vol = parseInt(document.getElementById('gas-vol').value);
+
+            // Behållarens gränser (kolven flyttar höger vägg)
+            const pad = 20;
+            const maxBoxW = w - pad * 2;
+            const boxW = maxBoxW * (vol / 100);
+            const boxH = h - pad * 2;
+
+            ctx.clearRect(0, 0, w, h);
+
+            // Rita behållare
+            ctx.strokeStyle = '#6366f1';
+            ctx.lineWidth = 4;
+            ctx.strokeRect(pad, pad, boxW, boxH);
+
+            // Rita kolv på höger sida
+            ctx.fillStyle = '#475569';
+            ctx.fillRect(pad + boxW, pad, 12, boxH);
+            ctx.fillRect(pad + boxW + 12, h / 2 - 8, w - (pad + boxW + 12), 16);
+
+            // Hastighet baserad på temperatur
+            const speedMult = Math.max(0.4, (temp + 60) / 45);
+
+            // Färg beroende på temp
+            const pColor = temp > 50 ? '#f87171' : (temp < 5 ? '#38bdf8' : '#a5b4fc');
+
+            gasParticles.forEach(p => {
+                p.x += p.vx * speedMult;
+                p.y += p.vy * speedMult;
+
+                // Studsa mot väggar
+                if (p.x < pad + 6) { p.x = pad + 6; p.vx *= -1; }
+                if (p.x > pad + boxW - 6) { p.x = pad + boxW - 6; p.vx *= -1; }
+                if (p.y < pad + 6) { p.y = pad + 6; p.vy *= -1; }
+                if (p.y > pad + boxH - 6) { p.y = pad + boxH - 6; p.vy *= -1; }
+
+                ctx.fillStyle = pColor;
+                ctx.beginPath();
+                ctx.arc(p.x, p.y, 4.5, 0, Math.PI * 2);
+                ctx.fill();
+            });
+
+            gasAnimId = requestAnimationFrame(animateGas);
+        }
+
+        // =========================================================
+        // 2. FORMEL & ENHETSLABBET
+        // =========================================================
+        let currentMathAnswer = 800;
+        function generateMathProblem() {
+            const types = [
+                () => {
+                    const F = (Math.floor(Math.random() * 8) + 2) * 100; // 200-900 N
+                    const A = [0.2, 0.5, 2, 4][Math.floor(Math.random() * 4)];
+                    currentMathAnswer = F / A;
+                    return `En låda trycker mot golvet med kraften ${F} N och har kontaktytan ${A} m². Hur stort blir trycket i Pascal (Pa)?`;
+                },
+                () => {
+                    const F = (Math.floor(Math.random() * 5) + 5) * 100; // 500-900 N
+                    const A = 0.05;
+                    currentMathAnswer = F / A;
+                    return `En person väger ${F} N och står på ett ben så att skosulans yta är ${A} m². Beräkna trycket mot marken i Pa.`;
+                }
+            ];
+            const chosen = types[Math.floor(Math.random() * types.length)]();
+            document.getElementById('math-problem-text').innerText = chosen;
+            document.getElementById('math-user-answer').value = '';
+            document.getElementById('math-feedback').classList.add('hidden');
+        }
+
+        function checkMathProblem() {
+            const userVal = parseFloat(document.getElementById('math-user-answer').value);
+            const fb = document.getElementById('math-feedback');
+            fb.classList.remove('hidden');
+            if (userVal === currentMathAnswer) {
+                fb.innerText = `Helt rätt! p = F / A = ${currentMathAnswer} Pa.`;
+                fb.className = "text-xs font-bold text-emerald-700 bg-emerald-100 p-2 rounded-lg";
+            } else {
+                fb.innerText = `Inte riktigt. Kom ihåg formeln p = F / A (Kraft delat med Area). Rätt svar är ${currentMathAnswer} Pa.`;
+                fb.className = "text-xs font-bold text-red-700 bg-red-100 p-2 rounded-lg";
+            }
+        }
+
+        function convertUnits() {
+            const pa = parseFloat(document.getElementById('unit-pa-input').value) || 0;
+            document.getElementById('unit-hpa').innerText = (pa / 100).toLocaleString('sv-SE', { maximumFractionDigits: 2 });
+            document.getElementById('unit-kpa').innerText = (pa / 1000).toLocaleString('sv-SE', { maximumFractionDigits: 2 });
+            document.getElementById('unit-bar').innerText = (pa / 100000).toLocaleString('sv-SE', { maximumFractionDigits: 3 });
+        }
+
+        // =========================================================
+        // 3. FLASHCARDS (ALLA BEGREPP FRÅN PROVEN)
+        // =========================================================
+        const flashcardsData = [
+            { cat: "Luft & Atmosfär", front: "Atmosfär", back: "Det cirka 100 km tjocka luftlager som omger jorden och skapar ett lufttryck genom sin tyngd." },
+            { cat: "Enheter", front: "Pascal (Pa)", back: "Grundenheten för tryck. 1 Pa motsvarar kraften 1 Newton fördelad på ytan 1 kvadratmeter (1 N/m²)." },
+            { cat: "Enheter", front: "Hektopascal (hPa)", back: "Enhet som används i väderrapporter. 1 hPa = 100 Pascal. Normalt lufttryck är 1 013 hPa." },
+            { cat: "Mätinstrument", front: "Barometer", back: "Mätinstrument som används för att mäta det fria lufttrycket i atmosfären." },
+            { cat: "Mätinstrument", front: "Manometer", back: "Mätinstrument som används för att mäta trycket inuti slutna behållare, t.ex. ett cykeldäck eller gasflaska." },
+            { cat: "Tillstånd", front: "Vakuum", back: "Ett helt lufttomt rum där det inte finns några gasmolekyler alls (trycket är 0 Pa)." },
+            { cat: "Tryckskillnad", front: "Övertryck", back: "Ett tryck som är högre än det omgivande lufttrycket (t.ex. inuti ett välpumpat bildäck)." },
+            { cat: "Tryckskillnad", front: "Undertryck", back: "Ett tryck som är lägre än det omgivande lufttrycket (t.ex. under en sugpropp eller i ett sugrör när du suger)." },
+            { cat: "Vätskor", front: "Archimedes princip", back: "Säger att den uppåtriktade lyftkraften på ett föremål i en vätska/gas är lika stor som tyngden av den undanträngda vätskan/gasen." },
+            { cat: "Vätskor", front: "Kommunicerande kärl", back: "Kärl eller rör som sitter ihop i botten så att vätskenivån blir exakt lika hög i alla delar (principen bakom vattentorn)." },
+            { cat: "Kraft & Tryck", front: "Lyftkraft", back: "Den uppåtriktade kraft som gör att föremål känns lättare i vatten eller gör att varmluftsballonger och flygplan kan stiga." },
+            { cat: "Väder", front: "Högtryck", back: "Ett lufttryck som är högre än normalt (över 1 013 hPa). Ger oftast klart, soligt och lugnt väder." },
+            { cat: "Väder", front: "Lågtryck", back: "Ett lufttryck som är lägre än normalt (under 1 013 hPa). Ger oftast moln, vind och nederbörd." },
+            { cat: "Experiment", front: "Magdeburgska halvkloten", back: "Berömt experiment från 1654 som visade hur starkt det omgivande lufttrycket trycker ihop två lufttomma kopparhalvklot." }
+        ];
+
+        let currentCardIdx = 0;
+        let isCardFlipped = false;
+
+        function renderCard() {
+            const card = flashcardsData[currentCardIdx];
+            document.getElementById('fc-category').innerText = card.cat;
+            document.getElementById('fc-front').innerText = card.front;
+            document.getElementById('fc-back').innerText = card.back;
+            document.getElementById('fc-index').innerText = currentCardIdx + 1;
+            document.getElementById('fc-total').innerText = flashcardsData.length;
+
+            // Återställ vändning
+            isCardFlipped = false;
+            document.getElementById('flashcard-inner').classList.remove('rotate-y-180');
+        }
+
+        function flipCard() {
+            isCardFlipped = !isCardFlipped;
+            const inner = document.getElementById('flashcard-inner');
+            if (isCardFlipped) {
+                inner.classList.add('rotate-y-180');
+            } else {
+                inner.classList.remove('rotate-y-180');
+            }
+        }
+
+        function nextCard() {
+            currentCardIdx = (currentCardIdx + 1) % flashcardsData.length;
+            renderCard();
+        }
+
+        function prevCard() {
+            currentCardIdx = (currentCardIdx - 1 + flashcardsData.length) % flashcardsData.length;
+            renderCard();
+        }
+
+        function shuffleCards() {
+            flashcardsData.sort(() => Math.random() - 0.5);
+            currentCardIdx = 0;
+            renderCard();
+        }
+
+        // =========================================================
+        // 4. SNABBQUIZ (OMARBETADE & VÄNDA FRÅGOR FRÅN PROVEN)
+        // =========================================================
+        const quizQuestionsData = [
+            {
+                q: "En väderstation vid kusten visar att lufttrycket är 101 300 Pa. Hur många hektopascal (hPa) motsvarar det?",
+                options: ["10,13 hPa", "101,3 hPa", "1 013 hPa", "10 130 hPa"],
+                correct: 2,
+                explanation: "Hekto betyder hundra (1 hPa = 100 Pa). Du delar alltså 101 300 med 100 och får 1 013 hPa, vilket är normalt lufttryck vid havsytan."
+            },
+            {
+                q: "Du har pumpat en badboll stenhård inomhus i värmen. Vad händer med trycket i bollen om du tar ut den i snön på vintern?",
+                options: [
+                    "Trycket ökar eftersom kylan får luftmolekylerna att svälla.",
+                    "Trycket minskar eftersom luftmolekylerna rör sig långsammare och krockar mindre hårt.",
+                    "Trycket är exakt likadant eftersom antalet molekyler inte ändrats.",
+                    "Det bildas omedelbart vakuum inuti badbollen."
+                ],
+                correct: 1,
+                explanation: "När temperaturen sjunker tappar luftmolekylerna fart. De studsar varken lika ofta eller lika hårt mot insidan, så trycket sjunker."
+            },
+            {
+                q: "En snickare vill att en spik ska tränga in så lätt som möjligt i en hård ekplanka. Vilken fysikalisk princip utnyttjar spikens vassa spets?",
+                options: [
+                    "Stor yta ger högt tryck vid liten kraft.",
+                    "Liten yta ger ett mycket högt tryck även vid vanlig hammarkraft.",
+                    "Spetsen skapar ett undertryck i träet som suger in spiken.",
+                    "Spikens spets minskar jordens dragningskraft."
+                ],
+                correct: 1,
+                explanation: "Eftersom Tryck = Kraft / Area gör den pyttelilla ytan på spikspetsen att trycket mot träet blir enormt stort."
+            },
+            {
+                q: "Varför känner du en uppåtriktad kraft som gör att du nästan kan lyfta en tung sten under vattnet?",
+                options: [
+                    "Enligt Archimedes princip är lyftkraften lika stor som det undanträngda vattnets tyngd.",
+                    "Lufttrycket underifrån pressar upp stenen genom sjöbottnen.",
+                    "Vatten saknar tyngd på djup under 5 meter.",
+                    "Stenens massa försvinner när den blir blöt."
+                ],
+                correct: 0,
+                explanation: "Archimedes princip förklarar att allt som sänks ner i en vätska får en lyftkraft som motsvarar tyngden av den vätska som trängs undan."
+            },
+            {
+                q: "Vilket mätinstrument skulle en bilmekaniker använda för att kontrollera lufttrycket inuti ett bildäck?",
+                options: ["Barometer", "Dynamometer", "Manometer", "Termometer"],
+                correct: 2,
+                explanation: "En manometer mäter tryck inuti slutna behållare (som däck och gasflaskor). En barometer mäter det fria lufttrycket i vädret."
+            },
+            {
+                q: "En bergsbestigare tar med sig en oöppnad påse med snacks från havsytan upp till en bergstopp på 3 500 meters höjd. Hur ser påsen ut på toppen?",
+                options: [
+                    "Den är helt platt och ihoptryckt.",
+                    "Den är uppsvälld som en ballong.",
+                    "Den har krympt till halva storleken.",
+                    "Den ser exakt likadan ut."
+                ],
+                correct: 1,
+                explanation: "På hög höjd är det omgivande lufttrycket mycket lägre. Luften inuti påsen har kvar sitt högre tryck från havsytan och pressar ut påsen."
+            },
+            {
+                q: "Varför fungerar ett sugrör när du dricker saft ur ett glas?",
+                options: [
+                    "Vätskan dras upp av magnetism i plasten.",
+                    "Du skapar ett undertryck i munnen/sugröret, så det omgivande lufttrycket pressar ner på saftytan och trycker upp saften i röret.",
+                    "Saften kokar av kroppsvärmen och stiger uppåt.",
+                    "Vakuum i glasets botten skjuter upp vätskan."
+                ],
+                correct: 1,
+                explanation: "Du 'suger' egentligen inte upp vätskan – du sänker lufttrycket i sugröret så att atmosfärens lufttryck på vätskeytan i glaset trycker upp saften!"
+            },
+            {
+                q: "Ett vattentorn ska försörja ett nytt bostadsområde med dricksvatten. Var måste vattenytan i tornet ligga i förhållande till husens översta våning?",
+                options: [
+                    "Lägre än husens källare.",
+                    "På exakt samma höjd som gatan utanför.",
+                    "Högre upp än kranarna på husens översta våning.",
+                    "Höjden spelar ingen roll eftersom pumpar i kranen suger upp vattnet."
+                ],
+                correct: 2,
+                explanation: "Enligt principen om kommunicerande kärl strävar vattnet efter att nå samma nivå. Vattenytan i tornet måste därför ligga högre än alla kranar."
+            },
+            {
+                q: "Hur skapas lyftkraften runt en flygplansvinge när planet susar fram genom luften?",
+                options: [
+                    "Luften strömmar snabbare över den kupade ovansidan vilket ger lägre tryck där än på undersidan.",
+                    "Vingen värmer upp luften ovanför så att det bildas ett vakuum.",
+                    "Luften strömmar långsammare över ovansidan vilket ger högt tryck uppåt.",
+                    "Flygplanets vingar fungerar som jättestora varmluftsballonger."
+                ],
+                correct: 0,
+                explanation: "När luften strömmar snabbare över vingens välvda ovansida sjunker lufttrycket där. Det högre trycket under vingen trycker då planet uppåt."
+            },
+            {
+                q: "I en ubåt som dyker ner till 200 meters djup utsätts skrovet för ett enormt tryck. Vad beror detta tryck främst på?",
+                options: [
+                    "Att vattnet blir kallare på djupet.",
+                    "Tyngden av allt vatten som ligger ovanför ubåten.",
+                    "Att fiskarna simmar in i skrovet.",
+                    "Att jordens magnetfält är starkare på havsbotten."
+                ],
+                correct: 1,
+                explanation: "Ju djupare ubåten dyker, desto högre vattenpelare ligger ovanför och pressar mot skrovet från alla håll."
+            }
+        ];
+
+        let quizOrder = [];
+        let quizIdx = 0;
+        let quizScore = 0;
+        let quizAnswered = false;
+
+        function restartQuiz() {
+            quizOrder = [...quizQuestionsData].sort(() => Math.random() - 0.5);
+            quizIdx = 0;
+            quizScore = 0;
+            document.getElementById('quiz-container').classList.remove('hidden');
+            document.getElementById('quiz-result').classList.add('hidden');
+            renderQuizQuestion();
+        }
+
+        function renderQuizQuestion() {
+            quizAnswered = false;
+            const qObj = quizOrder[quizIdx];
+            document.getElementById('quiz-q-num').innerText = quizIdx + 1;
+            document.getElementById('quiz-q-total').innerText = quizOrder.length;
+            document.getElementById('quiz-score').innerText = quizScore;
+            document.getElementById('quiz-question').innerText = qObj.q;
+
+            const optContainer = document.getElementById('quiz-options');
+            optContainer.innerHTML = '';
+
+            qObj.options.forEach((optText, i) => {
+                const btn = document.createElement('button');
+                btn.className = "w-full text-left p-4 rounded-xl border-2 border-slate-200 hover:border-blue-400 hover:bg-blue-50/50 font-medium text-sm sm:text-base transition-all flex items-center gap-3";
+                btn.innerHTML = `<span class="w-7 h-7 rounded-lg bg-slate-100 text-slate-700 font-bold text-xs flex items-center justify-center shrink-0">${String.fromCharCode(65 + i)}</span> <span>${optText}</span>`;
+                btn.onclick = () => selectQuizOption(i, btn);
+                optContainer.appendChild(btn);
+            });
+
+            document.getElementById('quiz-explanation').classList.add('hidden');
+            document.getElementById('quiz-next-btn').classList.add('hidden');
+        }
+
+        function selectQuizOption(selectedIdx, btnElement) {
+            if (quizAnswered) return;
+            quizAnswered = true;
+
+            const qObj = quizOrder[quizIdx];
+            const buttons = document.getElementById('quiz-options').querySelectorAll('button');
+            const expBox = document.getElementById('quiz-explanation');
+
+            buttons.forEach((b, idx) => {
+                b.disabled = true;
+                if (idx === qObj.correct) {
+                    b.className = "w-full text-left p-4 rounded-xl border-2 border-emerald-500 bg-emerald-50 text-emerald-950 font-semibold text-sm sm:text-base flex items-center gap-3";
+                } else if (idx === selectedIdx) {
+                    b.className = "w-full text-left p-4 rounded-xl border-2 border-red-400 bg-red-50 text-red-950 font-medium text-sm sm:text-base flex items-center gap-3";
+                } else {
+                    b.className = "w-full text-left p-4 rounded-xl border-2 border-slate-100 opacity-60 text-sm sm:text-base flex items-center gap-3";
+                }
+            });
+
+            if (selectedIdx === qObj.correct) {
+                quizScore++;
+                document.getElementById('quiz-score').innerText = quizScore;
+                expBox.className = "p-4 rounded-xl text-sm leading-relaxed bg-emerald-100 text-emerald-900 border border-emerald-300";
+                expBox.innerHTML = `<strong><i class="fa-solid fa-circle-check mr-1"></i> Rätt svar!</strong><br>${qObj.explanation}`;
+            } else {
+                expBox.className = "p-4 rounded-xl text-sm leading-relaxed bg-amber-100 text-amber-950 border border-amber-300";
+                expBox.innerHTML = `<strong><i class="fa-solid fa-circle-info mr-1"></i> Inte riktigt rätt.</strong><br>${qObj.explanation}`;
+            }
+
+            expBox.classList.remove('hidden');
+            document.getElementById('quiz-next-btn').classList.remove('hidden');
+        }
+
+        function nextQuizQuestion() {
+            quizIdx++;
+            if (quizIdx < quizOrder.length) {
+                renderQuizQuestion();
+            } else {
+                document.getElementById('quiz-container').classList.add('hidden');
+                document.getElementById('quiz-result').classList.remove('hidden');
+                document.getElementById('quiz-final-score').innerText = quizScore;
+                document.getElementById('quiz-final-total').innerText = quizOrder.length;
+
+                const fb = document.getElementById('quiz-final-feedback');
+                if (quizScore >= 9) fb.innerText = "Grymt jobbat! Du har superkoll på tryck och är väl förberedd inför provet.";
+                else if (quizScore >= 6) fb.innerText = "Bra jobbat! Kika gärna på förklaringarna till frågorna du missade och testa en gång till.";
+                else fb.innerText = "Bra träning! Läs igenom faktasidan och testa simuleringarna innan du kör quizet igen.";
+            }
+        }
+
+        // =========================================================
+        // 5. ÖVNINGSPROV (HELT NYA FRÅGOR BASERADE PÅ PROVMÅLEN)
+        // =========================================================
+        const examPart1Data = [
+            {
+                id: "ep1_1",
+                q: "1. Väderprognosen på TV visar att ett kraftigt högtryck drar in över Sverige. Vilket värde på lufttrycket stämmer bäst in på detta väderläge?",
+                opts: ["985 hPa", "1 013 Pa", "1 032 hPa", "100 hPa"],
+                correct: 2
+            },
+            {
+                id: "ep1_2",
+                q: "2. En person går över en frusen sjö där isen är tunn och lägger sig platt ner på mage när det börjar knaka. Varför minskar risken att gå igenom isen?",
+                opts: [
+                    "Personens kroppsvikt (tyngdkraften) minskar när man ligger ner.",
+                    "Tyngden fördelas över en mycket större yta så att trycket mot isen blir lägre.",
+                    "Isen blir varmare och starkare av kroppsvärmen.",
+                    "Lufttrycket under isen ökar när man lägger sig ner."
+                ],
+                correct: 1
+            },
+            {
+                id: "ep1_3",
+                q: "3. En tom PET-flaska skruvas igen med korken på toppen av ett 3 000 meter högt berg och tas sedan med ner till stranden vid havet. Vad händer med flaskan?",
+                opts: [
+                    "Den trycks ihop och blir skrynklig eftersom det omgivande lufttrycket vid havet är högre.",
+                    "Den exploderar eftersom trycket inuti är för högt.",
+                    "Den sväller upp till dubbel storlek.",
+                    "Den förändras inte alls."
+                ],
+                correct: 0
+            },
+            {
+                id: "ep1_4",
+                q: "4. Vad mäter man med en barometer?",
+                opts: [
+                    "Vattentrycket på havets botten.",
+                    "Trycket inuti ett cykeldäck.",
+                    "Det omgivande lufttrycket i atmosfären.",
+                    "Hur många Newton en tyngd väger."
+                ],
+                correct: 2
+            },
+            {
+                id: "ep1_5",
+                q: "5. En badboll trycks ner helt under vattenytan i en pool och släpps sedan. Varför skjuter bollen upp som en raket mot ytan?",
+                opts: [
+                    "Vattnets lyftkraft på bollen är mycket större än badbollens egen tyngd.",
+                    "Badbollen saknar massa.",
+                    "Vattentrycket verkar enbart rakt uppåt i en pool.",
+                    "Luftmolekylerna i bollen dras mot solen."
+                ],
+                correct: 0
+            }
+        ];
+
+        const examPart2Data = [
+            { id: "ep2_1", desc: "Ett helt lufttomt utrymme där inga molekyler krockar.", answer: "Vakuum" },
+            { id: "ep2_2", desc: "Enheten 1 Newton per kvadratmeter (1 N/m²).", answer: "Pascal (Pa)" },
+            { id: "ep2_3", desc: "Tryck som är högre än det omgivande lufttrycket, t.ex. i en fotboll.", answer: "Övertryck" },
+            { id: "ep2_4", desc: "Gör att vätskenivån blir lika hög i alla ihopkopplade rör.", answer: "Kommunicerande kärl" },
+            { id: "ep2_5", desc: "Lyftkraften är lika stor som tyngden av den undanträngda vätskan.", answer: "Archimedes princip" },
+            { id: "ep2_6", desc: "Instrument som mäter trycket inuti en sluten behållare eller ett däck.", answer: "Manometer" }
+        ];
+        const examPart2Choices = ["Vakuum", "Pascal (Pa)", "Övertryck", "Kommunicerande kärl", "Archimedes princip", "Manometer", "Atmosfär", "Barometer"];
+
+        const examPart3Data = [
+            {
+                id: "ep3_1",
+                title: "1. Tomatsallad med slö kniv (2 poäng)",
+                prompt: "Förklara med fysikaliska begrepp varför det är mycket svårare att skära igenom skalet på en tomat med en slö kniv än med en nyslipad vass kniv, även om du trycker lika hårt.",
+                maxPts: 2,
+                modelAnswer: "Tryck beror på både kraft och area (tryck = kraft / yta). En slö kniv har en bredare/större yta (egg) än en vass kniv. När samma kraft fördelas på en större yta blir trycket mot tomatskalet för lågt för att skära igenom det.",
+                keywords: ["Använt begreppen kraft och yta/area", "Förklarat att större yta ger lägre tryck (eller liten yta = högt tryck)"]
+            },
+            {
+                id: "ep3_2",
+                title: "2. Den uppochnedvända muggen med vatten (2 poäng)",
+                prompt: "Om du fyller ett glas med vatten, lägger ett plastlock/vykort över öppningen och vänder glaset upp och ner rinner vattnet inte ut. Förklara vilken kraft som håller fast locket och varför.",
+                maxPts: 2,
+                modelAnswer: "Det är det omgivande lufttrycket underifrån som pressar locket uppåt mot glaset. Lufttrycket utifrån är starkare än tyngden av vattnet inuti glaset.",
+                keywords: ["Nämnt att det omgivande lufttrycket trycker underifrån/uppåt", "Jämfört lufttrycket med vattnets tyngd inuti glaset"]
+            },
+            {
+                id: "ep3_3",
+                title: "3. Kinas rislyktor / Varmluftsballong (2,5 poäng)",
+                prompt: "När luften inuti en varmluftsballong värms upp med en brännare börjar ballongen sväva uppåt. Förklara vad som händer med luftmolekylerna och luftens densitet inuti ballongen, samt varför en lyftkraft uppstår.",
+                maxPts: 2.5,
+                modelAnswer: "När luften värms upp rör sig luftmolekylerna snabbare och tar mer plats (luften utvidgar sig och en del strömmar ut). Då blir det färre molekyler per volymenhet, vilket betyder att den varma luften får lägre densitet än den kalla luften utanför. Den tyngre, tätare kalla luften runt omkring trycker då upp ballongen med en lyftkraft (Archimedes princip).",
+                keywords: ["Molekylerna rör sig snabbare och sprider ut sig", "Varm luft får lägre densitet än kall luft", "Lyftkraft uppstår eftersom den omgivande kalla luften är tyngre/tätare"]
+            },
+            {
+                id: "ep3_4",
+                title: "4. Sugproppen i badrummet (2,5 poäng)",
+                prompt: "Du trycker fast en sugpropp på en slät kakelvägg så att den sitter stenhårt. Förklara vad du gör med luften bakom sugproppen när du trycker till, och vad det egentligen är som håller fast den på väggen.",
+                maxPts: 2.5,
+                modelAnswer: "När man trycker in sugproppen pressas luften ut under den så att det bildas ett undertryck (nästan vakuum) mellan sugproppen och kaklet. Eftersom det inte finns luft bakom som trycker utåt, pressar det starka omgivande lufttrycket från rummet mot sugproppens utsida och håller fast den.",
+                keywords: ["Luften pressas ut så att ett undertryck/vakuum bildas", "Det omgivande lufttrycket utifrån trycker fast sugproppen mot väggen"]
+            }
+        ];
+
+        function initExam() {
+            // Rendera Del 1
+            const p1Div = document.getElementById('exam-part1');
+            p1Div.innerHTML = examPart1Data.map((item, qIdx) => `
+                <div class="p-4 rounded-xl border border-slate-200 bg-slate-50/50 space-y-2.5" id="box-${item.id}">
+                    <div class="font-bold text-slate-900 text-sm sm:text-base">${item.q}</div>
+                    <div class="space-y-1.5">
+                        ${item.opts.map((opt, oIdx) => `
+                            <label class="flex items-center gap-2.5 p-2 rounded-lg hover:bg-white cursor-pointer text-sm">
+                                <input type="radio" name="${item.id}" value="${oIdx}" class="accent-blue-600 w-4 h-4">
+                                <span>${opt}</span>
+                            </label>
+                        `).join('')}
+                    </div>
+                    <div id="fb-${item.id}" class="text-xs font-bold hidden pt-1"></div>
+                </div>
+            `).join('');
+
+            // Rendera Del 2
+            const p2Div = document.getElementById('exam-part2');
+            p2Div.innerHTML = examPart2Data.map(item => `
+                <div class="p-4 rounded-xl border border-slate-200 bg-slate-50/50 flex flex-col justify-between gap-2" id="box-${item.id}">
+                    <p class="text-sm text-slate-800 font-medium">${item.desc}</p>
+                    <select id="sel-${item.id}" class="w-full px-3 py-2 rounded-lg border border-slate-300 bg-white text-sm font-semibold text-slate-900">
+                        <option value="">-- Välj begrepp --</option>
+                        ${examPart2Choices.map(c => `<option value="${c}">${c}</option>`).join('')}
+                    </select>
+                    <div id="fb-${item.id}" class="text-xs font-bold hidden"></div>
+                </div>
+            `).join('');
+
+            // Rendera Del 3
+            const p3Div = document.getElementById('exam-part3');
+            p3Div.innerHTML = examPart3Data.map(item => `
+                <div class="p-5 rounded-xl border border-slate-200 bg-slate-50/50 space-y-3">
+                    <div class="font-bold text-slate-900 text-base">${item.title}</div>
+                    <p class="text-sm text-slate-700 leading-relaxed">${item.prompt}</p>
+                    <textarea id="txt-${item.id}" rows="3" placeholder="Skriv ditt fysikaliska resonemang här..." class="w-full p-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 bg-white"></textarea>
+                    <div>
+                        <button type="button" onclick="toggleSelfCheck('${item.id}')" class="px-4 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition-colors">
+                            <i class="fa-solid fa-eye mr-1"></i> Visa facit & checklista
+                        </button>
+                    </div>
+                    <div id="check-${item.id}" class="hidden p-4 rounded-xl bg-emerald-50 border border-emerald-200 space-y-2.5 text-sm">
+                        <div class="font-bold text-emerald-950">Exempelsvar (Facit):</div>
+                        <p class="text-emerald-900 text-xs leading-relaxed">${item.modelAnswer}</p>
+                        <div class="font-bold text-emerald-950 text-xs pt-1">Bocka i det du fick med i ditt svar för att räkna dina poäng:</div>
+                        <div class="space-y-1">
+                            ${item.keywords.map((kw, kIdx) => `
+                                <label class="flex items-center gap-2 text-xs text-emerald-950 cursor-pointer">
+                                    <input type="checkbox" class="self-check-${item.id} accent-emerald-600 w-4 h-4" onchange="updateSelfScore()">
+                                    <span>${kw}</span>
+                                </label>
+                            `).join('')}
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function toggleSelfCheck(id) {
+            const box = document.getElementById('check-' + id);
+            box.classList.toggle('hidden');
+        }
+
+        function updateSelfScore() {
+            // Uppdaterar poängvisning live om eleven redan klickat på rätta
+            if (!document.getElementById('exam-result-banner').classList.contains('hidden')) {
+                gradeExam();
+            }
+        }
+
+        function gradeExam() {
+            let totalScore = 0;
+
+            // Rätta Del 1 (5p)
+            examPart1Data.forEach(item => {
+                const selected = document.querySelector(`input[name="${item.id}"]:checked`);
+                const fb = document.getElementById(`fb-${item.id}`);
+                fb.classList.remove('hidden');
+                if (selected && parseInt(selected.value) === item.correct) {
+                    totalScore += 1;
+                    fb.innerText = "✓ Rätt (1p)";
+                    fb.className = "text-xs font-bold text-emerald-700 pt-1";
+                } else {
+                    fb.innerText = `✗ Fel. Rätt svar: ${item.opts[item.correct]}`;
+                    fb.className = "text-xs font-bold text-red-600 pt-1";
+                }
+            });
+
+            // Rätta Del 2 (6p)
+            examPart2Data.forEach(item => {
+                const val = document.getElementById(`sel-${item.id}`).value;
+                const fb = document.getElementById(`fb-${item.id}`);
+                fb.classList.remove('hidden');
+                if (val === item.answer) {
+                    totalScore += 1;
+                    fb.innerText = "✓ Rätt (1p)";
+                    fb.className = "text-xs font-bold text-emerald-700";
+                } else {
+                    fb.innerText = `✗ Fel. Rätt begrepp: ${item.answer}`;
+                    fb.className = "text-xs font-bold text-red-600";
+                }
+            });
+
+            // Summera Del 3 från självrättnings-checkboxar (9p)
+            examPart3Data.forEach(item => {
+                const checks = document.querySelectorAll(`.self-check-${item.id}`);
+                let checkedCount = 0;
+                checks.forEach(c => { if (c.checked) checkedCount++; });
+                const earned = (checkedCount / checks.length) * item.maxPts;
+                totalScore += earned;
+            });
+
+            // Avrunda snyggt (t.ex. 16.5)
+            const finalScore = Math.round(totalScore * 10) / 10;
+            document.getElementById('exam-total-score').innerText = finalScore;
+
+            const banner = document.getElementById('exam-result-banner');
+            banner.classList.remove('hidden');
+            document.getElementById('exam-grade-title').innerText = `Ditt resultat: ${finalScore} av 20 poäng!`;
+
+            const msg = document.getElementById('exam-grade-msg');
+            if (finalScore >= 17) {
+                msg.innerText = "Fantastiskt! Du behärskar både begreppen och de fysikaliska resonemangen på en mycket hög nivå.";
+            } else if (finalScore >= 12) {
+                msg.innerText = "Bra jobbat! Du har god koll på grunderna. Se till att du även öppnar och självrättar alla frågor i Del 3.";
+            } else {
+                msg.innerText = "Bra början! Gå igenom felen ovan, öppna checklistorna i Del 3 och öva gärna mer på Flashcards och Simuleringar.";
+            }
+        }
+
+        function resetExam() {
+            initExam();
+            document.getElementById('exam-total-score').innerText = '0';
+            document.getElementById('exam-result-banner').classList.add('hidden');
+        }
+
+        // --- INITIERING VID SIDLADDNING ---
+        window.onload = function() {
+            renderCard();
+            restartQuiz();
+            initExam();
+            convertUnits();
+        };
+
+        // Anpassa canvas vid ändrad skärmstorlek
+        window.addEventListener('resize', () => {
+            if (!document.getElementById('tab-labb').classList.contains('hidden')) {
+                updateSolidSim();
+                updateLiquidSim();
+            }
+        });
+    </script>
+</body>
+</html>
