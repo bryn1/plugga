@@ -1,0 +1,923 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vinklar – Interaktiv Matematik (X 3.3)</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome för ikoner -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+            color: #0f172a;
+        }
+        /* Anpassad styling för range-sliders */
+        input[type="range"] {
+            -webkit-appearance: none;
+            appearance: none;
+            background: transparent;
+            cursor: pointer;
+        }
+        input[type="range"]::-webkit-slider-runnable-track {
+            height: 8px;
+            border-radius: 999px;
+        }
+        input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            height: 22px;
+            width: 22px;
+            border-radius: 50%;
+            background: #ffffff;
+            border: 3px solid currentColor;
+            margin-top: -7px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+            transition: transform 0.15s ease;
+        }
+        input[type="range"]::-webkit-slider-thumb:hover {
+            transform: scale(1.15);
+        }
+        .slider-purple::-webkit-slider-runnable-track { background: #ddd6fe; }
+        .slider-purple { color: #7c3aed; }
+
+        .slider-amber::-webkit-slider-runnable-track { background: #fde68a; }
+        .slider-amber { color: #d97706; }
+
+        /* Rutnät i bakgrunden */
+        .grid-bg {
+            background-size: 20px 20px;
+            background-image: 
+                linear-gradient(to right, rgba(148, 163, 184, 0.15) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(148, 163, 184, 0.15) 1px, transparent 1px);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <!-- Header -->
+    <header class="bg-white border-b border-slate-200 sticky top-0 z-30 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-violet-600 text-white flex items-center justify-center text-xl font-bold shadow-md">
+                    <i class="fa-solid fa-compass-drafting"></i>
+                </div>
+                <div>
+                    <h1 class="text-xl font-bold text-slate-900 leading-tight">Vinklar & Vinkelräkning</h1>
+                    <p class="text-xs text-slate-500 font-medium">Baserat på Matematik XYZ (X 3.3)</p>
+                </div>
+            </div>
+            
+            <!-- Grundreglerna alltid synliga i headern -->
+            <div class="bg-slate-900 text-white px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold flex flex-wrap items-center gap-3 shadow-sm">
+                <span><span class="text-emerald-400">Rät:</span> 90°</span>
+                <span class="text-slate-600">•</span>
+                <span><span class="text-blue-400">Rak:</span> 180°</span>
+                <span class="text-slate-600">•</span>
+                <span><span class="text-amber-400">Helt varv:</span> 360°</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Huvudinnehåll -->
+    <main class="flex-grow max-w-6xl w-full mx-auto px-4 sm:px-6 py-8 space-y-8">
+
+        <!-- Introduktion & De 5 vinkeltyperna -->
+        <section class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm space-y-5">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+                <div class="space-y-1.5 max-w-3xl">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-violet-100 text-violet-800 text-xs font-bold uppercase tracking-wider">
+                        <i class="fa-solid fa-shapes"></i> Vad är en vinkel?
+                    </div>
+                    <h2 class="text-xl font-bold text-slate-800">Vinkelben, vinkelspets och grader (°)</h2>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        En vinkel bildas när två strålar (<strong>vinkelben</strong>) möts i en gemensam punkt (<strong>vinkelspets</strong>). Vinkeln mäter hur stor öppningen är mellan benen i enheten <strong>grader (°)</strong> – inte hur långa vinkelbenen är! Ett helt varv är alltid <strong>360°</strong>.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Snabböversikt över de 5 vinkeltyperna (klickbara för att visa i utforskaren) -->
+            <div class="grid grid-cols-2 sm:grid-cols-5 gap-3 pt-1">
+                <button onclick="setExplorerAngle(45)" class="text-left p-3.5 rounded-xl bg-sky-50/80 hover:bg-sky-100/80 border border-sky-200 transition-all group">
+                    <div class="text-xs font-bold text-sky-700 uppercase">1. Spetsig vinkel</div>
+                    <div class="text-base font-extrabold text-slate-900 mt-0.5">0° – 89°</div>
+                    <div class="text-xs text-slate-600 mt-1">Mindre än 90° <span class="text-sky-600 font-semibold group-hover:underline">Testa →</span></div>
+                </button>
+
+                <button onclick="setExplorerAngle(90)" class="text-left p-3.5 rounded-xl bg-emerald-50/80 hover:bg-emerald-100/80 border border-emerald-200 transition-all group">
+                    <div class="text-xs font-bold text-emerald-700 uppercase">2. Rät vinkel</div>
+                    <div class="text-base font-extrabold text-slate-900 mt-0.5">Exakt 90°</div>
+                    <div class="text-xs text-slate-600 mt-1">Ett hörn (kvadrat) <span class="text-emerald-600 font-semibold group-hover:underline">Testa →</span></div>
+                </button>
+
+                <button onclick="setExplorerAngle(135)" class="text-left p-3.5 rounded-xl bg-amber-50/80 hover:bg-amber-100/80 border border-amber-200 transition-all group">
+                    <div class="text-xs font-bold text-amber-700 uppercase">3. Trubbig vinkel</div>
+                    <div class="text-base font-extrabold text-slate-900 mt-0.5">91° – 179°</div>
+                    <div class="text-xs text-slate-600 mt-1">Mellan 90° och 180° <span class="text-amber-600 font-semibold group-hover:underline">Testa →</span></div>
+                </button>
+
+                <button onclick="setExplorerAngle(180)" class="text-left p-3.5 rounded-xl bg-indigo-50/80 hover:bg-indigo-100/80 border border-indigo-200 transition-all group">
+                    <div class="text-xs font-bold text-indigo-700 uppercase">4. Rak vinkel</div>
+                    <div class="text-base font-extrabold text-slate-900 mt-0.5">Exakt 180°</div>
+                    <div class="text-xs text-slate-600 mt-1">Ett halvt varv <span class="text-indigo-600 font-semibold group-hover:underline">Testa →</span></div>
+                </button>
+
+                <button onclick="setExplorerAngle(270)" class="col-span-2 sm:col-span-1 text-left p-3.5 rounded-xl bg-rose-50/80 hover:bg-rose-100/80 border border-rose-200 transition-all group">
+                    <div class="text-xs font-bold text-rose-700 uppercase">5. Konvex / &gt;180°</div>
+                    <div class="text-base font-extrabold text-slate-900 mt-0.5">181° – 359°</div>
+                    <div class="text-xs text-slate-600 mt-1">Större än ett halvt varv <span class="text-rose-600 font-semibold group-hover:underline">Testa →</span></div>
+                </button>
+            </div>
+        </section>
+
+        <!-- SEKTION 1: INTERAKTIV VINKEL- & GRADSKIVE-UTFORSKARE -->
+        <section class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+            <div class="p-6 border-b border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                    <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2">
+                        <i class="fa-solid fa-sliders text-violet-600"></i>
+                        1. Interaktiv Vinkelutforskare & Gradskiva
+                    </h2>
+                    <p class="text-sm text-slate-500">Dra i reglaget eller rotera hela vinkeln för att se hur man mäter och klassificerar vinklar.</p>
+                </div>
+
+                <!-- Knappar för att visa/dölja gradskiva och rotera -->
+                <div class="flex flex-wrap items-center gap-2">
+                    <button id="btnToggleProtractor" onclick="toggleProtractor()" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-violet-100 text-violet-800 border border-violet-200 hover:bg-violet-200 transition-colors flex items-center gap-1.5">
+                        <i class="fa-solid fa-ruler-combined"></i> <span id="protractorBtnText">Dölj gradskiva</span>
+                    </button>
+                    <button onclick="resetBaseRotation()" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-colors">
+                        Nollställ lutning
+                    </button>
+                </div>
+            </div>
+
+            <div class="p-6 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                
+                <!-- Vänster kolumn: Reglage -->
+                <div class="lg:col-span-5 space-y-5">
+                    
+                    <!-- Reglage 1: Vinkelns storlek -->
+                    <div class="bg-violet-50/70 p-5 rounded-2xl border border-violet-100 space-y-3">
+                        <div class="flex justify-between items-center">
+                            <label for="sliderAngle" class="font-bold text-violet-950 flex items-center gap-2">
+                                <i class="fa-solid fa-angle-up text-violet-600"></i> Vinkelns storlek
+                            </label>
+                            <span id="valAngleDisplay" class="px-3.5 py-1 bg-violet-600 text-white font-extrabold rounded-lg text-base">
+                                60°
+                            </span>
+                        </div>
+                        <input type="range" id="sliderAngle" min="5" max="355" value="60" step="1" class="w-full slider-purple" oninput="updateAngleExplorer()">
+                        <div class="flex justify-between text-xs text-violet-700/80 font-medium">
+                            <span>5°</span>
+                            <span>90° (Rät)</span>
+                            <span>180° (Rak)</span>
+                            <span>355°</span>
+                        </div>
+                        <!-- Snabbval -->
+                        <div class="flex flex-wrap gap-1.5 pt-1">
+                            <button onclick="setExplorerAngle(30)" class="px-2.5 py-1 bg-white hover:bg-violet-100 text-violet-800 border border-violet-200 rounded-md text-xs font-semibold">30°</button>
+                            <button onclick="setExplorerAngle(45)" class="px-2.5 py-1 bg-white hover:bg-violet-100 text-violet-800 border border-violet-200 rounded-md text-xs font-semibold">45°</button>
+                            <button onclick="setExplorerAngle(90)" class="px-2.5 py-1 bg-white hover:bg-violet-100 text-violet-800 border border-violet-200 rounded-md text-xs font-semibold">90°</button>
+                            <button onclick="setExplorerAngle(120)" class="px-2.5 py-1 bg-white hover:bg-violet-100 text-violet-800 border border-violet-200 rounded-md text-xs font-semibold">120°</button>
+                            <button onclick="setExplorerAngle(180)" class="px-2.5 py-1 bg-white hover:bg-violet-100 text-violet-800 border border-violet-200 rounded-md text-xs font-semibold">180°</button>
+                            <button onclick="setExplorerAngle(240)" class="px-2.5 py-1 bg-white hover:bg-violet-100 text-violet-800 border border-violet-200 rounded-md text-xs font-semibold">240°</button>
+                        </div>
+                    </div>
+
+                    <!-- Reglage 2: Rotera hela vinkeln (lutning) -->
+                    <div class="bg-amber-50/70 p-5 rounded-2xl border border-amber-100 space-y-3">
+                        <div class="flex justify-between items-center">
+                            <label for="sliderRotation" class="font-bold text-amber-950 flex items-center gap-2">
+                                <i class="fa-solid fa-rotate text-amber-600"></i> Vrid hela vinkeln (Lutning)
+                            </label>
+                            <span id="valRotationDisplay" class="px-3 py-1 bg-amber-600 text-white font-bold rounded-lg text-sm">
+                                0°
+                            </span>
+                        </div>
+                        <input type="range" id="sliderRotation" min="0" max="360" value="0" step="5" class="w-full slider-amber" oninput="updateAngleExplorer()">
+                        <p class="text-xs text-amber-800/80">
+                            Tips: Även om vinkeln vrids ändras inte antalet grader!
+                        </p>
+                    </div>
+
+                    <!-- Resultatruta för Klassificering -->
+                    <div class="bg-slate-900 text-white p-5 rounded-2xl shadow-md space-y-2.5">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Vinkeltyp</span>
+                            <span id="angleFractionBadge" class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-violet-500/20 text-violet-300 border border-violet-500/30">
+                                1/6 varv
+                            </span>
+                        </div>
+                        <div class="text-2xl font-extrabold tracking-tight text-center py-2 bg-slate-800/80 rounded-xl border border-slate-700" id="angleTypeResult">
+                            Spetsig vinkel
+                        </div>
+                        <p class="text-xs text-slate-300 text-center leading-relaxed" id="angleTypeExplanation">
+                            Vinkeln är 60°, vilket är mindre än en rät vinkel (90°).
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Höger kolumn: Visuell SVG Gradskiva och Vinkel -->
+                <div class="lg:col-span-7 bg-slate-50 rounded-2xl border border-slate-200 p-4 sm:p-6 grid-bg flex flex-col items-center justify-between min-h-[380px]">
+                    <div class="w-full flex justify-between items-center text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">
+                        <span>Visuell gradskiva</span>
+                        <span class="text-slate-700 bg-white px-2.5 py-1 rounded-lg border border-slate-200">Komplement till 360°: <strong id="remainingCircleText" class="text-violet-600">300°</strong></span>
+                    </div>
+
+                    <!-- SVG Canvas -->
+                    <div class="w-full max-w-[380px] aspect-square flex items-center justify-center my-auto">
+                        <svg id="angleSvg" viewBox="-160 -160 320 320" class="w-full h-full overflow-visible select-none">
+                            <!-- Bakgrundscirkel -->
+                            <circle cx="0" cy="0" r="130" fill="#ffffff" stroke="#e2e8f0" stroke-width="2" />
+                            
+                            <!-- Gradskiva-grupp (kan döljas) -->
+                            <g id="protractorGroup"></g>
+
+                            <!-- Vinkel-grupp (roteras enligt lutningsreglaget) -->
+                            <g id="angleDrawingGroup">
+                                <!-- Fylld vinkelsektor -->
+                                <path id="angleSector" d="" fill="rgba(124, 58, 237, 0.2)" />
+                                <!-- Vinkelbåge eller rät-vinkel-kvadrat -->
+                                <path id="angleArc" d="" fill="none" stroke="#7c3aed" stroke-width="2.5" />
+                                
+                                <!-- Vinkelben 1 (Baslinje) -->
+                                <line x1="0" y1="0" x2="125" y2="0" stroke="#0f172a" stroke-width="3.5" stroke-linecap="round" />
+                                <polygon points="130,0 120,-5 120,5" fill="#0f172a" />
+
+                                <!-- Vinkelben 2 (Rörligt ben) -->
+                                <g id="movingRayGroup">
+                                    <line x1="0" y1="0" x2="125" y2="0" stroke="#7c3aed" stroke-width="3.5" stroke-linecap="round" />
+                                    <polygon points="130,0 120,-5 120,5" fill="#7c3aed" />
+                                </g>
+
+                                <!-- Vinkelspets (Mittpunkt) -->
+                                <circle cx="0" cy="0" r="5.5" fill="#ffffff" stroke="#0f172a" stroke-width="3" />
+                            </g>
+
+                            <!-- Gradtal i mitten/nära bågen -->
+                            <g id="angleLabelGroup">
+                                <rect x="-26" y="-14" width="52" height="24" rx="6" fill="#1e293b" />
+                                <text id="svgAngleText" x="0" y="3" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="800">60°</text>
+                            </g>
+                        </svg>
+                    </div>
+
+                    <div class="w-full mt-2 pt-2.5 border-t border-slate-200/80 text-xs text-slate-600 flex items-center justify-between gap-2">
+                        <span><i class="fa-solid fa-circle-info text-violet-600 mr-1"></i> Lägg gradskivans mittpunkt i <strong>vinkelspetsen</strong> och noll-linjen längs ett <strong>vinkelben</strong>.</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SEKTION 2: KALKYLATOR FÖR VINKELSAMBAND (X 3.3) -->
+        <section class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+            <div class="p-6 border-b border-slate-100">
+                <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2">
+                    <i class="fa-solid fa-calculator text-indigo-600"></i>
+                    2. Räkna med vinklar (Steg-för-steg)
+                </h2>
+                <p class="text-sm text-slate-500 mt-1">Välj ett vinkelsamband nedan för att räkna ut den okända vinkeln <strong>v</strong> och se förklaringen.</p>
+            </div>
+
+            <!-- Flikar för de 4 vinkelsambanden från genomgången -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border-b border-slate-200 bg-slate-50">
+                <button onclick="switchAngleCalcTab('right')" id="atab-right" class="p-4 text-xs sm:text-sm font-bold border-b-2 border-indigo-600 bg-white text-indigo-600 flex items-center justify-center gap-2 transition-colors">
+                    <span class="w-5 h-5 rounded-full bg-indigo-100 text-indigo-700 flex items-center justify-center text-xs">A</span>
+                    Rät vinkel (90°)
+                </button>
+                <button onclick="switchAngleCalcTab('straight')" id="atab-straight" class="p-4 text-xs sm:text-sm font-bold border-b-2 border-transparent text-slate-600 hover:text-slate-900 flex items-center justify-center gap-2 transition-colors">
+                    <span class="w-5 h-5 rounded-full bg-slate-200 text-slate-700 flex items-center justify-center text-xs">B</span>
+                    Sidovinklar (180°)
+                </button>
+                <button onclick="switchAngleCalcTab('full')" id="atab-full" class="p-4 text-xs sm:text-sm font-bold border-b-2 border-transparent text-slate-600 hover:text-slate-900 flex items-center justify-center gap-2 transition-colors">
+                    <span class="w-5 h-5 rounded-full bg-slate-200 text-slate-700 flex items-center justify-center text-xs">C</span>
+                    Helt varv (360°)
+                </button>
+                <button onclick="switchAngleCalcTab('vertical')" id="atab-vertical" class="p-4 text-xs sm:text-sm font-bold border-b-2 border-transparent text-slate-600 hover:text-slate-900 flex items-center justify-center gap-2 transition-colors">
+                    <span class="w-5 h-5 rounded-full bg-slate-200 text-slate-700 flex items-center justify-center text-xs">D</span>
+                    Korsande linjer (Vertikal)
+                </button>
+            </div>
+
+            <div class="p-6">
+                
+                <!-- FLIK A: KOMPLEMENTVINKLAR (90°) -->
+                <div id="apanel-right" class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <h3 class="font-bold text-slate-800">Två vinklar bildar tillsammans ett rät hörn (90°):</h3>
+                        </div>
+
+                        <!-- Liten illustration av rät vinkel uppdelad i två -->
+                        <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 flex items-center justify-center">
+                            <svg viewBox="0 0 220 130" class="w-56 h-32">
+                                <!-- Rät vinkel hörn -->
+                                <line x1="40" y1="110" x2="180" y2="110" stroke="#0f172a" stroke-width="3" stroke-linecap="round" />
+                                <line x1="40" y1="110" x2="40" y2="15" stroke="#0f172a" stroke-width="3" stroke-linecap="round" />
+                                <!-- Rät vinkel kvadrat -->
+                                <polyline points="40,94 56,94 56,110" fill="none" stroke="#10b981" stroke-width="2" />
+                                <!-- Delande stråle -->
+                                <line id="calcA_ray" x1="40" y1="110" x2="150" y2="45" stroke="#4f46e5" stroke-width="3" stroke-linecap="round" />
+                                <text x="115" y="98" fill="#0f172a" font-size="13" font-weight="700" id="calcA_svgKnown">35°</text>
+                                <text x="65" y="55" fill="#4f46e5" font-size="14" font-weight="800">v = ?</text>
+                            </svg>
+                        </div>
+
+                        <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 space-y-2">
+                            <label class="block text-xs font-bold uppercase text-indigo-700">Ange den kända vinkeln (mellan 1° och 89°)</label>
+                            <div class="flex items-center gap-2">
+                                <input type="number" id="calcA_angle" value="35" min="1" max="89" oninput="calculateAngleTabA()" class="w-full px-3 py-2 rounded-lg border border-slate-300 font-semibold focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                                <span class="font-bold text-slate-600 text-lg">°</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-indigo-50/60 rounded-2xl p-6 border border-indigo-100 space-y-4">
+                        <div class="text-xs font-bold uppercase tracking-wider text-indigo-700">Lösning steg för steg</div>
+                        <div id="calcA_angleSteps" class="space-y-2.5 text-sm text-slate-700"></div>
+                        <div class="bg-white p-4 rounded-xl border border-indigo-200 shadow-xs text-center">
+                            <div class="text-xs text-slate-500 font-semibold mb-1">SVAR (OKÄND VINKEL v)</div>
+                            <div id="calcA_angleResult" class="text-2xl font-extrabold text-indigo-700">v = 55°</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FLIK B: SIDOVINKLAR / RAK VINKEL (180°) -->
+                <div id="apanel-straight" class="hidden grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                    <div class="space-y-4">
+                        <h3 class="font-bold text-slate-800">Sidovinklar ligger längs en rak linje och är tillsammans 180°:</h3>
+
+                        <!-- Illustration av sidovinklar -->
+                        <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 flex items-center justify-center">
+                            <svg viewBox="0 0 260 120" class="w-64 h-28">
+                                <!-- Rak linje -->
+                                <line x1="20" y1="95" x2="240" y2="95" stroke="#0f172a" stroke-width="3" stroke-linecap="round" />
+                                <circle cx="130" cy="95" r="4" fill="#0f172a" />
+                                <!-- Sned stråle -->
+                                <line id="calcB_ray" x1="130" y1="95" x2="185" y2="30" stroke="#2563eb" stroke-width="3" stroke-linecap="round" />
+                                <text x="175" y="82" fill="#0f172a" font-size="13" font-weight="700" id="calcB_svgKnown">50°</text>
+                                <text x="75" y="75" fill="#2563eb" font-size="14" font-weight="800">v = ?</text>
+                            </svg>
+                        </div>
+
+                        <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 space-y-2">
+                            <label class="block text-xs font-bold uppercase text-blue-700">Ange den kända sidovinkeln (mellan 1° och 179°)</label>
+                            <div class="flex items-center gap-2">
+                                <input type="number" id="calcB_angle" value="50" min="1" max="179" oninput="calculateAngleTabB()" class="w-full px-3 py-2 rounded-lg border border-slate-300 font-semibold focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                <span class="font-bold text-slate-600 text-lg">°</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-blue-50/60 rounded-2xl p-6 border border-blue-100 space-y-4">
+                        <div class="text-xs font-bold uppercase tracking-wider text-blue-700">Lösning steg för steg</div>
+                        <div id="calcB_angleSteps" class="space-y-2.5 text-sm text-slate-700"></div>
+                        <div class="bg-white p-4 rounded-xl border border-blue-200 shadow-xs text-center">
+                            <div class="text-xs text-slate-500 font-semibold mb-1">SVAR (SIDOVINKELN v)</div>
+                            <div id="calcB_angleResult" class="text-2xl font-extrabold text-blue-700">v = 130°</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FLIK C: HELT VARV (360°) -->
+                <div id="apanel-full" class="hidden grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                    <div class="space-y-4">
+                        <h3 class="font-bold text-slate-800">Vinklar runt en punkt bildar ett helt varv (360°):</h3>
+
+                        <!-- Illustration av helt varv -->
+                        <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 flex items-center justify-center">
+                            <svg viewBox="0 0 220 130" class="w-56 h-32">
+                                <circle cx="110" cy="65" r="45" fill="none" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4,3" />
+                                <line x1="110" y1="65" x2="175" y2="65" stroke="#0f172a" stroke-width="2.5" />
+                                <line x1="110" y1="65" x2="85" y2="15" stroke="#0f172a" stroke-width="2.5" />
+                                <line x1="110" y1="65" x2="65" y2="105" stroke="#d97706" stroke-width="2.5" />
+                                <circle cx="110" cy="65" r="4" fill="#0f172a" />
+                                <text x="132" y="42" fill="#0f172a" font-size="11" font-weight="700" id="calcC_svgA">110°</text>
+                                <text x="65" y="58" fill="#0f172a" font-size="11" font-weight="700" id="calcC_svgB">130°</text>
+                                <text x="118" y="95" fill="#d97706" font-size="13" font-weight="800">v = ?</text>
+                            </svg>
+                        </div>
+
+                        <div class="grid grid-cols-2 gap-3">
+                            <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-200 space-y-1.5">
+                                <label class="block text-xs font-bold uppercase text-slate-600">Vinkel 1 (°)</label>
+                                <input type="number" id="calcC_angle1" value="110" min="1" max="358" oninput="calculateAngleTabC()" class="w-full px-3 py-2 rounded-lg border border-slate-300 font-semibold">
+                            </div>
+                            <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-200 space-y-1.5">
+                                <label class="block text-xs font-bold uppercase text-slate-600">Vinkel 2 (°)</label>
+                                <input type="number" id="calcC_angle2" value="130" min="0" max="358" oninput="calculateAngleTabC()" class="w-full px-3 py-2 rounded-lg border border-slate-300 font-semibold">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-amber-50/60 rounded-2xl p-6 border border-amber-100 space-y-4">
+                        <div class="text-xs font-bold uppercase tracking-wider text-amber-700">Lösning steg för steg</div>
+                        <div id="calcC_angleSteps" class="space-y-2.5 text-sm text-slate-700"></div>
+                        <div class="bg-white p-4 rounded-xl border border-amber-200 shadow-xs text-center">
+                            <div class="text-xs text-slate-500 font-semibold mb-1">SVAR (RESTERANDE VINKEL v)</div>
+                            <div id="calcC_angleResult" class="text-2xl font-extrabold text-amber-700">v = 120°</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FLIK D: VERTIKALVINKLAR (KORSANDE LINJER) -->
+                <div id="apanel-vertical" class="hidden grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                    <div class="space-y-4">
+                        <h3 class="font-bold text-slate-800">När två raka linjer korsar varandra bildas vertikalvinklar:</h3>
+
+                        <!-- Illustration av korsande linjer -->
+                        <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 flex items-center justify-center">
+                            <svg viewBox="0 0 240 130" class="w-60 h-32">
+                                <!-- Två korsande linjer -->
+                                <line x1="30" y1="105" x2="210" y2="25" stroke="#0f172a" stroke-width="2.5" stroke-linecap="round" />
+                                <line x1="30" y1="25" x2="210" y2="105" stroke="#0f172a" stroke-width="2.5" stroke-linecap="round" />
+                                <circle cx="120" cy="65" r="4" fill="#0f172a" />
+                                <!-- Etiketter -->
+                                <text x="58" y="70" fill="#0f172a" font-size="13" font-weight="800" id="calcD_svgKnown">48°</text>
+                                <text x="165" y="70" fill="#059669" font-size="13" font-weight="800">v</text>
+                                <text x="112" y="36" fill="#2563eb" font-size="13" font-weight="800">y</text>
+                                <text x="112" y="102" fill="#2563eb" font-size="13" font-weight="800">z</text>
+                            </svg>
+                        </div>
+
+                        <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 space-y-2">
+                            <label class="block text-xs font-bold uppercase text-emerald-700">Ange den kända vinkeln (mellan 1° och 179°)</label>
+                            <div class="flex items-center gap-2">
+                                <input type="number" id="calcD_angle" value="48" min="1" max="179" oninput="calculateAngleTabD()" class="w-full px-3 py-2 rounded-lg border border-slate-300 font-semibold focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                                <span class="font-bold text-slate-600 text-lg">°</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-emerald-50/60 rounded-2xl p-6 border border-emerald-100 space-y-4">
+                        <div class="text-xs font-bold uppercase tracking-wider text-emerald-700">Lösning steg för steg</div>
+                        <div id="calcD_angleSteps" class="space-y-2.5 text-sm text-slate-700"></div>
+                        <div class="bg-white p-4 rounded-xl border border-emerald-200 shadow-xs text-center">
+                            <div class="text-xs text-slate-500 font-semibold mb-1">SVAR (ALLA FYRA VINKLARNA)</div>
+                            <div id="calcD_angleResult" class="text-lg sm:text-xl font-extrabold text-emerald-700">v = 48° • y = 132° • z = 132°</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SEKTION 3: ÖVNINGSUPPGIFTER (TESTA DIG SJÄLV) -->
+        <section class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 space-y-6">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-100 pb-4">
+                <div>
+                    <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2">
+                        <i class="fa-solid fa-graduation-cap text-amber-500"></i>
+                        3. Testa dina kunskaper om vinklar
+                    </h2>
+                    <p class="text-sm text-slate-500">Träna på att namnge vinklar och räkna ut okända vinklar.</p>
+                </div>
+                <button onclick="generateQuizQuestion()" class="px-4 py-2 bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold rounded-xl transition-colors self-start sm:self-auto flex items-center gap-2">
+                    <i class="fa-solid fa-rotate"></i> Ny uppgift
+                </button>
+            </div>
+
+            <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 space-y-5">
+                <div class="flex items-center gap-2">
+                    <span id="quizCategory" class="px-3 py-1 bg-violet-100 text-violet-800 text-xs font-bold rounded-full">
+                        Vinkeltyper
+                    </span>
+                </div>
+
+                <p id="quizQuestionText" class="text-lg font-semibold text-slate-800 leading-relaxed">
+                    Vad kallas en vinkel som är 125°? (Skriv t.ex. spetsig, rät, trubbig eller rak)
+                </p>
+
+                <div class="flex flex-col sm:flex-row gap-3 max-w-md">
+                    <input type="text" id="quizUserInput" placeholder="Skriv ditt svar här..." class="w-full px-4 py-2.5 rounded-xl border border-slate-300 font-semibold focus:outline-none focus:ring-2 focus:ring-violet-500" onkeydown="if(event.key==='Enter') checkQuizAnswer()">
+                    <button onclick="checkQuizAnswer()" class="px-6 py-2.5 bg-violet-600 hover:bg-violet-700 text-white font-bold rounded-xl transition-colors whitespace-nowrap">
+                        Rätta svar
+                    </button>
+                </div>
+
+                <!-- Feedback-ruta -->
+                <div id="quizFeedback" class="hidden p-4 rounded-xl text-sm font-medium"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-slate-200 py-6 mt-12">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 text-center text-xs text-slate-500 space-y-1">
+            <p class="font-semibold text-slate-700">Interaktivt läromedel om Vinklar (Matematik XYZ X 3.3)</p>
+            <p>Spetsig (&lt;90°) • Rät (90°) • Trubbig (90°–180°) • Rak (180°) • Helt varv (360°)</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // ==========================================
+        // SEKTION 1: INTERAKTIV VINKEL- & GRADSKIVA
+        // ==========================================
+        let showProtractor = true;
+
+        function buildProtractor() {
+            const group = document.getElementById('protractorGroup');
+            let svgContent = '';
+
+            // Rita gradmarkeringar var 5:e grad och siffror var 30:e grad
+            for (let deg = 0; deg < 360; deg += 5) {
+                const rad = (-deg * Math.PI) / 180; // Moturs som en klassisk gradskiva
+                const isMajor = deg % 30 === 0;
+                const isMedium = deg % 10 === 0;
+                
+                const rOuter = 130;
+                const rInner = isMajor ? 116 : (isMedium ? 121 : 125);
+
+                const x1 = rOuter * Math.cos(rad);
+                const y1 = rOuter * Math.sin(rad);
+                const x2 = rInner * Math.cos(rad);
+                const y2 = rInner * Math.sin(rad);
+
+                svgContent += `<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="${isMajor ? '#475569' : '#94a3b8'}" stroke-width="${isMajor ? '1.8' : '1'}" />`;
+
+                if (isMajor) {
+                    const rText = 143;
+                    const tx = rText * Math.cos(rad);
+                    const ty = rText * Math.sin(rad) + 3.5;
+                    svgContent += `<text x="${tx.toFixed(1)}" y="${ty.toFixed(1)}" text-anchor="middle" font-size="10" font-weight="700" fill="#64748b">${deg}°</text>`;
+                }
+            }
+            group.innerHTML = svgContent;
+        }
+
+        function toggleProtractor() {
+            showProtractor = !showProtractor;
+            const group = document.getElementById('protractorGroup');
+            const btnText = document.getElementById('protractorBtnText');
+            if (showProtractor) {
+                group.classList.remove('hidden');
+                btnText.textContent = "Dölj gradskiva";
+            } else {
+                group.classList.add('hidden');
+                btnText.textContent = "Visa gradskiva";
+            }
+        }
+
+        function setExplorerAngle(deg) {
+            document.getElementById('sliderAngle').value = deg;
+            updateAngleExplorer();
+        }
+
+        function resetBaseRotation() {
+            document.getElementById('sliderRotation').value = 0;
+            updateAngleExplorer();
+        }
+
+        function updateAngleExplorer() {
+            const angle = parseInt(document.getElementById('sliderAngle').value);
+            const baseRot = parseInt(document.getElementById('sliderRotation').value);
+
+            // Uppdatera texter
+            document.getElementById('valAngleDisplay').textContent = `${angle}°`;
+            document.getElementById('valRotationDisplay').textContent = `${baseRot}°`;
+            document.getElementById('svgAngleText').textContent = `${angle}°`;
+            document.getElementById('remainingCircleText').textContent = `${360 - angle}°`;
+
+            // Klassificering & Förklaring
+            const typeResult = document.getElementById('angleTypeResult');
+            const typeExpl = document.getElementById('angleTypeExplanation');
+            const fractionBadge = document.getElementById('angleFractionBadge');
+
+            // Beräkna del av ett varv
+            const pct = Math.round((angle / 360) * 100);
+            fractionBadge.textContent = `${pct}% av ett varv`;
+
+            let colorHex = "#7c3aed"; // Lila standard
+            let fillRgba = "rgba(124, 58, 237, 0.18)";
+
+            if (angle < 90) {
+                typeResult.textContent = "Spetsig vinkel";
+                typeExpl.textContent = `Vinkeln är ${angle}°, vilket är större än 0° men mindre än en rät vinkel (90°).`;
+                colorHex = "#0284c7"; // Sky
+                fillRgba = "rgba(2, 132, 199, 0.18)";
+            } else if (angle === 90) {
+                typeResult.textContent = "Rät vinkel (90°)";
+                typeExpl.textContent = "Exakt 90° (ett kvarts varv). Markerad med en liten kvadrat i vinkelspetsen!";
+                colorHex = "#059669"; // Emerald
+                fillRgba = "rgba(5, 150, 105, 0.22)";
+            } else if (angle < 180) {
+                typeResult.textContent = "Trubbig vinkel";
+                typeExpl.textContent = `Vinkeln är ${angle}°, vilket är större än en rät vinkel (90°) men mindre än en rak vinkel (180°).`;
+                colorHex = "#d97706"; // Amber
+                fillRgba = "rgba(217, 119, 6, 0.18)";
+            } else if (angle === 180) {
+                typeResult.textContent = "Rak vinkel (180°)";
+                typeExpl.textContent = "Exakt 180° (ett halvt varv). Vinkelbenen bildar tillsammans en helt rak linje.";
+                colorHex = "#4f46e5"; // Indigo
+                fillRgba = "rgba(79, 70, 229, 0.18)";
+            } else {
+                typeResult.textContent = "Vinkel större än 180° (Konvex)";
+                typeExpl.textContent = `Vinkeln är ${angle}°, vilket är större än ett halvt varv (180°) men mindre än ett helt varv (360°).`;
+                colorHex = "#e11d48"; // Rose
+                fillRgba = "rgba(225, 29, 72, 0.16)";
+            }
+
+            // Rita om SVG-vinkeln
+            const drawingGroup = document.getElementById('angleDrawingGroup');
+            drawingGroup.setAttribute('transform', `rotate(${-baseRot})`);
+
+            const movingRay = document.getElementById('movingRayGroup');
+            movingRay.setAttribute('transform', `rotate(${-angle})`);
+
+            const sector = document.getElementById('angleSector');
+            const arc = document.getElementById('angleArc');
+
+            sector.setAttribute('fill', fillRgba);
+            arc.setAttribute('stroke', colorHex);
+
+            // Beräkna koordinater för vinkelbåge och sektor
+            const rSector = 115;
+            const rArc = 42;
+            const rad = (-angle * Math.PI) / 180;
+            const largeArcFlag = angle > 180 ? 1 : 0;
+
+            const sx = rSector * Math.cos(rad);
+            const sy = rSector * Math.sin(rad);
+            sector.setAttribute('d', `M 0 0 L ${rSector} 0 A ${rSector} ${rSector} 0 ${largeArcFlag} 0 ${sx.toFixed(2)} ${sy.toFixed(2)} Z`);
+
+            if (angle === 90) {
+                // Rita rät-vinkel-kvadrat istället för båge
+                arc.setAttribute('d', `M 28 0 L 28 -28 L 0 -28`);
+            } else {
+                const ax = rArc * Math.cos(rad);
+                const ay = rArc * Math.sin(rad);
+                arc.setAttribute('d', `M ${rArc} 0 A ${rArc} ${rArc} 0 ${largeArcFlag} 0 ${ax.toFixed(2)} ${ay.toFixed(2)}`);
+            }
+
+            // Placera grad-etiketten mitt i vinkelns bisektris
+            const midRad = (-(angle / 2 + baseRot) * Math.PI) / 180;
+            const labelDist = 72;
+            const lx = labelDist * Math.cos(midRad);
+            const ly = labelDist * Math.sin(midRad);
+            document.getElementById('angleLabelGroup').setAttribute('transform', `translate(${lx.toFixed(1)}, ${ly.toFixed(1)})`);
+        }
+
+        // ==========================================
+        // SEKTION 2: KALKYLATOR FÖR VINKELSAMBAND
+        // ==========================================
+        function switchAngleCalcTab(tabName) {
+            const tabs = ['right', 'straight', 'full', 'vertical'];
+            tabs.forEach(t => {
+                const btn = document.getElementById(`atab-${t}`);
+                const panel = document.getElementById(`apanel-${t}`);
+                const badge = btn.querySelector('span');
+
+                if (t === tabName) {
+                    btn.className = "p-4 text-xs sm:text-sm font-bold border-b-2 border-indigo-600 bg-white text-indigo-600 flex items-center justify-center gap-2 transition-colors";
+                    badge.className = "w-5 h-5 rounded-full bg-indigo-100 text-indigo-700 flex items-center justify-center text-xs";
+                    panel.classList.remove('hidden');
+                } else {
+                    btn.className = "p-4 text-xs sm:text-sm font-bold border-b-2 border-transparent text-slate-600 hover:text-slate-900 flex items-center justify-center gap-2 transition-colors";
+                    badge.className = "w-5 h-5 rounded-full bg-slate-200 text-slate-700 flex items-center justify-center text-xs";
+                    panel.classList.add('hidden');
+                }
+            });
+        }
+
+        // Flik A: Rät vinkel (90°)
+        function calculateAngleTabA() {
+            const known = parseFloat(document.getElementById('calcA_angle').value);
+            const stepsEl = document.getElementById('calcA_angleSteps');
+            const resEl = document.getElementById('calcA_angleResult');
+
+            if (isNaN(known) || known <= 0 || known >= 90) {
+                stepsEl.innerHTML = `<p class="text-slate-500 italic">Ange en vinkel mellan 1° och 89°.</p>`;
+                resEl.textContent = "-";
+                return;
+            }
+
+            const v = 90 - known;
+            document.getElementById('calcA_svgKnown').textContent = `${known}°`;
+
+            // Uppdatera linjen i den lilla illustrationen
+            const rad = (-known * Math.PI) / 180;
+            const rx = 40 + 105 * Math.cos(rad);
+            const ry = 110 + 105 * Math.sin(rad);
+            document.getElementById('calcA_ray').setAttribute('x2', rx.toFixed(1));
+            document.getElementById('calcA_ray').setAttribute('y2', ry.toFixed(1));
+
+            stepsEl.innerHTML = `
+                <div class="bg-white/80 p-3 rounded-lg border border-indigo-100">
+                    <span class="font-bold text-indigo-900">Steg 1: Använd regeln för rät vinkel</span><br>
+                    En rät vinkel är alltid <strong>90°</strong>. Tillsammans blir vinklarna 90°.
+                </div>
+                <div class="bg-white/80 p-3 rounded-lg border border-indigo-100">
+                    <span class="font-bold text-indigo-900">Steg 2: Subtrahera den kända vinkeln</span><br>
+                    v = 90° − ${known}° = <strong>${v}°</strong>
+                </div>
+            `;
+            resEl.textContent = `v = ${v}°`;
+        }
+
+        // Flik B: Sidovinklar (180°)
+        function calculateAngleTabB() {
+            const known = parseFloat(document.getElementById('calcB_angle').value);
+            const stepsEl = document.getElementById('calcB_angleSteps');
+            const resEl = document.getElementById('calcB_angleResult');
+
+            if (isNaN(known) || known <= 0 || known >= 180) {
+                stepsEl.innerHTML = `<p class="text-slate-500 italic">Ange en vinkel mellan 1° och 179°.</p>`;
+                resEl.textContent = "-";
+                return;
+            }
+
+            const v = 180 - known;
+            document.getElementById('calcB_svgKnown').textContent = `${known}°`;
+
+            const rad = (-known * Math.PI) / 180;
+            const rx = 130 + 75 * Math.cos(rad);
+            const ry = 95 + 75 * Math.sin(rad);
+            document.getElementById('calcB_ray').setAttribute('x2', rx.toFixed(1));
+            document.getElementById('calcB_ray').setAttribute('y2', ry.toFixed(1));
+
+            stepsEl.innerHTML = `
+                <div class="bg-white/80 p-3 rounded-lg border border-blue-100">
+                    <span class="font-bold text-blue-900">Steg 1: Använd regeln för sidovinklar</span><br>
+                    Sidovinklar ligger längs en rak linje (rak vinkel) och är tillsammans alltid <strong>180°</strong>.
+                </div>
+                <div class="bg-white/80 p-3 rounded-lg border border-blue-100">
+                    <span class="font-bold text-blue-900">Steg 2: Subtrahera den kända sidovinkeln</span><br>
+                    v = 180° − ${known}° = <strong>${v}°</strong>
+                </div>
+            `;
+            resEl.textContent = `v = ${v}°`;
+        }
+
+        // Flik C: Helt varv (360°)
+        function calculateAngleTabC() {
+            const a1 = parseFloat(document.getElementById('calcC_angle1').value) || 0;
+            const a2 = parseFloat(document.getElementById('calcC_angle2').value) || 0;
+            const stepsEl = document.getElementById('calcC_angleSteps');
+            const resEl = document.getElementById('calcC_angleResult');
+
+            if (a1 <= 0 || a2 < 0 || (a1 + a2) >= 360) {
+                stepsEl.innerHTML = `<p class="text-slate-500 italic">Summan av de kända vinklarna måste vara mindre än 360°.</p>`;
+                resEl.textContent = "-";
+                return;
+            }
+
+            const sumKnown = a1 + a2;
+            const v = 360 - sumKnown;
+
+            document.getElementById('calcC_svgA').textContent = `${a1}°`;
+            document.getElementById('calcC_svgB').textContent = `${a2}°`;
+
+            stepsEl.innerHTML = `
+                <div class="bg-white/80 p-3 rounded-lg border border-amber-100">
+                    <span class="font-bold text-amber-900">Steg 1: Addera de kända vinklarna</span><br>
+                    ${a1}° + ${a2}° = <strong>${sumKnown}°</strong>
+                </div>
+                <div class="bg-white/80 p-3 rounded-lg border border-amber-100">
+                    <span class="font-bold text-amber-900">Steg 2: Ett helt varv är 360°</span><br>
+                    v = 360° − ${sumKnown}° = <strong>${v}°</strong>
+                </div>
+            `;
+            resEl.textContent = `v = ${v}°`;
+        }
+
+        // Flik D: Vertikalvinklar (Korsande linjer)
+        function calculateAngleTabD() {
+            const known = parseFloat(document.getElementById('calcD_angle').value);
+            const stepsEl = document.getElementById('calcD_angleSteps');
+            const resEl = document.getElementById('calcD_angleResult');
+
+            if (isNaN(known) || known <= 0 || known >= 180) {
+                stepsEl.innerHTML = `<p class="text-slate-500 italic">Ange en vinkel mellan 1° och 179°.</p>`;
+                resEl.textContent = "-";
+                return;
+            }
+
+            const v = known; // Vertikalvinklar är lika stora
+            const y = 180 - known; // Sidovinkel
+
+            document.getElementById('calcD_svgKnown').textContent = `${known}°`;
+
+            stepsEl.innerHTML = `
+                <div class="bg-white/80 p-3 rounded-lg border border-emerald-100">
+                    <span class="font-bold text-emerald-900">Steg 1: Hitta vertikalvinkeln (v)</span><br>
+                    Vinklar som står mitt emot varandra vid korsande linjer kallas <strong>vertikalvinklar</strong> och är alltid lika stora: <strong>v = ${v}°</strong>.
+                </div>
+                <div class="bg-white/80 p-3 rounded-lg border border-emerald-100">
+                    <span class="font-bold text-emerald-900">Steg 2: Hitta sidovinklarna (y och z)</span><br>
+                    y är sidovinkel till ${known}°: y = 180° − ${known}° = <strong>${y}°</strong>. Då är även z = <strong>${y}°</strong>.
+                </div>
+            `;
+            resEl.textContent = `v = ${v}° • y = ${y}° • z = ${y}°`;
+        }
+
+        // ==========================================
+        // SEKTION 3: ÖVNINGSUPPGIFTER (QUIZ)
+        // ==========================================
+        const quizBank = [
+            {
+                category: "Vinkeltyper",
+                question: "Vad kallas en vinkel som är 125°? (Skriv t.ex. spetsig, rät, trubbig eller rak)",
+                acceptedAnswers: ["trubbig", "trubbig vinkel", "entrubbigvinkel"],
+                explanation: "En vinkel mellan 90° och 180° kallas för en trubbig vinkel."
+            },
+            {
+                category: "Vinkeltyper",
+                question: "Hur många grader är en rak vinkel (ett halvt varv)?",
+                acceptedAnswers: ["180", "180°", "180 grader"],
+                explanation: "Ett helt varv är 360°, så ett halvt varv (en rak vinkel) är 180°."
+            },
+            {
+                category: "Räkna med sidovinklar (180°)",
+                question: "Två vinklar är sidovinklar (ligger längs en rak linje). Den ena vinkeln är 65°. Hur stor är den andra vinkeln?",
+                acceptedAnswers: ["115", "115°", "115 grader"],
+                explanation: "Sidovinklar är tillsammans 180°. 180° − 65° = 115°."
+            },
+            {
+                category: "Räkna med rät vinkel (90°)",
+                question: "En rät vinkel (90°) delas i två delar. Den ena delen är 38°. Hur stor är den andra delen?",
+                acceptedAnswers: ["52", "52°", "52 grader"],
+                explanation: "En rät vinkel är 90°. 90° − 38° = 52°."
+            },
+            {
+                category: "Helt varv (360°)",
+                question: "Tre vinklar möts i en punkt och bildar ett helt varv. Två av vinklarna är 100° och 140°. Hur stor är den tredje vinkeln?",
+                acceptedAnswers: ["120", "120°", "120 grader"],
+                explanation: "Ett helt varv är 360°. 360° − (100° + 140°) = 360° − 240° = 120°."
+            },
+            {
+                category: "Korsande linjer (Vertikalvinklar)",
+                question: "Två raka linjer korsar varandra. En av vinklarna är 42°. Hur stor är vinkeln rakt mitt emot (vertikalvinkeln)?",
+                acceptedAnswers: ["42", "42°", "42 grader"],
+                explanation: "Vertikalvinklar står mitt emot varandra vid korsande linjer och är alltid exakt lika stora (42°)."
+            }
+        ];
+
+        let currentQuizIndex = 0;
+
+        function generateQuizQuestion() {
+            let nextIndex;
+            do {
+                nextIndex = Math.floor(Math.random() * quizBank.length);
+            } while (nextIndex === currentQuizIndex && quizBank.length > 1);
+            
+            currentQuizIndex = nextIndex;
+            const q = quizBank[currentQuizIndex];
+
+            document.getElementById('quizCategory').textContent = q.category;
+            document.getElementById('quizQuestionText').textContent = q.question;
+            document.getElementById('quizUserInput').value = '';
+            
+            const feedback = document.getElementById('quizFeedback');
+            feedback.classList.add('hidden');
+        }
+
+        function checkQuizAnswer() {
+            const q = quizBank[currentQuizIndex];
+            const userRaw = document.getElementById('quizUserInput').value.trim().toLowerCase().replace(/\s+/g, '');
+            const feedback = document.getElementById('quizFeedback');
+
+            if (!userRaw) {
+                feedback.className = "p-4 rounded-xl text-sm font-medium bg-amber-50 text-amber-800 border border-amber-200";
+                feedback.innerHTML = `<i class="fa-solid fa-triangle-exclamation mr-1.5"></i> Skriv in ett svar först!`;
+                feedback.classList.remove('hidden');
+                return;
+            }
+
+            const isCorrect = q.acceptedAnswers.some(ans => ans.toLowerCase().replace(/\s+/g, '') === userRaw);
+
+            if (isCorrect) {
+                feedback.className = "p-4 rounded-xl text-sm font-medium bg-emerald-50 text-emerald-900 border border-emerald-200";
+                feedback.innerHTML = `
+                    <div class="font-bold text-emerald-700 mb-1"><i class="fa-solid fa-circle-check mr-1.5"></i> Rätt svar! Snyggt jobbat!</div>
+                    <div>${q.explanation}</div>
+                `;
+            } else {
+                feedback.className = "p-4 rounded-xl text-sm font-medium bg-rose-50 text-rose-900 border border-rose-200";
+                feedback.innerHTML = `
+                    <div class="font-bold text-rose-700 mb-1"><i class="fa-solid fa-circle-xmark mr-1.5"></i> Inte riktigt rätt.</div>
+                    <div><strong>Rätt svar:</strong> ${q.acceptedAnswers[0]}<br><strong>Förklaring:</strong> ${q.explanation}</div>
+                `;
+            }
+            feedback.classList.remove('hidden');
+        }
+
+        // Initiera sidan vid laddning
+        window.onload = function() {
+            buildProtractor();
+            updateAngleExplorer();
+            calculateAngleTabA();
+            calculateAngleTabB();
+            calculateAngleTabC();
+            calculateAngleTabD();
+        };
+    </script>
+</body>
+</html>
