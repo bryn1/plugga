@@ -40,20 +40,74 @@ har bara ämnesnamn, t.ex. "Fysik"). Inga `<eyebrow>`-kickers ovanför en rubrik
 
 ## Tokens (från `:root`; världen är mörk, ingen ljus overlay)
 
+Färgvärdena i `:root` är **uppmätta ur konstnärerna**, inte valda av tycke —
+se avsnittet `extracted-palette` nedan. Tabellens värden är de **tillämpade**
+(clampade där contrast krävde det; samplet står bredvid).
+
 | Roll | Mörkt |
 |---|---|
-| Grund `--bg` | `#0b1220` |
-| Panel `--bg-lift` | `#0f1a2e` |
-| Text `--text` | `#eaf1fb` |
-| Dämpad `--muted` | `#a7b8d2` |
-| Svag `--faint` (små etiketter, ≥AA) | `#8a9bbb` |
-| Accent **sky** (länkar/aktiv) `--sky` | `#57b1f6` |
-| Sky stark `--sky-bright` | `#86cbff` |
-| Accent **amber** (lampa/highlight) `--amber` | `#f4b761` |
-| Amber stark `--amber-bright` | `#ffcf88` |
-| På accent `--on-accent` | `#10182a` |
-| Focus `--focus` | `#86cbff` |
-| Korrekt `--ok` / Fel `--danger` | `#6ee7b7` / `#fda4af` |
+| Grund `--bg` | `#091b2f` |
+| Panel `--bg-lift` | `#17283a` |
+| Text `--text` | `#aa9f8c` |
+| Dämpad `--muted` | `#89827f` |
+| Svag `--faint` (små etiketter, ≥AA) | `#808286` |
+| Accent **sky** (länkar/aktiv) `--sky` | `#699aaf` |
+| Sky stark `--sky-bright` | `#a2c0cd` |
+| Accent **amber** (lampa/highlight) `--amber` | `#b88455` |
+| Amber stark `--amber-bright` | `#d6b89c` |
+| På accent `--on-accent` | `#071626` |
+| Focus `--focus` | `var(--sky-bright)` |
+| Korrekt `--ok` / Fel `--danger` | `#6ee7b7` / `#fda4af` (semantiska tillstånd, ej ur rampen) |
+
+## extracted-palette — paletten mäts i konsten, inte väljs av tycke
+
+**Regeln som gäller framtiden:** genereras konstnärerna om, körs
+`python3 tools/extract-palette.py` om — **inte** handplockas hexar i CSS.
+Skriptet (stdlib + Pillow, ingen nätverksaccess) kvantiserar varje PNG i
+`assets/img/` (12 bilder: `plugga-hero`, `fysik-hero`, `matte-hero`, `kort-*`)
+till 24 dominerande färger, väger rollförslag per pixeltäthet och klustrar
+rollen över alla filer. `--json` ger maskintabellen, `--css` ger `:root`-blocket.
+Ingen färg är hårdkodad i skriptet; alla tal kommer ut ur PNG:erna.
+
+### Uppmätt — fil → hex → token
+
+| Roll | Token | Samplat (uppmätt) | Tillämpat | Varför | Största källorna (andel av filen) |
+|---|---|---|---|---|---|
+| background | `--bg`/`--navy-900` | `#091b2f` | `#091b2f` | oförändrat | alla 12 Navy-grunder 57–70 % (kort-rorelse 69,9 · kort-ljud 62,0 · kort-tryck 60,8 · fysik-hero 60,4 …) |
+| ink | `--text` | `#aa9f8c` | `#aa9f8c` | 6,65:1 mot grunden, AA utan clamp | plugga-hero 7,7 · kort-skala 5,5 · kort-universum 4,4 (papper/mässing i lampa) |
+| muted | `--muted` | `#645a57` | **`#89827f`** | samplat 2,6:1 → **oläsbart**; ljust mot vitt tills 4,6:1 | kort-vinklar 9,6 · matte-hero 6,3 · kort-universum 6,3 |
+| faint | `--faint` | `#3b3e45` | **`#808286`** | samplat (muted 45 % mot grunden) 1,62:1 → clampat till 4,51:1 | samma källor som muted |
+| accent (kall) | `--sky` | `#699aaf` | `#699aaf` | 5,66:1, AA utan clamp | kort-ljus 7,8 (prismat) · kort-tryck 7,1 (ballongerna) · kort-skala 3,3 (kartvattnet) |
+| warm (lampa) | `--amber` | `#b88455` | `#b88455` | 5,35:1 för stor text, AA utan clamp | kort-tryck 6,4 · kort-skala 5,7 · kort-vinklar 5,6 · kort-brak 5,1 (mässing/ljus) |
+| på accent | `--on-accent` | `#071626` | `#071626` | 80 % av grunden; 5,62:1 på amber, 5,94:1 på sky | grundens källor |
+
+Härledda rampmedlemmar räknas ur samplet, aldrig ur gammal CSS:
+`--navy-950` = 0,55× grunden, `--navy-800` = grunden + 5,5 % vitt,
+`--navy-700` = +12 %, `--sky-bright` = sky + 38 % vitt,
+`--amber-bright` = amber + 42 % vitt, `--focus` = `var(--sky-bright)`.
+
+### Contrastbesluten (samma par sida vid sida)
+
+Två rollvärden kunde inte användas som de mättes, eftersom konsten månar
+om sina mellantoners *skuggsida*: `--muted` samplat `#645a57` (2,6:1) och
+`--faint` samplat `#3b3e45` (1,62:1) hamnade under AA 4,5:1 mot grunden.
+Skriptet klämmer dem mot vitt till minsta läsvärda steg — tillämpat
+`#89827f` (4,6:1) respektive `#808286` (4,51:1). Alla övriga applicationer
+är samplet rakt av. Mörk text på accentytorna (`--on-accent`) kläms mot det
+mörkare av de två accentfärgerna (den bindande begränsningen).
+
+### Vad som står kvar som det är medvetet
+
+Alfaytor (`--panel*`, `--line*`), semantiska tillståndsfärger (`--ok`,
+`--danger` med ytor/streck), skugggeometri (`--shadow-*`) och vita
+insetshöjningar är **transparens-/beteendetokens, inte rampnyanser** — de
+följer inte extractionen. Graderingen i `body`-bakgrunden, `::selection`,
+`.plate::after` och kortartens scrim räknas däremot från token via
+`color-mix`, så den gamla paletten lever inte kvar i literals.
+
+**Om konsten regenereras:** kör om `tools/extract-palette.py`, klistra
+`--css`-blocket in i `:root`, uppdatera tabellerna i den här filen i samma
+commit. Att handställa en färg för att "den var fin förut" bryter motregeln.
 
 Radier `--radius 22px` / `--radius-sm 14px`. Skuggor är **neutral höjd** med offset
 + mjuk blur (`--shadow-1`, `--shadow-2`) — **inga färgade glödskuggor** (detektorn
