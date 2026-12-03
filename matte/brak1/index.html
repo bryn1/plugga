@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bråk: Förlänga & Förkorta – Interaktiv Matematik</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome för ikoner -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+            color: #0f172a;
+        }
+        /* Anpassad styling för range-sliders */
+        input[type="range"] {
+            -webkit-appearance: none;
+            appearance: none;
+            background: transparent;
+            cursor: pointer;
+        }
+        input[type="range"]::-webkit-slider-runnable-track {
+            height: 8px;
+            border-radius: 999px;
+        }
+        input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            height: 22px;
+            width: 22px;
+            border-radius: 50%;
+            background: #ffffff;
+            border: 3px solid currentColor;
+            margin-top: -7px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+            transition: transform 0.15s ease;
+        }
+        input[type="range"]::-webkit-slider-thumb:hover {
+            transform: scale(1.15);
+        }
+        .slider-rose::-webkit-slider-runnable-track { background: #fecdd3; }
+        .slider-rose { color: #e11d48; }
+
+        .slider-teal::-webkit-slider-runnable-track { background: #99f6e4; }
+        .slider-teal { color: #0d9488; }
+
+        .slider-amber::-webkit-slider-runnable-track { background: #fde68a; }
+        .slider-amber { color: #d97706; }
+
+        /* Rutnät i bakgrunden */
+        .grid-bg {
+            background-size: 20px 20px;
+            background-image: 
+                linear-gradient(to right, rgba(148, 163, 184, 0.15) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(148, 163, 184, 0.15) 1px, transparent 1px);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <!-- Header -->
+    <header class="bg-white border-b border-slate-200 sticky top-0 z-30 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-rose-600 text-white flex items-center justify-center text-xl font-bold shadow-md">
+                    <i class="fa-solid fa-chart-pie"></i>
+                </div>
+                <div>
+                    <h1 class="text-xl font-bold text-slate-900 leading-tight">Bråk: Förlänga & Förkorta</h1>
+                    <p class="text-xs text-slate-500 font-medium">Baserat på Matematik XYZ – Gör det abstrakta konkret</p>
+                </div>
+            </div>
+            
+            <!-- Grundregeln alltid synlig i headern -->
+            <div class="bg-slate-900 text-white px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold flex flex-wrap items-center gap-3 shadow-sm">
+                <span><span class="text-rose-400">Förlänga:</span> Multiplicera (×)</span>
+                <span class="text-slate-600">•</span>
+                <span><span class="text-teal-400">Förkorta:</span> Dividera (÷)</span>
+                <span class="text-slate-600 hidden md:inline">•</span>
+                <span class="text-amber-300 hidden md:inline">Samma tal uppe & nere!</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Huvudinnehåll -->
+    <main class="flex-grow max-w-6xl w-full mx-auto px-4 sm:px-6 py-8 space-y-8">
+
+        <!-- Introduktion: Täljare, Nämnare & Huvudregeln -->
+        <section class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+                <div class="lg:col-span-7 space-y-2.5">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-rose-100 text-rose-800 text-xs font-bold uppercase tracking-wider">
+                        <i class="fa-solid fa-lightbulb"></i> Grundidén med bråk
+                    </div>
+                    <h2 class="text-xl font-bold text-slate-800">Olika namn på exakt lika stor del av det hela!</h2>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        När du <strong>förlänger</strong> (multiplicerar täljare och nämnare med samma tal) delar du bara upp varje bit i mindre delar – du har fortfarande kvar exakt lika mycket av pizzan eller chokladkakan! När du <strong>förkortar</strong> (dividerar med samma tal) slår du ihop mindre bitar till större bitar.
+                    </p>
+                </div>
+
+                <!-- Visuell förklaring av Täljare / Nämnare -->
+                <div class="lg:col-span-5 bg-slate-50 p-4 rounded-2xl border border-slate-200 flex items-center justify-center gap-5">
+                    <div class="flex flex-col items-center font-extrabold text-2xl select-none">
+                        <span class="text-rose-600 px-3 py-0.5 bg-rose-50 rounded-lg border border-rose-200">3</span>
+                        <span class="w-12 h-1 bg-slate-800 my-1.5 rounded-full"></span>
+                        <span class="text-teal-700 px-3 py-0.5 bg-teal-50 rounded-lg border border-teal-200">4</span>
+                    </div>
+                    <div class="text-xs space-y-2.5 text-slate-700">
+                        <div>
+                            <div class="inline-flex items-center gap-1.5 mb-0.5">
+                                <strong class="text-rose-600 uppercase tracking-wide">Täljaren (Tak):</strong>
+                                <span class="px-2 py-0.5 rounded-md bg-rose-100 text-rose-800 font-bold text-[11px]">Minnesregel: <u>T</u>äljare = <u>T</u>ak</span>
+                            </div><br>
+                            Sitter uppe vid <strong>taket</strong> och visar hur många delar vi har markerat.
+                        </div>
+                        <div class="border-t border-slate-200 pt-2">
+                            <div class="inline-flex items-center gap-1.5 mb-0.5">
+                                <strong class="text-teal-700 uppercase tracking-wide">Nämnaren (Nere):</strong>
+                                <span class="px-2 py-0.5 rounded-md bg-teal-100 text-teal-800 font-bold text-[11px]">Minnesregel: <u>N</u>ämnare = <u>N</u>ere</span>
+                            </div><br>
+                            Sitter <strong>nere</strong> och visar hur många lika stora delar det hela är delat i.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEKTION 1: INTERAKTIV FÖRLÄNGNINGS- & FÖRKORTNINGS-LABORATORIUM -->
+        <section class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+            <div class="p-6 border-b border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                    <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2">
+                        <i class="fa-solid fa-sliders text-rose-600"></i>
+                        1. Bråklaboratoriet: Se vad som händer när du förlänger!
+                    </h2>
+                    <p class="text-sm text-slate-500">Välj ett grundbråk och dra i förlängningsreglaget för att se hur cirkeln och rektangeln delas i fler bitar utan att ytan ändras.</p>
+                </div>
+
+                <!-- Snabbval av vanliga bråk -->
+                <div class="flex flex-wrap items-center gap-1.5">
+                    <span class="text-xs font-semibold text-slate-400 mr-1">Snabbval:</span>
+                    <button onclick="setLabFraction(1, 2, 3)" class="px-2.5 py-1.5 rounded-lg text-xs font-bold bg-slate-100 hover:bg-rose-100 hover:text-rose-700 transition-colors">1/2</button>
+                    <button onclick="setLabFraction(1, 3, 2)" class="px-2.5 py-1.5 rounded-lg text-xs font-bold bg-slate-100 hover:bg-rose-100 hover:text-rose-700 transition-colors">1/3</button>
+                    <button onclick="setLabFraction(2, 3, 2)" class="px-2.5 py-1.5 rounded-lg text-xs font-bold bg-slate-100 hover:bg-rose-100 hover:text-rose-700 transition-colors">2/3</button>
+                    <button onclick="setLabFraction(3, 4, 2)" class="px-2.5 py-1.5 rounded-lg text-xs font-bold bg-slate-100 hover:bg-rose-100 hover:text-rose-700 transition-colors">3/4</button>
+                    <button onclick="setLabFraction(2, 5, 2)" class="px-2.5 py-1.5 rounded-lg text-xs font-bold bg-slate-100 hover:bg-rose-100 hover:text-rose-700 transition-colors">2/5</button>
+                </div>
+            </div>
+
+            <div class="p-6 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                
+                <!-- Vänster kolumn: Reglage -->
+                <div class="lg:col-span-5 space-y-5">
+                    
+                    <!-- Reglage 1: Täljare -->
+                    <div class="bg-rose-50/70 p-4 rounded-2xl border border-rose-100 space-y-2.5">
+                        <div class="flex justify-between items-center">
+                            <label for="sliderNum" class="font-bold text-rose-950 text-sm flex items-center gap-2">
+                                <span class="w-2.5 h-2.5 rounded-full bg-rose-600"></span> Täljare (antal markerade bitar)
+                            </label>
+                            <span id="valNumDisplay" class="px-3 py-0.5 bg-rose-600 text-white font-extrabold rounded-lg text-sm">1</span>
+                        </div>
+                        <input type="range" id="sliderNum" min="1" max="8" value="1" step="1" class="w-full slider-rose" oninput="updateFractionLab()">
+                    </div>
+
+                    <!-- Reglage 2: Nämnare -->
+                    <div class="bg-teal-50/70 p-4 rounded-2xl border border-teal-100 space-y-2.5">
+                        <div class="flex justify-between items-center">
+                            <label for="sliderDen" class="font-bold text-teal-950 text-sm flex items-center gap-2">
+                                <span class="w-2.5 h-2.5 rounded-full bg-teal-600"></span> Nämnare (antal bitar i en hel)
+                            </label>
+                            <span id="valDenDisplay" class="px-3 py-0.5 bg-teal-600 text-white font-extrabold rounded-lg text-sm">2</span>
+                        </div>
+                        <input type="range" id="sliderDen" min="2" max="8" value="2" step="1" class="w-full slider-teal" oninput="updateFractionLab()">
+                    </div>
+
+                    <!-- Reglage 3: Förlängningsfaktor -->
+                    <div class="bg-amber-50/80 p-4 rounded-2xl border border-amber-200 space-y-2.5">
+                        <div class="flex justify-between items-center">
+                            <label for="sliderFactor" class="font-bold text-amber-950 text-sm flex items-center gap-2">
+                                <i class="fa-solid fa-xmark text-amber-600"></i> Förläng med talet
+                            </label>
+                            <span id="valFactorDisplay" class="px-3 py-0.5 bg-amber-600 text-white font-extrabold rounded-lg text-sm">× 3</span>
+                        </div>
+                        <input type="range" id="sliderFactor" min="1" max="6" value="3" step="1" class="w-full slider-amber" oninput="updateFractionLab()">
+                        <div class="flex justify-between text-[11px] text-amber-800/80 font-medium">
+                            <span>1 (Ingen förlängning)</span>
+                            <span>2</span>
+                            <span>3</span>
+                            <span>4</span>
+                            <span>5</span>
+                            <span>6</span>
+                        </div>
+                    </div>
+
+                    <!-- Matematisk uppställning i realtid -->
+                    <div class="bg-slate-900 text-white p-5 rounded-2xl shadow-md space-y-3">
+                        <div class="flex items-center justify-between text-xs font-bold uppercase tracking-wider text-slate-400">
+                            <span>Matematisk skrivning</span>
+                            <span id="labDecimalBadge" class="text-emerald-400 bg-emerald-500/10 border border-emerald-500/30 px-2.5 py-0.5 rounded-full">50% = 0,5</span>
+                        </div>
+
+                        <!-- Bråk-ekvationen -->
+                        <div class="flex items-center justify-center gap-3 sm:gap-4 py-2 bg-slate-800/90 rounded-xl border border-slate-700 text-xl sm:text-2xl font-extrabold">
+                            <!-- Ursprungsbråk -->
+                            <div class="flex flex-col items-center">
+                                <span id="eqOrigNum" class="text-rose-400">1</span>
+                                <span class="w-8 h-0.5 bg-slate-400 my-1"></span>
+                                <span id="eqOrigDen" class="text-teal-400">2</span>
+                            </div>
+
+                            <span class="text-slate-400">=</span>
+
+                            <!-- Mellansteget med multiplikation -->
+                            <div class="flex flex-col items-center text-base sm:text-lg">
+                                <span><span id="eqMidNum" class="text-rose-400">1</span> <span class="text-amber-400 text-sm">· <span class="eqFactorText">3</span></span></span>
+                                <span class="w-14 h-0.5 bg-slate-400 my-1"></span>
+                                <span><span id="eqMidDen" class="text-teal-400">2</span> <span class="text-amber-400 text-sm">· <span class="eqFactorText">3</span></span></span>
+                            </div>
+
+                            <span class="text-slate-400">=</span>
+
+                            <!-- Resultatbråk -->
+                            <div class="flex flex-col items-center bg-slate-700/70 px-3 py-1 rounded-lg border border-slate-600">
+                                <span id="eqNewNum" class="text-rose-300">3</span>
+                                <span class="w-9 h-0.5 bg-white my-1"></span>
+                                <span id="eqNewDen" class="text-teal-300">6</span>
+                            </div>
+                        </div>
+
+                        <p class="text-xs text-slate-300 text-center" id="labExplanationText">
+                            Vi förlänger 1/2 med 3. Bitarna blir 3 gånger mindre, men vi har 3 gånger fler bitar!
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Höger kolumn: Visuella Bråkcirklar och Chokladkakor (Före & Efter) -->
+                <div class="lg:col-span-7 bg-slate-50 rounded-2xl border border-slate-200 p-5 sm:p-6 grid-bg flex flex-col justify-between space-y-5">
+                    <div class="flex items-center justify-between text-xs font-bold text-slate-500 uppercase tracking-wider">
+                        <span>Visuell jämförelse (Före & Efter)</span>
+                        <span class="bg-white px-2.5 py-1 rounded-lg border border-slate-200 text-slate-700">Exakt lika stor andel!</span>
+                    </div>
+
+                    <!-- Jämförelse av Cirklar -->
+                    <div class="grid grid-cols-2 gap-4 items-center bg-white/90 p-4 rounded-2xl border border-slate-200 shadow-2xs">
+                        <!-- Före-cirkel -->
+                        <div class="flex flex-col items-center space-y-2">
+                            <span class="text-xs font-bold text-slate-500 uppercase">Före förlängning</span>
+                            <div class="w-36 h-36 sm:w-44 sm:h-44">
+                                <svg id="circleBeforeSvg" viewBox="-110 -110 220 220" class="w-full h-full overflow-visible"></svg>
+                            </div>
+                            <span id="circleBeforeLabel" class="px-3 py-1 rounded-full bg-slate-100 text-slate-800 font-extrabold text-sm">1 / 2</span>
+                        </div>
+
+                        <!-- Efter-cirkel -->
+                        <div class="flex flex-col items-center space-y-2 border-l border-slate-200 pl-4">
+                            <span class="text-xs font-bold text-amber-700 uppercase">Efter förlängning (<span class="eqFactorText">×3</span>)</span>
+                            <div class="w-36 h-36 sm:w-44 sm:h-44">
+                                <svg id="circleAfterSvg" viewBox="-110 -110 220 220" class="w-full h-full overflow-visible"></svg>
+                            </div>
+                            <span id="circleAfterLabel" class="px-3 py-1 rounded-full bg-amber-100 text-amber-900 font-extrabold text-sm">3 / 6</span>
+                        </div>
+                    </div>
+
+                    <!-- Jämförelse av Rektanglar / Chokladkakor -->
+                    <div class="bg-white/90 p-4 rounded-2xl border border-slate-200 shadow-2xs space-y-3">
+                        <div class="text-xs font-bold text-slate-500 uppercase flex justify-between">
+                            <span>Samma sak som rektangel (Chokladkaka)</span>
+                            <span class="text-rose-600">Färgad yta = lika stor</span>
+                        </div>
+                        
+                        <!-- Stapel Före -->
+                        <div class="space-y-1">
+                            <div class="flex justify-between text-xs font-semibold text-slate-600">
+                                <span>Ursprungsbråk:</span>
+                                <span id="barBeforeText">1 av 2 delar</span>
+                            </div>
+                            <div id="barBeforeContainer" class="h-8 w-full rounded-lg overflow-hidden border-2 border-slate-800 flex bg-slate-100"></div>
+                        </div>
+
+                        <!-- Stapel Efter -->
+                        <div class="space-y-1">
+                            <div class="flex justify-between text-xs font-semibold text-amber-800">
+                                <span>Förlängt bråk:</span>
+                                <span id="barAfterText">3 av 6 delar</span>
+                            </div>
+                            <div id="barAfterContainer" class="h-8 w-full rounded-lg overflow-hidden border-2 border-slate-800 flex bg-slate-100"></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SEKTION 2: INTERAKTIV BRÅKTAVLA (BRÅKPLANK) -->
+        <section class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+            <div class="p-6 border-b border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                    <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2">
+                        <i class="fa-solid fa-layer-group text-teal-600"></i>
+                        2. Interaktiv Bråktavla (Bråkplank)
+                    </h2>
+                    <p class="text-sm text-slate-500 mt-1">Klicka på bitarna i bråktavlan för att markera dem och jämföra vilka bråk som är lika stora (likvärdiga bråk).</p>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-2">
+                    <button onclick="highlightEquivalentHalf()" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-teal-50 text-teal-800 border border-teal-200 hover:bg-teal-100 transition-colors">
+                        Visa alla lika med 1/2
+                    </button>
+                    <button onclick="highlightEquivalentThird()" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-indigo-50 text-indigo-800 border border-indigo-200 hover:bg-indigo-100 transition-colors">
+                        Visa alla lika med 1/3
+                    </button>
+                    <button onclick="resetFractionWall()" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-colors">
+                        Rensa tavlan
+                    </button>
+                </div>
+            </div>
+
+            <div class="p-6 space-y-4">
+                <!-- Bråktavlan ritas här -->
+                <div id="fractionWallContainer" class="space-y-2 select-none"></div>
+
+                <!-- Sammanfattning av markerade rader -->
+                <div id="wallSummaryBox" class="bg-slate-50 p-4 rounded-xl border border-slate-200 text-sm text-slate-700 flex flex-wrap items-center justify-between gap-2">
+                    <span><i class="fa-solid fa-hand-pointer text-teal-600 mr-1.5"></i> Klicka på valfria rutor ovan för att bygga och jämföra bråk!</span>
+                    <span id="wallActiveFractions" class="font-bold text-slate-900"></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEKTION 3: KALKYLATOR FÖR FÖRLÄNGNING, FÖRKORTNING & ENKLASTE FORM -->
+        <section class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+            <div class="p-6 border-b border-slate-100">
+                <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2">
+                    <i class="fa-solid fa-calculator text-indigo-600"></i>
+                    3. Bråk-verktyget (Förkorta till enklaste form eller Förläng)
+                </h2>
+                <p class="text-sm text-slate-500 mt-1">Skriv in ett bråk för att se hur man förkortar det så långt som möjligt (enklaste form) eller förlänger det till en viss nämnare.</p>
+            </div>
+
+            <!-- Flikar -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 border-b border-slate-200 bg-slate-50">
+                <button onclick="switchFracCalcTab('simplify')" id="ftab-simplify" class="p-4 text-sm font-bold border-b-2 border-indigo-600 bg-white text-indigo-600 flex items-center justify-center gap-2 transition-colors">
+                    <span class="w-6 h-6 rounded-full bg-indigo-100 text-indigo-700 flex items-center justify-center text-xs">A</span>
+                    Förkorta till enklaste form (÷)
+                </button>
+                <button onclick="switchFracCalcTab('targetDen')" id="ftab-targetDen" class="p-4 text-sm font-bold border-b-2 border-transparent text-slate-600 hover:text-slate-900 flex items-center justify-center gap-2 transition-colors">
+                    <span class="w-6 h-6 rounded-full bg-slate-200 text-slate-700 flex items-center justify-center text-xs">B</span>
+                    Förläng till en bestämd nämnare (×)
+                </button>
+            </div>
+
+            <div class="p-6">
+                
+                <!-- FLIK A: FÖRKORTA TILL ENKLASTE FORM -->
+                <div id="fpanel-simplify" class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                    <div class="space-y-4">
+                        <h3 class="font-bold text-slate-800">Ange bråket du vill förkorta:</h3>
+                        
+                        <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200 flex items-center justify-center gap-6">
+                            <div class="flex flex-col items-center w-28">
+                                <label class="text-[11px] font-bold uppercase text-rose-600 mb-1">Täljare</label>
+                                <input type="number" id="simp_num" value="12" min="1" max="999" oninput="calculateSimplify()" class="w-full px-3 py-2 text-center text-xl font-extrabold rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                                <div class="w-full h-1 bg-slate-800 my-2.5 rounded-full"></div>
+                                <input type="number" id="simp_den" value="18" min="1" max="999" oninput="calculateSimplify()" class="w-full px-3 py-2 text-center text-xl font-extrabold rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                                <label class="text-[11px] font-bold uppercase text-teal-700 mt-1">Nämnare</label>
+                            </div>
+
+                            <!-- Snabbexempel -->
+                            <div class="space-y-1.5">
+                                <div class="text-xs font-semibold text-slate-500">Testa exempel:</div>
+                                <div class="flex flex-wrap gap-1.5">
+                                    <button onclick="setSimplifyExample(12, 18)" class="px-2.5 py-1 bg-white hover:bg-slate-100 border border-slate-200 rounded-lg text-xs font-bold">12/18</button>
+                                    <button onclick="setSimplifyExample(6, 8)" class="px-2.5 py-1 bg-white hover:bg-slate-100 border border-slate-200 rounded-lg text-xs font-bold">6/8</button>
+                                    <button onclick="setSimplifyExample(15, 25)" class="px-2.5 py-1 bg-white hover:bg-slate-100 border border-slate-200 rounded-lg text-xs font-bold">15/25</button>
+                                    <button onclick="setSimplifyExample(14, 21)" class="px-2.5 py-1 bg-white hover:bg-slate-100 border border-slate-200 rounded-lg text-xs font-bold">14/21</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-indigo-50/60 rounded-2xl p-6 border border-indigo-100 space-y-4">
+                        <div class="text-xs font-bold uppercase tracking-wider text-indigo-700">Lösning steg för steg</div>
+                        <div id="simp_steps" class="space-y-2.5 text-sm text-slate-700"></div>
+                        <div class="bg-white p-4 rounded-xl border border-indigo-200 shadow-xs text-center">
+                            <div class="text-xs text-slate-500 font-semibold mb-1">SVAR (ENKLASTE FORM)</div>
+                            <div id="simp_result" class="text-2xl font-extrabold text-indigo-700">2 / 3</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FLIK B: FÖRLÄNG TILL EN BESTÄMD NÄMNARE -->
+                <div id="fpanel-targetDen" class="hidden grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                    <div class="space-y-4">
+                        <h3 class="font-bold text-slate-800">Vilken nämnare vill du förlänga bråket till?</h3>
+                        
+                        <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200 flex flex-wrap items-center justify-center gap-4">
+                            <!-- Startbråk -->
+                            <div class="flex flex-col items-center w-24">
+                                <span class="text-[10px] font-bold uppercase text-slate-500 mb-1">Startbråk</span>
+                                <input type="number" id="targ_num" value="3" min="1" max="50" oninput="calculateTargetDen()" class="w-full px-2 py-1.5 text-center text-lg font-extrabold rounded-xl border border-slate-300">
+                                <div class="w-full h-1 bg-slate-800 my-2 rounded-full"></div>
+                                <input type="number" id="targ_den" value="4" min="1" max="50" oninput="calculateTargetDen()" class="w-full px-2 py-1.5 text-center text-lg font-extrabold rounded-xl border border-slate-300">
+                            </div>
+
+                            <span class="text-2xl font-extrabold text-slate-400">=</span>
+
+                            <!-- Målbråk -->
+                            <div class="flex flex-col items-center w-28">
+                                <span class="text-[10px] font-bold uppercase text-amber-700 mb-1">Ny nämnare</span>
+                                <div class="w-full py-1.5 text-center text-lg font-extrabold rounded-xl bg-amber-100/80 text-amber-900 border border-amber-200" id="targ_newNumBox">?</div>
+                                <div class="w-full h-1 bg-slate-800 my-2 rounded-full"></div>
+                                <input type="number" id="targ_newDen" value="20" min="2" max="500" oninput="calculateTargetDen()" class="w-full px-2 py-1.5 text-center text-lg font-extrabold rounded-xl border-2 border-amber-400 bg-white">
+                            </div>
+                        </div>
+
+                        <div class="flex flex-wrap gap-1.5">
+                            <span class="text-xs text-slate-500 self-center">Exempel:</span>
+                            <button onclick="setTargetExample(3, 4, 20)" class="px-2.5 py-1 bg-slate-100 hover:bg-slate-200 rounded-lg text-xs font-semibold">3/4 till tjugondelar</button>
+                            <button onclick="setTargetExample(2, 5, 100)" class="px-2.5 py-1 bg-slate-100 hover:bg-slate-200 rounded-lg text-xs font-semibold">2/5 till hundradelar (%)</button>
+                        </div>
+                    </div>
+
+                    <div class="bg-amber-50/60 rounded-2xl p-6 border border-amber-100 space-y-4">
+                        <div class="text-xs font-bold uppercase tracking-wider text-amber-800">Lösning steg för steg</div>
+                        <div id="targ_steps" class="space-y-2.5 text-sm text-slate-700"></div>
+                        <div class="bg-white p-4 rounded-xl border border-amber-200 shadow-xs text-center">
+                            <div class="text-xs text-slate-500 font-semibold mb-1">SVAR (FÖRLÄNGT BRÅK)</div>
+                            <div id="targ_result" class="text-2xl font-extrabold text-amber-700">15 / 20</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SEKTION 4: ÖVNINGSUPPGIFTER (TESTA DIG SJÄLV) -->
+        <section class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 space-y-6">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-100 pb-4">
+                <div>
+                    <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2">
+                        <i class="fa-solid fa-graduation-cap text-amber-500"></i>
+                        4. Testa dina kunskaper om bråk
+                    </h2>
+                    <p class="text-sm text-slate-500">Träna på att förlänga, förkorta och känna igen likvärdiga bråk.</p>
+                </div>
+                <button onclick="generateQuizQuestion()" class="px-4 py-2 bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold rounded-xl transition-colors self-start sm:self-auto flex items-center gap-2">
+                    <i class="fa-solid fa-rotate"></i> Ny uppgift
+                </button>
+            </div>
+
+            <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 space-y-5">
+                <div class="flex items-center gap-2">
+                    <span id="quizCategory" class="px-3 py-1 bg-rose-100 text-rose-800 text-xs font-bold rounded-full">
+                        Förlänga bråk
+                    </span>
+                </div>
+
+                <p id="quizQuestionText" class="text-lg font-semibold text-slate-800 leading-relaxed">
+                    Förläng bråket 2/3 med 4. Vilket bråk får du? (Skriv svaret som t.ex. 4/6)
+                </p>
+
+                <div class="flex flex-col sm:flex-row gap-3 max-w-md">
+                    <input type="text" id="quizUserInput" placeholder="Skriv t.ex. 8/12..." class="w-full px-4 py-2.5 rounded-xl border border-slate-300 font-semibold focus:outline-none focus:ring-2 focus:ring-rose-500" onkeydown="if(event.key==='Enter') checkQuizAnswer()">
+                    <button onclick="checkQuizAnswer()" class="px-6 py-2.5 bg-rose-600 hover:bg-rose-700 text-white font-bold rounded-xl transition-colors whitespace-nowrap">
+                        Rätta svar
+                    </button>
+                </div>
+
+                <!-- Feedback-ruta -->
+                <div id="quizFeedback" class="hidden p-4 rounded-xl text-sm font-medium"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-slate-200 py-6 mt-12">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 text-center text-xs text-slate-500 space-y-1">
+            <p class="font-semibold text-slate-700">Interaktivt läromedel om Bråk: Förlänga & Förkorta</p>
+            <p>Förlänga = multiplicera täljare & nämnare med samma tal • Förkorta = dividera täljare & nämnare med samma tal</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Hjälpfunktion för Största Gemensamma Delare (SGD / GCD)
+        function gcd(a, b) {
+            a = Math.abs(Math.round(a));
+            b = Math.abs(Math.round(b));
+            while (b !== 0) {
+                let t = b;
+                b = a % b;
+                a = t;
+            }
+            return a;
+        }
+
+        // ==========================================
+        // SEKTION 1: BRÅKLABORATORIET (CIRKEL & STAPEL)
+        // ==========================================
+        function setLabFraction(num, den, factor) {
+            document.getElementById('sliderNum').value = num;
+            document.getElementById('sliderDen').value = den;
+            document.getElementById('sliderFactor').value = factor;
+            updateFractionLab();
+        }
+
+        function drawPieSVG(svgId, num, den, fillColor, strokeColor) {
+            const svg = document.getElementById(svgId);
+            const r = 95;
+            let content = '';
+
+            // Rita varje tårtbit
+            for (let i = 0; i < den; i++) {
+                const startAngle = (i * 360) / den - 90;
+                const endAngle = ((i + 1) * 360) / den - 90;
+
+                const startRad = (startAngle * Math.PI) / 180;
+                const endRad = (endAngle * Math.PI) / 180;
+
+                const x1 = r * Math.cos(startRad);
+                const y1 = r * Math.sin(startRad);
+                const x2 = r * Math.cos(endRad);
+                const y2 = r * Math.sin(endRad);
+
+                const largeArc = (360 / den) > 180 ? 1 : 0;
+                const isFilled = i < num;
+                const sliceFill = isFilled ? fillColor : '#f1f5f9';
+
+                content += `<path d="M 0 0 L ${x1.toFixed(2)} ${y1.toFixed(2)} A ${r} ${r} 0 ${largeArc} 1 ${x2.toFixed(2)} ${y2.toFixed(2)} Z" fill="${sliceFill}" stroke="${strokeColor}" stroke-width="2" stroke-linejoin="round" />`;
+            }
+
+            // Yttre cirkelram
+            content += `<circle cx="0" cy="0" r="${r}" fill="none" stroke="#1e293b" stroke-width="2.5" />`;
+            svg.innerHTML = content;
+        }
+
+        function drawBarHTML(containerId, num, den, fillClass) {
+            const container = document.getElementById(containerId);
+            let html = '';
+            for (let i = 0; i < den; i++) {
+                const isFilled = i < num;
+                const borderRight = i < den - 1 ? 'border-r border-slate-800/40' : '';
+                const bg = isFilled ? fillClass : 'bg-slate-100';
+                html += `<div class="h-full flex-1 ${bg} ${borderRight} transition-all duration-200"></div>`;
+            }
+            container.innerHTML = html;
+        }
+
+        function updateFractionLab() {
+            const sliderNum = document.getElementById('sliderNum');
+            const sliderDen = document.getElementById('sliderDen');
+            const sliderFactor = document.getElementById('sliderFactor');
+
+            let den = parseInt(sliderDen.value);
+            let num = parseInt(sliderNum.value);
+            const factor = parseInt(sliderFactor.value);
+
+            // Se till att täljaren inte blir större än nämnaren (håller oss till <= 1 hel i labbet)
+            sliderNum.max = den;
+            if (num > den) {
+                num = den;
+                sliderNum.value = num;
+            }
+
+            const newNum = num * factor;
+            const newDen = den * factor;
+
+            // Uppdatera reglage-etiketter
+            document.getElementById('valNumDisplay').textContent = num;
+            document.getElementById('valDenDisplay').textContent = den;
+            document.getElementById('valFactorDisplay').textContent = `× ${factor}`;
+
+            // Uppdatera ekvationen
+            document.getElementById('eqOrigNum').textContent = num;
+            document.getElementById('eqOrigDen').textContent = den;
+            document.getElementById('eqMidNum').textContent = num;
+            document.getElementById('eqMidDen').textContent = den;
+            document.getElementById('eqNewNum').textContent = newNum;
+            document.getElementById('eqNewDen').textContent = newDen;
+
+            document.querySelectorAll('.eqFactorText').forEach(el => el.textContent = factor);
+
+            // Procent och decimaltal
+            const dec = (num / den);
+            const pct = Math.round(dec * 1000) / 10;
+            const decStr = dec.toLocaleString('sv-SE', { maximumFractionDigits: 2 });
+            document.getElementById('labDecimalBadge').textContent = `${pct}% = ${decStr}`;
+
+            // Förklaringstext
+            if (factor === 1) {
+                document.getElementById('labExplanationText').textContent = `Dra i reglaget "Förläng med talet" för att dela in varje bit i mindre delar!`;
+            } else {
+                document.getElementById('labExplanationText').textContent = `Vi förlänger ${num}/${den} med ${factor}. Varje bit delas i ${factor} mindre bitar, så vi får ${newNum}/${newDen} – exakt lika mycket!`;
+            }
+
+            // Rita cirklarna
+            drawPieSVG('circleBeforeSvg', num, den, '#e11d48', '#1e293b');
+            drawPieSVG('circleAfterSvg', newNum, newDen, '#f43f5e', '#1e293b');
+
+            document.getElementById('circleBeforeLabel').textContent = `${num} / ${den}`;
+            document.getElementById('circleAfterLabel').textContent = `${newNum} / ${newDen}`;
+
+            // Rita rektangelstaplarna
+            drawBarHTML('barBeforeContainer', num, den, 'bg-rose-500');
+            drawBarHTML('barAfterContainer', newNum, newDen, 'bg-rose-500');
+
+            document.getElementById('barBeforeText').textContent = `${num} av ${den} delar`;
+            document.getElementById('barAfterText').textContent = `${newNum} av ${newDen} delar`;
+        }
+
+        // ==========================================
+        // SEKTION 2: INTERAKTIV BRÅKTAVLA
+        // ==========================================
+        const wallDenominators = [1, 2, 3, 4, 5, 6, 8, 10, 12];
+        const wallColors = {
+            1: 'bg-slate-700 text-white',
+            2: 'bg-rose-500 text-white',
+            3: 'bg-amber-500 text-white',
+            4: 'bg-emerald-500 text-white',
+            5: 'bg-sky-500 text-white',
+            6: 'bg-indigo-500 text-white',
+            8: 'bg-violet-500 text-white',
+            10: 'bg-pink-500 text-white',
+            12: 'bg-teal-600 text-white'
+        };
+
+        // Håller reda på valda bitar per rad: { 2: [true, false], ... }
+        let wallState = {};
+
+        function initFractionWall() {
+            wallDenominators.forEach(den => {
+                wallState[den] = new Array(den).fill(false);
+            });
+            // Förifyll 1/2 och 2/4 som ett tydligt startexempel
+            wallState[2][0] = true;
+            wallState[4][0] = true;
+            wallState[4][1] = true;
+            renderFractionWall();
+        }
+
+        function toggleWallPiece(den, index) {
+            wallState[den][index] = !wallState[den][index];
+            renderFractionWall();
+        }
+
+        function resetFractionWall() {
+            wallDenominators.forEach(den => {
+                wallState[den] = new Array(den).fill(false);
+            });
+            renderFractionWall();
+        }
+
+        function highlightEquivalentHalf() {
+            resetFractionWall();
+            [2, 4, 6, 8, 10, 12].forEach(den => {
+                for (let i = 0; i < den / 2; i++) {
+                    wallState[den][i] = true;
+                }
+            });
+            renderFractionWall();
+        }
+
+        function highlightEquivalentThird() {
+            resetFractionWall();
+            [3, 6, 12].forEach(den => {
+                for (let i = 0; i < den / 3; i++) {
+                    wallState[den][i] = true;
+                }
+            });
+            renderFractionWall();
+        }
+
+        function renderFractionWall() {
+            const container = document.getElementById('fractionWallContainer');
+            let html = '';
+            let activeSummary = [];
+
+            wallDenominators.forEach(den => {
+                const row = wallState[den];
+                const selectedCount = row.filter(Boolean).length;
+                if (selectedCount > 0) {
+                    activeSummary.push(`${selectedCount}/${den}`);
+                }
+
+                html += `<div class="flex items-center gap-2">`;
+                // Radens bråk-indikator till vänster
+                html += `<div class="w-12 text-right text-xs font-extrabold ${selectedCount > 0 ? 'text-slate-900' : 'text-slate-400'}">${selectedCount}/${den}</div>`;
+                
+                // Själva raden med bitar
+                html += `<div class="flex-1 flex h-9 rounded-lg overflow-hidden border border-slate-300 bg-slate-100">`;
+                for (let i = 0; i < den; i++) {
+                    const isSelected = row[i];
+                    const activeClass = isSelected ? wallColors[den] : 'bg-white hover:bg-slate-50 text-slate-600';
+                    const borderClass = i < den - 1 ? 'border-r border-slate-300' : '';
+                    const label = den === 1 ? '1 hel' : `1/${den}`;
+                    
+                    html += `
+                        <button onclick="toggleWallPiece(${den}, ${i})" class="flex-1 h-full flex items-center justify-center text-[11px] sm:text-xs font-bold transition-colors ${activeClass} ${borderClass}">
+                            ${label}
+                        </button>
+                    `;
+                }
+                html += `</div></div>`;
+            });
+
+            container.innerHTML = html;
+
+            const summaryEl = document.getElementById('wallActiveFractions');
+            if (activeSummary.length > 0) {
+                summaryEl.textContent = `Markerade bråk: ${activeSummary.join('  •  ')}`;
+            } else {
+                summaryEl.textContent = '';
+            }
+        }
+
+        // ==========================================
+        // SEKTION 3: BRÅK-VERKTYGET (FÖRKORTA & FÖRLÄNG)
+        // ==========================================
+        function switchFracCalcTab(tabName) {
+            const tabs = ['simplify', 'targetDen'];
+            tabs.forEach(t => {
+                const btn = document.getElementById(`ftab-${t}`);
+                const panel = document.getElementById(`fpanel-${t}`);
+                const badge = btn.querySelector('span');
+
+                if (t === tabName) {
+                    btn.className = "p-4 text-sm font-bold border-b-2 border-indigo-600 bg-white text-indigo-600 flex items-center justify-center gap-2 transition-colors";
+                    badge.className = "w-6 h-6 rounded-full bg-indigo-100 text-indigo-700 flex items-center justify-center text-xs";
+                    panel.classList.remove('hidden');
+                } else {
+                    btn.className = "p-4 text-sm font-bold border-b-2 border-transparent text-slate-600 hover:text-slate-900 flex items-center justify-center gap-2 transition-colors";
+                    badge.className = "w-6 h-6 rounded-full bg-slate-200 text-slate-700 flex items-center justify-center text-xs";
+                    panel.classList.add('hidden');
+                }
+            });
+        }
+
+        // Flik A: Förkorta till enklaste form
+        function setSimplifyExample(n, d) {
+            document.getElementById('simp_num').value = n;
+            document.getElementById('simp_den').value = d;
+            calculateSimplify();
+        }
+
+        function calculateSimplify() {
+            const num = parseInt(document.getElementById('simp_num').value);
+            const den = parseInt(document.getElementById('simp_den').value);
+            const stepsEl = document.getElementById('simp_steps');
+            const resEl = document.getElementById('simp_result');
+
+            if (!num || !den || num <= 0 || den <= 0) {
+                stepsEl.innerHTML = `<p class="text-slate-500 italic">Ange positiva heltal i både täljare och nämnare.</p>`;
+                resEl.textContent = "-";
+                return;
+            }
+
+            const divisor = gcd(num, den);
+            const simpNum = num / divisor;
+            const simpDen = den / divisor;
+
+            if (divisor === 1) {
+                stepsEl.innerHTML = `
+                    <div class="bg-white/80 p-3.5 rounded-lg border border-indigo-100">
+                        <span class="font-bold text-indigo-900">Kan inte förkortas mer!</span><br>
+                        Det finns inget tal (större än 1) som går jämnt upp i både <strong>${num}</strong> och <strong>${den}</strong>. Bråket står redan i <strong>enklaste form</strong>.
+                    </div>
+                `;
+                resEl.textContent = `${num} / ${den}`;
+            } else {
+                stepsEl.innerHTML = `
+                    <div class="bg-white/80 p-3 rounded-lg border border-indigo-100">
+                        <span class="font-bold text-indigo-900">Steg 1: Hitta största talet som delar både ${num} och ${den}</span><br>
+                        Både ${num} och ${den} finns i <strong>${divisor}:ans tabell</strong> (största gemensamma delare är ${divisor}).
+                    </div>
+                    <div class="bg-white/80 p-3 rounded-lg border border-indigo-100">
+                        <span class="font-bold text-indigo-900">Steg 2: Dividera både täljare och nämnare med ${divisor}</span><br>
+                        (${num} ÷ ${divisor}) / (${den} ÷ ${divisor}) = <strong>${simpNum} / ${simpDen}</strong>
+                    </div>
+                `;
+                resEl.textContent = simpDen === 1 ? `${simpNum} (heltal)` : `${simpNum} / ${simpDen}`;
+            }
+        }
+
+        // Flik B: Förläng till en bestämd nämnare
+        function setTargetExample(n, d, newD) {
+            document.getElementById('targ_num').value = n;
+            document.getElementById('targ_den').value = d;
+            document.getElementById('targ_newDen').value = newD;
+            calculateTargetDen();
+        }
+
+        function calculateTargetDen() {
+            const num = parseInt(document.getElementById('targ_num').value);
+            const den = parseInt(document.getElementById('targ_den').value);
+            const newDen = parseInt(document.getElementById('targ_newDen').value);
+
+            const stepsEl = document.getElementById('targ_steps');
+            const resEl = document.getElementById('targ_result');
+            const newNumBox = document.getElementById('targ_newNumBox');
+
+            if (!num || !den || !newDen || num <= 0 || den <= 0 || newDen <= 0) {
+                stepsEl.innerHTML = `<p class="text-slate-500 italic">Fyll i positiva tal i alla fält.</p>`;
+                resEl.textContent = "-";
+                newNumBox.textContent = "?";
+                return;
+            }
+
+            if (newDen % den !== 0 || newDen < den) {
+                stepsEl.innerHTML = `
+                    <div class="bg-white/80 p-3.5 rounded-lg border border-amber-200 text-amber-900">
+                        <span class="font-bold">Obs!</span> Nämnaren <strong>${den}</strong> går inte jämnt upp i <strong>${newDen}</strong> med ett heltal. Välj en ny nämnare som är en multipel av ${den} (t.ex. ${den * 2}, ${den * 3}, ${den * 5}).
+                    </div>
+                `;
+                resEl.textContent = "Välj en multipel av " + den;
+                newNumBox.textContent = "?";
+                return;
+            }
+
+            const factor = newDen / den;
+            const newNum = num * factor;
+            newNumBox.textContent = newNum;
+
+            stepsEl.innerHTML = `
+                <div class="bg-white/80 p-3 rounded-lg border border-amber-100">
+                    <span class="font-bold text-amber-900">Steg 1: Ta reda på vad vi förlängt nämnaren med</span><br>
+                    ${newDen} ÷ ${den} = <strong>${factor}</strong>. Vi måste alltså förlänga med <strong>${factor}</strong>.
+                </div>
+                <div class="bg-white/80 p-3 rounded-lg border border-amber-100">
+                    <span class="font-bold text-amber-900">Steg 2: Multiplicera även täljaren med ${factor}</span><br>
+                    (${num} × ${factor}) / (${den} × ${factor}) = <strong>${newNum} / ${newDen}</strong>
+                </div>
+            `;
+            resEl.textContent = `${newNum} / ${newDen}`;
+        }
+
+        // ==========================================
+        // SEKTION 4: ÖVNINGSUPPGIFTER (QUIZ)
+        // ==========================================
+        const quizBank = [
+            {
+                category: "Förlänga bråk",
+                question: "Förläng bråket 2/3 med 4. Vilket bråk får du? (Skriv svaret som t.ex. 4/6)",
+                acceptedAnswers: ["8/12"],
+                explanation: "Multiplicera både täljare och nämnare med 4: (2 × 4) / (3 × 4) = 8/12."
+            },
+            {
+                category: "Förkorta till enklaste form",
+                question: "Förkorta bråket 12/16 så långt som möjligt (enklaste form). Vilket bråk får du?",
+                acceptedAnswers: ["3/4"],
+                explanation: "Både 12 och 16 kan delas med 4: (12 ÷ 4) / (16 ÷ 4) = 3/4."
+            },
+            {
+                category: "Förläng till bestämd nämnare",
+                question: "Förläng bråket 3/5 så att nämnaren blir 20. Vilket bråk får du?",
+                acceptedAnswers: ["12/20"],
+                explanation: "För att få 20 i nämnaren multiplicerar vi 5 med 4. Då gör vi likadant i täljaren: 3 × 4 = 12 → 12/20."
+            },
+            {
+                category: "Förkorta till enklaste form",
+                question: "Förkorta bråket 15/25 till enklaste form.",
+                acceptedAnswers: ["3/5"],
+                explanation: "Dela både täljare och nämnare med 5: (15 ÷ 5) / (25 ÷ 5) = 3/5."
+            },
+            {
+                category: "Förläng till hundradelar",
+                question: "Förläng bråket 3/4 så att nämnaren blir 100.",
+                acceptedAnswers: ["75/100"],
+                explanation: "4 × 25 = 100. Multiplicera även täljaren med 25: 3 × 25 = 75 → 75/100 (som också är 75%)."
+            },
+            {
+                category: "Förkorta bråk",
+                question: "Förkorta bråket 14/21 så långt som möjligt.",
+                acceptedAnswers: ["2/3"],
+                explanation: "Både 14 och 21 finns i 7:ans tabell. Dela båda med 7: (14 ÷ 7) / (21 ÷ 7) = 2/3."
+            }
+        ];
+
+        let currentQuizIndex = 0;
+
+        function generateQuizQuestion() {
+            let nextIndex;
+            do {
+                nextIndex = Math.floor(Math.random() * quizBank.length);
+            } while (nextIndex === currentQuizIndex && quizBank.length > 1);
+            
+            currentQuizIndex = nextIndex;
+            const q = quizBank[currentQuizIndex];
+
+            document.getElementById('quizCategory').textContent = q.category;
+            document.getElementById('quizQuestionText').textContent = q.question;
+            document.getElementById('quizUserInput').value = '';
+            
+            const feedback = document.getElementById('quizFeedback');
+            feedback.classList.add('hidden');
+        }
+
+        function checkQuizAnswer() {
+            const q = quizBank[currentQuizIndex];
+            const userRaw = document.getElementById('quizUserInput').value.trim().toLowerCase().replace(/\s+/g, '');
+            const feedback = document.getElementById('quizFeedback');
+
+            if (!userRaw) {
+                feedback.className = "p-4 rounded-xl text-sm font-medium bg-amber-50 text-amber-800 border border-amber-200";
+                feedback.innerHTML = `<i class="fa-solid fa-triangle-exclamation mr-1.5"></i> Skriv in ett svar först!`;
+                feedback.classList.remove('hidden');
+                return;
+            }
+
+            const isCorrect = q.acceptedAnswers.some(ans => ans.toLowerCase().replace(/\s+/g, '') === userRaw);
+
+            if (isCorrect) {
+                feedback.className = "p-4 rounded-xl text-sm font-medium bg-emerald-50 text-emerald-900 border border-emerald-200";
+                feedback.innerHTML = `
+                    <div class="font-bold text-emerald-700 mb-1"><i class="fa-solid fa-circle-check mr-1.5"></i> Rätt svar! Snyggt jobbat!</div>
+                    <div>${q.explanation}</div>
+                `;
+            } else {
+                feedback.className = "p-4 rounded-xl text-sm font-medium bg-rose-50 text-rose-900 border border-rose-200";
+                feedback.innerHTML = `
+                    <div class="font-bold text-rose-700 mb-1"><i class="fa-solid fa-circle-xmark mr-1.5"></i> Inte riktigt rätt.</div>
+                    <div><strong>Rätt svar:</strong> ${q.acceptedAnswers[0]}<br><strong>Förklaring:</strong> ${q.explanation}</div>
+                `;
+            }
+            feedback.classList.remove('hidden');
+        }
+
+        // Initiera sidan vid laddning
+        window.onload = function() {
+            updateFractionLab();
+            initFractionWall();
+            calculateSimplify();
+            calculateTargetDen();
+        };
+    </script>
+</body>
+</html>
