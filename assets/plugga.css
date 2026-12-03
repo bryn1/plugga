@@ -29,6 +29,16 @@
   --amber-bright: #ffcf88;
   --on-accent: #10182a;
 
+  /* Semantic state colours (correct / wrong feedback). The index views have
+     none of these states; the portals do, and their token home lives here so
+     the system stays single-sourced. */
+  --ok: #6ee7b7;
+  --ok-surface: rgba(16, 185, 129, 0.16);
+  --ok-line: rgba(16, 185, 129, 0.45);
+  --danger: #fda4af;
+  --danger-surface: rgba(244, 63, 94, 0.16);
+  --danger-line: rgba(244, 63, 94, 0.45);
+
   --focus: #86cbff;
   --radius: 22px;
   --radius-sm: 14px;
@@ -45,31 +55,13 @@
 
   --font-body: "Nunito", ui-rounded, system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-display: "Nunito", var(--font-body);
-}
 
-@media (prefers-color-scheme: light) {
-  :root {
-    --bg: #e9eef6;
-    --bg-lift: #ffffff;
-    --panel: rgba(11, 18, 32, 0.04);
-    --panel-2: rgba(11, 18, 32, 0.07);
-    --line: rgba(13, 26, 46, 0.14);
-    --line-strong: rgba(13, 26, 46, 0.26);
-
-    --text: #0c1a2e;
-    --muted: #405a78;
-    --faint: #516582;
-
-    --sky: #1a6cb0;
-    --sky-bright: #17609e;
-    --amber: #b3760f;
-    --amber-bright: #8c5c07;
-    --on-accent: #ffffff;
-
-    --focus: #1f7cc9;
-    --shadow-1: 0 1px 2px rgba(20, 40, 70, 0.12), 0 8px 18px -12px rgba(20, 40, 70, 0.28);
-    --shadow-2: 0 24px 55px -28px rgba(20, 40, 70, 0.4);
-  }
+  /* The whole site is committed to the night-desk identity: every view — hub,
+     subject pages and all nine dark-only portals — renders the navy world at any
+     system setting. The former graciös dagvariant (a light-mode token override) was
+     removed by the owner's ruling; portals are dark-only, so a light hub handing off
+     to dark portals was a broken world. Do not re-add a light-mode override. */
+  color-scheme: dark;
 }
 
 *, *::before, *::after { box-sizing: border-box; }

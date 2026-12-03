@@ -17,8 +17,9 @@ som platåer (de genererade hjältarna). Världen är *committerad*: färgen bä
 inte en accent på neutralt.
 
 - Mörkt är valt för **användningsscenen** (plugga hemma på kvällen), inte för kategorin.
-- Ljust (`prefers-color-scheme: light`) är en **graciös dagvariant** — samma
-  märke (marinbläckt bläck, bärnstens/sky-accenter), pappersgrund. Båda ska vara färdiga.
+- Världen är **committerad mörk**: `color-scheme: dark`, ingen ljus-variant. De nio
+  portalerna är mörka från grunden, så en ljus hub som lämnar över till mörka portaler
+  vore en trasig värld. (Den tidigare graciösa dagsvarianten togs bort av ägarbeslut.)
 - Illustrationarna är **rikta plattor**, inte bakgrundsmönster. Text står alltid på
   solid yta bredvid en bild — aldrig ovanpå en bild.
 
@@ -37,21 +38,22 @@ har bara ämnesnamn, t.ex. "Fysik"). Inga `<eyebrow>`-kickers ovanför en rubrik
   `clamp(2.1rem, 5.2vw, 4.1rem)`. Rubrik `text-wrap: balance`, `letter-spacing -0.02em`.
 - Brödtextens mått `--measure: 62ch`.
 
-## Tokens (från `:root`; ljus overlay under `@media (prefers-color-scheme: light)`)
+## Tokens (från `:root`; världen är mörk, ingen ljus overlay)
 
-| Roll | Mörkt | Ljust |
-|---|---|---|
-| Grund `--bg` | `#0b1220` | `#e9eef6` |
-| Panel `--bg-lift` | `#0f1a2e` | `#ffffff` |
-| Text `--text` | `#eaf1fb` | `#0c1a2e` |
-| Dämpad `--muted` | `#a7b8d2` | `#405a78` |
-| Svag `--faint` (små etiketter, ≥AA) | `#8a9bbb` | `#516582` |
-| Accent **sky** (länkar/aktiv) `--sky` | `#57b1f6` | `#1a6cb0` |
-| Sky stark `--sky-bright` | `#86cbff` | `#17609e` |
-| Accent **amber** (lampa/highlight) `--amber` | `#f4b761` | `#b3760f` |
-| Amber stark `--amber-bright` | `#ffcf88` | `#8c5c07` |
-| På accent `--on-accent` | `#10182a` | `#ffffff` |
-| Focus `--focus` | `#86cbff` | `#1f7cc9` |
+| Roll | Mörkt |
+|---|---|
+| Grund `--bg` | `#0b1220` |
+| Panel `--bg-lift` | `#0f1a2e` |
+| Text `--text` | `#eaf1fb` |
+| Dämpad `--muted` | `#a7b8d2` |
+| Svag `--faint` (små etiketter, ≥AA) | `#8a9bbb` |
+| Accent **sky** (länkar/aktiv) `--sky` | `#57b1f6` |
+| Sky stark `--sky-bright` | `#86cbff` |
+| Accent **amber** (lampa/highlight) `--amber` | `#f4b761` |
+| Amber stark `--amber-bright` | `#ffcf88` |
+| På accent `--on-accent` | `#10182a` |
+| Focus `--focus` | `#86cbff` |
+| Korrekt `--ok` / Fel `--danger` | `#6ee7b7` / `#fda4af` |
 
 Radier `--radius 22px` / `--radius-sm 14px`. Skuggor är **neutral höjd** med offset
 + mjuk blur (`--shadow-1`, `--shadow-2`) — **inga färgade glödskuggor** (detektorn
@@ -83,9 +85,10 @@ understrykning), inte som utglödande skugga.
 1. **Varje portal- och ämneskort behåller klass-token:et `rounded-2xl`** på `<a>`:et
    (redan verifierade kort söker på det). Radien sätts även i `.card`, så den håller
    även om CDN:n är sen — men strängen `rounded-2xl` får inte försvinna.
-2. **Kortkonst är emoji** (`.card__emoji`) och **endast emoji** — per-portal-tumnaglar
-   (genererade `assets/img/kort-*.png`) kommer i nästa kort. Referera inte några sådana
-   filer förrän de finns i repot (annars 404 och publiceringsgrinden vägrar).
+2. **Kortkonst på ämnessidorna är en genererad tumnagel** (`assets/img/kort-*.png`)
+   i ett `.card__art`-band (`.card--subject`), **inte** ovanpå rubriktexten. Emojin
+   (`.card__emoji`) finns kvar i `.card__top` som komplement. Varje `<img>` bär
+   `width/height` och en ärlig `alt`. (Tumnaglarna levererades av portal-kortet.)
 
 ## Tillstånd & tillgänglighet
 
@@ -102,6 +105,10 @@ entré på varje sektion. Interaktion: kort-höjning + pil-glid. Inga spridda ef
 ## Ansvarig
 
 - `assets/plugga.css` hålls **≤ 400 rader** (mål ~250–320). Dela om den växer.
+- Portal-adaptern `assets/portal.css` är den tillåtna delningen: den bär **inga egna
+  tokens**, bara regler som översätter portalernas Tailwind-nyttja till token ovan.
+  Portalerna laddar `plugga.css` **före** `portal.css`. Lägg ny portalsemantik där,
+  inte i `plugga.css`.
 - Ladda inte in nya typsnitt/färgsystem — återanvänd token.
 - `hosting.yaml` ändras ej; `assets/**` serveras redan av allowlist-mekanismen.
 - Korta relativ-`href`:na till portalerna är orörda (`universum/ … tryck/`,
