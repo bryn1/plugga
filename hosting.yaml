@@ -8,7 +8,8 @@
   "name": "plugga",
   "type": "static",
   "root": "apps/plugga",
+  "gate": {"min_bytes_mode": "own", "min_bytes": 2048},
   "title": "Plugga",
-  "description": "Studieportaler för elever – fysik och mer.",
-  "tags": ["skola", "fysik", "studieportal"]
+  "description": "Studieportaler för elever – fysik och matematik.",
+  "tags": ["skola", "fysik", "matematik", "studieportal"]
 }
