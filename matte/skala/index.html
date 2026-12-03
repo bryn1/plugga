@@ -666,7 +666,7 @@
             const ratioText = document.getElementById('visualRatioText');
 
             // Se till att SVG finns vid första laddningen
-            if (!imgWrapper.innerHTML.trim()) {
+            if (!imgWrapper.querySelector('svg')) {
                 imgWrapper.innerHTML = `<div class="w-full text-blue-600">${carSVG}</div>`;
                 realWrapper.innerHTML = `<div class="w-full text-emerald-600">${carSVG}</div>`;
             }
