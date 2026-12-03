@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matematik – Plugga</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0b0f19;
+            color: #f8fafc;
+            background-image:
+                radial-gradient(white, rgba(255,255,255,.2) 2px, transparent 4px),
+                radial-gradient(white, rgba(255,255,255,.15) 1px, transparent 3px),
+                radial-gradient(white, rgba(255,255,255,.1) 2px, transparent 4px);
+            background-size: 550px 550px, 350px 350px, 250px 250px;
+            background-position: 0 0, 40px 60px, 130px 270px;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <header class="sticky top-0 z-50 bg-slate-900/90 backdrop-blur-md border-b border-slate-800 shadow-lg">
+        <div class="max-w-5xl mx-auto px-4 py-4 flex items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+                <span class="text-3xl">🔢</span>
+                <div>
+                    <h1 class="text-2xl font-extrabold tracking-tight">Matematik</h1>
+                    <p class="text-sm text-slate-400">Välj en studieportal</p>
+                </div>
+            </div>
+            <a href="../" class="text-sm text-slate-400 hover:text-sky-300 transition">← Till Plugga</a>
+        </div>
+    </header>
+
+    <main class="flex-1">
+        <div class="max-w-5xl mx-auto px-4 py-10">
+            <p class="text-slate-300 mb-6 max-w-2xl">
+                Välj en studieportal nedan för att plugga matematik.
+            </p>
+
+            <nav class="mb-8 flex items-center gap-4 text-sm">
+                <span class="font-semibold text-sky-300">Matematik</span>
+                <a href="/plugga/fysik/" class="text-slate-400 hover:text-sky-300 transition">Fysik</a>
+                <a href="../" class="text-slate-400 hover:text-sky-300 transition">Alla ämnen</a>
+            </nav>
+
+            <div class="grid gap-5 sm:grid-cols-2">
+                <a href="skala/"
+                   class="group block rounded-2xl border border-slate-800 bg-slate-900/60 hover:bg-slate-900 hover:border-slate-700 transition p-6 shadow-lg">
+                    <div class="flex items-center gap-4">
+                        <span class="text-4xl">📏</span>
+                        <div>
+                            <h3 class="text-xl font-bold group-hover:text-sky-300 transition">Skala</h3>
+                            <p class="text-sm text-slate-400">Matematik</p>
+                        </div>
+                    </div>
+                    <p class="mt-4 text-slate-300 text-sm">
+                        Mät längder, räkna skala och jämför bild och verklighet med en interaktiv utforskare och steg-för-steg-räknare.
+                    </p>
+                    <span class="mt-4 inline-flex items-center gap-1 text-sky-400 text-sm font-semibold">
+                        Öppna portalen <span class="group-hover:translate-x-1 transition">→</span>
+                    </span>
+                </a>
+
+                <a href="vinklar1/"
+                   class="group block rounded-2xl border border-slate-800 bg-slate-900/60 hover:bg-slate-900 hover:border-slate-700 transition p-6 shadow-lg">
+                    <div class="flex items-center gap-4">
+                        <span class="text-4xl">📐</span>
+                        <div>
+                            <h3 class="text-xl font-bold group-hover:text-sky-300 transition">Vinklar</h3>
+                            <p class="text-sm text-slate-400">Matematik</p>
+                        </div>
+                    </div>
+                    <p class="mt-4 text-slate-300 text-sm">
+                        Vinklar, vinkelben och vinkelspets – mät och dra vinklar med en interaktiv utforskare och räkna på komplement-, sido- och vertikalvinklar steg för steg.
+                    </p>
+                    <span class="mt-4 inline-flex items-center gap-1 text-sky-400 text-sm font-semibold">
+                        Öppna portalen <span class="group-hover:translate-x-1 transition">→</span>
+                    </span>
+                </a>
+
+                <a href="brak1/"
+                   class="group block rounded-2xl border border-slate-800 bg-slate-900/60 hover:bg-slate-900 hover:border-slate-700 transition p-6 shadow-lg">
+                    <div class="flex items-center gap-4">
+                        <span class="text-4xl">🍕</span>
+                        <div>
+                            <h3 class="text-xl font-bold group-hover:text-sky-300 transition">Bråk</h3>
+                            <p class="text-sm text-slate-400">Matematik</p>
+                        </div>
+                    </div>
+                    <p class="mt-4 text-slate-300 text-sm">
+                        Bråk, förlänga och förkorta – bygg med en interaktiv bråtmur, jämför lika stora bråk och räkna steg för steg.
+                    </p>
+                    <span class="mt-4 inline-flex items-center gap-1 text-sky-400 text-sm font-semibold">
+                        Öppna portalen <span class="group-hover:translate-x-1 transition">→</span>
+                    </span>
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="border-t border-slate-800 py-6">
+        <div class="max-w-5xl mx-auto px-4 text-center text-sm text-slate-500">
+            Plugga · Matematik
+        </div>
+    </footer>
+
+</body>
+</html>
