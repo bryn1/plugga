@@ -17,6 +17,7 @@ fysik/ljud/index.html      # Ljud (Akustik): https://sibbamala.com/plugga/fysik/
 fysik/ljus/index.html      # Ljus (Optik): https://sibbamala.com/plugga/fysik/ljus/
 fysik/rorelse-och-kraft/index.html # Rörelse & Kraft: https://sibbamala.com/plugga/fysik/rorelse-och-kraft/
 fysik/tryck/index.html     # Tryck: https://sibbamala.com/plugga/fysik/tryck/
+matte/skala/index.html     # Skala: https://sibbamala.com/plugga/matte/skala/
 ```
 
 En mapp `X/Y/` i repot serveras på `sibbamala.com/plugga/X/Y/` (nginx slår upp
