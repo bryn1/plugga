@@ -18,6 +18,7 @@ fysik/ljus/index.html      # Ljus (Optik): https://sibbamala.com/plugga/fysik/lj
 fysik/rorelse-och-kraft/index.html # Rörelse & Kraft: https://sibbamala.com/plugga/fysik/rorelse-och-kraft/
 fysik/tryck/index.html     # Tryck: https://sibbamala.com/plugga/fysik/tryck/
 matte/skala/index.html     # Skala: https://sibbamala.com/plugga/matte/skala/
+matte/vinklar1/index.html  # Vinklar: https://sibbamala.com/plugga/matte/vinklar1/
 ```
 
 En mapp `X/Y/` i repot serveras på `sibbamala.com/plugga/X/Y/` (nginx slår upp
