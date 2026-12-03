@@ -1,0 +1,1024 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Längd och Skala – Interaktiv Matematik</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome för ikoner -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+            color: #0f172a;
+        }
+        /* Anpassad styling för range-sliders */
+        input[type="range"] {
+            -webkit-appearance: none;
+            appearance: none;
+            background: transparent;
+            cursor: pointer;
+        }
+        input[type="range"]::-webkit-slider-runnable-track {
+            height: 8px;
+            border-radius: 999px;
+        }
+        input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            height: 22px;
+            width: 22px;
+            border-radius: 50%;
+            background: #ffffff;
+            border: 3px solid currentColor;
+            margin-top: -7px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+            transition: transform 0.15s ease;
+        }
+        input[type="range"]::-webkit-slider-thumb:hover {
+            transform: scale(1.15);
+        }
+        .slider-blue::-webkit-slider-runnable-track { background: #bfdbfe; }
+        .slider-blue { color: #2563eb; }
+        
+        .slider-emerald::-webkit-slider-runnable-track { background: #a7f3d0; }
+        .slider-emerald { color: #059669; }
+
+        /* Rutnät i bakgrunden för visuell skala */
+        .grid-bg {
+            background-size: 20px 20px;
+            background-image: 
+                linear-gradient(to right, rgba(148, 163, 184, 0.15) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(148, 163, 184, 0.15) 1px, transparent 1px);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <!-- Header -->
+    <header class="bg-white border-b border-slate-200 sticky top-0 z-30 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-blue-600 text-white flex items-center justify-center text-xl font-bold shadow-md">
+                    <i class="fa-solid fa-ruler-combined"></i>
+                </div>
+                <div>
+                    <h1 class="text-xl font-bold text-slate-900 leading-tight">Längd och Skala</h1>
+                    <p class="text-xs text-slate-500 font-medium">Baserat på Matematik XYZ (X 3.2)</p>
+                </div>
+            </div>
+            
+            <!-- Grundregeln alltid synlig i headern -->
+            <div class="bg-slate-900 text-white px-4 py-2 rounded-xl text-sm font-semibold flex items-center gap-2 shadow-sm">
+                <span class="text-blue-400">BILD</span>
+                <span class="text-slate-400">:</span>
+                <span class="text-emerald-400">VERKLIGHET</span>
+                <span class="ml-2 text-xs font-normal text-slate-300 hidden md:inline">(Samma enhet!)</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Huvudinnehåll -->
+    <main class="flex-grow max-w-6xl w-full mx-auto px-4 sm:px-6 py-8 space-y-8">
+
+        <!-- Introduktion & Enhetsomvandling -->
+        <section class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+                <div class="space-y-2 max-w-2xl">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-bold uppercase tracking-wider">
+                        <i class="fa-solid fa-lightbulb"></i> Viktigaste regeln
+                    </div>
+                    <h2 class="text-xl font-bold text-slate-800">Alltid samma längdenhet när du räknar skala!</h2>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Skala skrivs alltid som <strong>Bild : Verklighet</strong>. För att kunna jämföra måtten måste båda vara i exakt samma enhet (oftast <strong>cm</strong> eller <strong>mm</strong>). Om skalan börjar på <strong>1</strong> (t.ex. 1:100) är det en <em>förminskning</em>. Om skalan slutar på <strong>1</strong> (t.ex. 5:1) är det en <em>förstoring</em>.
+                    </p>
+                </div>
+
+                <!-- Snabb Enhetsomvandlare (Trappan) -->
+                <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 flex-shrink-0">
+                    <div class="text-xs font-bold text-slate-500 uppercase tracking-wider mb-2.5 text-center">Längdenheter (10-hopp åt båda håll)</div>
+                    <div class="flex items-center justify-center gap-1 sm:gap-1.5 text-sm font-bold">
+                        <span class="px-2.5 py-2 bg-white rounded-lg border border-slate-200 shadow-xs text-slate-700">km</span>
+                        
+                        <div class="flex flex-col items-center text-[11px] leading-tight px-0.5">
+                            <span class="text-emerald-600 font-bold flex items-center gap-0.5">×1000 <i class="fa-solid fa-arrow-right text-[9px]"></i></span>
+                            <span class="text-blue-600 font-bold flex items-center gap-0.5"><i class="fa-solid fa-arrow-left text-[9px]"></i> ÷1000</span>
+                        </div>
+                        
+                        <span class="px-2.5 py-2 bg-white rounded-lg border border-slate-200 shadow-xs text-slate-700">m</span>
+                        
+                        <div class="flex flex-col items-center text-[11px] leading-tight px-0.5">
+                            <span class="text-emerald-600 font-bold flex items-center gap-0.5">×10 <i class="fa-solid fa-arrow-right text-[9px]"></i></span>
+                            <span class="text-blue-600 font-bold flex items-center gap-0.5"><i class="fa-solid fa-arrow-left text-[9px]"></i> ÷10</span>
+                        </div>
+                        
+                        <span class="px-2.5 py-2 bg-white rounded-lg border border-slate-200 shadow-xs text-slate-700">dm</span>
+                        
+                        <div class="flex flex-col items-center text-[11px] leading-tight px-0.5">
+                            <span class="text-emerald-600 font-bold flex items-center gap-0.5">×10 <i class="fa-solid fa-arrow-right text-[9px]"></i></span>
+                            <span class="text-blue-600 font-bold flex items-center gap-0.5"><i class="fa-solid fa-arrow-left text-[9px]"></i> ÷10</span>
+                        </div>
+                        
+                        <span class="px-2.5 py-2 bg-blue-50 border-blue-200 text-blue-700 rounded-lg border shadow-xs">cm</span>
+                        
+                        <div class="flex flex-col items-center text-[11px] leading-tight px-0.5">
+                            <span class="text-emerald-600 font-bold flex items-center gap-0.5">×10 <i class="fa-solid fa-arrow-right text-[9px]"></i></span>
+                            <span class="text-blue-600 font-bold flex items-center gap-0.5"><i class="fa-solid fa-arrow-left text-[9px]"></i> ÷10</span>
+                        </div>
+                        
+                        <span class="px-2.5 py-2 bg-white rounded-lg border border-slate-200 shadow-xs text-slate-700">mm</span>
+                    </div>
+                    <div class="flex justify-between text-[11px] text-slate-500 mt-2 px-1">
+                        <span class="text-emerald-700 font-medium">Större → Mindre (×)</span>
+                        <span class="text-blue-700 font-medium">Mindre → Större (÷)</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEKTION 1: VISUELL SKALA-UTFORSKARE MED REGLAGE -->
+        <section class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+            <div class="p-6 border-b border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                    <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2">
+                        <i class="fa-solid fa-sliders text-blue-600"></i>
+                        1. Interaktiv Skala-utforskare (Reglage)
+                    </h2>
+                    <p class="text-sm text-slate-500">Dra i reglagen för Bilden och Verkligheten för att se hur skalan förändras.</p>
+                </div>
+
+                <!-- Växla mellan Förminskning och Förstoring -->
+                <div class="inline-flex p-1 bg-slate-100 rounded-xl self-start sm:self-auto">
+                    <button id="btnModeReduction" onclick="setExplorerMode('reduction')" class="px-4 py-2 rounded-lg text-sm font-semibold transition-all bg-white text-blue-600 shadow-sm">
+                        <i class="fa-solid fa-compress mr-1.5"></i> Förminskning (t.ex. Karta/Bil)
+                    </button>
+                    <button id="btnModeEnlargement" onclick="setExplorerMode('enlargement')" class="px-4 py-2 rounded-lg text-sm font-semibold transition-all text-slate-600 hover:text-slate-900">
+                        <i class="fa-solid fa-expand mr-1.5"></i> Förstoring (t.ex. Nyckelpiga)
+                    </button>
+                </div>
+            </div>
+
+            <div class="p-6 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                
+                <!-- Vänster kolumn: Reglage -->
+                <div class="lg:col-span-5 space-y-6">
+                    
+                    <!-- Reglage 1: Bilden -->
+                    <div class="bg-blue-50/70 p-5 rounded-2xl border border-blue-100 space-y-3">
+                        <div class="flex justify-between items-center">
+                            <label for="sliderImage" class="font-bold text-blue-900 flex items-center gap-2">
+                                <i class="fa-regular fa-image text-blue-600"></i> Längd på Bilden
+                            </label>
+                            <span id="valImageDisplay" class="px-3 py-1 bg-blue-600 text-white font-bold rounded-lg text-sm">
+                                4 cm
+                            </span>
+                        </div>
+                        <input type="range" id="sliderImage" min="1" max="20" value="4" step="1" class="w-full slider-blue" oninput="updateExplorer()">
+                        <div class="flex justify-between text-xs text-blue-600/80 font-medium">
+                            <span id="minImageLabel">1 cm</span>
+                            <span id="maxImageLabel">20 cm</span>
+                        </div>
+                    </div>
+
+                    <!-- Reglage 2: Verkligheten -->
+                    <div class="bg-emerald-50/70 p-5 rounded-2xl border border-emerald-100 space-y-3">
+                        <div class="flex justify-between items-center">
+                            <label for="sliderReal" class="font-bold text-emerald-900 flex items-center gap-2">
+                                <i class="fa-solid fa-earth-europe text-emerald-600"></i> Längd i Verkligheten
+                            </label>
+                            <span id="valRealDisplay" class="px-3 py-1 bg-emerald-600 text-white font-bold rounded-lg text-sm">
+                                400 cm (4 m)
+                            </span>
+                        </div>
+                        <input type="range" id="sliderReal" min="100" max="1000" value="400" step="20" class="w-full slider-emerald" oninput="updateExplorer()">
+                        <div class="flex justify-between text-xs text-emerald-600/80 font-medium">
+                            <span id="minRealLabel">100 cm (1 m)</span>
+                            <span id="maxRealLabel">1000 cm (10 m)</span>
+                        </div>
+                    </div>
+
+                    <!-- Resultatruta för Skalan -->
+                    <div class="bg-slate-900 text-white p-5 rounded-2xl shadow-md space-y-3">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Uträknad Skala</span>
+                            <span id="scaleTypeBadge" class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-blue-500/20 text-blue-300 border border-blue-500/30">
+                                Förminskning
+                            </span>
+                        </div>
+                        <div class="text-3xl font-extrabold tracking-tight text-center py-2 bg-slate-800/80 rounded-xl border border-slate-700" id="explorerScaleResult">
+                            1 : 100
+                        </div>
+                        <p class="text-xs text-slate-300 text-center" id="explorerScaleExplanation">
+                            1 cm på bilden motsvarar 100 cm (1 m) i verkligheten.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Höger kolumn: Visuell Canvas / Illustration -->
+                <div class="lg:col-span-7 bg-slate-50 rounded-2xl border border-slate-200 p-6 grid-bg flex flex-col justify-between min-h-[380px]">
+                    <div class="text-xs font-bold text-slate-400 uppercase tracking-wider flex justify-between items-center mb-3">
+                        <span>Visuell storleksjämförelse</span>
+                        <span id="visualObjectTitle" class="text-slate-700 font-bold bg-white px-2.5 py-1 rounded-lg border border-slate-200 shadow-2xs">Objekt: Bil</span>
+                    </div>
+
+                    <!-- Visuell representation med SVG-illustrationer som ändrar storlek dynamiskt -->
+                    <div class="flex-grow flex flex-col justify-center gap-5 my-1">
+                        
+                        <!-- Bild-objektet -->
+                        <div class="bg-white/90 rounded-xl p-3.5 border border-blue-200 shadow-2xs space-y-2">
+                            <div class="flex justify-between items-center text-xs font-bold text-blue-700">
+                                <span class="flex items-center gap-1.5"><i class="fa-regular fa-image"></i> BILDEN (Ritning / Foto)</span>
+                                <span id="visualImgTag" class="bg-blue-100 text-blue-800 px-2 py-0.5 rounded-md">4 cm</span>
+                            </div>
+                            <div class="h-24 flex items-center justify-center bg-blue-50/40 rounded-lg border border-dashed border-blue-200 relative overflow-hidden px-4">
+                                <div id="visualImgWrapper" class="transition-all duration-150 flex flex-col items-center justify-center origin-center" style="width: 110px;">
+                                    <!-- SVG injiceras av JS (Bil eller Nyckelpiga) -->
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Visuell förhållande-indikator mellan Bild och Verklighet -->
+                        <div class="flex items-center justify-center">
+                            <div id="visualRatioPill" class="bg-slate-800 text-white text-xs font-bold px-4 py-1.5 rounded-full shadow-sm flex items-center gap-2 border border-slate-700">
+                                <i class="fa-solid fa-arrows-left-right text-amber-400"></i>
+                                <span id="visualRatioText">Verkligheten är 100 gånger större än bilden (1 : 100)</span>
+                            </div>
+                        </div>
+
+                        <!-- Verklighets-objektet -->
+                        <div class="bg-white/90 rounded-xl p-3.5 border border-emerald-200 shadow-2xs space-y-2">
+                            <div class="flex justify-between items-center text-xs font-bold text-emerald-700">
+                                <span class="flex items-center gap-1.5"><i class="fa-solid fa-earth-europe"></i> VERKLIGHETEN</span>
+                                <span id="visualRealTag" class="bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-md">400 cm (4 m)</span>
+                            </div>
+                            <div class="h-24 flex items-center justify-center bg-emerald-50/40 rounded-lg border border-dashed border-emerald-200 relative overflow-hidden px-4">
+                                <div id="visualRealWrapper" class="transition-all duration-150 flex flex-col items-center justify-center origin-center" style="width: 180px;">
+                                    <!-- SVG injiceras av JS (Bil eller Nyckelpiga) -->
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="mt-3 pt-2.5 border-t border-slate-200/80 text-xs text-slate-600 flex items-start gap-2">
+                        <i class="fa-solid fa-ruler-horizontal text-blue-600 mt-0.5"></i>
+                        <span id="visualNote">Dra i reglagen till vänster för att se hur bilen krymper eller växer och hur förhållandet ändras!</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SEKTION 2: KALKYLATOR FÖR DE TRE RÄKNESÄTTEN -->
+        <section class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+            <div class="p-6 border-b border-slate-100">
+                <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2">
+                    <i class="fa-solid fa-calculator text-indigo-600"></i>
+                    2. Skala-kalkylatorn (Räkna ut valfritt värde)
+                </h2>
+                <p class="text-sm text-slate-500 mt-1">Välj vad du vill räkna ut så visar kalkylatorn uträkningen steg för steg, precis som i genomgången.</p>
+            </div>
+
+            <!-- Flikar för de 3 räknesätten -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 border-b border-slate-200 bg-slate-50">
+                <button onclick="switchCalcTab('scale')" id="tab-scale" class="p-4 text-sm font-bold border-b-2 border-indigo-600 bg-white text-indigo-600 flex items-center justify-center gap-2 transition-colors">
+                    <span class="w-6 h-6 rounded-full bg-indigo-100 text-indigo-700 flex items-center justify-center text-xs">A</span>
+                    Räkna ut Skalan
+                </button>
+                <button onclick="switchCalcTab('image')" id="tab-image" class="p-4 text-sm font-bold border-b-2 border-transparent text-slate-600 hover:text-slate-900 flex items-center justify-center gap-2 transition-colors">
+                    <span class="w-6 h-6 rounded-full bg-slate-200 text-slate-700 flex items-center justify-center text-xs">B</span>
+                    Räkna ut Längd på Bild
+                </button>
+                <button onclick="switchCalcTab('real')" id="tab-real" class="p-4 text-sm font-bold border-b-2 border-transparent text-slate-600 hover:text-slate-900 flex items-center justify-center gap-2 transition-colors">
+                    <span class="w-6 h-6 rounded-full bg-slate-200 text-slate-700 flex items-center justify-center text-xs">C</span>
+                    Räkna ut Längd i Verkligheten
+                </button>
+            </div>
+
+            <div class="p-6">
+                
+                <!-- FLIK A: RÄKNA UT SKALAN -->
+                <div id="panel-scale" class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                    <div class="space-y-4">
+                        <h3 class="font-bold text-slate-800">Ange mått på bilden och i verkligheten:</h3>
+                        
+                        <!-- Input Bild -->
+                        <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 space-y-2">
+                            <label class="block text-xs font-bold uppercase text-blue-700">1. Längd på bilden</label>
+                            <div class="flex gap-2">
+                                <input type="number" id="calcA_imgVal" value="3" min="0.001" step="any" oninput="calculateTabA()" class="w-full px-3 py-2 rounded-lg border border-slate-300 font-semibold focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                                <select id="calcA_imgUnit" onchange="calculateTabA()" class="px-3 py-2 rounded-lg border border-slate-300 bg-white font-semibold">
+                                    <option value="mm">mm</option>
+                                    <option value="cm" selected>cm</option>
+                                    <option value="dm">dm</option>
+                                    <option value="m">m</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Input Verklighet -->
+                        <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 space-y-2">
+                            <label class="block text-xs font-bold uppercase text-emerald-700">2. Längd i verkligheten</label>
+                            <div class="flex gap-2">
+                                <input type="number" id="calcA_realVal" value="15" min="0.001" step="any" oninput="calculateTabA()" class="w-full px-3 py-2 rounded-lg border border-slate-300 font-semibold focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                                <select id="calcA_realUnit" onchange="calculateTabA()" class="px-3 py-2 rounded-lg border border-slate-300 bg-white font-semibold">
+                                    <option value="mm">mm</option>
+                                    <option value="cm">cm</option>
+                                    <option value="dm">dm</option>
+                                    <option value="m" selected>m</option>
+                                    <option value="km">km</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Snabbexempel -->
+                        <div class="flex flex-wrap gap-2 pt-2">
+                            <span class="text-xs text-slate-500 self-center">Testa exempel:</span>
+                            <button onclick="setExampleA(3, 'cm', 15, 'm')" class="text-xs px-2.5 py-1 rounded-md bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium">3 cm / 15 m (Förminskning)</button>
+                            <button onclick="setExampleA(4, 'cm', 8, 'mm')" class="text-xs px-2.5 py-1 rounded-md bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium">4 cm / 8 mm (Förstoring)</button>
+                        </div>
+                    </div>
+
+                    <!-- Lösning Steg-för-steg -->
+                    <div class="bg-indigo-50/60 rounded-2xl p-6 border border-indigo-100 flex flex-col justify-between space-y-4">
+                        <div class="space-y-3">
+                            <div class="text-xs font-bold uppercase tracking-wider text-indigo-700">Lösning steg för steg</div>
+                            <div id="calcA_steps" class="space-y-2.5 text-sm text-slate-700">
+                                <!-- Fylls i av JS -->
+                            </div>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl border border-indigo-200 shadow-xs text-center">
+                            <div class="text-xs text-slate-500 font-semibold mb-1">SVAR (SKALA)</div>
+                            <div id="calcA_result" class="text-2xl font-extrabold text-indigo-700">1 : 500</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FLIK B: RÄKNA UT LÄNGD PÅ BILD -->
+                <div id="panel-image" class="hidden grid grid-cols-1 lg:grid-cols-2 gap-8">
+                    <div class="space-y-4">
+                        <h3 class="font-bold text-slate-800">Ange skalan och längden i verkligheten:</h3>
+                        
+                        <!-- Input Skala -->
+                        <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 space-y-2">
+                            <label class="block text-xs font-bold uppercase text-indigo-700">1. Skala (Bild : Verklighet)</label>
+                            <div class="flex items-center gap-3">
+                                <input type="number" id="calcB_scaleLeft" value="1" min="0.001" step="any" oninput="calculateTabB()" class="w-full px-3 py-2 rounded-lg border border-slate-300 font-semibold text-center focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                                <span class="text-xl font-bold text-slate-400">:</span>
+                                <input type="number" id="calcB_scaleRight" value="50" min="0.001" step="any" oninput="calculateTabB()" class="w-full px-3 py-2 rounded-lg border border-slate-300 font-semibold text-center focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                            </div>
+                        </div>
+
+                        <!-- Input Verklighet -->
+                        <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 space-y-2">
+                            <label class="block text-xs font-bold uppercase text-emerald-700">2. Längd i verkligheten</label>
+                            <div class="flex gap-2">
+                                <input type="number" id="calcB_realVal" value="2.5" min="0.001" step="any" oninput="calculateTabB()" class="w-full px-3 py-2 rounded-lg border border-slate-300 font-semibold focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                                <select id="calcB_realUnit" onchange="calculateTabB()" class="px-3 py-2 rounded-lg border border-slate-300 bg-white font-semibold">
+                                    <option value="mm">mm</option>
+                                    <option value="cm">cm</option>
+                                    <option value="dm">dm</option>
+                                    <option value="m" selected>m</option>
+                                    <option value="km">km</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-wrap gap-2 pt-2">
+                            <span class="text-xs text-slate-500 self-center">Testa exempel:</span>
+                            <button onclick="setExampleB(1, 50, 2.5, 'm')" class="text-xs px-2.5 py-1 rounded-md bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium">Skala 1:50, 2,5 m</button>
+                            <button onclick="setExampleB(10, 1, 3, 'mm')" class="text-xs px-2.5 py-1 rounded-md bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium">Skala 10:1, 3 mm</button>
+                        </div>
+                    </div>
+
+                    <!-- Lösning Steg-för-steg -->
+                    <div class="bg-blue-50/60 rounded-2xl p-6 border border-blue-100 flex flex-col justify-between space-y-4">
+                        <div class="space-y-3">
+                            <div class="text-xs font-bold uppercase tracking-wider text-blue-700">Lösning steg för steg</div>
+                            <div id="calcB_steps" class="space-y-2.5 text-sm text-slate-700"></div>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl border border-blue-200 shadow-xs text-center">
+                            <div class="text-xs text-slate-500 font-semibold mb-1">SVAR (LÄNGD PÅ BILD)</div>
+                            <div id="calcB_result" class="text-2xl font-extrabold text-blue-700">5 cm</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FLIK C: RÄKNA UT LÄNGD I VERKLIGHETEN -->
+                <div id="panel-real" class="hidden grid grid-cols-1 lg:grid-cols-2 gap-8">
+                    <div class="space-y-4">
+                        <h3 class="font-bold text-slate-800">Ange skalan och längden på bilden:</h3>
+                        
+                        <!-- Input Skala -->
+                        <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 space-y-2">
+                            <label class="block text-xs font-bold uppercase text-indigo-700">1. Skala (Bild : Verklighet)</label>
+                            <div class="flex items-center gap-3">
+                                <input type="number" id="calcC_scaleLeft" value="1" min="0.001" step="any" oninput="calculateTabC()" class="w-full px-3 py-2 rounded-lg border border-slate-300 font-semibold text-center focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                                <span class="text-xl font-bold text-slate-400">:</span>
+                                <input type="number" id="calcC_scaleRight" value="10000" min="0.001" step="any" oninput="calculateTabC()" class="w-full px-3 py-2 rounded-lg border border-slate-300 font-semibold text-center focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                            </div>
+                        </div>
+
+                        <!-- Input Bild -->
+                        <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 space-y-2">
+                            <label class="block text-xs font-bold uppercase text-blue-700">2. Längd på bilden</label>
+                            <div class="flex gap-2">
+                                <input type="number" id="calcC_imgVal" value="4.5" min="0.001" step="any" oninput="calculateTabC()" class="w-full px-3 py-2 rounded-lg border border-slate-300 font-semibold focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                                <select id="calcC_imgUnit" onchange="calculateTabC()" class="px-3 py-2 rounded-lg border border-slate-300 bg-white font-semibold">
+                                    <option value="mm">mm</option>
+                                    <option value="cm" selected>cm</option>
+                                    <option value="dm">dm</option>
+                                    <option value="m">m</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-wrap gap-2 pt-2">
+                            <span class="text-xs text-slate-500 self-center">Testa exempel:</span>
+                            <button onclick="setExampleC(1, 10000, 4.5, 'cm')" class="text-xs px-2.5 py-1 rounded-md bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium">Karta 1:10 000, 4,5 cm</button>
+                            <button onclick="setExampleC(20, 1, 6, 'cm')" class="text-xs px-2.5 py-1 rounded-md bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium">Förstoring 20:1, 6 cm</button>
+                        </div>
+                    </div>
+
+                    <!-- Lösning Steg-för-steg -->
+                    <div class="bg-emerald-50/60 rounded-2xl p-6 border border-emerald-100 flex flex-col justify-between space-y-4">
+                        <div class="space-y-3">
+                            <div class="text-xs font-bold uppercase tracking-wider text-emerald-700">Lösning steg för steg</div>
+                            <div id="calcC_steps" class="space-y-2.5 text-sm text-slate-700"></div>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl border border-emerald-200 shadow-xs text-center">
+                            <div class="text-xs text-slate-500 font-semibold mb-1">SVAR (LÄNGD I VERKLIGHETEN)</div>
+                            <div id="calcC_result" class="text-2xl font-extrabold text-emerald-700">450 m</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SEKTION 3: ÖVNINGSUPPGIFTER (TESTA DIG SJÄLV) -->
+        <section class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 space-y-6">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-100 pb-4">
+                <div>
+                    <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2">
+                        <i class="fa-solid fa-graduation-cap text-amber-500"></i>
+                        3. Testa dina kunskaper
+                    </h2>
+                    <p class="text-sm text-slate-500">Träna på uppgifter inom både förstoring och förminskning.</p>
+                </div>
+                <button onclick="generateQuizQuestion()" class="px-4 py-2 bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold rounded-xl transition-colors self-start sm:self-auto flex items-center gap-2">
+                    <i class="fa-solid fa-rotate"></i> Ny uppgift
+                </button>
+            </div>
+
+            <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 space-y-5">
+                <div class="flex items-center gap-2">
+                    <span id="quizCategory" class="px-3 py-1 bg-indigo-100 text-indigo-800 text-xs font-bold rounded-full">
+                        Räkna ut skalan
+                    </span>
+                </div>
+
+                <p id="quizQuestionText" class="text-lg font-semibold text-slate-800 leading-relaxed">
+                    En leksaksbil är 5 cm lång. I verkligheten är bilen 4 m lång. Vilken skala är leksaksbilen gjord i?
+                </p>
+
+                <div class="flex flex-col sm:flex-row gap-3 max-w-md">
+                    <input type="text" id="quizUserInput" placeholder="Skriv ditt svar här..." class="w-full px-4 py-2.5 rounded-xl border border-slate-300 font-semibold focus:outline-none focus:ring-2 focus:ring-indigo-500" onkeydown="if(event.key==='Enter') checkQuizAnswer()">
+                    <button onclick="checkQuizAnswer()" class="px-6 py-2.5 bg-indigo-600 hover:bg-indigo-700 text-white font-bold rounded-xl transition-colors whitespace-nowrap">
+                        Rätta svar
+                    </button>
+                </div>
+
+                <!-- Feedback-ruta (ersätter alert) -->
+                <div id="quizFeedback" class="hidden p-4 rounded-xl text-sm font-medium"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-slate-200 py-6 mt-12">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 text-center text-xs text-slate-500 space-y-1">
+            <p class="font-semibold text-slate-700">Interaktivt läromedel om Längd och Skala</p>
+            <p>Kom ihåg: Bild : Verklighet • Samma enhet före förkortning!</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // ==========================================
+        // HJÄLPFUNKTIONER FÖR ENHETER & FORMATERING
+        // ==========================================
+        const unitToMm = {
+            'mm': 1,
+            'cm': 10,
+            'dm': 100,
+            'm': 1000,
+            'km': 1000000
+        };
+
+        function formatNum(num) {
+            // Formatera tal snyggt med svenskt kommatecken och avrundning vid behov
+            if (Number.isInteger(num)) {
+                return num.toLocaleString('sv-SE');
+            }
+            const rounded = Math.round(num * 1000) / 1000;
+            return rounded.toLocaleString('sv-SE');
+        }
+
+        function formatBestLength(mmValue) {
+            // Returnerar en lämplig enhet för slutsvar
+            if (mmValue >= 1000000) {
+                return `${formatNum(mmValue / 1000000)} km (${formatNum(mmValue / 1000)} m)`;
+            } else if (mmValue >= 1000) {
+                return `${formatNum(mmValue / 1000)} m (${formatNum(mmValue / 10)} cm)`;
+            } else if (mmValue >= 10) {
+                return `${formatNum(mmValue / 10)} cm (${formatNum(mmValue)} mm)`;
+            } else {
+                return `${formatNum(mmValue)} mm`;
+            }
+        }
+
+        // ==========================================
+        // SEKTION 1: VISUELL SKALA-UTFORSKARE
+        // ==========================================
+        let currentExplorerMode = 'reduction'; // 'reduction' eller 'enlargement'
+
+        // Detaljerade SVG-illustrationer för Bil och Nyckelpiga
+        const carSVG = `
+            <svg viewBox="0 0 220 95" class="w-full h-auto drop-shadow-sm">
+                <!-- Skugga under bilen -->
+                <ellipse cx="110" cy="84" rx="95" ry="6" fill="rgba(15, 23, 42, 0.15)" />
+                <!-- Kaross -->
+                <path d="M22,58 L32,34 C36,24 46,20 60,20 L135,20 C150,20 160,26 168,38 L196,44 C205,46 210,52 210,60 L210,70 C210,74 206,77 201,77 L19,77 C14,77 10,74 10,70 L10,63 C10,60 15,58 22,58 Z" fill="currentColor" />
+                <!-- Tak och fönster -->
+                <path d="M44,38 L52,25 L132,25 L148,38 Z" fill="#e0f2fe" opacity="0.9" />
+                <line x1="92" y1="25" x2="92" y2="38" stroke="currentColor" stroke-width="3" />
+                <!-- Strålkastare & Bakljus -->
+                <rect x="200" y="50" width="8" height="7" rx="2" fill="#fef08a" />
+                <rect x="11" y="52" width="6" height="8" rx="2" fill="#ef4444" />
+                <!-- Hjul -->
+                <circle cx="54" cy="76" r="15" fill="#1e293b" />
+                <circle cx="54" cy="76" r="7" fill="#cbd5e1" />
+                <circle cx="166" cy="76" r="15" fill="#1e293b" />
+                <circle cx="166" cy="76" r="7" fill="#cbd5e1" />
+                <!-- Måttlinje under -->
+                <line x1="12" y1="91" x2="208" y2="91" stroke="#64748b" stroke-width="1.5" stroke-dasharray="3,2" />
+            </svg>
+        `;
+
+        const ladybugSVG = `
+            <svg viewBox="0 0 160 110" class="w-full h-auto drop-shadow-sm">
+                <!-- Skugga -->
+                <ellipse cx="85" cy="96" rx="58" ry="6" fill="rgba(15, 23, 42, 0.15)" />
+                <!-- Ben -->
+                <path d="M55,75 L42,92 M85,78 L82,94 M115,75 L128,92" stroke="#1e293b" stroke-width="3.5" stroke-linecap="round" />
+                <!-- Antenner -->
+                <path d="M28,48 Q16,35 12,40 M32,42 Q24,26 18,30" fill="none" stroke="#1e293b" stroke-width="2.5" stroke-linecap="round" />
+                <!-- Huvud -->
+                <path d="M44,36 C26,36 22,52 24,64 C26,74 36,78 46,78 Z" fill="#1e293b" />
+                <circle cx="32" cy="50" r="3" fill="#ffffff" />
+                <!-- Kropp / Skal (Röd) -->
+                <path d="M44,78 C44,32 138,32 142,78 Z" fill="#ef4444" stroke="#991b1b" stroke-width="2" />
+                <!-- Prickar på skalet -->
+                <circle cx="72" cy="55" r="7" fill="#1e293b" />
+                <circle cx="102" cy="48" r="8" fill="#1e293b" />
+                <circle cx="122" cy="64" r="6.5" fill="#1e293b" />
+                <circle cx="88" cy="68" r="6" fill="#1e293b" />
+                <!-- Glans -->
+                <path d="M62,42 Q95,35 122,46" fill="none" stroke="rgba(255,255,255,0.45)" stroke-width="3" stroke-linecap="round" />
+                <!-- Måttlinje under -->
+                <line x1="22" y1="104" x2="142" y2="104" stroke="#64748b" stroke-width="1.5" stroke-dasharray="3,2" />
+            </svg>
+        `;
+
+        function setExplorerMode(mode) {
+            currentExplorerMode = mode;
+            const btnRed = document.getElementById('btnModeReduction');
+            const btnEnl = document.getElementById('btnModeEnlargement');
+            const sliderImg = document.getElementById('sliderImage');
+            const sliderReal = document.getElementById('sliderReal');
+
+            const imgWrapper = document.getElementById('visualImgWrapper');
+            const realWrapper = document.getElementById('visualRealWrapper');
+
+            if (mode === 'reduction') {
+                // Styling flikar
+                btnRed.className = "px-4 py-2 rounded-lg text-sm font-semibold transition-all bg-white text-blue-600 shadow-sm";
+                btnEnl.className = "px-4 py-2 rounded-lg text-sm font-semibold transition-all text-slate-600 hover:text-slate-900";
+
+                // Reglage för Förminskning (Bild i cm, Verklighet i cm/m)
+                sliderImg.min = 1; sliderImg.max = 20; sliderImg.step = 1; sliderImg.value = 4;
+                document.getElementById('minImageLabel').textContent = "1 cm";
+                document.getElementById('maxImageLabel').textContent = "20 cm";
+
+                sliderReal.min = 100; sliderReal.max = 1000; sliderReal.step = 20; sliderReal.value = 400;
+                document.getElementById('minRealLabel').textContent = "100 cm (1 m)";
+                document.getElementById('maxRealLabel').textContent = "1000 cm (10 m)";
+
+                document.getElementById('visualObjectTitle').innerHTML = `<i class="fa-solid fa-car-side text-blue-600 mr-1"></i> Objekt: Bil (Förminskning)`;
+                
+                // Injicera Bil-SVG i båda rutorna
+                imgWrapper.innerHTML = `<div class="w-full text-blue-600">${carSVG}</div>`;
+                realWrapper.innerHTML = `<div class="w-full text-emerald-600">${carSVG}</div>`;
+            } else {
+                // Styling flikar
+                btnEnl.className = "px-4 py-2 rounded-lg text-sm font-semibold transition-all bg-white text-blue-600 shadow-sm";
+                btnRed.className = "px-4 py-2 rounded-lg text-sm font-semibold transition-all text-slate-600 hover:text-slate-900";
+
+                // Reglage för Förstoring (Bild i mm/cm, Verklighet i mm)
+                sliderImg.min = 10; sliderImg.max = 100; sliderImg.step = 5; sliderImg.value = 40;
+                document.getElementById('minImageLabel').textContent = "10 mm (1 cm)";
+                document.getElementById('maxImageLabel').textContent = "100 mm (10 cm)";
+
+                sliderReal.min = 1; sliderReal.max = 20; sliderReal.step = 1; sliderReal.value = 8;
+                document.getElementById('minRealLabel').textContent = "1 mm";
+                document.getElementById('maxRealLabel').textContent = "20 mm";
+
+                document.getElementById('visualObjectTitle').innerHTML = `<i class="fa-solid fa-bug text-rose-600 mr-1"></i> Objekt: Nyckelpiga (Förstoring)`;
+
+                // Injicera Nyckelpiga-SVG i båda rutorna
+                imgWrapper.innerHTML = `<div class="w-full">${ladybugSVG}</div>`;
+                realWrapper.innerHTML = `<div class="w-full">${ladybugSVG}</div>`;
+            }
+
+            updateExplorer();
+        }
+
+        function updateExplorer() {
+            const imgVal = parseFloat(document.getElementById('sliderImage').value);
+            const realVal = parseFloat(document.getElementById('sliderReal').value);
+
+            const scaleBadge = document.getElementById('scaleTypeBadge');
+            const scaleResult = document.getElementById('explorerScaleResult');
+            const scaleExplanation = document.getElementById('explorerScaleExplanation');
+
+            const imgWrapper = document.getElementById('visualImgWrapper');
+            const realWrapper = document.getElementById('visualRealWrapper');
+            const ratioText = document.getElementById('visualRatioText');
+
+            // Se till att SVG finns vid första laddningen
+            if (!imgWrapper.innerHTML.trim()) {
+                imgWrapper.innerHTML = `<div class="w-full text-blue-600">${carSVG}</div>`;
+                realWrapper.innerHTML = `<div class="w-full text-emerald-600">${carSVG}</div>`;
+            }
+
+            if (currentExplorerMode === 'reduction') {
+                // Båda värdena i cm i detta läge
+                document.getElementById('valImageDisplay').textContent = `${imgVal} cm`;
+                document.getElementById('valRealDisplay').textContent = `${realVal} cm (${formatNum(realVal / 100)} m)`;
+                
+                document.getElementById('visualImgTag').textContent = `${imgVal} cm`;
+                document.getElementById('visualRealTag').textContent = `${realVal} cm (${formatNum(realVal / 100)} m)`;
+
+                // Beräkna skala (Bild : Verklighet)
+                if (imgVal <= realVal) {
+                    const ratio = realVal / imgVal;
+                    scaleBadge.textContent = "Förminskning";
+                    scaleBadge.className = "px-2.5 py-0.5 rounded-full text-xs font-bold bg-blue-500/20 text-blue-300 border border-blue-500/30";
+                    scaleResult.textContent = `1 : ${formatNum(ratio)}`;
+                    scaleExplanation.textContent = `1 cm på bilden motsvarar ${formatNum(ratio)} cm (${formatNum(ratio/100)} m) i verkligheten.`;
+                    ratioText.textContent = `Verkligheten är ${formatNum(ratio)} ggr större än bilden (1 : ${formatNum(ratio)})`;
+                } else {
+                    const ratio = imgVal / realVal;
+                    scaleBadge.textContent = "Förstoring";
+                    scaleBadge.className = "px-2.5 py-0.5 rounded-full text-xs font-bold bg-amber-500/20 text-amber-300 border border-amber-500/30";
+                    scaleResult.textContent = `${formatNum(ratio)} : 1`;
+                    scaleExplanation.textContent = `${formatNum(ratio)} cm på bilden motsvarar 1 cm i verkligheten.`;
+                    ratioText.textContent = `Bilden är ${formatNum(ratio)} ggr större än verkligheten (${formatNum(ratio)} : 1)`;
+                }
+
+                // Dynamisk bredd i pixlar så man ser tydligt hur bilen växer/krymper
+                const imgPx = 45 + (imgVal / 20) * 115;     // 45px till 160px
+                const realPx = 90 + (realVal / 1000) * 130; // 90px till 220px
+                imgWrapper.style.width = `${imgPx}px`;
+                realWrapper.style.width = `${realPx}px`;
+
+            } else {
+                // Förstoringsläge: Båda i mm (bild visas även i cm)
+                document.getElementById('valImageDisplay').textContent = `${imgVal} mm (${formatNum(imgVal / 10)} cm)`;
+                document.getElementById('valRealDisplay').textContent = `${realVal} mm`;
+
+                document.getElementById('visualImgTag').textContent = `${imgVal} mm (${formatNum(imgVal / 10)} cm)`;
+                document.getElementById('visualRealTag').textContent = `${realVal} mm`;
+
+                if (imgVal >= realVal) {
+                    const ratio = imgVal / realVal;
+                    scaleBadge.textContent = "Förstoring";
+                    scaleBadge.className = "px-2.5 py-0.5 rounded-full text-xs font-bold bg-amber-500/20 text-amber-300 border border-amber-500/30";
+                    scaleResult.textContent = `${formatNum(ratio)} : 1`;
+                    scaleExplanation.textContent = `${formatNum(ratio)} mm på bilden motsvarar 1 mm i verkligheten (bilden är ${formatNum(ratio)} ggr större).`;
+                    ratioText.textContent = `Bilden är ${formatNum(ratio)} ggr större än verkligheten (${formatNum(ratio)} : 1)`;
+                } else {
+                    const ratio = realVal / imgVal;
+                    scaleBadge.textContent = "Förminskning";
+                    scaleBadge.className = "px-2.5 py-0.5 rounded-full text-xs font-bold bg-blue-500/20 text-blue-300 border border-blue-500/30";
+                    scaleResult.textContent = `1 : ${formatNum(ratio)}`;
+                    scaleExplanation.textContent = `1 mm på bilden motsvarar ${formatNum(ratio)} mm i verkligheten.`;
+                    ratioText.textContent = `Verkligheten är ${formatNum(ratio)} ggr större än bilden (1 : ${formatNum(ratio)})`;
+                }
+
+                // Dynamisk bredd i pixlar så man tydligt ser hur stor nyckelpigan blir
+                const imgPx = 50 + (imgVal / 100) * 110;  // 50px till 160px
+                const realPx = 30 + (realVal / 20) * 65;  // 30px till 95px
+                imgWrapper.style.width = `${imgPx}px`;
+                realWrapper.style.width = `${realPx}px`;
+            }
+        }
+
+        // ==========================================
+        // SEKTION 2: KALKYLATORN (A, B, C)
+        // ==========================================
+        function switchCalcTab(tabName) {
+            const tabs = ['scale', 'image', 'real'];
+            tabs.forEach(t => {
+                const btn = document.getElementById(`tab-${t}`);
+                const panel = document.getElementById(`panel-${t}`);
+                const badge = btn.querySelector('span');
+
+                if (t === tabName) {
+                    btn.className = "p-4 text-sm font-bold border-b-2 border-indigo-600 bg-white text-indigo-600 flex items-center justify-center gap-2 transition-colors";
+                    badge.className = "w-6 h-6 rounded-full bg-indigo-100 text-indigo-700 flex items-center justify-center text-xs";
+                    panel.classList.remove('hidden');
+                } else {
+                    btn.className = "p-4 text-sm font-bold border-b-2 border-transparent text-slate-600 hover:text-slate-900 flex items-center justify-center gap-2 transition-colors";
+                    badge.className = "w-6 h-6 rounded-full bg-slate-200 text-slate-700 flex items-center justify-center text-xs";
+                    panel.classList.add('hidden');
+                }
+            });
+        }
+
+        // --- Flik A: Räkna ut Skalan ---
+        function setExampleA(imgV, imgU, realV, realU) {
+            document.getElementById('calcA_imgVal').value = imgV;
+            document.getElementById('calcA_imgUnit').value = imgU;
+            document.getElementById('calcA_realVal').value = realV;
+            document.getElementById('calcA_realUnit').value = realU;
+            calculateTabA();
+        }
+
+        function calculateTabA() {
+            const imgVal = parseFloat(document.getElementById('calcA_imgVal').value);
+            const imgUnit = document.getElementById('calcA_imgUnit').value;
+            const realVal = parseFloat(document.getElementById('calcA_realVal').value);
+            const realUnit = document.getElementById('calcA_realUnit').value;
+
+            const stepsEl = document.getElementById('calcA_steps');
+            const resEl = document.getElementById('calcA_result');
+
+            if (!imgVal || !realVal || imgVal <= 0 || realVal <= 0) {
+                stepsEl.innerHTML = `<p class="text-slate-500 italic">Fyll i positiva tal i båda fälten.</p>`;
+                resEl.textContent = "-";
+                return;
+            }
+
+            // Omvandla båda till mm för exakt jämförelse
+            const imgMm = imgVal * unitToMm[imgUnit];
+            const realMm = realVal * unitToMm[realUnit];
+
+            // Välj en pedagogisk gemensam enhet (cm om båda >= 1 cm, annars mm)
+            let commonUnit = 'cm';
+            let imgCommon = imgMm / 10;
+            let realCommon = realMm / 10;
+
+            if (imgMm < 10 || realMm < 10) {
+                commonUnit = 'mm';
+                imgCommon = imgMm;
+                realCommon = realMm;
+            }
+
+            let html = `
+                <div class="bg-white/80 p-3 rounded-lg border border-indigo-100">
+                    <span class="font-bold text-indigo-900">Steg 1: Ställ upp Bild : Verklighet</span><br>
+                    ${formatNum(imgVal)} ${imgUnit} : ${formatNum(realVal)} ${realUnit}
+                </div>
+                <div class="bg-white/80 p-3 rounded-lg border border-indigo-100">
+                    <span class="font-bold text-indigo-900">Steg 2: Gör om till samma enhet (${commonUnit})</span><br>
+                    ${formatNum(imgCommon)} ${commonUnit} : ${formatNum(realCommon)} ${commonUnit}
+                </div>
+            `;
+
+            if (imgCommon <= realCommon) {
+                // Förminskning: dividera båda sidor med imgCommon
+                const ratio = realCommon / imgCommon;
+                html += `
+                    <div class="bg-white/80 p-3 rounded-lg border border-indigo-100">
+                        <span class="font-bold text-indigo-900">Steg 3: Förkorta så att bilden blir 1 (dela med ${formatNum(imgCommon)})</span><br>
+                        (${formatNum(imgCommon)} / ${formatNum(imgCommon)}) : (${formatNum(realCommon)} / ${formatNum(imgCommon)}) = <strong>1 : ${formatNum(ratio)}</strong>
+                    </div>
+                `;
+                resEl.textContent = `1 : ${formatNum(ratio)} (Förminskning)`;
+            } else {
+                // Förstoring: dividera båda sidor med realCommon
+                const ratio = imgCommon / realCommon;
+                html += `
+                    <div class="bg-white/80 p-3 rounded-lg border border-indigo-100">
+                        <span class="font-bold text-indigo-900">Steg 3: Förkorta så att verkligheten blir 1 (dela med ${formatNum(realCommon)})</span><br>
+                        (${formatNum(imgCommon)} / ${formatNum(realCommon)}) : (${formatNum(realCommon)} / ${formatNum(realCommon)}) = <strong>${formatNum(ratio)} : 1</strong>
+                    </div>
+                `;
+                resEl.textContent = `${formatNum(ratio)} : 1 (Förstoring)`;
+            }
+
+            stepsEl.innerHTML = html;
+        }
+
+        // --- Flik B: Räkna ut Längd på Bild ---
+        function setExampleB(sL, sR, realV, realU) {
+            document.getElementById('calcB_scaleLeft').value = sL;
+            document.getElementById('calcB_scaleRight').value = sR;
+            document.getElementById('calcB_realVal').value = realV;
+            document.getElementById('calcB_realUnit').value = realU;
+            calculateTabB();
+        }
+
+        function calculateTabB() {
+            const sLeft = parseFloat(document.getElementById('calcB_scaleLeft').value);
+            const sRight = parseFloat(document.getElementById('calcB_scaleRight').value);
+            const realVal = parseFloat(document.getElementById('calcB_realVal').value);
+            const realUnit = document.getElementById('calcB_realUnit').value;
+
+            const stepsEl = document.getElementById('calcB_steps');
+            const resEl = document.getElementById('calcB_result');
+
+            if (!sLeft || !sRight || !realVal || sLeft <= 0 || sRight <= 0 || realVal <= 0) {
+                stepsEl.innerHTML = `<p class="text-slate-500 italic">Fyll i positiva tal i alla fält.</p>`;
+                resEl.textContent = "-";
+                return;
+            }
+
+            // Bild = Verklighet * (sLeft / sRight)
+            const imgInSameUnit = realVal * (sLeft / sRight);
+            const imgMm = imgInSameUnit * unitToMm[realUnit];
+
+            let html = `
+                <div class="bg-white/80 p-3 rounded-lg border border-blue-100">
+                    <span class="font-bold text-blue-900">Steg 1: Tolka skalan (${formatNum(sLeft)} : ${formatNum(sRight)})</span><br>
+                    ${sLeft < sRight ? `Skalan är en <strong>förminskning</strong>. Vi dividerar verkligheten med ${formatNum(sRight / sLeft)}.` : `Skalan är en <strong>förstoring</strong>. Vi multiplicerar verkligheten med ${formatNum(sLeft / sRight)}.`}
+                </div>
+                <div class="bg-white/80 p-3 rounded-lg border border-blue-100">
+                    <span class="font-bold text-blue-900">Steg 2: Beräkna längden på bilden</span><br>
+                    ${formatNum(realVal)} ${realUnit} × (${formatNum(sLeft)} / ${formatNum(sRight)}) = <strong>${formatNum(imgInSameUnit)} ${realUnit}</strong>
+                </div>
+                <div class="bg-white/80 p-3 rounded-lg border border-blue-100">
+                    <span class="font-bold text-blue-900">Steg 3: Omvandla till lämplig bild-enhet</span><br>
+                    ${formatNum(imgInSameUnit)} ${realUnit} = <strong>${formatBestLength(imgMm)}</strong>
+                </div>
+            `;
+
+            stepsEl.innerHTML = html;
+            resEl.textContent = formatBestLength(imgMm);
+        }
+
+        // --- Flik C: Räkna ut Längd i Verkligheten ---
+        function setExampleC(sL, sR, imgV, imgU) {
+            document.getElementById('calcC_scaleLeft').value = sL;
+            document.getElementById('calcC_scaleRight').value = sR;
+            document.getElementById('calcC_imgVal').value = imgV;
+            document.getElementById('calcC_imgUnit').value = imgU;
+            calculateTabC();
+        }
+
+        function calculateTabC() {
+            const sLeft = parseFloat(document.getElementById('calcC_scaleLeft').value);
+            const sRight = parseFloat(document.getElementById('calcC_scaleRight').value);
+            const imgVal = parseFloat(document.getElementById('calcC_imgVal').value);
+            const imgUnit = document.getElementById('calcC_imgUnit').value;
+
+            const stepsEl = document.getElementById('calcC_steps');
+            const resEl = document.getElementById('calcC_result');
+
+            if (!sLeft || !sRight || !imgVal || sLeft <= 0 || sRight <= 0 || imgVal <= 0) {
+                stepsEl.innerHTML = `<p class="text-slate-500 italic">Fyll i positiva tal i alla fält.</p>`;
+                resEl.textContent = "-";
+                return;
+            }
+
+            // Verklighet = Bild * (sRight / sLeft)
+            const realInSameUnit = imgVal * (sRight / sLeft);
+            const realMm = realInSameUnit * unitToMm[imgUnit];
+
+            let html = `
+                <div class="bg-white/80 p-3 rounded-lg border border-emerald-100">
+                    <span class="font-bold text-emerald-900">Steg 1: Tolka skalan (${formatNum(sLeft)} : ${formatNum(sRight)})</span><br>
+                    ${sLeft < sRight ? `1 ${imgUnit} på bilden är ${formatNum(sRight / sLeft)} ${imgUnit} i verkligheten.` : `${formatNum(sLeft / sRight)} ${imgUnit} på bilden är 1 ${imgUnit} i verkligheten.`}
+                </div>
+                <div class="bg-white/80 p-3 rounded-lg border border-emerald-100">
+                    <span class="font-bold text-emerald-900">Steg 2: Beräkna längden i verkligheten</span><br>
+                    ${formatNum(imgVal)} ${imgUnit} × (${formatNum(sRight)} / ${formatNum(sLeft)}) = <strong>${formatNum(realInSameUnit)} ${imgUnit}</strong>
+                </div>
+                <div class="bg-white/80 p-3 rounded-lg border border-emerald-100">
+                    <span class="font-bold text-emerald-900">Steg 3: Omvandla till lämplig enhet</span><br>
+                    ${formatNum(realInSameUnit)} ${imgUnit} = <strong>${formatBestLength(realMm)}</strong>
+                </div>
+            `;
+
+            stepsEl.innerHTML = html;
+            resEl.textContent = formatBestLength(realMm);
+        }
+
+        // ==========================================
+        // SEKTION 3: ÖVNINGSUPPGIFTER (QUIZ)
+        // ==========================================
+        const quizBank = [
+            {
+                category: "Räkna ut skalan (Förminskning)",
+                question: "En leksaksbil är 5 cm lång. I verkligheten är bilen 4 m (400 cm) lång. Vilken skala är leksaksbilen gjord i? (Skriv t.ex. 1:50)",
+                acceptedAnswers: ["1:80", "1 : 80"],
+                explanation: "Bild : Verklighet = 5 cm : 400 cm. Dela båda sidor med 5 → 1 : 80."
+            },
+            {
+                category: "Räkna ut skalan (Förstoring)",
+                question: "På ett foto är en myra 3 cm (30 mm) lång. I verkligheten är myran 6 mm lång. Vilken skala är fotot i? (Skriv t.ex. 10:1)",
+                acceptedAnswers: ["5:1", "5 : 1"],
+                explanation: "Bild : Verklighet = 30 mm : 6 mm. Dela båda sidor med 6 → 5 : 1."
+            },
+            {
+                category: "Räkna ut längd i verkligheten",
+                question: "På en karta i skala 1:10 000 är avståndet mellan skolan och badhuset 6 cm. Hur många meter är det i verkligheten? (Skriv t.ex. 500 m)",
+                acceptedAnswers: ["600 m", "600m", "600 meter"],
+                explanation: "6 cm × 10 000 = 60 000 cm. 60 000 cm = 600 m."
+            },
+            {
+                category: "Räkna ut längd på bild",
+                question: "Ett rum är 5 m (500 cm) långt i verkligheten. Du ska rita rummet i skala 1:100. Hur många centimeter långt blir rummet på din ritning?",
+                acceptedAnswers: ["5 cm", "5cm", "5 centimeter", "5"],
+                explanation: "500 cm / 100 = 5 cm."
+            },
+            {
+                category: "Räkna ut längd i verkligheten (Förstoring)",
+                question: "En ritning av ett kretskort är gjord i skala 20:1. På ritningen är en komponent 8 cm (80 mm) lång. Hur många millimeter (mm) är komponenten i verkligheten?",
+                acceptedAnswers: ["4 mm", "4mm", "4 millimeter", "4"],
+                explanation: "Bilden är 20 gånger större. 80 mm / 20 = 4 mm (eller 0,4 cm)."
+            },
+            {
+                category: "Räkna ut längd på bild (Förstoring)",
+                question: "En nyckelpiga är 7 mm lång i verkligheten. Du ritar av den i skala 10:1. Hur många centimeter (cm) lång blir nyckelpigan på din bild?",
+                acceptedAnswers: ["7 cm", "7cm", "7 centimeter", "7"],
+                explanation: "7 mm × 10 = 70 mm = 7 cm."
+            }
+        ];
+
+        let currentQuizIndex = 0;
+
+        function generateQuizQuestion() {
+            let nextIndex;
+            do {
+                nextIndex = Math.floor(Math.random() * quizBank.length);
+            } while (nextIndex === currentQuizIndex && quizBank.length > 1);
+            
+            currentQuizIndex = nextIndex;
+            const q = quizBank[currentQuizIndex];
+
+            document.getElementById('quizCategory').textContent = q.category;
+            document.getElementById('quizQuestionText').textContent = q.question;
+            document.getElementById('quizUserInput').value = '';
+            
+            const feedback = document.getElementById('quizFeedback');
+            feedback.classList.add('hidden');
+        }
+
+        function checkQuizAnswer() {
+            const q = quizBank[currentQuizIndex];
+            const userRaw = document.getElementById('quizUserInput').value.trim().toLowerCase().replace(/\s+/g, '');
+            const feedback = document.getElementById('quizFeedback');
+
+            if (!userRaw) {
+                feedback.className = "p-4 rounded-xl text-sm font-medium bg-amber-50 text-amber-800 border border-amber-200";
+                feedback.innerHTML = `<i class="fa-solid fa-triangle-exclamation mr-1.5"></i> Skriv in ett svar först!`;
+                feedback.classList.remove('hidden');
+                return;
+            }
+
+            const isCorrect = q.acceptedAnswers.some(ans => ans.toLowerCase().replace(/\s+/g, '') === userRaw);
+
+            if (isCorrect) {
+                feedback.className = "p-4 rounded-xl text-sm font-medium bg-emerald-50 text-emerald-900 border border-emerald-200";
+                feedback.innerHTML = `
+                    <div class="font-bold text-emerald-700 mb-1"><i class="fa-solid fa-circle-check mr-1.5"></i> Rätt svar! Snyggt jobbat!</div>
+                    <div>${q.explanation}</div>
+                `;
+            } else {
+                feedback.className = "p-4 rounded-xl text-sm font-medium bg-rose-50 text-rose-900 border border-rose-200";
+                feedback.innerHTML = `
+                    <div class="font-bold text-rose-700 mb-1"><i class="fa-solid fa-circle-xmark mr-1.5"></i> Inte riktigt rätt.</div>
+                    <div><strong>Rätt svar:</strong> ${q.acceptedAnswers[0]}<br><strong>Förklaring:</strong> ${q.explanation}</div>
+                `;
+            }
+            feedback.classList.remove('hidden');
+        }
+
+        // Initiera sidan vid laddning
+        window.onload = function() {
+            updateExplorer();
+            calculateTabA();
+            calculateTabB();
+            calculateTabC();
+        };
+    </script>
+</body>
+</html>
