@@ -4,155 +4,140 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Fysik – Plugga</title>
+    <meta name="description" content="Sex studieportaler inom fysik: Universum, Atomfysik, Ljud, Ljus, Rörelse &amp; Kraft och Tryck.">
     <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <style>
-        body {
-            font-family: 'Inter', sans-serif;
-            background-color: #0b0f19;
-            color: #f8fafc;
-            background-image:
-                radial-gradient(white, rgba(255,255,255,.2) 2px, transparent 4px),
-                radial-gradient(white, rgba(255,255,255,.15) 1px, transparent 3px),
-                radial-gradient(white, rgba(255,255,255,.1) 2px, transparent 4px);
-            background-size: 550px 550px, 350px 350px, 250px 250px;
-            background-position: 0 0, 40px 60px, 130px 270px;
-        }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/plugga.css">
 </head>
-<body class="min-h-screen flex flex-col">
+<body>
+    <a class="skip-link" href="#huvudinnehall">Hoppa till innehållet</a>
 
-    <header class="sticky top-0 z-50 bg-slate-900/90 backdrop-blur-md border-b border-slate-800 shadow-lg">
-        <div class="max-w-5xl mx-auto px-4 py-4 flex items-center justify-between gap-4">
-            <div class="flex items-center gap-3">
-                <span class="text-3xl">⚛️</span>
-                <div>
-                    <h1 class="text-2xl font-extrabold tracking-tight">Fysik</h1>
-                    <p class="text-sm text-slate-400">Välj en studieportal</p>
-                </div>
-            </div>
-            <a href="../" class="text-sm text-slate-400 hover:text-sky-300 transition">← Till Plugga</a>
+    <header class="masthead">
+        <div class="wrap masthead__in">
+            <a class="brand" href="../" aria-label="Plugga, till startsidan">
+                <span class="brand__mark" aria-hidden="true">⚛️</span>
+                <span>
+                    <span class="brand__name">Fysik</span>
+                    <p class="brand__tag">Välj en studieportal</p>
+                </span>
+            </a>
+            <span class="masthead__spacer"></span>
+            <a class="backlink" href="../">← Till Plugga</a>
         </div>
     </header>
 
-    <main class="flex-1">
-        <div class="max-w-5xl mx-auto px-4 py-10">
-            <nav class="mb-8 flex items-center gap-4 text-sm">
-                <span class="font-semibold text-sky-300">Fysik</span>
-                <a href="/plugga/matte/" class="text-slate-400 hover:text-sky-300 transition">Matematik</a>
-                <a href="../" class="text-slate-400 hover:text-sky-300 transition">Alla ämnen</a>
-            </nav>
-
-            <div class="grid gap-5 sm:grid-cols-2">
-                <a href="universum/"
-                   class="group block rounded-2xl border border-slate-800 bg-slate-900/60 hover:bg-slate-900 hover:border-slate-700 transition p-6 shadow-lg">
-                    <div class="flex items-center gap-4">
-                        <span class="text-4xl">🌌</span>
-                        <div>
-                            <h3 class="text-xl font-bold group-hover:text-sky-300 transition">Universum</h3>
-                            <p class="text-sm text-slate-400">Fysik</p>
-                        </div>
-                    </div>
-                    <p class="mt-4 text-slate-300 text-sm">
-                        Kom igång med rymden – begrepp, fakta och flashcards om universum.
+    <main id="huvudinnehall">
+        <section class="hero" aria-labelledby="amne-title">
+            <div class="wrap hero__grid">
+                <div class="hero__copy">
+                    <h1 class="display hero__title rise rise--1" id="amne-title">Fysik</h1>
+                    <span class="hero__underline rise rise--1" aria-hidden="true"></span>
+                    <p class="lede rise rise--2">
+                        Sex portaler om hur världen fungerar – från galaxer och atomer
+                        till ljud, ljus, kraft och tryck. Välj en portal och börja plugga.
                     </p>
-                    <span class="mt-4 inline-flex items-center gap-1 text-sky-400 text-sm font-semibold">
-                        Öppna portalen <span class="group-hover:translate-x-1 transition">→</span>
-                    </span>
-                </a>
-
-                <a href="atomfysik/"
-                   class="group block rounded-2xl border border-slate-800 bg-slate-900/60 hover:bg-slate-900 hover:border-slate-700 transition p-6 shadow-lg">
-                    <div class="flex items-center gap-4">
-                        <span class="text-4xl">⚛️</span>
-                        <div>
-                            <h3 class="text-xl font-bold group-hover:text-sky-300 transition">Atomfysik</h3>
-                            <p class="text-sm text-slate-400">Fysik</p>
-                        </div>
-                    </div>
-                    <p class="mt-4 text-slate-300 text-sm">
-                        Atomer, strålning och radioaktivitet – interaktiv portal med begrepp och quiz.
-                    </p>
-                    <span class="mt-4 inline-flex items-center gap-1 text-sky-400 text-sm font-semibold">
-                        Öppna portalen <span class="group-hover:translate-x-1 transition">→</span>
-                    </span>
-                </a>
-
-                <a href="ljud/"
-                   class="group block rounded-2xl border border-slate-800 bg-slate-900/60 hover:bg-slate-900 hover:border-slate-700 transition p-6 shadow-lg">
-                    <div class="flex items-center gap-4">
-                        <span class="text-4xl">🔊</span>
-                        <div>
-                            <h3 class="text-xl font-bold group-hover:text-sky-300 transition">Ljud</h3>
-                            <p class="text-sm text-slate-400">Fysik</p>
-                        </div>
-                    </div>
-                    <p class="mt-4 text-slate-300 text-sm">
-                        Ljud, vibrationer och vågor – fakta, flashcards och quiz om akustik.
-                    </p>
-                    <span class="mt-4 inline-flex items-center gap-1 text-sky-400 text-sm font-semibold">
-                        Öppna portalen <span class="group-hover:translate-x-1 transition">→</span>
-                    </span>
-                </a>
-
-                <a href="ljus/"
-                   class="group block rounded-2xl border border-slate-800 bg-slate-900/60 hover:bg-slate-900 hover:border-slate-700 transition p-6 shadow-lg">
-                    <div class="flex items-center gap-4">
-                        <span class="text-4xl">💡</span>
-                        <div>
-                            <h3 class="text-xl font-bold group-hover:text-sky-300 transition">Ljus</h3>
-                            <p class="text-sm text-slate-400">Fysik</p>
-                        </div>
-                    </div>
-                    <p class="mt-4 text-slate-300 text-sm">
-                        Ljus, reflektion och brytning – linser, ögat och ett interaktivt optiklabb.
-                    </p>
-                    <span class="mt-4 inline-flex items-center gap-1 text-sky-400 text-sm font-semibold">
-                        Öppna portalen <span class="group-hover:translate-x-1 transition">→</span>
-                    </span>
-                </a>
-
-                <a href="rorelse-och-kraft/"
-                   class="group block rounded-2xl border border-slate-800 bg-slate-900/60 hover:bg-slate-900 hover:border-slate-700 transition p-6 shadow-lg">
-                    <div class="flex items-center gap-4">
-                        <span class="text-4xl">🚗</span>
-                        <div>
-                            <h3 class="text-xl font-bold group-hover:text-sky-300 transition">Rörelse &amp; Kraft</h3>
-                            <p class="text-sm text-slate-400">Fysik</p>
-                        </div>
-                    </div>
-                    <p class="mt-4 text-slate-300 text-sm">
-                        Kraft, friktion och Newtons lagar – gravitation, jämvikt och räknedomar.
-                    </p>
-                    <span class="mt-4 inline-flex items-center gap-1 text-sky-400 text-sm font-semibold">
-                        Öppna portalen <span class="group-hover:translate-x-1 transition">→</span>
-                    </span>
-                </a>
-
-                <a href="tryck/"
-                   class="group block rounded-2xl border border-slate-800 bg-slate-900/60 hover:bg-slate-900 hover:border-slate-700 transition p-6 shadow-lg">
-                    <div class="flex items-center gap-4">
-                        <span class="text-4xl">🎈</span>
-                        <div>
-                            <h3 class="text-xl font-bold group-hover:text-sky-300 transition">Tryck</h3>
-                            <p class="text-sm text-slate-400">Fysik</p>
-                        </div>
-                    </div>
-                    <p class="mt-4 text-slate-300 text-sm">
-                        Tryck i gas, vätska och fasta material – kraft per yta, djup och laborationer.
-                    </p>
-                    <span class="mt-4 inline-flex items-center gap-1 text-sky-400 text-sm font-semibold">
-                        Öppna portalen <span class="group-hover:translate-x-1 transition">→</span>
-                    </span>
-                </a>
+                </div>
+                <figure class="plate hero__art rise rise--3">
+                    <img src="../assets/img/fysik-hero.png" width="1536" height="1024"
+                         alt="Vänligt illustrerat studiebord i mörker: en spiralgalax, en atom, en högtalare med ljudvågor, ett prisma som sprider regnbågens färger, röda ballonger och en liten vagn.">
+                    <figcaption>Rymd, atomer, ljud, ljus, kraft och tryck.</figcaption>
+                </figure>
             </div>
-        </div>
+        </section>
+
+        <section class="band" aria-labelledby="portaler-title">
+            <div class="wrap">
+                <nav class="switch" aria-label="Ämnen">
+                    <span class="switch__label">Ämne</span>
+                    <span class="switch__link" aria-current="page">Fysik</span>
+                    <a class="switch__link" href="/plugga/matte/">Matematik</a>
+                    <a class="switch__link switch__all" href="../">Alla ämnen</a>
+                </nav>
+
+                <div class="band__head">
+                    <h2 class="h2" id="portaler-title">Portaler</h2>
+                    <p class="band__lede">Öppna en portal för begrepp, fakta, flashcards och quiz.</p>
+                </div>
+
+                <div class="grid grid--wide">
+                    <a href="universum/" class="card rounded-2xl">
+                        <span class="card__top">
+                            <span class="card__emoji" aria-hidden="true">🌌</span>
+                            <span class="card__head">
+                                <span class="card__title">Universum</span>
+                                <span class="card__sub">Fysik</span>
+                            </span>
+                        </span>
+                        <span class="card__desc">Kom igång med rymden – begrepp, fakta och flashcards om universum.</span>
+                        <span class="card__cta">Öppna portalen <span class="arrow" aria-hidden="true">→</span></span>
+                    </a>
+
+                    <a href="atomfysik/" class="card rounded-2xl">
+                        <span class="card__top">
+                            <span class="card__emoji" aria-hidden="true">⚛️</span>
+                            <span class="card__head">
+                                <span class="card__title">Atomfysik</span>
+                                <span class="card__sub">Fysik</span>
+                            </span>
+                        </span>
+                        <span class="card__desc">Atomer, strålning och radioaktivitet – interaktiv portal med begrepp och quiz.</span>
+                        <span class="card__cta">Öppna portalen <span class="arrow" aria-hidden="true">→</span></span>
+                    </a>
+
+                    <a href="ljud/" class="card rounded-2xl">
+                        <span class="card__top">
+                            <span class="card__emoji" aria-hidden="true">🔊</span>
+                            <span class="card__head">
+                                <span class="card__title">Ljud</span>
+                                <span class="card__sub">Fysik</span>
+                            </span>
+                        </span>
+                        <span class="card__desc">Ljud, vibrationer och vågor – fakta, flashcards och quiz om akustik.</span>
+                        <span class="card__cta">Öppna portalen <span class="arrow" aria-hidden="true">→</span></span>
+                    </a>
+
+                    <a href="ljus/" class="card rounded-2xl">
+                        <span class="card__top">
+                            <span class="card__emoji" aria-hidden="true">💡</span>
+                            <span class="card__head">
+                                <span class="card__title">Ljus</span>
+                                <span class="card__sub">Fysik</span>
+                            </span>
+                        </span>
+                        <span class="card__desc">Ljus, reflektion och brytning – linser, ögat och ett interaktivt optiklabb.</span>
+                        <span class="card__cta">Öppna portalen <span class="arrow" aria-hidden="true">→</span></span>
+                    </a>
+
+                    <a href="rorelse-och-kraft/" class="card rounded-2xl">
+                        <span class="card__top">
+                            <span class="card__emoji" aria-hidden="true">🚗</span>
+                            <span class="card__head">
+                                <span class="card__title">Rörelse &amp; Kraft</span>
+                                <span class="card__sub">Fysik</span>
+                            </span>
+                        </span>
+                        <span class="card__desc">Kraft, friktion och Newtons lagar – gravitation, jämvikt och räknedomar.</span>
+                        <span class="card__cta">Öppna portalen <span class="arrow" aria-hidden="true">→</span></span>
+                    </a>
+
+                    <a href="tryck/" class="card rounded-2xl">
+                        <span class="card__top">
+                            <span class="card__emoji" aria-hidden="true">🎈</span>
+                            <span class="card__head">
+                                <span class="card__title">Tryck</span>
+                                <span class="card__sub">Fysik</span>
+                            </span>
+                        </span>
+                        <span class="card__desc">Tryck i gas, vätska och fasta material – kraft per yta, djup och laborationer.</span>
+                        <span class="card__cta">Öppna portalen <span class="arrow" aria-hidden="true">→</span></span>
+                    </a>
+                </div>
+            </div>
+        </section>
     </main>
 
-    <footer class="border-t border-slate-800 py-6">
-        <div class="max-w-5xl mx-auto px-4 text-center text-sm text-slate-500">
-            Plugga · Fysik
-        </div>
+    <footer class="footer">
+        <div class="wrap footer__in">Plugga · Fysik</div>
     </footer>
 
 </body>

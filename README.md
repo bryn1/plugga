@@ -11,7 +11,7 @@ detta publika repo och serveras under prefixet `/plugga/`.
 hosting.yaml               # vm106-hostkonfiguration (static, name=plugga)
 index.html                 # hubbsida: https://sibbamala.com/plugga/
 fysik/index.html           # fysiksamling: https://sibbamala.com/plugga/fysik/
-fysik/universum/index.html # Universum, åk 7: https://sibbamala.com/plugga/fysik/universum/
+fysik/universum/index.html # Universum: https://sibbamala.com/plugga/fysik/universum/
 fysik/atomfysik/index.html # Atomfysik: https://sibbamala.com/plugga/fysik/atomfysik/
 fysik/ljud/index.html      # Ljud (Akustik): https://sibbamala.com/plugga/fysik/ljud/
 fysik/ljus/index.html      # Ljus (Optik): https://sibbamala.com/plugga/fysik/ljus/
@@ -20,6 +20,10 @@ fysik/tryck/index.html     # Tryck: https://sibbamala.com/plugga/fysik/tryck/
 matte/index.html              # Matematik-översikt: https://sibbamala.com/plugga/matte/
 matte/skala/index.html     # Skala: https://sibbamala.com/plugga/matte/skala/
 matte/vinklar1/index.html  # Vinklar: https://sibbamala.com/plugga/matte/vinklar1/
+assets/plugga.css          # delad designsystem: tokens, typografi, kort, hero, brytpunkter
+assets/img/fysik-hero.png  # genererad illustrationsplatå – fysik (vänlig läroboksillustration)
+assets/img/matte-hero.png  # genererad illustrationsplatå – matematik (vänlig läroboksillustration)
+DESIGN.md                  # design-systemets källsanning: tokens, typskala, komponentregler
 ```
 
 En mapp `X/Y/` i repot serveras på `sibbamala.com/plugga/X/Y/` (nginx slår upp
