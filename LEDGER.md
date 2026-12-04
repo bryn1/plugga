@@ -22,6 +22,12 @@ verbatim: **"Full split. 1 file =1 function"**.
   (`tools/parity-harness.mjs`, seeded RNG + synthetic clock; planted-bad RED shown per portal)
 - Docs (this ledger, `DESIGN.md`, `docs/`) consistent with the product — **INFERRED** for `README.md`
   wording beyond the split; nothing contradicted
+- Universum word list behind a toggle, 20 owner-approved sentences verbatim, searchable while collapsed
+  — **VERIFIED** (live: find-in-page hits panel-only sentences with the panel closed)
+- Maths quizzes now end: ≤20 questions or bank exhausted, score, result panel, "Försök igen" replaying
+  the same series — **TESTED** (live, driven through the real buttons on all three pages; cap observed
+  binding at exactly 20 on Skala; one question the driver answered wrongly scored 4 of 5 rather than
+  inflating to 5 of 5, so the score is measured and one-point-per-question-per-run holds)
 
 ## Method note (why the parity claim is worth anything)
 The portals draw on `Math.random` (quizzes, shuffled cards) and the Tailwind CDN draws on it 36–42×
@@ -34,28 +40,55 @@ different seed differs, and a planted wrong answer-checker turns the gate RED. N
 Driven to their real ends, **all six endable quizzes and all four exam panels already ship a visible
 restart**; there is no dead end anywhere. The maths trio (Bråk, Skala, Vinklar) ran an **endless** random
 question generator — that ended with the owner's MC 13087 ruling, verbatim: **"1 rec 2. Do 20
-questions as max"**: a run now shows at most `quizLimit = 20` questions or ends when its bank is
-exhausted (all three banks hold 6 questions, so on these pages the set ends at 6), keeps score (the
-first correction per question counts), shows a result panel (`role="status"`, "Du fick X av Y rätt!")
-and offers the owner-worded "Försök igen" restart, which replays the SAME set in the SAME order — no
-re-shuffle on these pages. Run state and the restart live in `assets/core/` (`quizRunState.js`,
-`restartQuiz.js`).
+questions as max"**: a run stops at `quizLimit = 20` questions **or** when every question in its bank
+has been shown, whichever happens first, keeps score (the first correction per question counts), shows
+a result panel (`role="status"`, "Du fick X av Y rätt!") and offers the owner-worded "Försök igen"
+restart, which replays the SAME series in the SAME order — no re-shuffle on these pages. Run state and
+the restart live in `assets/core/` (`quizRunState.js`, `restartQuiz.js`).
+**A run is longer than the bank, and the cap is real.** All three banks hold 6 questions, but the
+generator draws randomly until all 6 have been *seen*, so a run repeats questions on the way. Measured
+live on 2026-12-04: Bråk ended after **12** questions (6 unique, 6 av 6), Vinklar after **9** (6 unique),
+and Skala after **exactly 20** — the only page where the owner's cap, not the bank, was the binding
+limit (5 of 6 unique reached). "20 as max" therefore behaves as a ceiling that actually binds, not a
+target that banks are padded to: nothing is invented and nothing is repeated *to reach* 20.
 Tryck's restart **re-shuffles** the same ten questions. Owner ruling, verbatim:
 **"Change nothing — the re-shuffle is intentional"** — so position-memorisation is the point, and the
 behaviour is annotated in `assets/pages/tryck/restartQuiz.js`. Nobody may "fix" it toward the fixed-order
 restarts that Universum and Ljus use; those are correct for those pages and wrong for this one.
 
+## Universum word list, live 2026-12-04 (MC 13090)
+Owner rulings, verbatim: **"1 rec"** (the list) and **"Behind a Visa textlista toggle (Recommended)"**
+(placement). 20 terms, every sentence shipped **byte-for-byte as the owner approved it** (per-row sha256,
+file-level and in the rendered DOM), draft source citations stripped so nothing reaches a student. The
+list **collapses by squeezing height, not by switching off**, which is the property the card existed
+for: with the panel closed, Chromium's own find-in-page engine finds panel-only sentences and the panel
+holds 2 495 characters of inner text in a 1-pixel box — verified on production, not just in the build.
+`assets/pages/universum/toggleTextlista.js` (11 lines), `aria-expanded` + resolving `aria-controls`,
+0 console errors, contrast green on all 12 views (definitions ≥7.0, terms ≥7.95).
+
 ## Open questions for the owner (no work authorised)
-1. Universum: add a plain-text word list alongside the diagrams?
+1. ~~Universum: add a plain-text word list?~~ CLOSED and shipped (MC 13089 draft, MC 13090 build).
 2. ~~The maths trio's quiz has no ending.~~ CLOSED by the owner (MC 13087): "1 rec 2. Do 20
    questions as max" — built as described in the Quiz-behaviour section above.
-3. Four portal files remain >600 lines **as markup** (Universum, Tryck, Ljud, Rörelse & Kraft) with the
+3. **Question banks are small.** Each maths quiz bank holds 6 questions, so a "full" run repeats
+   questions while hunting for unseen ones (Bråk needed 12 draws). More questions per bank is owner
+   content: I can draft candidates from the existing examples, but the wording is his call.
+4. Four portal files remain >600 lines **as markup** (Universum, Tryck, Ljud, Rörelse & Kraft) with the
    labelled reason comment. Content stays verbatim; widening the exception needs a new ruling.
 
 ## Card trail (this project, Mission Control parent 12995)
 13042 13044 13048 13049 13051 13053 13054 13056 13064 13065 13066 13069 13070 13071 13073
-13074 13075 13076 13077 13078 13079 13080 13083 — all knut-verified. 13087 (quiz ending) lands
-with the commit that appends this line; knut verifies it at close.
+13074 13075 13076 13077 13078 13079 13080 13083 13087 13089 13090 — all knut-verified. (13086 was
+cancelled by the orchestrator: its fourth DoD row asserted a zero count on a token its own row
+contained, so no artifact could satisfy it — refilled as 13089 with the pattern rewritten.)
+
+## Baselines for the NEXT refactor (read this before re-running the harness)
+`.audits/20261204-0221-split-stage0/baselines/` is the **pre-split**
+reference and is now intentionally WRONG for the three maths portals: those transcripts predate the quiz
+ending, so they diverge at the terminal state by design. The current reference for Bråk, Skala and
+Vinklar is `.audits/20261204-1733-post-quiz-baselines/` (seeded, live, 2 311 / 677 / 702 steps,
+0 uncovered, 0 violations). The six Fysik portals are unchanged by MC 13087 and still match the
+stage-0 baselines.
 
 ## Reproducing the verification
 ```
