@@ -61,15 +61,57 @@ a { text-underline-offset: 3px; }
 .text-gray-800, .text-gray-900, .text-zinc-800, .text-zinc-900,
 .text-neutral-800, .text-neutral-900, .text-stone-800, .text-stone-900 { color: var(--text) !important; }
 
-/* ── Info family: low steps are surfaces, but a few are used as TEXT → sky-bright ── */
-.text-blue-50, .text-blue-100, .text-blue-200, .text-blue-300,
-.text-indigo-50, .text-indigo-100, .text-indigo-200, .text-indigo-300,
-.text-sky-50, .text-sky-100, .text-sky-200, .text-sky-300,
-.text-cyan-50, .text-cyan-100, .text-cyan-200, .text-cyan-300,
-.text-teal-50, .text-teal-100, .text-teal-200, .text-teal-300,
-.text-violet-50, .text-violet-100, .text-violet-200, .text-violet-300,
-.text-purple-50, .text-purple-100, .text-purple-200, .text-purple-300,
-.text-fuchsia-50, .text-fuchsia-100, .text-fuchsia-200, .text-fuchsia-300 { color: var(--sky-bright) !important; }
+/* ── Cool family (blue/indigo/sky/cyan/teal/violet/purple/fuchsia): the owner authored these as light-theme
+      inks — the near-black 950s and dark 400s are what went invisible on the navy world (facit labels,
+      instrument readings, headings). Every step reads as one hue-matched light value, sky-bright, not a
+      single flat grey and not nine creams. !important beats the runtime-injected Tailwind Play CDN. ── */
+.text-blue-50, .text-blue-100, .text-blue-200, .text-blue-300, .text-blue-400,
+.text-blue-500, .text-blue-600, .text-blue-700, .text-blue-800, .text-blue-900,
+.text-blue-950, .text-indigo-50, .text-indigo-100, .text-indigo-200, .text-indigo-300,
+.text-indigo-400, .text-indigo-500, .text-indigo-600, .text-indigo-700, .text-indigo-800,
+.text-indigo-900, .text-indigo-950, .text-sky-50, .text-sky-100, .text-sky-200,
+.text-sky-300, .text-sky-400, .text-sky-500, .text-sky-600, .text-sky-700,
+.text-sky-800, .text-sky-900, .text-sky-950, .text-cyan-50, .text-cyan-100,
+.text-cyan-200, .text-cyan-300, .text-cyan-400, .text-cyan-500, .text-cyan-600,
+.text-cyan-700, .text-cyan-800, .text-cyan-900, .text-cyan-950, .text-teal-50,
+.text-teal-100, .text-teal-200, .text-teal-300, .text-teal-400, .text-teal-500,
+.text-teal-600, .text-teal-700, .text-teal-800, .text-teal-900, .text-teal-950,
+.text-violet-50, .text-violet-100, .text-violet-200, .text-violet-300, .text-violet-400,
+.text-violet-500, .text-violet-600, .text-violet-700, .text-violet-800, .text-violet-900,
+.text-violet-950, .text-purple-50, .text-purple-100, .text-purple-200, .text-purple-300,
+.text-purple-400, .text-purple-500, .text-purple-600, .text-purple-700, .text-purple-800,
+.text-purple-900, .text-purple-950, .text-fuchsia-50, .text-fuchsia-100, .text-fuchsia-200,
+.text-fuchsia-300, .text-fuchsia-400, .text-fuchsia-500, .text-fuchsia-600, .text-fuchsia-700,
+.text-fuchsia-800, .text-fuchsia-900, .text-fuchsia-950
+{ color: var(--sky-bright) !important; }
+
+/* ── Warm family (amber/orange, the lamp highlight) → amber-bright. ── */
+.text-amber-50, .text-amber-100, .text-amber-200, .text-amber-300, .text-amber-400,
+.text-amber-500, .text-amber-600, .text-amber-700, .text-amber-800, .text-amber-900,
+.text-amber-950, .text-orange-50, .text-orange-100, .text-orange-200, .text-orange-300,
+.text-orange-400, .text-orange-500, .text-orange-600, .text-orange-700, .text-orange-800,
+.text-orange-900, .text-orange-950
+{ color: var(--amber-bright) !important; }
+
+/* ── Correct family (emerald/green/lime, kept green on purpose) → ok. ── */
+.text-emerald-50, .text-emerald-100, .text-emerald-200, .text-emerald-300, .text-emerald-400,
+.text-emerald-500, .text-emerald-600, .text-emerald-700, .text-emerald-800, .text-emerald-900,
+.text-emerald-950, .text-green-50, .text-green-100, .text-green-200, .text-green-300,
+.text-green-400, .text-green-500, .text-green-600, .text-green-700, .text-green-800,
+.text-green-900, .text-green-950, .text-lime-50, .text-lime-100, .text-lime-200,
+.text-lime-300, .text-lime-400, .text-lime-500, .text-lime-600, .text-lime-700,
+.text-lime-800, .text-lime-900, .text-lime-950
+{ color: var(--ok) !important; }
+
+/* ── Wrong family (rose/red/pink, kept red on purpose) → danger. ── */
+.text-rose-50, .text-rose-100, .text-rose-200, .text-rose-300, .text-rose-400,
+.text-rose-500, .text-rose-600, .text-rose-700, .text-rose-800, .text-rose-900,
+.text-rose-950, .text-red-50, .text-red-100, .text-red-200, .text-red-300,
+.text-red-400, .text-red-500, .text-red-600, .text-red-700, .text-red-800,
+.text-red-900, .text-red-950, .text-pink-50, .text-pink-100, .text-pink-200,
+.text-pink-300, .text-pink-400, .text-pink-500, .text-pink-600, .text-pink-700,
+.text-pink-800, .text-pink-900, .text-pink-950
+{ color: var(--danger) !important; }
 
 /* ── Text used with an opacity modifier (separate class, not covered by the base) ── */
 .text-blue-600\/80 { color: var(--sky-bright) !important; }
@@ -77,15 +119,47 @@ a { text-underline-offset: 3px; }
 .text-amber-800\/80 { color: var(--amber-bright) !important; }
 .text-emerald-600\/80 { color: var(--ok) !important; }
 
-/* ── Solid accent buttons keep a legible label ────────── */
-.bg-blue-600.text-white, .bg-blue-500.text-white, .bg-blue-700.text-white,
-.bg-indigo-600.text-white, .bg-indigo-500.text-white, .bg-indigo-700.text-white,
-.bg-sky-600.text-white, .bg-cyan-600.text-white, .bg-teal-600.text-white, .bg-violet-600.text-white,
-.bg-purple-600.text-white, .bg-fuchsia-600.text-white,
-.bg-emerald-600.text-white, .bg-green-600.text-white, .bg-lime-600.text-white,
-.bg-amber-600.text-white, .bg-orange-600.text-white,
-.bg-rose-600.text-white, .bg-red-600.text-white, .bg-pink-600.text-white {
+/* ── Solid accent fills carry a legible label ───────────
+   These light fills (blue-600 #57b1f6, rose-600 #fb7185, emerald-500 #6ee7b7 …) were
+   authored in a light theme as white-text buttons. Some portals kept text-white, but
+   others carry NO text colour and inherit the light body ink, which vanished on the
+   light fill (Skjut Alfa/Beta/Gamma, several badges). The fill is a deliberate saturated
+   accent, so the fix is the label, not the fill: any SOLID chromatic fill reads with the
+   dark --on-accent ink. Placed after the neutral/chromatic text maps so it wins the
+   equal-specificity !important tie for the button's own text. (Opacity variants like
+   bg-blue-500/20 are a different class token and are NOT matched here — see the next block.) */
+.bg-blue-500, .bg-blue-600, .bg-blue-700, .bg-indigo-500, .bg-indigo-600, .bg-indigo-700,
+.bg-sky-500, .bg-sky-600, .bg-sky-700, .bg-cyan-500, .bg-cyan-600, .bg-cyan-700,
+.bg-teal-500, .bg-teal-600, .bg-teal-700, .bg-violet-500, .bg-violet-600, .bg-violet-700,
+.bg-purple-500, .bg-purple-600, .bg-purple-700, .bg-fuchsia-500, .bg-fuchsia-600, .bg-fuchsia-700,
+.bg-emerald-500, .bg-emerald-600, .bg-emerald-700, .bg-green-500, .bg-green-600, .bg-green-700,
+.bg-lime-500, .bg-lime-600, .bg-lime-700, .bg-amber-500, .bg-amber-600, .bg-amber-700,
+.bg-orange-500, .bg-orange-600, .bg-orange-700, .bg-rose-500, .bg-rose-600, .bg-rose-700,
+.bg-red-500, .bg-red-600, .bg-red-700, .bg-pink-500, .bg-pink-600, .bg-pink-700 {
   color: var(--on-accent) !important;
+}
+
+/* ── Low-opacity accent TINT chips (bg-<hue>-500/10..30) ──
+   A light 500 step at 10–30% over a dark card composites to a mid tone (#406493-ish)
+   that no light accent ink clears at body size. These are subtle badge tints; the hue
+   signal lives in the bright label, so the chip becomes a faint family WASH over the
+   navy — dark enough that its (bright, remapped) label clears the secondary bar. */
+.bg-blue-500\/10, .bg-blue-500\/20, .bg-blue-500\/30,
+.bg-indigo-500\/20, .bg-indigo-500\/30, .bg-violet-500\/20, .bg-violet-500\/30,
+.bg-purple-500\/20, .bg-purple-500\/30, .bg-sky-500\/20, .bg-cyan-500\/20, .bg-teal-500\/20 {
+  background-color: rgba(162, 192, 205, 0.10) !important;   /* sky-bright wash */
+}
+.bg-amber-500\/10, .bg-amber-500\/20, .bg-amber-500\/30,
+.bg-orange-500\/20, .bg-orange-500\/30 {
+  background-color: rgba(214, 184, 156, 0.10) !important;   /* amber-bright wash */
+}
+.bg-emerald-500\/10, .bg-emerald-500\/20, .bg-emerald-500\/30,
+.bg-green-500\/10, .bg-green-500\/20, .bg-green-500\/30, .bg-lime-500\/20 {
+  background-color: rgba(110, 231, 183, 0.10) !important;   /* ok wash */
+}
+.bg-rose-500\/10, .bg-rose-500\/20, .bg-rose-500\/30,
+.bg-red-500\/10, .bg-red-500\/20, .bg-red-500\/30, .bg-pink-500\/20 {
+  background-color: rgba(253, 164, 175, 0.10) !important;   /* danger wash */
 }
 
 /* ── Gradient text is banned by the craft floor; let the heading speak ── */

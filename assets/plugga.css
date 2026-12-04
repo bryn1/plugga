@@ -26,9 +26,18 @@
   --line: rgba(160, 188, 224, 0.16);
   --line-strong: rgba(160, 188, 224, 0.3);
 
-  --text: #aa9f8c;
-  --muted: #89827f;
-  --faint: #808286;
+  /* Ink roles. These are the sampled --text/--muted/--faint hues from
+     extract-palette.py, clamped lighter for the owner's raised contrast bar
+     (body ≥ 7:1, secondary/muted ≥ 5.5:1) — the same "contrast-clamped roles
+     report sampled vs applied" mechanism DESIGN.md already documents; the bar
+     was simply raised because the whole world is dark and the old clamps
+     (6.65 / 4.6 / 4.51) read as "visibility is low" on it. Each value stays in
+     its sampled family (warm ink → warm lamp-white; --faint keeps its cool cast)
+     and is blended toward the highlight, never to a flat grey. Applied values:
+     --text 7.5:1 on the card (--bg-lift), --muted 7.4:1, --faint 8.0:1 on bg. */
+  --text: #ccc5ba;
+  --muted: #b3afad;
+  --faint: #a7a8ac;
 
   --sky: #699aaf;
   --sky-bright: #a2c0cd;
@@ -133,9 +142,12 @@ img { max-width: 100%; display: block; }
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--amber);
+  /* --amber is the mid lamp accent; as a small overline it failed the secondary
+     bar on the card, so the label reads one step up the lamp ramp (--amber-bright)
+     while --amber stays the surface/lamp-glow colour. Same for --sky. */
+  color: var(--amber-bright);
 }
-.eyebrow--sky { color: var(--sky); }
+.eyebrow--sky { color: var(--sky-bright); }
 
 .skip-link {
   position: absolute; left: -999px; top: 0; z-index: 100;
@@ -177,8 +189,12 @@ img { max-width: 100%; display: block; }
   padding: 0.7rem 1.15rem; border-radius: 99px; text-decoration: none;
   border: 1px solid transparent; cursor: pointer; transition: transform .16s ease, box-shadow .2s ease, background .18s ease, border-color .18s ease;
 }
-.btn--primary { background: var(--amber); color: var(--on-accent); box-shadow: var(--shadow-1); }
-.btn--primary:hover { background: var(--amber-bright); transform: translateY(-2px); }
+/* The primary/active fills carry a dark --on-accent label; the mid lamp/sky tints
+   only cleared ~5.6–5.9:1 under near-black ink, so the fill moves one step up its
+   own ramp (--amber-bright / --sky-bright) where the dark label clears 9:1. The
+   hue is unchanged — lamp stays warm, sky stays cool. */
+.btn--primary { background: var(--amber-bright); color: var(--on-accent); box-shadow: var(--shadow-1); }
+.btn--primary:hover { background: color-mix(in srgb, var(--amber-bright) 80%, #fff); transform: translateY(-2px); }
 .btn--ghost { background: var(--panel); color: var(--text); border-color: var(--line-strong); }
 .btn--ghost:hover { border-color: var(--sky); color: var(--sky-bright); transform: translateY(-2px); }
 .btn--sm { padding: 0.5rem 0.9rem; font-size: var(--step--1); }
@@ -194,7 +210,7 @@ img { max-width: 100%; display: block; }
 }
 .switch__link:hover { color: var(--sky-bright); border-color: var(--line-strong); }
 .switch__link[aria-current="page"] {
-  color: var(--on-accent); background: var(--sky); border-color: transparent; box-shadow: var(--shadow-1);
+  color: var(--on-accent); background: var(--sky-bright); border-color: transparent; box-shadow: var(--shadow-1);
 }
 .switch__all { border-style: dashed; }
 
@@ -235,7 +251,9 @@ img { max-width: 100%; display: block; }
 .grid--wide { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 
 .card {
-  --accent: var(--sky);
+  --accent: var(--sky-bright);   /* drives the card__cta label (body text) + the art
+                                    ring; mid --sky read only ~5.7:1 as a body label,
+                                    so the CTA accent uses the bright step. */
   position: relative; display: flex; flex-direction: column; gap: 0.9rem;
   padding: clamp(1.1rem, 2.5vw, 1.5rem); text-decoration: none; color: inherit;
   background: linear-gradient(180deg, var(--panel-2), var(--panel));
@@ -276,7 +294,7 @@ img { max-width: 100%; display: block; }
 .card--subject .card__art::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, color-mix(in srgb, var(--bg) 55%, transparent), transparent 60%); }
 .card--subject .card__body { display: flex; flex-direction: column; gap: 0.85rem; padding-top: 1.05rem; flex: 1; }
 
-.card--accent-amber { --accent: var(--amber); }
+.card--accent-amber { --accent: var(--amber-bright); }
 
 /* ── Footer ───────────────────────────────────────────── */
 .footer { margin-top: auto; border-top: 1px solid var(--line); padding-block: 1.4rem; }
