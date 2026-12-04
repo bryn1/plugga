@@ -30,15 +30,25 @@ seeds one stream (mulberry32) via an awaited `addInitScript`, and steps a synthe
 animated portals. Determinism was proven before any baseline was trusted: same seed twice byte-identical,
 different seed differs, and a planted wrong answer-checker turns the gate RED. Never shipped into a page.
 
+## Quiz behaviour, settled 2026-12-04 (was: an open question)
+Driven to their real ends, **all six endable quizzes and all four exam panels already ship a visible
+restart**; there is no dead end anywhere. The maths trio (Bråk, Skala, Vinklar) has an **endless** random
+question generator by design — no score panel, no terminal state, nothing to restart from.
+Tryck's restart **re-shuffles** the same ten questions. Owner ruling, verbatim:
+**"Change nothing — the re-shuffle is intentional"** — so position-memorisation is the point, and the
+behaviour is annotated in `assets/pages/tryck/restartQuiz.js`. Nobody may "fix" it toward the fixed-order
+restarts that Universum and Ljus use; those are correct for those pages and wrong for this one.
+
 ## Open questions for the owner (no work authorised)
-1. Rörelse & Kraft: should a finished quiz restart, or stay ended?
-2. Universum: add a plain-text word list alongside the diagrams?
+1. Universum: add a plain-text word list alongside the diagrams?
+2. The maths trio's quiz has no ending. Adding one (score panel + restart after N questions) is new
+   behaviour on owner content — proposed and explicitly NOT ruled; if wanted, build a throwaway first.
 3. Four portal files remain >600 lines **as markup** (Universum, Tryck, Ljud, Rörelse & Kraft) with the
    labelled reason comment. Content stays verbatim; widening the exception needs a new ruling.
 
 ## Card trail (this project, Mission Control parent 12995)
 13042 13044 13048 13049 13051 13053 13054 13056 13064 13065 13066 13069 13070 13071 13073
-13074 13075 13076 13077 13078 13079 13080 — all knut-verified.
+13074 13075 13076 13077 13078 13079 13080 13083 — all knut-verified.
 
 ## Reproducing the verification
 ```
