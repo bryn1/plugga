@@ -1,0 +1,39 @@
+/* page:ljus css src:fysik/ljus/index.html L11-L50 MC 13056 */
+        /* Flip- och sliderbasen ligger nu i assets/portal.css; ljus egen
+           slider ritas med värdena nedan (6 px spår, blå kant, ingen hover-växt). */
+        input[type="range"] {
+            --range-appearance: none;
+            --range-track-h: 6px;
+            --range-track-bg: #cbd5e1;
+            --range-track-radius: 999px;
+            --range-thumb-appearance: none;
+            --range-thumb-h: 22px;
+            --range-thumb-w: 22px;
+            --range-thumb-radius: 50%;
+            --range-thumb-bg: #ffffff;
+            --range-thumb-border: 3px solid #3b82f6;
+            --range-thumb-mt: -8px;
+            --range-thumb-shadow: 0 2px 6px rgba(0,0,0,0.3);
+        }
+        input[type="range"]::-webkit-slider-runnable-track { cursor: pointer; }
+        input[type="range"]::-webkit-slider-thumb { cursor: pointer; }
+        /* Spektrum-slider speciell bakgrund */
+        #wavelength-slider::-webkit-slider-runnable-track {
+            background: linear-gradient(to right, 
+                #1e1b4b 0%,     /* UV */
+                #4c1d95 25%,    /* UV -> Violett */
+                #7c3aed 32%,    /* Violett 400nm */
+                #2563eb 42%,    /* Blå 470nm */
+                #10b981 52%,    /* Grön 530nm */
+                #eab308 60%,    /* Gul 580nm */
+                #f97316 67%,    /* Orange 610nm */
+                #dc2626 75%,    /* Röd 700nm */
+                #7f1d1d 85%,    /* IR */
+                #1e293b 100%    /* Djup IR */
+            );
+            height: 12px;
+        }
+        #wavelength-slider::-webkit-slider-thumb {
+            margin-top: -5px;
+            border-color: #0f172a;
+        }
