@@ -1,0 +1,13 @@
+/* page:ljud css src:ljud/index.html L13-L26 MC 13056 */
+        /* De delade flip-reglerna ligger nu i assets/portal.css. Vändelementet
+           (#fc-inner) har tailwind transition-transform duration-500 — variabeln
+           håller samma värde oberoende av hur portal.css hamnar i kastaden. */
+        .transform-style-3d { --flip-transition: 0.5s cubic-bezier(0.4, 0, 0.2, 1); }
+        /* Mjuk animation för flikbyten */
+        .fade-in {
+            animation: fadeIn 0.25s ease-out forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
