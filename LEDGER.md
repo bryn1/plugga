@@ -45,12 +45,14 @@ has been shown, whichever happens first, keeps score (the first correction per q
 a result panel (`role="status"`, "Du fick X av Y rätt!") and offers the owner-worded "Försök igen"
 restart, which replays the SAME series in the SAME order — no re-shuffle on these pages. Run state and
 the restart live in `assets/core/` (`quizRunState.js`, `restartQuiz.js`).
-**A run is longer than the bank, and the cap is real.** All three banks hold 6 questions, but the
-generator draws randomly until all 6 have been *seen*, so a run repeats questions on the way. Measured
-live on 2026-12-04: Bråk ended after **12** questions (6 unique, 6 av 6), Vinklar after **9** (6 unique),
-and Skala after **exactly 20** — the only page where the owner's cap, not the bank, was the binding
-limit (5 of 6 unique reached). "20 as max" therefore behaves as a ceiling that actually binds, not a
-target that banks are padded to: nothing is invented and nothing is repeated *to reach* 20.
+**A run is longer than the supply, and the cap is what usually binds.** Each bank held 6 questions until
+MC 13107 added the 24 the owner approved (8 per portal → **14 each**). The generator draws randomly until
+every question has been *seen*, so a run repeats on the way. Measured live with the 6-question banks on
+2026-12-04: Bråk ended after **12** questions (6 unique, 6 av 6), Vinklar after **9** (6 unique), Skala
+after **exactly 20** — the page where the owner's cap, not the supply, was binding. After the expansion,
+driven runs end at **the cap on all three**: 20 questions shown, 12 / 11 / 13 distinct, scores
+12 av 12 / 11 av 11 / 13 av 13. "20 as max" is a ceiling that actually binds, not a target the banks are
+padded to: nothing is invented, and a run stops at 20 even while unseen questions remain.
 Tryck's restart **re-shuffles** the same ten questions. Owner ruling, verbatim:
 **"Change nothing — the re-shuffle is intentional"** — so position-memorisation is the point, and the
 behaviour is annotated in `assets/pages/tryck/restartQuiz.js`. Nobody may "fix" it toward the fixed-order
@@ -70,15 +72,15 @@ holds 2 495 characters of inner text in a 1-pixel box — verified on production
 1. ~~Universum: add a plain-text word list?~~ CLOSED and shipped (MC 13089 draft, MC 13090 build).
 2. ~~The maths trio's quiz has no ending.~~ CLOSED by the owner (MC 13087): "1 rec 2. Do 20
    questions as max" — built as described in the Quiz-behaviour section above.
-3. **Question banks are small.** Each maths quiz bank holds 6 questions, so a "full" run repeats
-   questions while hunting for unseen ones (Bråk needed 12 draws). More questions per bank is owner
-   content: I can draft candidates from the existing examples, but the wording is his call.
+3. ~~Question banks are small.~~ CLOSED (MC 13107): the owner approved 24 drafted questions verbatim
+   ("Add all 24 (Recommended)") — each bank now holds 14. Draft, checker and the orchestrator's own
+   arithmetic pass are in `.audits/20261204-1938-quiz-bank-draft/`.
 4. Four portal files remain >600 lines **as markup** (Universum, Tryck, Ljud, Rörelse & Kraft) with the
    labelled reason comment. Content stays verbatim; widening the exception needs a new ruling.
 
 ## Card trail (this project, Mission Control parent 12995)
 13042 13044 13048 13049 13051 13053 13054 13056 13064 13065 13066 13069 13070 13071 13073
-13074 13075 13076 13077 13078 13079 13080 13083 13087 13089 13090 — all knut-verified. (13086 was
+13074 13075 13076 13077 13078 13079 13080 13083 13087 13089 13090 13103 13107 — all knut-verified. (13086 was
 cancelled by the orchestrator: its fourth DoD row asserted a zero count on a token its own row
 contained, so no artifact could satisfy it — refilled as 13089 with the pattern rewritten.)
 
@@ -86,8 +88,9 @@ contained, so no artifact could satisfy it — refilled as 13089 with the patter
 `.audits/20261204-0221-split-stage0/baselines/` is the **pre-split**
 reference and is now intentionally WRONG for the three maths portals: those transcripts predate the quiz
 ending, so they diverge at the terminal state by design. The current reference for Bråk, Skala and
-Vinklar is `.audits/20261204-1733-post-quiz-baselines/` (seeded, live, 2 311 / 677 / 702 steps,
-0 uncovered, 0 violations). The six Fysik portals are unchanged by MC 13087 and still match the
+Vinklar is `.audits/20261204-2150-post-bank-baselines/` (seeded, live, captured after MC 13107 landed;
+the earlier `20261204-1733-post-quiz-baselines/` is SUPERSEDED — the bank size feeds the draw order, so its
+transcripts diverge by design, not by defect; 0 uncovered, 0 violations in both). The six Fysik portals are unchanged by MC 13087 and still match the
 stage-0 baselines.
 
 ## Reproducing the verification

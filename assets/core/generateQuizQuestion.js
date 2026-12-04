@@ -11,7 +11,8 @@
                 quizRunPos++;
             } else if (quizRunPos >= quizLimit || quizSeenCount >= quizBank.length) {
                 // Klart: nästa fråga hade blivit nummer 21 (ägarens tak), eller så är hela
-                // frågemängden visad — på dessa tre sidor tar mängden (6 frågor) slut före taket.
+                // frågemängden visad — på dessa tre sidor är mängden 14 frågor (MC 13107), så
+                // det är normalt taket på 20 som sätter gränsen före mängden.
                 quizOver = true;
                 const resultBox = document.querySelector('.quiz-result');
                 resultBox.querySelector('.result-score').textContent = `Du fick ${quizScore} av ${quizSeenCount} rätt!`;
