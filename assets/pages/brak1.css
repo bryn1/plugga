@@ -1,0 +1,5 @@
+/* page:brak1 css src:brak1/index.html L11-L16 MC 13056 */
+        /* Sliderbas, amber-par och rutnät ligger nu i assets/portal.css.
+           Spårfärgerna är unika för bråk — egna regler med egna värden. */
+        .slider-rose { color: #e11d48; --range-track-bg: #fecdd3; }
+        .slider-teal { color: #0d9488; --range-track-bg: #99f6e4; }
