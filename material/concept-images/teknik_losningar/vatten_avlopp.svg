@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<rect width="800" height="500" fill="white"/>
+<text x="400" y="35" font-family="Arial,sans-serif" font-size="22" fill="#1e40af" text-anchor="middle" font-weight="bold">Vatten- och avloppssystem</text>
+<rect x="60" y="180" width="120" height="70" fill="white" stroke="#2563eb" stroke-width="2" rx="3"/>
+<text x="120" y="210" font-family="Arial,sans-serif" font-size="11" fill="#2563eb" text-anchor="middle">Vattenverk</text>
+<text x="120" y="226" font-family="Arial,sans-serif" font-size="11" fill="#2563eb" text-anchor="middle">(rening)</text>
+<rect x="210" y="180" width="120" height="70" fill="white" stroke="#0ea5e9" stroke-width="2" rx="3"/>
+<text x="270" y="210" font-family="Arial,sans-serif" font-size="11" fill="#0ea5e9" text-anchor="middle">Ledning</text>
+<rect x="350" y="180" width="120" height="70" fill="white" stroke="#16a34a" stroke-width="2" rx="3"/>
+<text x="410" y="210" font-family="Arial,sans-serif" font-size="11" fill="#16a34a" text-anchor="middle">Hem</text>
+<rect x="490" y="180" width="120" height="70" fill="white" stroke="#6b7280" stroke-width="2" rx="3"/>
+<text x="550" y="210" font-family="Arial,sans-serif" font-size="11" fill="#6b7280" text-anchor="middle">Avlopp</text>
+<rect x="630" y="180" width="120" height="70" fill="white" stroke="#dc2626" stroke-width="2" rx="3"/>
+<text x="690" y="210" font-family="Arial,sans-serif" font-size="11" fill="#dc2626" text-anchor="middle">Reningsverk</text>
+<line x1="185" y1="215" x2="195.0" y2="215.0" stroke="#1f2937" stroke-width="2"/>
+<polygon points="205,215 195.0,219.0 195.0,211.0" fill="#1f2937"/>
+<line x1="335" y1="215" x2="345.0" y2="215.0" stroke="#1f2937" stroke-width="2"/>
+<polygon points="355,215 345.0,219.0 345.0,211.0" fill="#1f2937"/>
+<line x1="475" y1="215" x2="485.0" y2="215.0" stroke="#1f2937" stroke-width="2"/>
+<polygon points="495,215 485.0,219.0 485.0,211.0" fill="#1f2937"/>
+<line x1="615" y1="215" x2="625.0" y2="215.0" stroke="#1f2937" stroke-width="2"/>
+<polygon points="635,215 625.0,219.0 625.0,211.0" fill="#1f2937"/>
+<line x1="680" y1="260" x2="130.0" y2="260.0" stroke="#2563eb" stroke-width="1.5"/>
+<polygon points="120,260 130.0,256.0 130.0,264.0" fill="#2563eb"/>
+<text x="400" y="275" font-family="Arial,sans-serif" font-size="10" fill="#2563eb" text-anchor="middle">Renat vatten tillbaka</text>
+<text x="400" y="340" font-family="Arial,sans-serif" font-size="12" fill="#1f2937" text-anchor="middle">Dricksvatten: grundvatten/ytvatten → rening → distribution</text>
+<text x="400" y="365" font-family="Arial,sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">Avloppsvatten: mekanisk → biologisk → kemisk rening</text>
+
+</svg>

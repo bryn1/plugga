@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<rect width="800" height="500" fill="white"/>
+<text x="400" y="35" font-family="Arial,sans-serif" font-size="22" fill="#1e40af" text-anchor="middle" font-weight="bold">Vridning (torsion)</text>
+<rect x="250" y="200" width="300" height="40" fill="#e5e7eb" stroke="#6b7280" stroke-width="2" rx="3"/>
+<text x="400" y="225" font-family="Arial,sans-serif" font-size="13" fill="#6b7280" text-anchor="middle">Axel</text>
+<path d="M 235 200 A 30 30 0 0 0 235 240" stroke="#dc2626" stroke-width="2.5" fill="none"/>
+<polygon points="235,240 229,230 241,232" fill="#dc2626"/>
+<text x="200" y="225" font-family="Arial,sans-serif" font-size="10" fill="#dc2626" text-anchor="middle">Vridmoment</text>
+<path d="M 565 200 A 30 30 0 0 1 565 240" stroke="#2563eb" stroke-width="2.5" fill="none"/>
+<polygon points="565,240 559,232 571,230" fill="#2563eb"/>
+<text x="600" y="225" font-family="Arial,sans-serif" font-size="10" fill="#2563eb" text-anchor="middle">Motvridning</text>
+<text x="400" y="320" font-family="Arial,sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">Torsion: vridande krafter i motsatta riktningar</text>
+<text x="400" y="350" font-family="Arial,sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">Vanligt i axlar, skruvar, borrmaskiner</text>
+
+</svg>

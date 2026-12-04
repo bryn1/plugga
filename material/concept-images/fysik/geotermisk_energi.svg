@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<rect width="800" height="500" fill="white"/>
+<text x="400" y="35" font-family="Arial,sans-serif" font-size="22" fill="#1e40af" text-anchor="middle" font-weight="bold">Geotermisk energi</text>
+<rect x="150" y="300" width="500" height="80" fill="#dc2626" stroke="#b91c1c" stroke-width="1" rx="2"/>
+<text x="400" y="345" font-family="Arial,sans-serif" font-size="12" fill="white" text-anchor="middle">Jordens inre (het)</text>
+<rect x="150" y="220" width="500" height="80" fill="#f59e0b" stroke="#92400e" stroke-width="1" rx="2"/>
+<text x="400" y="265" font-family="Arial,sans-serif" font-size="12" fill="white" text-anchor="middle">Berggrund</text>
+<rect x="150" y="160" width="500" height="60" fill="#dcfce7" stroke="#16a34a" stroke-width="1" rx="2"/>
+<text x="400" y="195" font-family="Arial,sans-serif" font-size="12" fill="#16a34a" text-anchor="middle">Jordytan</text>
+<line x1="350" y1="160" x2="350" y2="370" stroke="#2563eb" stroke-width="3"/>
+<line x1="450" y1="160" x2="450" y2="370" stroke="#2563eb" stroke-width="3"/>
+<line x1="350" y1="370" x2="450" y2="370" stroke="#2563eb" stroke-width="3"/>
+<line x1="360" y1="170" x2="360.0" y2="330.0" stroke="#2563eb" stroke-width="2"/>
+<polygon points="360,340 356.0,330.0 364.0,330.0" fill="#2563eb"/>
+<text x="340" y="250" font-family="Arial,sans-serif" font-size="10" fill="#2563eb" text-anchor="end">Kallt</text>
+<line x1="440" y1="340" x2="440.0" y2="180.0" stroke="#dc2626" stroke-width="2"/>
+<polygon points="440,170 444.0,180.0 436.0,180.0" fill="#dc2626"/>
+<text x="460" y="250" font-family="Arial,sans-serif" font-size="10" fill="#dc2626" text-anchor="start">Varmt</text>
+<rect x="460" y="100" width="140" height="50" fill="#fef3c7" stroke="#f59e0b" stroke-width="2" rx="2"/>
+<text x="530" y="130" font-family="Arial,sans-serif" font-size="10" fill="#f59e0b" text-anchor="middle">Värmeväxlare</text>
+<text x="400" y="420" font-family="Arial,sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">Geotermisk energi: värme från jordens inre</text>
+<text x="400" y="445" font-family="Arial,sans-serif" font-size="11" fill="#6b7280" text-anchor="middle">Förnybar, konstant, oberoende av väder — men platsberoende</text>
+
+</svg>

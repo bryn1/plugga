@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<rect width="800" height="500" fill="white"/>
+<text x="400" y="35" font-family="Arial,sans-serif" font-size="22" fill="#1e40af" text-anchor="middle" font-weight="bold">Decibelskalan</text>
+<rect x="200" y="80" width="80" height="35" fill="white" stroke="#16a34a" stroke-width="1.5" rx="2"/>
+<text x="190" y="102" font-family="Arial,sans-serif" font-size="11" fill="#16a34a" text-anchor="end">Viskning</text>
+<text x="285" y="102" font-family="Arial,sans-serif" font-size="12" fill="#16a34a" text-anchor="start" font-weight="bold">20 dB</text>
+<rect x="200" y="140" width="240" height="35" fill="white" stroke="#16a34a" stroke-width="1.5" rx="2"/>
+<text x="190" y="162" font-family="Arial,sans-serif" font-size="11" fill="#16a34a" text-anchor="end">Normalt samtal</text>
+<text x="445" y="162" font-family="Arial,sans-serif" font-size="12" fill="#16a34a" text-anchor="start" font-weight="bold">60 dB</text>
+<rect x="200" y="200" width="300" height="35" fill="white" stroke="#f59e0b" stroke-width="1.5" rx="2"/>
+<text x="190" y="222" font-family="Arial,sans-serif" font-size="11" fill="#f59e0b" text-anchor="end">Dammsugare</text>
+<text x="505" y="222" font-family="Arial,sans-serif" font-size="12" fill="#f59e0b" text-anchor="start" font-weight="bold">75 dB</text>
+<rect x="200" y="260" width="340" height="35" fill="#f59e0b" stroke="#f59e0b" stroke-width="1.5" rx="2"/>
+<text x="190" y="282" font-family="Arial,sans-serif" font-size="11" fill="#f59e0b" text-anchor="end">Tung trafik</text>
+<text x="545" y="282" font-family="Arial,sans-serif" font-size="12" fill="#f59e0b" text-anchor="start" font-weight="bold">85 dB</text>
+<rect x="200" y="320" width="440" height="35" fill="#dc2626" stroke="#dc2626" stroke-width="1.5" rx="2"/>
+<text x="190" y="342" font-family="Arial,sans-serif" font-size="11" fill="#dc2626" text-anchor="end">Konsert</text>
+<text x="645" y="342" font-family="Arial,sans-serif" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">110 dB</text>
+<rect x="200" y="380" width="520" height="35" fill="#dc2626" stroke="#dc2626" stroke-width="1.5" rx="2"/>
+<text x="190" y="402" font-family="Arial,sans-serif" font-size="11" fill="#dc2626" text-anchor="end">Smärtgräns</text>
+<text x="725" y="402" font-family="Arial,sans-serif" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">130 dB</text>
+<line x1="540" y1="70" x2="540" y2="440" stroke="#dc2626" stroke-width="1" stroke-dasharray="6,4"/>
+<text x="540" y="460" font-family="Arial,sans-serif" font-size="11" fill="#dc2626" text-anchor="middle">85 dB: hörselskador vid långvarig exponering</text>
+
+</svg>

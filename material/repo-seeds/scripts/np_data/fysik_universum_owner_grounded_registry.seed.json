@@ -1,0 +1,371 @@
+[
+  {
+    "term": "Heliocentrisk världsbild",
+    "definition": "Modellen där solen är centrum och planeterna kretsar runt den, föreslagen av Copernicus.",
+    "level_ceiling": "A",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": true,
+    "society_contexts": [
+      "Copernicus och vetenskaplig revolution"
+    ],
+    "everyday_contexts": [
+      "Copernicus och vetenskaplig revolution"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "heliocentrisk-världsbild-ytlig",
+        "påstående": "Heliocentrisk världsbild kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Heliocentrisk världsbild ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  },
+  {
+    "term": "Geocentrisk världsbild",
+    "definition": "Den historiska uppfattningen att jorden är universums stillastående centrum, kopplad till Ptolemaios.",
+    "level_ceiling": "A",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": true,
+    "society_contexts": [
+      "Ptolemaios och historisk världsbild"
+    ],
+    "everyday_contexts": [
+      "Ptolemaios och historisk världsbild"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "geocentrisk-världsbild-ytlig",
+        "påstående": "Geocentrisk världsbild kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Geocentrisk världsbild ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  },
+  {
+    "term": "Stjärnors livscykel",
+    "definition": "Processen där stjärnor bildas av gasmoln, lever genom fusion och dör som vita dvärgar, neutronstjärnor eller svarta hål beroende på massa.",
+    "level_ceiling": "A",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": true,
+    "society_contexts": [
+      "massans betydelse för slutstadium"
+    ],
+    "everyday_contexts": [
+      "massans betydelse för slutstadium"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "stjärnors-livscykel-ytlig",
+        "påstående": "Stjärnors livscykel kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Stjärnors livscykel ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  },
+  {
+    "term": "Fusion",
+    "definition": "Kärnreaktionen i stjärnor där lättare atomer (väte) smälter samman till tyngre (helium) och frigör energi.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "energiproduktion i solen"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "fusion-ytlig",
+        "påstående": "Fusion kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Fusion ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  },
+  {
+    "term": "Gravitation",
+    "definition": "Den kraft som håller ihop solsystem, galaxer och styr himlakroppars rörelser.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "banrörelser och hållkrafter"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "gravitation-ytlig",
+        "påstående": "Gravitation kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Gravitation ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  },
+  {
+    "term": "Solsystemets uppbyggnad",
+    "definition": "Strukturen med solen i centrum, de åtta planeterna (inre stenplaneter och yttre gasjättar) samt mindre himlakroppar.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "ordning från solen och planetkategorier"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "solsystemets-uppbyggnad-ytlig",
+        "påstående": "Solsystemets uppbyggnad kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Solsystemets uppbyggnad ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  },
+  {
+    "term": "Asteroid och meteorit",
+    "definition": "Stenblock i rymden; asteroider kretsar runt solen, meteoriter är rester som når jordytan efter passage genom atmosfären.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "nedslag och dinosauriernas utdöende"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "asteroid-och-meteorit-ytlig",
+        "påstående": "Asteroid och meteorit kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Asteroid och meteorit ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  },
+  {
+    "term": "Teleskop och rymdsonder",
+    "definition": "Hjälpmedel för att studera rymden, där teleskop samlar ljus från avstånd och sonder undersöker platser lokalt.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "teknologins påverkan på kunskap"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "teleskop-och-rymdsonder-ytlig",
+        "påstående": "Teleskop och rymdsonder kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Teleskop och rymdsonder ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  },
+  {
+    "term": "Forntidens astronomi",
+    "definition": "Användningen av himlakroppar för att följa årstider, jordbruk och religion, samt kopplingen till byggnadsverk som pyramider.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "pyramiderna och jordbrukets kalender"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "forntidens-astronomi-ytlig",
+        "påstående": "Forntidens astronomi kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Forntidens astronomi ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  },
+  {
+    "term": "Ljusår",
+    "definition": "En avståndsangivelse i rymden, definierad som hur långt ljuset färdas på ett år.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "mätning av kosmiska avstånd"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "ljusår-ytlig",
+        "påstående": "Ljusår kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Ljusår ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  },
+  {
+    "term": "Keplers lagar",
+    "definition": "Upptäckten att planeterna rör sig i ellipser runt solen, vilket korrigerade den tidigare cirkulära banmodellen.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "Kepler och ellipsformade banor"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "keplers-lagar-ytlig",
+        "påstående": "Keplers lagar kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Keplers lagar ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  }
+]

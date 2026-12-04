@@ -1,0 +1,52 @@
+{
+  "_meta": {
+    "subject": "teknik",
+    "phase": "Phase 1 — taxonomy + seed foundation (bead sk2-3i3)",
+    "scope": "QUESTION-SUITABLE strands only. Practical/module strands (design-process build projects, programming) are DEFERRED per owner directive and are NOT in this map.",
+    "grounding": "Topic inventory of the ~8GB Sibbis source 'NO-Teknik' trove (lektove@[REDACTED-MC13081-LAN]:/mnt/backup-disk/skola material/NO-Teknik). Core trove 'A Teknik åk 8,9' (482 files, 45 unit folders) + Drive 'NO-Teknik/Teknik' + Classroom 'Fysik och teknik' course exports. Teknik is taught fused with fysik in the live classroom.",
+    "strand_note": "lgr22_areas.strand is the question-suitable grouping (same use as matematik). Eight strands chosen to cover Lgr22 Teknik centralt innehåll åk 7-9 while staying question-generatable (no hands-on build, no code execution).",
+    "deferred_practical_strands": [
+      "design-process (Ballongbil/Händelsemaskin/Dammsugare/Telefon/Kastrull/Bilen build units, Från idé till produkt, skisser/ritningar/modeller — hands-on, not auto-question-suitable)",
+      "cad-ritteknik (Ritlära, SketchUp åk 9, 3D-print — tool/skill, practical)",
+      "programmering (JavaScript/Python/koda.nu, bil-kod — DEFERRED per owner, separate module type)"
+    ],
+    "formaga_refs": ["begrepp", "system", "konsekvens", "samhalle"],
+    "sort_base": 100,
+    "areas_count": 16
+  },
+  "strands": {
+    "tekniska-system": "Tekniska system — komponenter, flöden och samverkan i system",
+    "komponenter-elektronik": "Komponenter, ellära och elektronik",
+    "material": "Material och dess egenskaper",
+    "mekanismer": "Mekanismer och enkla maskiner",
+    "hallfasthet": "Hållfasthet och konstruktion",
+    "styrning-reglering": "Styrning, reglering och automation",
+    "energi-teknik": "Energi och energiomvandling i tekniska lösningar",
+    "teknik-och-samhalle": "Teknik, människa och samhälle"
+  },
+  "areas": [
+    {"slug": "tek-tekniska-system", "short": "Tekniska system", "name": "Tekniska system och deras delar", "strand": "tekniska-system", "topics": ["Tekniska system åk9", "delsystem/komponent/flöde"]},
+    {"slug": "tek-elnatet", "short": "Elnätet", "name": "Elnätet och energidistribution", "strand": "tekniska-system", "topics": ["Elnätet", "Transformatorn", "elektrisk effekt och energi"]},
+    {"slug": "tek-kommunikationssystem", "short": "Kommunikation", "name": "Kommunikations- och informationssystem", "strand": "tekniska-system", "topics": ["Telefonen/Mobilen", "mobilnät", "risker med kommunikation"]},
+    {"slug": "tek-infrastruktur", "short": "Infrastruktur", "name": "Infrastruktur: trafik- och transportsystem", "strand": "tekniska-system", "topics": ["Bilen och vägnätet"]},
+
+    {"slug": "tek-ellara", "short": "Ellära", "name": "Ellära: ström, spänning och kretsar", "strand": "komponenter-elektronik", "topics": ["Ellära", "stickkontakt", "krets"]},
+    {"slug": "tek-elektroniska-komponenter", "short": "Komponenter", "name": "Elektroniska komponenter och deras funktion", "strand": "komponenter-elektronik", "topics": ["Elmotor", "Transformatorn", "Magnetism (i komponenter)"]},
+
+    {"slug": "tek-material-egenskaper", "short": "Material", "name": "Materials egenskaper och materialval", "strand": "material", "topics": ["Material fakta", "Modellmaterial", "Textila material", "materialval till konstruktion"]},
+    {"slug": "tek-ravara-produkt", "short": "Råvara→produkt", "name": "Från råvara till produkt och avfallshantering", "strand": "material", "topics": ["Råvara till färdig produkt", "avfallshantering", "kretslopp"]},
+
+    {"slug": "tek-mekanismer", "short": "Mekanismer", "name": "Mekanismer: hävstänger, kugghjul och utväxling", "strand": "mekanismer", "topics": ["Mekanismer", "hävstångsprincipen", "kugghjul"]},
+    {"slug": "tek-enkla-maskiner", "short": "Enkla maskiner", "name": "Enkla maskiner och kraftöverföring", "strand": "mekanismer", "topics": ["enkla maskiner", "händelsemaskin (principer)", "lutande plan/block/kil/skruv"]},
+
+    {"slug": "tek-hallfasthet", "short": "Hållfasthet", "name": "Hållfasthet: drag-, tryck-, böj- och vridkraft", "strand": "hallfasthet", "topics": ["Hållfasthetslära", "drag/tryck/böj/vrid"]},
+    {"slug": "tek-konstruktion-stabilitet", "short": "Konstruktion", "name": "Konstruktion och stabilitet (triangulering, broar)", "strand": "hallfasthet", "topics": ["triangelform", "broar", "kranar", "takstolar"]},
+
+    {"slug": "tek-styrning-reglering", "short": "Styrning", "name": "Styrning, reglering och återkoppling", "strand": "styrning-reglering", "topics": ["styrning", "sensorer", "automatisk reglering", "öppen/sluten styrning"]},
+
+    {"slug": "tek-energiomvandling", "short": "Energi i teknik", "name": "Energiomvandling i tekniska lösningar", "strand": "energi-teknik", "topics": ["Energiformer och energiomvandlingar", "Värmelära", "ballongbil (energiprincip)"]},
+
+    {"slug": "tek-teknik-och-samhalle", "short": "Teknik & samhälle", "name": "Teknik, människa, samhälle och miljö", "strand": "teknik-och-samhalle", "topics": ["Vad/Varför Teknik", "Teknikens fyra funktioner", "drivkrafter bakom teknikutveckling", "hållbar utveckling"]},
+    {"slug": "tek-teknikhistoria", "short": "Teknikhistoria", "name": "Teknikutvecklingens historia och innovationer", "strand": "teknik-och-samhalle", "topics": ["Teknikhistorik", "Dammsugarens/Telefonens historia", "100 viktigaste innovationerna"]}
+  ]
+}

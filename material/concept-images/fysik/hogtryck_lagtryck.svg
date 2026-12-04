@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<rect width="800" height="500" fill="white"/>
+<text x="400" y="35" font-family="Arial,sans-serif" font-size="22" fill="#1e40af" text-anchor="middle" font-weight="bold">Högtryck och lågtryck</text>
+<circle cx="220" cy="230" r="80" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="220" y="215" font-family="Arial,sans-serif" font-size="40" fill="#2563eb" text-anchor="middle" font-weight="bold">H</text>
+<text x="220" y="250" font-family="Arial,sans-serif" font-size="12" fill="#2563eb" text-anchor="middle">Högtryck</text>
+<line x1="293.61215932167727" y1="272.5" x2="306.4668690786706" y2="318.6244863772473" stroke="#2563eb" stroke-width="1.5"/>
+<polygon points="308.34612350386436,325.36751261220957 303.8,319.4 309.2,317.9" fill="#2563eb"/>
+<line x1="177.50000000000003" y1="303.61215932167727" x2="131.37551362275278" y2="316.46686907867064" stroke="#2563eb" stroke-width="1.5"/>
+<polygon points="124.63248738779049,318.3461235038644 130.6,313.8 132.1,319.2" fill="#2563eb"/>
+<line x1="146.38784067832273" y1="187.5" x2="133.53313092132942" y2="141.37551362275272" stroke="#2563eb" stroke-width="1.5"/>
+<polygon points="131.65387649613564,134.63248738779043 136.2,140.6 130.8,142.1" fill="#2563eb"/>
+<line x1="262.5" y1="156.38784067832273" x2="308.6244863772473" y2="143.53313092132942" stroke="#2563eb" stroke-width="1.5"/>
+<polygon points="315.36751261220957,141.65387649613564 309.4,146.2 307.9,140.8" fill="#2563eb"/>
+<circle cx="570" cy="230" r="80" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+<text x="570" y="215" font-family="Arial,sans-serif" font-size="40" fill="#dc2626" text-anchor="middle" font-weight="bold">L</text>
+<text x="570" y="250" font-family="Arial,sans-serif" font-size="12" fill="#dc2626" text-anchor="middle">Lågtryck</text>
+<line x1="682.5833024919771" y1="295.0" x2="634.7566431871867" y2="292.69295291662246" stroke="#dc2626" stroke-width="1.5"/>
+<polygon points="627.764773060219,292.3556813233678 634.9,289.9 634.6,295.5" fill="#dc2626"/>
+<line x1="505.0" y1="342.58330249197707" x2="507.30704708337754" y2="294.7566431871867" stroke="#dc2626" stroke-width="1.5"/>
+<polygon points="507.6443186766322,287.764773060219 510.1,294.9 504.5,294.6" fill="#dc2626"/>
+<line x1="457.416697508023" y1="165.0" x2="505.2433568128133" y2="167.30704708337754" stroke="#dc2626" stroke-width="1.5"/>
+<polygon points="512.235226939781,167.64431867663222 505.1,170.1 505.4,164.5" fill="#dc2626"/>
+<line x1="635.0" y1="117.41669750802298" x2="632.6929529166224" y2="165.2433568128133" stroke="#dc2626" stroke-width="1.5"/>
+<polygon points="632.3556813233678,172.235226939781 629.9,165.1 635.5,165.4" fill="#dc2626"/>
+<text x="400" y="380" font-family="Arial,sans-serif" font-size="12" fill="#2563eb" text-anchor="middle">H: sjunkande luft → klart väder, svaga vindar</text>
+<text x="400" y="405" font-family="Arial,sans-serif" font-size="12" fill="#dc2626" text-anchor="middle">L: stigande luft → moln, nederbörd, starkare vindar</text>
+<text x="400" y="435" font-family="Arial,sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">Vind blåser från H mot L (utjämnar tryckskillnad)</text>
+
+</svg>

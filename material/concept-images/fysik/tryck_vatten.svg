@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<rect width="800" height="500" fill="white"/>
+<text x="400" y="35" font-family="Arial,sans-serif" font-size="22" fill="#1e40af" text-anchor="middle" font-weight="bold">Tryck i vatten</text>
+<rect x="250" y="100" width="200" height="300" fill="#bfdbfe" stroke="#2563eb" stroke-width="2" rx="2"/>
+<text x="350" y="90" font-family="Arial,sans-serif" font-size="14" fill="#2563eb" text-anchor="middle">Vatten</text>
+<line x1="460" y1="140" x2="520.0" y2="140.0" stroke="#16a34a" stroke-width="2.5"/>
+<polygon points="530,140 520.0,144.0 520.0,136.0" fill="#16a34a"/>
+<text x="540" y="145" font-family="Arial,sans-serif" font-size="12" fill="#16a34a" text-anchor="start">p = litet</text>
+<text x="240" y="145" font-family="Arial,sans-serif" font-size="11" fill="#16a34a" text-anchor="end">Grunt</text>
+<line x1="460" y1="230" x2="520.0" y2="230.0" stroke="#f59e0b" stroke-width="2.5"/>
+<polygon points="530,230 520.0,234.0 520.0,226.0" fill="#f59e0b"/>
+<text x="540" y="235" font-family="Arial,sans-serif" font-size="12" fill="#f59e0b" text-anchor="start">p = medel</text>
+<text x="240" y="235" font-family="Arial,sans-serif" font-size="11" fill="#f59e0b" text-anchor="end">Mitten</text>
+<line x1="460" y1="350" x2="520.0" y2="350.0" stroke="#dc2626" stroke-width="2.5"/>
+<polygon points="530,350 520.0,354.0 520.0,346.0" fill="#dc2626"/>
+<text x="540" y="355" font-family="Arial,sans-serif" font-size="12" fill="#dc2626" text-anchor="start">p = stort</text>
+<text x="240" y="355" font-family="Arial,sans-serif" font-size="11" fill="#dc2626" text-anchor="end">Djupt</text>
+<text x="400" y="440" font-family="Arial,sans-serif" font-size="18" fill="#1e40af" text-anchor="middle" font-weight="bold">p = ρ · g · h</text>
+<text x="400" y="465" font-family="Arial,sans-serif" font-size="13" fill="#6b7280" text-anchor="middle">Trycket ökar med djupet</text>
+
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<rect width="800" height="500" fill="white"/>
+<text x="400" y="35" font-family="Arial,sans-serif" font-size="22" fill="#1e40af" text-anchor="middle" font-weight="bold">Stjärnbild — Karlavagnen</text>
+<rect x="60" y="60" width="680" height="330" fill="#0b1d4d" rx="6"/>
+<!-- handle (skaft): Alkaid - Mizar - Alioth - Megrez -->
+<line x1="170" y1="150" x2="260" y2="165" stroke="#93c5fd" stroke-width="1.6" opacity="0.8"/>
+<line x1="260" y1="165" x2="350" y2="185" stroke="#93c5fd" stroke-width="1.6" opacity="0.8"/>
+<line x1="350" y1="185" x2="440" y2="205" stroke="#93c5fd" stroke-width="1.6" opacity="0.8"/>
+<!-- bowl (vagnen / kastrullen): Megrez - Dubhe - Merak - Phecda - Megrez -->
+<line x1="440" y1="205" x2="560" y2="175" stroke="#93c5fd" stroke-width="1.6" opacity="0.8"/>
+<line x1="560" y1="175" x2="575" y2="290" stroke="#93c5fd" stroke-width="1.6" opacity="0.8"/>
+<line x1="575" y1="290" x2="445" y2="310" stroke="#93c5fd" stroke-width="1.6" opacity="0.8"/>
+<line x1="445" y1="310" x2="440" y2="205" stroke="#93c5fd" stroke-width="1.6" opacity="0.8"/>
+<!-- the seven stars of the Big Dipper -->
+<polygon points="170.0,139.0 172.6,146.4 180.5,146.6 174.3,151.4 176.5,158.9 170.0,154.5 163.5,158.9 165.7,151.4 159.5,146.6 167.4,146.4" fill="#fef9c3" stroke="#fde047" stroke-width="1"/>
+<polygon points="260.0,154.0 262.6,161.4 270.5,161.6 264.3,166.4 266.5,173.9 260.0,169.5 253.5,173.9 255.7,166.4 249.5,161.6 257.4,161.4" fill="#fef9c3" stroke="#fde047" stroke-width="1"/>
+<polygon points="350.0,174.0 352.6,181.4 360.5,181.6 354.3,186.4 356.5,193.9 350.0,189.5 343.5,193.9 345.7,186.4 339.5,181.6 347.4,181.4" fill="#fef9c3" stroke="#fde047" stroke-width="1"/>
+<polygon points="440.0,194.0 442.6,201.4 450.5,201.6 444.3,206.4 446.5,213.9 440.0,209.5 433.5,213.9 435.7,206.4 429.5,201.6 437.4,201.4" fill="#fef9c3" stroke="#fde047" stroke-width="1"/>
+<polygon points="560.0,164.0 562.6,171.4 570.5,171.6 564.3,176.4 566.5,183.9 560.0,179.5 553.5,183.9 555.7,176.4 549.5,171.6 557.4,171.4" fill="#fef9c3" stroke="#fde047" stroke-width="1"/>
+<polygon points="575.0,279.0 577.6,286.4 585.5,286.6 579.3,291.4 581.5,298.9 575.0,294.5 568.5,298.9 570.7,291.4 564.5,286.6 572.4,286.4" fill="#fef9c3" stroke="#fde047" stroke-width="1"/>
+<polygon points="445.0,299.0 447.6,306.4 455.5,306.6 449.3,311.4 451.5,318.9 445.0,314.5 438.5,318.9 440.7,311.4 434.5,306.6 442.4,306.4" fill="#fef9c3" stroke="#fde047" stroke-width="1"/>
+<!-- faint background stars -->
+<circle cx="323.0" cy="358.0" r="1.2" fill="#bfdbfe"/>
+<circle cx="120.0" cy="322.0" r="2" fill="#bfdbfe"/>
+<circle cx="674.0" cy="113.0" r="2" fill="#bfdbfe"/>
+<circle cx="93.0" cy="320.0" r="1.6" fill="#bfdbfe"/>
+<circle cx="644.0" cy="199.0" r="1.2" fill="#bfdbfe"/>
+<circle cx="561.0" cy="356.0" r="2" fill="#bfdbfe"/>
+<circle cx="660.0" cy="283.0" r="2" fill="#bfdbfe"/>
+<circle cx="234.0" cy="98.0" r="2" fill="#bfdbfe"/>
+<circle cx="235.0" cy="347.0" r="1.6" fill="#bfdbfe"/>
+<circle cx="95.0" cy="112.0" r="1.2" fill="#bfdbfe"/>
+<circle cx="685.0" cy="101.0" r="1.6" fill="#bfdbfe"/>
+<circle cx="111.0" cy="217.0" r="1.6" fill="#bfdbfe"/>
+<circle cx="689.0" cy="278.0" r="2" fill="#bfdbfe"/>
+<circle cx="690.0" cy="155.0" r="2" fill="#bfdbfe"/>
+<circle cx="670.0" cy="340.0" r="1.2" fill="#bfdbfe"/>
+<circle cx="454.0" cy="105.0" r="1.2" fill="#bfdbfe"/>
+<circle cx="219.0" cy="333.0" r="1.2" fill="#bfdbfe"/>
+<circle cx="320.0" cy="290.0" r="2" fill="#bfdbfe"/>
+<circle cx="150.0" cy="160.0" r="2" fill="#bfdbfe"/>
+<circle cx="475.0" cy="373.0" r="1.6" fill="#bfdbfe"/>
+<circle cx="626.0" cy="370.0" r="2" fill="#bfdbfe"/>
+<circle cx="109.0" cy="223.0" r="2" fill="#bfdbfe"/>
+<circle cx="100.0" cy="247.0" r="2" fill="#bfdbfe"/>
+<circle cx="665.0" cy="371.0" r="1.2" fill="#bfdbfe"/>
+<circle cx="296.0" cy="373.0" r="1.6" fill="#bfdbfe"/>
+<text x="510" y="245" font-family="Arial,sans-serif" font-size="13" fill="#bfdbfe" text-anchor="middle">ser ut som en kastrull</text>
+<text x="400" y="415" font-family="Arial,sans-serif" font-size="13" fill="#374151" text-anchor="middle">Stjärnorna ser ut att bilda en figur — men ligger egentligen olika långt bort</text>
+<text x="400" y="475" font-family="Arial,sans-serif" font-size="13" fill="#6b7280" text-anchor="middle">Karlavagnen är en stjärnbild som ser ut som en kastrull på himlen</text>
+</svg>

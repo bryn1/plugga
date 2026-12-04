@@ -1,0 +1,340 @@
+[
+  {
+    "term": "Energi och energiprincipen",
+    "definition": "Energi är förmågan att utföra arbete eller orsaka förändring; den kan varken skapas eller förstöras utan endast omvandlas mellan olika former.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "omvandling till värme"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "energi-och-energiprincipen-ytlig",
+        "påstående": "Energi och energiprincipen kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Energi och energiprincipen ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  },
+  {
+    "term": "Elektrisk ström",
+    "definition": "Flödet av elektroner genom en ledare, definierat som antalet laddningar som passerar en punkt per tidsenhet.",
+    "level_ceiling": "A",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": true,
+    "society_contexts": [
+      "elektroner i ledning"
+    ],
+    "everyday_contexts": [
+      "elektroner i ledning"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "elektrisk-ström-ytlig",
+        "påstående": "Elektrisk ström kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Elektrisk ström ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  },
+  {
+    "term": "Spänning (elektrisk potential)",
+    "definition": "Skillnaden i laddning mellan två punkter (t.ex. batteripoler) som driver elektronerna att röra sig.",
+    "level_ceiling": "A",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": true,
+    "society_contexts": [
+      "batteripoler"
+    ],
+    "everyday_contexts": [
+      "batteripoler"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "spänning-(elektrisk-potential)-ytlig",
+        "påstående": "Spänning (elektrisk potential) kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Spänning (elektrisk potential) ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  },
+  {
+    "term": "Resistans (motstånd)",
+    "definition": "Det motstånd en ledare utövar mot strömmens flöde, vilket leder till energiförlust i form av värme.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "korridorens bredd"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "resistans-(motstånd)-ytlig",
+        "påstående": "Resistans (motstånd) kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Resistans (motstånd) ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  },
+  {
+    "term": "Ledare och isolator",
+    "definition": "Material som lätt släpper igenom elektroner (metaller) respektive material som hindrar flödet (plast, gummi).",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "kabelns plastisolering"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "ledare-och-isolator-ytlig",
+        "påstående": "Ledare och isolator kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Ledare och isolator ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  },
+  {
+    "term": "Magnetism och magnetfält",
+    "definition": "En kraftverkan som uppstår runt magneter eller strömförande ledare, synliggjord genom fältlinjer.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "järnfilspån på papper"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "magnetism-och-magnetfält-ytlig",
+        "påstående": "Magnetism och magnetfält kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Magnetism och magnetfält ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  },
+  {
+    "term": "Generator och elmotor",
+    "definition": "En generator omvandlar mekanisk energi till elektrisk, medan en elmotor gör tvärtom.",
+    "level_ceiling": "A",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": true,
+    "society_contexts": [
+      "bilens drivsystem"
+    ],
+    "everyday_contexts": [
+      "bilens drivsystem"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "generator-och-elmotor-ytlig",
+        "påstående": "Generator och elmotor kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Generator och elmotor ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  },
+  {
+    "term": "Serie- och parallellkoppling",
+    "definition": "Olika sätt att koppla ihop komponenter i en krets som påverkar hur ström och spänning fördelas.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "husets elinstallationer"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "serie--och-parallellkoppling-ytlig",
+        "påstående": "Serie- och parallellkoppling kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Serie- och parallellkoppling ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  },
+  {
+    "term": "Säkerhet i elsystem",
+    "definition": "Åtgärder som proppar, säkringar och jordning för att skydda mot kortslutning och stötar.",
+    "level_ceiling": "A",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": true,
+    "society_contexts": [
+      "åskväderskydd"
+    ],
+    "everyday_contexts": [
+      "åskväderskydd"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "säkerhet-i-elsystem-ytlig",
+        "påstående": "Säkerhet i elsystem kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Säkerhet i elsystem ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  },
+  {
+    "term": "Kvalitet på energi",
+    "definition": "Hur lätt en energiform kan omvandlas till annan användbar energi; elektricitet har hög kvalitet, värme låg.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "effektivitet i system"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "kvalitet-på-energi-ytlig",
+        "påstående": "Kvalitet på energi kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Kvalitet på energi ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  }
+]

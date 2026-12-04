@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<rect width="800" height="500" fill="white"/>
+<text x="400" y="35" font-family="Arial,sans-serif" font-size="22" fill="#1e40af" text-anchor="middle" font-weight="bold">Arkimedes princip</text>
+<rect x="200" y="100" width="400" height="280" fill="#bfdbfe" stroke="#2563eb" stroke-width="1" rx="2"/>
+<text x="400" y="90" font-family="Arial,sans-serif" font-size="12" fill="#2563eb" text-anchor="middle">Vatten</text>
+<rect x="320" y="180" width="120" height="120" fill="#fef3c7" stroke="#f59e0b" stroke-width="2" rx="2"/>
+<text x="380" y="245" font-family="Arial,sans-serif" font-size="11" fill="#92400e" text-anchor="middle">Föremål</text>
+<line x1="380" y1="305" x2="380.0" y2="390.0" stroke="#dc2626" stroke-width="3"/>
+<polygon points="380,400 376.0,390.0 384.0,390.0" fill="#dc2626"/>
+<text x="395" y="360" font-family="Arial,sans-serif" font-size="11" fill="#dc2626" text-anchor="start">Tyngdkraft</text>
+<line x1="380" y1="175" x2="380.0" y2="110.0" stroke="#16a34a" stroke-width="3"/>
+<polygon points="380,100 384.0,110.0 376.0,110.0" fill="#16a34a"/>
+<text x="395" y="135" font-family="Arial,sans-serif" font-size="11" fill="#16a34a" text-anchor="start">Lyftkraft</text>
+<text x="400" y="435" font-family="Arial,sans-serif" font-size="14" fill="#1e40af" text-anchor="middle">Lyftkraft = vikten av undanträngt vatten</text>
+<text x="400" y="460" font-family="Arial,sans-serif" font-size="13" fill="#16a34a" text-anchor="middle">F</text>
+<text x="413" y="467" font-family="Arial,sans-serif" font-size="9" fill="#16a34a" text-anchor="start">lyft</text>
+<text x="440" y="460" font-family="Arial,sans-serif" font-size="13" fill="#1f2937" text-anchor="start">= ρ · V · g</text>
+
+</svg>

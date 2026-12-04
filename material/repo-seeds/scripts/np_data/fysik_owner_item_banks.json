@@ -1,0 +1,2339 @@
+{
+  "_meta": {
+    "purpose": "owner-authored fysik item-banks for direct Phase-2 ingestion",
+    "gdpr": "teacher material only; Google-Form (Svar) student response rows are excluded (recorded in 'excluded'), never parsed",
+    "tier_hint": "owner_classroom",
+    "counts": {
+      "questions": 147,
+      "by_area": {
+        "atom": 79,
+        "grundfysik": 68
+      },
+      "excluded_student_dumps": 2,
+      "excluded_student_rows": 41
+    }
+  },
+  "questions": [
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor.xlsx",
+      "type": "mcq",
+      "prompt": "Vad består en atomkärna av?",
+      "options": [
+        "Protoner och neutroner",
+        "Endast elektroner",
+        "Elektroner och protoner",
+        "Endast protoner",
+        "Elektroner och neutroner"
+      ],
+      "facit": "Protoner och neutroner",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor.xlsx",
+      "type": "mcq",
+      "prompt": "Vad är en elektron?",
+      "options": [
+        "En negativ partikel",
+        "En positiv partikel",
+        "En oladdad partikel",
+        "En partikel i atomkärnan",
+        "En slags neutron"
+      ],
+      "facit": "En negativ partikel",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor.xlsx",
+      "type": "mcq",
+      "prompt": "Var finns elektronerna i en atom?",
+      "options": [
+        "I elektronskal runt kärnan",
+        "I atomkärnan",
+        "I ett magnetfält",
+        "I neutronmoln",
+        "I protonbanor"
+      ],
+      "facit": "I elektronskal runt kärnan",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor.xlsx",
+      "type": "mcq",
+      "prompt": "Vad kallas det när en atom spontant faller sönder?",
+      "options": [
+        "Radioaktivt sönderfall",
+        "Fusion",
+        "Jonisering",
+        "Elektromagnetism",
+        "Elektronvandring"
+      ],
+      "facit": "Radioaktivt sönderfall",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor.xlsx",
+      "type": "mcq",
+      "prompt": "Vad mäts radioaktivitet oftast i?",
+      "options": [
+        "Becquerel",
+        "Hertz",
+        "Watt",
+        "Newton",
+        "Pascal"
+      ],
+      "facit": "Becquerel",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor.xlsx",
+      "type": "mcq",
+      "prompt": "Vilken strålning är mest genomträngande?",
+      "options": [
+        "Gammastrålning",
+        "Betastrålning",
+        "Alfastrålning",
+        "UV-strålning",
+        "Synligt ljus"
+      ],
+      "facit": "Gammastrålning",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor.xlsx",
+      "type": "mcq",
+      "prompt": "Vilken partikel avgör vilket grundämne en atom tillhör?",
+      "options": [
+        "Proton",
+        "Neutron",
+        "Elektron",
+        "Kvark",
+        "Jon"
+      ],
+      "facit": "Proton",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor.xlsx",
+      "type": "mcq",
+      "prompt": "Vad kallas en atom med olika antal neutroner men samma antal protoner?",
+      "options": [
+        "Isotop",
+        "Jon",
+        "Plasma",
+        "Molekyl",
+        "Elementarpartikel"
+      ],
+      "facit": "Isotop",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor.xlsx",
+      "type": "mcq",
+      "prompt": "Vad är ett exempel på joniserande strålning?",
+      "options": [
+        "Gammastrålning",
+        "Synligt ljus",
+        "Infraröd strålning",
+        "Radiovågor",
+        "Ljudvågor"
+      ],
+      "facit": "Gammastrålning",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor.xlsx",
+      "type": "mcq",
+      "prompt": "Vad kallas apparaten som mäter radioaktiv strålning?",
+      "options": [
+        "Geigermätare",
+        "Termometer",
+        "Kompass",
+        "Spektrometer",
+        "Elektroskop"
+      ],
+      "facit": "Geigermätare",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor.xlsx",
+      "type": "mcq",
+      "prompt": "Hur förändras en atom vid betasönderfall?",
+      "options": [
+        "En neutron blir till en proton",
+        "Den tappar en proton",
+        "Den tappar en elektron",
+        "Den delar sig helt",
+        "Den blir en jon"
+      ],
+      "facit": "En neutron blir till en proton",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor.xlsx",
+      "type": "mcq",
+      "prompt": "Vad kallas det när två lätta atomkärnor slås ihop?",
+      "options": [
+        "Fusion",
+        "Fission",
+        "Jonisering",
+        "Sönderfall",
+        "Elektronhopp"
+      ],
+      "facit": "Fusion",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor.xlsx",
+      "type": "mcq",
+      "prompt": "Vilken kraft håller ihop atomkärnan?",
+      "options": [
+        "Stark kärnkraft",
+        "Gravitation",
+        "Elektromagnetism",
+        "Tryckkraft",
+        "Svag växelverkan"
+      ],
+      "facit": "Stark kärnkraft",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor.xlsx",
+      "type": "mcq",
+      "prompt": "Vad kan hända om man utsätts för stark joniserande strålning?",
+      "options": [
+        "Skador på celler och DNA",
+        "Man blir elektrisk",
+        "Man utvecklar magnetism",
+        "Blodet blir radioaktivt",
+        "Synen förstärks"
+      ],
+      "facit": "Skador på celler och DNA",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor.xlsx",
+      "type": "mcq",
+      "prompt": "Vad innebär halveringstid?",
+      "options": [
+        "Tiden det tar för ämnet att tappa hälften av sin aktivitet",
+        "När ett ämne dubbleras i mängd",
+        "När ett ämne får dubbel massa",
+        "Tiden det tar för ett ämne att fördubblas",
+        "Hur snabbt ett ämne blir stabilt"
+      ],
+      "facit": "Tiden det tar för ämnet att tappa hälften av sin aktivitet",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor.xlsx",
+      "type": "mcq",
+      "prompt": "Hur används kol-14-metoden?",
+      "options": [
+        "För att åldersbestämma fossila bränslen",
+        "För att mäta energi i ett ämne",
+        "För att mäta syreinnehåll",
+        "För att bestämma temperatur",
+        "För att spåra radioaktivt vatten"
+      ],
+      "facit": "För att åldersbestämma fossila bränslen",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor.xlsx",
+      "type": "mcq",
+      "prompt": "Vad är en fission?",
+      "options": [
+        "Splittring av en atomkärna",
+        "Sammanfogning av två atomkärnor",
+        "Omvandling till plasma",
+        "Bildande av jon",
+        "Förångning av elektronmoln"
+      ],
+      "facit": "Splittring av en atomkärna",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor.xlsx",
+      "type": "mcq",
+      "prompt": "I vilken del av atomen finns mest massa?",
+      "options": [
+        "Atomkärnan",
+        "Elektronskalen",
+        "Protonerna",
+        "Neutronerna",
+        "Elektronmolnet"
+      ],
+      "facit": "Atomkärnan",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor.xlsx",
+      "type": "mcq",
+      "prompt": "Vad är typiskt för alfastrålning?",
+      "options": [
+        "Har låg räckvidd",
+        "Består av elektroner",
+        "Har hög genomträngningsförmåga",
+        "Kommer från elektronövergångar",
+        "Är synlig för ögat"
+      ],
+      "facit": "Har låg räckvidd",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor.xlsx",
+      "type": "mcq",
+      "prompt": "Varför är strålskydd viktigt?",
+      "options": [
+        "För att minska exponering för farlig strålning",
+        "För att hålla värmen",
+        "För att undvika elektriska stötar",
+        "För att filtrera ljus",
+        "För att förbättra strålningens effekt"
+      ],
+      "facit": "För att minska exponering för farlig strålning",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor.xlsx",
+      "type": "mcq",
+      "prompt": "Vilken laddning har en proton?",
+      "options": [
+        "Positiv",
+        "Negativ",
+        "Neutral",
+        "Växlande",
+        "Ingen"
+      ],
+      "facit": "Positiv",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor.xlsx",
+      "type": "mcq",
+      "prompt": "Vad kallas ett ämne som sänder ut strålning spontant?",
+      "options": [
+        "Radioaktivt",
+        "Magnetiskt",
+        "Instabilt",
+        "Joniserat",
+        "Plasmalikt"
+      ],
+      "facit": "Radioaktivt",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor.xlsx",
+      "type": "mcq",
+      "prompt": "Vad är en neutron?",
+      "options": [
+        "En oladdad partikel i atomkärnan",
+        "En negativ partikel",
+        "En positiv partikel",
+        "En elektron",
+        "En isotop"
+      ],
+      "facit": "En oladdad partikel i atomkärnan",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor.xlsx",
+      "type": "mcq",
+      "prompt": "Vad händer i ett kärnkraftverk?",
+      "options": [
+        "Fission producerar värme för elproduktion",
+        "Fusion används för energi",
+        "Elektroner delas",
+        "Alfastrålning driver turbinen",
+        "Kol-14 bryts ner"
+      ],
+      "facit": "Fission producerar värme för elproduktion",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor.xlsx",
+      "type": "mcq",
+      "prompt": "Vad menas med joniserande strålning?",
+      "options": [
+        "Strålning som kan slå bort elektroner",
+        "Strålning som bara lyser upp",
+        "Ofarlig strålning",
+        "Elektromagnetisk våg",
+        "Strålning från solen"
+      ],
+      "facit": "Strålning som kan slå bort elektroner",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor.xlsx",
+      "type": "mcq",
+      "prompt": "Vad används bly till inom strålskydd?",
+      "options": [
+        "Skydda mot strålning",
+        "Leda bort elektricitet",
+        "Förstärka ljud",
+        "Blockera UV-ljus",
+        "Kyla ner strålkällor"
+      ],
+      "facit": "Skydda mot strålning",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor.xlsx",
+      "type": "mcq",
+      "prompt": "Vilken strålning är lättast att stoppa?",
+      "options": [
+        "Alfastrålning",
+        "Betastrålning",
+        "Gammastrålning",
+        "Röntgenstrålning",
+        "UV-strålning"
+      ],
+      "facit": "Alfastrålning",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor.xlsx",
+      "type": "mcq",
+      "prompt": "Vad är en betapartikel?",
+      "options": [
+        "En elektron eller positron",
+        "En proton",
+        "En neutron",
+        "En foton",
+        "En kvark"
+      ],
+      "facit": "En elektron eller positron",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor.xlsx",
+      "type": "mcq",
+      "prompt": "Hur skyddar man sig mot gammastrålning bäst?",
+      "options": [
+        "Med tjocka betongväggar eller bly",
+        "Med plastfilm",
+        "Med papper",
+        "Med vatten",
+        "Med glas"
+      ],
+      "facit": "Med tjocka betongväggar eller bly",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor.xlsx",
+      "type": "mcq",
+      "prompt": "Vad kallas den process där en atom förlorar eller tar upp elektroner?",
+      "options": [
+        "Jonisering",
+        "Fusion",
+        "Fission",
+        "Radioaktivitet",
+        "Klyvning"
+      ],
+      "facit": "Jonisering",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor.xlsx",
+      "type": "mcq",
+      "prompt": "Vad betyder det att ett ämne är stabilt?",
+      "options": [
+        "Det sönderfaller inte spontant",
+        "Det är radioaktivt",
+        "Det har fler neutroner än protoner",
+        "Det sänder ut strålning",
+        "Det har ingen kärna"
+      ],
+      "facit": "Det sönderfaller inte spontant",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor.xlsx",
+      "type": "mcq",
+      "prompt": "Vad är ett exempel på naturlig bakgrundsstrålning?",
+      "options": [
+        "Radon",
+        "Mikrovågor",
+        "Laser",
+        "Wi-Fi",
+        "Ljudvågor"
+      ],
+      "facit": "Radon",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor.xlsx",
+      "type": "mcq",
+      "prompt": "Vilket instrument kan visa antal sönderfall per sekund?",
+      "options": [
+        "Geigermätare",
+        "Multimeter",
+        "Barometer",
+        "Mikroskop",
+        "Spektroskop"
+      ],
+      "facit": "Geigermätare",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor.xlsx",
+      "type": "mcq",
+      "prompt": "Vad är ett exempel på användning av radioaktivitet inom medicin?",
+      "options": [
+        "Cancerbehandling",
+        "Synundersökning",
+        "Vaccination",
+        "Muskelträning",
+        "Ögonlaser"
+      ],
+      "facit": "Cancerbehandling",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor.xlsx",
+      "type": "mcq",
+      "prompt": "Vilket alternativ beskriver bäst gammastrålning?",
+      "options": [
+        "Elektromagnetisk strålning med hög energi",
+        "Ström av neutroner",
+        "Låg energi UV-ljus",
+        "Partiklar med låg hastighet",
+        "Synligt ljus"
+      ],
+      "facit": "Elektromagnetisk strålning med hög energi",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor.xlsx",
+      "type": "mcq",
+      "prompt": "Vad är fusionsenergi baserad på?",
+      "options": [
+        "Sammanslagning av atomkärnor",
+        "Klyvning av atomer",
+        "Förångning av neutroner",
+        "Elektronflöde",
+        "Protonvandring"
+      ],
+      "facit": "Sammanslagning av atomkärnor",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor.xlsx",
+      "type": "mcq",
+      "prompt": "Vilken isotop används i kol-14-metoden?",
+      "options": [
+        "Kol-14",
+        "Kol-12",
+        "Väte-2",
+        "Uran-238",
+        "Radon-222"
+      ],
+      "facit": "Kol-14",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor.xlsx",
+      "type": "mcq",
+      "prompt": "Hur påverkas miljön vid kärnkraftsolyckor?",
+      "options": [
+        "Strålning kan skada ekosystem",
+        "Ökad syrenivå",
+        "Förbättrad jordmån",
+        "Snabbare växttillväxt",
+        "Ingen påverkan"
+      ],
+      "facit": "Strålning kan skada ekosystem",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor.xlsx",
+      "type": "mcq",
+      "prompt": "Varför är det svårt att bygga fusionsreaktorer?",
+      "options": [
+        "Det krävs extremt hög temperatur",
+        "Det krävs kall miljö",
+        "De producerar ingen energi",
+        "Det saknas bränsle",
+        "De fungerar bara i rymden"
+      ],
+      "facit": "Det krävs extremt hög temperatur",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor.xlsx",
+      "type": "mcq",
+      "prompt": "Vad är typiskt för en isotop med lång halveringstid?",
+      "options": [
+        "Den är radioaktiv under lång tid",
+        "Den försvinner snabbt",
+        "Den har låg energi",
+        "Den är alltid stabil",
+        "Den är ofarlig"
+      ],
+      "facit": "Den är radioaktiv under lång tid",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor_alternativ.xlsx",
+      "type": "mcq",
+      "prompt": "Vilken del av atomen har negativ laddning?",
+      "options": [
+        "Elektronen",
+        "Neutronen",
+        "Protonen",
+        "Kärnan",
+        "Isotopen"
+      ],
+      "facit": "Elektronen",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor_alternativ.xlsx",
+      "type": "mcq",
+      "prompt": "Vad kallas atomer med samma antal protoner men olika antal neutroner?",
+      "options": [
+        "Isotoper",
+        "Joner",
+        "Molekyler",
+        "Grundämnen",
+        "Kärnor"
+      ],
+      "facit": "Isotoper",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor_alternativ.xlsx",
+      "type": "mcq",
+      "prompt": "Vilken partikel är oladdad?",
+      "options": [
+        "Neutron",
+        "Proton",
+        "Elektron",
+        "Foton",
+        "Beta-partikel"
+      ],
+      "facit": "Neutron",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor_alternativ.xlsx",
+      "type": "mcq",
+      "prompt": "Vad är ett grundämne definierat av?",
+      "options": [
+        "Antal protoner",
+        "Antal neutroner",
+        "Atomens massa",
+        "Antal elektroner",
+        "Atomens laddning"
+      ],
+      "facit": "Antal protoner",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor_alternativ.xlsx",
+      "type": "mcq",
+      "prompt": "Hur uppstår betastrålning?",
+      "options": [
+        "En neutron omvandlas till en proton",
+        "Två protoner slås samman",
+        "Elektroner samlas i kärnan",
+        "En elektron fångas upp",
+        "Kärnan splittras i två delar"
+      ],
+      "facit": "En neutron omvandlas till en proton",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor_alternativ.xlsx",
+      "type": "mcq",
+      "prompt": "Vilket påstående stämmer om alfapartiklar?",
+      "options": [
+        "De stoppas av ett pappersark",
+        "De är elektroner",
+        "De tränger genom bly",
+        "De är neutrala",
+        "De bildas av elektroner"
+      ],
+      "facit": "De stoppas av ett pappersark",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor_alternativ.xlsx",
+      "type": "mcq",
+      "prompt": "Hur kan man bäst beskriva gammastrålning?",
+      "options": [
+        "Elektromagnetisk strålning från kärnan",
+        "En elektronström",
+        "En neutronvåg",
+        "En blandning av ljus",
+        "En stråle av protoner"
+      ],
+      "facit": "Elektromagnetisk strålning från kärnan",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor_alternativ.xlsx",
+      "type": "mcq",
+      "prompt": "Vilken enhet används för att mäta strålningsaktivitet?",
+      "options": [
+        "Becquerel",
+        "Gray",
+        "Sievert",
+        "Volt",
+        "Joule"
+      ],
+      "facit": "Becquerel",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor_alternativ.xlsx",
+      "type": "mcq",
+      "prompt": "Vad kallas tiden det tar för hälften av ett radioaktivt ämne att sönderfalla?",
+      "options": [
+        "Halveringstid",
+        "Livstid",
+        "Stabilitetstid",
+        "Omsättningstid",
+        "Avklingningstid"
+      ],
+      "facit": "Halveringstid",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor_alternativ.xlsx",
+      "type": "mcq",
+      "prompt": "Vad är den största skillnaden mellan fission och fusion?",
+      "options": [
+        "Fission klyver kärnor, fusion förenar dem",
+        "Fusion kräver låg temperatur",
+        "Fission används i solen",
+        "Fusion är en spontan process",
+        "Fission skapar elektroner"
+      ],
+      "facit": "Fission klyver kärnor, fusion förenar dem",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor_alternativ.xlsx",
+      "type": "mcq",
+      "prompt": "Vad beskriver bäst stark kärnkraft?",
+      "options": [
+        "Den håller ihop protoner och neutroner",
+        "Den får elektroner att röra sig",
+        "Den driver elektrisk ström",
+        "Den orsakar radioaktivitet",
+        "Den påverkar ljus"
+      ],
+      "facit": "Den håller ihop protoner och neutroner",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor_alternativ.xlsx",
+      "type": "mcq",
+      "prompt": "Vad gör en isotop instabil?",
+      "options": [
+        "Obalans mellan neutroner och protoner",
+        "För många elektroner",
+        "För låg massa",
+        "För hög temperatur",
+        "För stark kärnkraft"
+      ],
+      "facit": "Obalans mellan neutroner och protoner",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor_alternativ.xlsx",
+      "type": "mcq",
+      "prompt": "Vilket ämne används ofta som bränsle i kärnkraftverk?",
+      "options": [
+        "Uran-235",
+        "Kol-14",
+        "Väte",
+        "Plutonium-244",
+        "Syre-16"
+      ],
+      "facit": "Uran-235",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor_alternativ.xlsx",
+      "type": "mcq",
+      "prompt": "Vad används bly till vid kärnkraftverk?",
+      "options": [
+        "Skydd mot strålning",
+        "Bränsle",
+        "Kylvätska",
+        "Elledare",
+        "Tryckhållning"
+      ],
+      "facit": "Skydd mot strålning",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor_alternativ.xlsx",
+      "type": "mcq",
+      "prompt": "Vilken typ av strålning påverkar kroppen mest vid kort exponering?",
+      "options": [
+        "Joniserande strålning",
+        "Synligt ljus",
+        "Infrarött ljus",
+        "Radiovågor",
+        "Ultraljud"
+      ],
+      "facit": "Joniserande strålning",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor_alternativ.xlsx",
+      "type": "mcq",
+      "prompt": "Vad är syftet med kol-14-metoden?",
+      "options": [
+        "Att bestämma ålder på organiskt material",
+        "Att mäta energi",
+        "Att se radioaktivitet",
+        "Att värma föremål",
+        "Att kyla ner isotoper"
+      ],
+      "facit": "Att bestämma ålder på organiskt material",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor_alternativ.xlsx",
+      "type": "mcq",
+      "prompt": "Vad krävs för att starta fusion?",
+      "options": [
+        "Extremt höga temperaturer",
+        "Lågtryck",
+        "Hög densitet av elektroner",
+        "Stark gravitation",
+        "Mycket syre"
+      ],
+      "facit": "Extremt höga temperaturer",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor_alternativ.xlsx",
+      "type": "mcq",
+      "prompt": "Hur kan man minska exponering för radioaktivitet?",
+      "options": [
+        "Stå bakom skydd, kort exponeringstid",
+        "Använda vatten",
+        "Stå nära källan",
+        "Öka elektrisk spänning",
+        "Inandas gas"
+      ],
+      "facit": "Stå bakom skydd, kort exponeringstid",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor_alternativ.xlsx",
+      "type": "mcq",
+      "prompt": "Vad kan man använda radioaktiv isotop till inom sjukvården?",
+      "options": [
+        "Diagnostik och behandling",
+        "Belysning",
+        "Mätning av tryck",
+        "Matlagning",
+        "Desinfektion"
+      ],
+      "facit": "Diagnostik och behandling",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor_alternativ.xlsx",
+      "type": "mcq",
+      "prompt": "Vad innebär det att en atom är elektriskt neutral?",
+      "options": [
+        "Lika många protoner som elektroner",
+        "Inga neutroner",
+        "Endast elektroner",
+        "Överskott av protoner",
+        "Den är radioaktiv"
+      ],
+      "facit": "Lika många protoner som elektroner",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor_alternativ.xlsx",
+      "type": "mcq",
+      "prompt": "Hur fungerar ett kärnkraftverk?",
+      "options": [
+        "Kärnenergi omvandlas till elektricitet",
+        "Kärnor samlas in och lagras",
+        "Elektroner förloras",
+        "Gammastrålning värmer vatten direkt",
+        "Joner skapas i turbinen"
+      ],
+      "facit": "Kärnenergi omvandlas till elektricitet",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor_alternativ.xlsx",
+      "type": "mcq",
+      "prompt": "Vad kallas det när elektroner lämnar en atom?",
+      "options": [
+        "Jonisering",
+        "Fusion",
+        "Alfastrålning",
+        "Neutronvandring",
+        "Elektronfångst"
+      ],
+      "facit": "Jonisering",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor_alternativ.xlsx",
+      "type": "mcq",
+      "prompt": "Vilket material skyddar effektivt mot betastrålning?",
+      "options": [
+        "Aluminium",
+        "Papper",
+        "Plast",
+        "Glas",
+        "Luft"
+      ],
+      "facit": "Aluminium",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor_alternativ.xlsx",
+      "type": "mcq",
+      "prompt": "Vad menas med bakgrundsstrålning?",
+      "options": [
+        "Naturlig strålning från omgivningen",
+        "Strålning från laser",
+        "UV-strålning",
+        "Konstgjord belysning",
+        "Radiosignaler"
+      ],
+      "facit": "Naturlig strålning från omgivningen",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor_alternativ.xlsx",
+      "type": "mcq",
+      "prompt": "Vad är typiskt för joniserande strålning?",
+      "options": [
+        "Den kan förändra molekyler",
+        "Den är alltid synlig",
+        "Den är ofarlig",
+        "Den ger ifrån sig ljud",
+        "Den har låg energi"
+      ],
+      "facit": "Den kan förändra molekyler",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor_alternativ.xlsx",
+      "type": "mcq",
+      "prompt": "Vilken isotop används i rökgasdetektorer?",
+      "options": [
+        "Americium-241",
+        "Uran-238",
+        "Kol-12",
+        "Jod-131",
+        "Plutonium-239"
+      ],
+      "facit": "Americium-241",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor_alternativ.xlsx",
+      "type": "mcq",
+      "prompt": "Hur påverkas kroppen av strålning på cellnivå?",
+      "options": [
+        "DNA kan skadas",
+        "Celler får syrebrist",
+        "Celler växer snabbare",
+        "Celler blir elektriska",
+        "Celler torkar ut"
+      ],
+      "facit": "DNA kan skadas",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor_alternativ.xlsx",
+      "type": "mcq",
+      "prompt": "Vilket är ett exempel på artificiell radioaktivitet?",
+      "options": [
+        "Strålning från kärnreaktor",
+        "Radon i marken",
+        "Kosmisk strålning",
+        "Solens UV-strålning",
+        "Magnetfält från jorden"
+      ],
+      "facit": "Strålning från kärnreaktor",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor_alternativ.xlsx",
+      "type": "mcq",
+      "prompt": "Vad är en alfa-partikel?",
+      "options": [
+        "Två protoner och två neutroner",
+        "En fri elektron",
+        "En neutron",
+        "En gammastråle",
+        "En positron"
+      ],
+      "facit": "Två protoner och två neutroner",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor_alternativ.xlsx",
+      "type": "mcq",
+      "prompt": "Vad är typiskt för fusionsenergi?",
+      "options": [
+        "Solen drivs av fusion",
+        "Den sker vid låg temperatur",
+        "Den kräver kol",
+        "Den skapar alfastrålning",
+        "Den sker spontant på jorden"
+      ],
+      "facit": "Solen drivs av fusion",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor_alternativ.xlsx",
+      "type": "mcq",
+      "prompt": "Vad är ett exempel på icke-joniserande strålning?",
+      "options": [
+        "Radiovågor",
+        "Gammastrålning",
+        "Alfastrålning",
+        "Röntgenstrålning",
+        "UV-strålning"
+      ],
+      "facit": "Radiovågor",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor_alternativ.xlsx",
+      "type": "mcq",
+      "prompt": "Vilken enhet används för stråldos?",
+      "options": [
+        "Sievert",
+        "Becquerel",
+        "Watt",
+        "Lux",
+        "Ampere"
+      ],
+      "facit": "Sievert",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor_alternativ.xlsx",
+      "type": "mcq",
+      "prompt": "Vad beskriver bäst fission?",
+      "options": [
+        "En tung atomkärna delas",
+        "Två lätta atomkärnor går ihop",
+        "Elektroner försvinner",
+        "Neutroner samlas",
+        "Protoner binds till elektroner"
+      ],
+      "facit": "En tung atomkärna delas",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor_alternativ.xlsx",
+      "type": "mcq",
+      "prompt": "Vad händer vid jonisering?",
+      "options": [
+        "En atom förlorar eller får en elektron",
+        "En kärna delas",
+        "En neutron skapas",
+        "En isotop bildas",
+        "Ett grundämne ändras"
+      ],
+      "facit": "En atom förlorar eller får en elektron",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor_alternativ.xlsx",
+      "type": "mcq",
+      "prompt": "Vad är ett kärnkraftverks kylmedel till för?",
+      "options": [
+        "Att föra bort värme",
+        "Att öka fissionen",
+        "Att lagra elektroner",
+        "Att skapa neutroner",
+        "Att minska trycket"
+      ],
+      "facit": "Att föra bort värme",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor_alternativ.xlsx",
+      "type": "mcq",
+      "prompt": "Vad kallas de partiklar som bygger upp protoner och neutroner?",
+      "options": [
+        "Kvarkar",
+        "Fotoner",
+        "Elektroner",
+        "Joner",
+        "Isotoper"
+      ],
+      "facit": "Kvarkar",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor_alternativ.xlsx",
+      "type": "mcq",
+      "prompt": "Hur skyddas personal i kärnkraftverk från strålning?",
+      "options": [
+        "Med blykläder och avstånd",
+        "Genom att andas syre",
+        "Med UV-ljus",
+        "Genom att sitta nära kärnan",
+        "Med ljudisolering"
+      ],
+      "facit": "Med blykläder och avstånd",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor_alternativ.xlsx",
+      "type": "mcq",
+      "prompt": "Vad är en positron?",
+      "options": [
+        "En positiv elektron",
+        "En neutron med laddning",
+        "En omvänd kvark",
+        "En joniserad proton",
+        "En tung elektron"
+      ],
+      "facit": "En positiv elektron",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/atomfysik_40_kryssfrågor_alternativ.xlsx",
+      "type": "mcq",
+      "prompt": "Vilken isotop används i medicinska bilder (PET)?",
+      "options": [
+        "Fluor-18",
+        "Kol-14",
+        "Uran-238",
+        "Väte-1",
+        "Radon-222"
+      ],
+      "facit": "Fluor-18",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Kryssprov fysik.xlsx",
+      "type": "mcq",
+      "prompt": "Vad är en kraft?",
+      "options": [
+        "En påverkan som kan förändra ett föremåls rörelse",
+        "Något man gör när man tränar",
+        "En energi",
+        "En rörelse som uppstår av sig själv",
+        "En känsla",
+        "En värmevåg"
+      ],
+      "facit": "En påverkan som kan förändra ett föremåls rörelse",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Kryssprov fysik.xlsx",
+      "type": "mcq",
+      "prompt": "Vilken enhet mäts kraft i?",
+      "options": [
+        "Newton",
+        "Watt",
+        "Pascal",
+        "Ampere",
+        "Meter",
+        "Joule"
+      ],
+      "facit": "Newton",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Kryssprov fysik.xlsx",
+      "type": "mcq",
+      "prompt": "Vad händer om krafter på ett föremål är i balans?",
+      "options": [
+        "Det är stilla eller rör sig med konstant fart",
+        "Det rör sig snabbare",
+        "Det exploderar",
+        "Det snurrar",
+        "Det bromsar",
+        "Det förändrar riktning"
+      ],
+      "facit": "Det är stilla eller rör sig med konstant fart",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Kryssprov fysik.xlsx",
+      "type": "mcq",
+      "prompt": "Om ett föremål accelererar, vad innebär det?",
+      "options": [
+        "Det ökar hastighet",
+        "Det är stilla",
+        "Det bromsar",
+        "Det är i jämvikt",
+        "Det har konstant hastighet",
+        "Kraften minskar"
+      ],
+      "facit": "Det ökar hastighet",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Kryssprov fysik.xlsx",
+      "type": "mcq",
+      "prompt": "Vilken av följande är inte en kraft?",
+      "options": [
+        "Ljud",
+        "Gravitation",
+        "Friktion",
+        "Muskelkraft",
+        "Dragningskraft",
+        "Vridmoment"
+      ],
+      "facit": "Ljud",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Kryssprov fysik.xlsx",
+      "type": "mcq",
+      "prompt": "Vad är gravitation?",
+      "options": [
+        "En kraft som drar föremål mot varandra",
+        "Motstånd mellan två ytor",
+        "Rörelse i rymden",
+        "Energi i en kropp",
+        "Tryck i vatten",
+        "Motkraft"
+      ],
+      "facit": "En kraft som drar föremål mot varandra",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Kryssprov fysik.xlsx",
+      "type": "mcq",
+      "prompt": "Gravitationen på månen är…",
+      "options": [
+        "Svagare än på jorden",
+        "Starkare än på jorden",
+        "Samma som på jorden",
+        "Obefintlig",
+        "Mycket starkare",
+        "Dubbel så stor"
+      ],
+      "facit": "Svagare än på jorden",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Kryssprov fysik.xlsx",
+      "type": "mcq",
+      "prompt": "Vad påverkar hur stark gravitationen är?",
+      "options": [
+        "Massan och avståndet",
+        "Ytans färg",
+        "Temperaturen",
+        "Formen på föremålet",
+        "Färgen på föremålet",
+        "Materialet"
+      ],
+      "facit": "Massan och avståndet",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Kryssprov fysik.xlsx",
+      "type": "mcq",
+      "prompt": "Vad skulle hända om det inte fanns någon gravitation?",
+      "options": [
+        "Vi skulle sväva",
+        "Vi skulle väga mer",
+        "Vi skulle sjunka genom jorden",
+        "Ingenting",
+        "Vi skulle falla uppåt",
+        "Vi skulle försvinna"
+      ],
+      "facit": "Vi skulle sväva",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Kryssprov fysik.xlsx",
+      "type": "mcq",
+      "prompt": "Vilken kraft håller månen i bana runt jorden?",
+      "options": [
+        "Gravitation",
+        "Magnetism",
+        "Friktion",
+        "Rotation",
+        "Elektrostatiska krafter",
+        "Tryck"
+      ],
+      "facit": "Gravitation",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Kryssprov fysik.xlsx",
+      "type": "mcq",
+      "prompt": "Vad kallas motkraften som uppstår när ett föremål rör sig mot en yta?",
+      "options": [
+        "Friktion",
+        "Gravitation",
+        "Tryck",
+        "Acceleration",
+        "Energi",
+        "Vridmoment"
+      ],
+      "facit": "Friktion",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Kryssprov fysik.xlsx",
+      "type": "mcq",
+      "prompt": "Vad kallas en snabb förändring av rörelse?",
+      "options": [
+        "Acceleration",
+        "Tryck",
+        "Rotation",
+        "Massa",
+        "Moment",
+        "Hastighet"
+      ],
+      "facit": "Acceleration",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Kryssprov fysik.xlsx",
+      "type": "mcq",
+      "prompt": "Vad är tröghet?",
+      "options": [
+        "Motstånd mot förändring i rörelse",
+        "En typ av kraft",
+        "En sorts energi",
+        "En rörelse",
+        "Ett tryck",
+        "En friktion"
+      ],
+      "facit": "Motstånd mot förändring i rörelse",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Kryssprov fysik.xlsx",
+      "type": "mcq",
+      "prompt": "När ett föremål bromsar in, vilken kraft verkar då?",
+      "options": [
+        "Friktion",
+        "Gravitation",
+        "Lyftkraft",
+        "Vakuumkraft",
+        "Tryck",
+        "Flytkraft"
+      ],
+      "facit": "Friktion",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Kryssprov fysik.xlsx",
+      "type": "mcq",
+      "prompt": "Vad är tyngd?",
+      "options": [
+        "Kraften från gravitationen på ett föremål",
+        "Hur stort ett föremål är",
+        "Ett föremåls volym",
+        "En enhet för massa",
+        "Vikten utan luftmotstånd",
+        "Ett mått på volym"
+      ],
+      "facit": "Kraften från gravitationen på ett föremål",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Kryssprov fysik.xlsx",
+      "type": "mcq",
+      "prompt": "Vad är en hävarm?",
+      "options": [
+        "En stång som roterar kring en punkt",
+        "En sorts vikt",
+        "Ett mått på kraft",
+        "En maskin",
+        "Ett lutande plan",
+        "En kraftbrytare"
+      ],
+      "facit": "En stång som roterar kring en punkt",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Kryssprov fysik.xlsx",
+      "type": "mcq",
+      "prompt": "Vad är moment?",
+      "options": [
+        "Kraft multiplicerat med hävarmslängd",
+        "Ett mätinstrument",
+        "Ett mått på tryck",
+        "En typ av hastighet",
+        "En kraftdelare",
+        "En vikt"
+      ],
+      "facit": "Kraft multiplicerat med hävarmslängd",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Kryssprov fysik.xlsx",
+      "type": "mcq",
+      "prompt": "Vad krävs för att en hävarm ska vara i balans?",
+      "options": [
+        "Lika stora moment på båda sidor",
+        "Samma längd på hävarmen",
+        "Samma vikt på båda sidor",
+        "En tyngdpunkt i mitten",
+        "Ingen friktion",
+        "En fjäder"
+      ],
+      "facit": "Lika stora moment på båda sidor",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Kryssprov fysik.xlsx",
+      "type": "mcq",
+      "prompt": "Vilken kraft krävs om du trycker 2 meter från vridpunkten för att balansera 50 N på 1 meter?",
+      "options": [
+        "25 N",
+        "100 N",
+        "50 N",
+        "10 N",
+        "75 N",
+        "5 N"
+      ],
+      "facit": "25 N",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Kryssprov fysik.xlsx",
+      "type": "mcq",
+      "prompt": "Vad är en vridpunkt?",
+      "options": [
+        "Den punkt hävarmen roterar kring",
+        "Hävarmen",
+        "Ett handtag",
+        "En axel",
+        "Ett moment",
+        "Ett kraftcentrum"
+      ],
+      "facit": "Den punkt hävarmen roterar kring",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Kryssprov fysik.xlsx",
+      "type": "mcq",
+      "prompt": "Vad är densitet?",
+      "options": [
+        "Massa delat med volym",
+        "Volym gånger höjd",
+        "Vikt minus massa",
+        "Tryck delat med volym",
+        "Kraft gånger acceleration",
+        "Volym per sekund"
+      ],
+      "facit": "Massa delat med volym",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Kryssprov fysik.xlsx",
+      "type": "mcq",
+      "prompt": "Vilket ämne har högst densitet?",
+      "options": [
+        "Bly",
+        "Trä",
+        "Vatten",
+        "Plast",
+        "Luft",
+        "Olja"
+      ],
+      "facit": "Bly",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Kryssprov fysik.xlsx",
+      "type": "mcq",
+      "prompt": "Vad händer med ett föremål med lägre densitet än vatten?",
+      "options": [
+        "Det flyter",
+        "Det sjunker",
+        "Det försvinner",
+        "Det kokar",
+        "Det stiger",
+        "Det exploderar"
+      ],
+      "facit": "Det flyter",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Kryssprov fysik.xlsx",
+      "type": "mcq",
+      "prompt": "Vilken enhet används för densitet?",
+      "options": [
+        "kg/m³",
+        "N",
+        "m/s",
+        "Pa",
+        "J",
+        "g/m"
+      ],
+      "facit": "kg/m³",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Kryssprov fysik.xlsx",
+      "type": "mcq",
+      "prompt": "Om ett föremål har massa 200 g och volym 100 cm³, vad är dess densitet?",
+      "options": [
+        "2 g/cm³",
+        "0,5 g/cm³",
+        "1 g/cm³",
+        "100 g/cm³",
+        "20 g/cm³",
+        "5 g/cm³"
+      ],
+      "facit": "2 g/cm³",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Kryssprov fysik.xlsx",
+      "type": "mcq",
+      "prompt": "Vad är hastighet?",
+      "options": [
+        "Sträcka delat med tid",
+        "Tid delat med sträcka",
+        "Kraft gånger acceleration",
+        "Massa delat med volym",
+        "Energi delat med kraft",
+        "Tryck delat med yta"
+      ],
+      "facit": "Sträcka delat med tid",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Kryssprov fysik.xlsx",
+      "type": "mcq",
+      "prompt": "Vilken enhet används ofta för hastighet?",
+      "options": [
+        "m/s",
+        "kg",
+        "m²",
+        "N",
+        "s/m",
+        "J"
+      ],
+      "facit": "m/s",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Kryssprov fysik.xlsx",
+      "type": "mcq",
+      "prompt": "Om du går 100 meter på 20 sekunder, hur snabbt går du?",
+      "options": [
+        "5 m/s",
+        "0,2 m/s",
+        "2 m/s",
+        "20 m/s",
+        "10 m/s",
+        "200 m/s"
+      ],
+      "facit": "5 m/s",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Kryssprov fysik.xlsx",
+      "type": "mcq",
+      "prompt": "Vad betyder likformig rörelse?",
+      "options": [
+        "Konstant hastighet",
+        "Accelererande rörelse",
+        "Snurrande rörelse",
+        "Ingen rörelse",
+        "Hoppande rörelse",
+        "Varierande hastighet"
+      ],
+      "facit": "Konstant hastighet",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Kryssprov fysik.xlsx",
+      "type": "mcq",
+      "prompt": "Vad påverkar hur snabbt något accelererar?",
+      "options": [
+        "Kraft och massa",
+        "Volym och densitet",
+        "Yta och friktion",
+        "Tryck och temperatur",
+        "Tid och hastighet",
+        "Ljud och ljus"
+      ],
+      "facit": "Kraft och massa",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Kryssprov fysik.xlsx",
+      "type": "mcq",
+      "prompt": "Vad mäter en dynamometer?",
+      "options": [
+        "Kraft",
+        "Tryck",
+        "Hastighet",
+        "Volym",
+        "Densitet",
+        "Ljud"
+      ],
+      "facit": "Kraft",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Kryssprov fysik.xlsx",
+      "type": "mcq",
+      "prompt": "Vad är tyngdkraft?",
+      "options": [
+        "Jordens dragningskraft",
+        "Ett annat ord för friktion",
+        "Ett mått på massa",
+        "Kraft i vatten",
+        "Fartökning",
+        "Lufttryck"
+      ],
+      "facit": "Jordens dragningskraft",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Kryssprov fysik.xlsx",
+      "type": "mcq",
+      "prompt": "Vad är friktion bra för?",
+      "options": [
+        "Att inte halka",
+        "Att glida lättare",
+        "Att flyta",
+        "Att skapa vakuum",
+        "Att minska tryck",
+        "Att öka ljud"
+      ],
+      "facit": "Att inte halka",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Kryssprov fysik.xlsx",
+      "type": "mcq",
+      "prompt": "Vilken faktor påverkar friktion mest?",
+      "options": [
+        "Ytans struktur",
+        "Temperaturen",
+        "Färgen",
+        "Längden",
+        "Densiteten",
+        "Trycket"
+      ],
+      "facit": "Ytans struktur",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Kryssprov fysik.xlsx",
+      "type": "mcq",
+      "prompt": "Vad händer med trycket om du ökar ytans storlek och behåller kraften konstant?",
+      "options": [
+        "Trycket minskar",
+        "Trycket ökar",
+        "Hastigheten ökar",
+        "Massan ökar",
+        "Densiteten ökar",
+        "Gravitationen minskar"
+      ],
+      "facit": "Trycket minskar",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Kryssprov fysik.xlsx",
+      "type": "mcq",
+      "prompt": "Vad krävs för att ändra en rörelse?",
+      "options": [
+        "En kraft",
+        "Ett konstant tryck",
+        "Samma hastighet",
+        "Ett vakuum",
+        "En större volym",
+        "En mindre densitet"
+      ],
+      "facit": "En kraft",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Kryssprov fysik.xlsx",
+      "type": "mcq",
+      "prompt": "Vad menas med att ett föremål är i vila?",
+      "options": [
+        "Det rör sig inte",
+        "Det har konstant hastighet",
+        "Det accelererar",
+        "Det har mycket energi",
+        "Det snurrar",
+        "Det faller"
+      ],
+      "facit": "Det rör sig inte",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Kryssprov fysik.xlsx",
+      "type": "mcq",
+      "prompt": "Vilket verktyg kan du använda för att mäta massa?",
+      "options": [
+        "Våg",
+        "Dynamometer",
+        "Måttband",
+        "Klocka",
+        "Termometer",
+        "Kompass"
+      ],
+      "facit": "Våg",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Kryssprov fysik.xlsx",
+      "type": "mcq",
+      "prompt": "Vad är massa?",
+      "options": [
+        "Hur mycket materia ett föremål innehåller",
+        "Hur stor volym det har",
+        "Hur tungt det är",
+        "Hur snabbt det rör sig",
+        "Hur högt det är",
+        "Hur djupt det sjunker"
+      ],
+      "facit": "Hur mycket materia ett föremål innehåller",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Prov/Prov grundfysik 1.0.docx",
+      "facit_file": "Grundfysik/Prov/Facit prov grundfysik 1.0.docx",
+      "type": "prov_item",
+      "prompt": "Vad mäts kraft i?",
+      "options": [
+        "Newton (N)",
+        "Pascal (Pa)",
+        "Meter (m)",
+        "Joule (J)",
+        "Kilogram (kg)"
+      ],
+      "facit": "Newton (N)",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Prov/Prov grundfysik 1.0.docx",
+      "facit_file": "Grundfysik/Prov/Facit prov grundfysik 1.0.docx",
+      "type": "prov_item",
+      "prompt": "Vilken enhet används för att mäta tryck?",
+      "options": [
+        "Newton",
+        "Pascal",
+        "Kilogram",
+        "Watt",
+        "Volt"
+      ],
+      "facit": "Pascal",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Prov/Prov grundfysik 1.0.docx",
+      "facit_file": "Grundfysik/Prov/Facit prov grundfysik 1.0.docx",
+      "type": "prov_item",
+      "prompt": "Vad händer om ett föremål har högre densitet än vatten?",
+      "options": [
+        "Det flyter",
+        "Det svävar",
+        "Det sjunker",
+        "Det löses upp",
+        "Det försvinner"
+      ],
+      "facit": "Det sjunker",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Prov/Prov grundfysik 1.0.docx",
+      "facit_file": "Grundfysik/Prov/Facit prov grundfysik 1.0.docx",
+      "type": "prov_item",
+      "prompt": "Vad mäter man med en dynamometer?",
+      "options": [
+        "Tryck",
+        "Hastighet",
+        "Massa",
+        "Kraft",
+        "Volym"
+      ],
+      "facit": "Kraft",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Prov/Prov grundfysik 1.0.docx",
+      "facit_file": "Grundfysik/Prov/Facit prov grundfysik 1.0.docx",
+      "type": "prov_item",
+      "prompt": "Vad kallas det när alla krafter på ett föremål tar ut varandra?",
+      "options": [
+        "Rörelse",
+        "Olikformig rörelse",
+        "Balanserade krafter",
+        "Tyngdpunkt",
+        "Energi"
+      ],
+      "facit": "Balanserade krafter",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Prov/Prov grundfysik 1.0.docx",
+      "facit_file": "Grundfysik/Prov/Facit prov grundfysik 1.0.docx",
+      "type": "prov_item",
+      "prompt": "Vad heter kraften som håller oss kvar på jorden?",
+      "options": [
+        "Magnetism",
+        "Elektricitet",
+        "Gravitation",
+        "Tröghet",
+        "Friktion"
+      ],
+      "facit": "Gravitation",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Prov/Prov grundfysik 1.0.docx",
+      "facit_file": "Grundfysik/Prov/Facit prov grundfysik 1.0.docx",
+      "type": "prov_item",
+      "prompt": "Vad kallas det när ett föremål ökar sin fart?",
+      "options": [
+        "Friktion",
+        "Acceleration",
+        "Tryck",
+        "Densitet",
+        "Rotation"
+      ],
+      "facit": "Acceleration",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Prov/Prov grundfysik 1.0.docx",
+      "facit_file": "Grundfysik/Prov/Facit prov grundfysik 1.0.docx",
+      "type": "prov_item",
+      "prompt": "Vad är tröghet?",
+      "options": [
+        "En bromsande kraft",
+        "När något ändrar fart snabbt",
+        "När något rör sig i cirkel",
+        "Motstånd mot att ändra rörelse",
+        "Något som alltid rör sig"
+      ],
+      "facit": "Motstånd mot att ändra rörelse",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Prov/Prov grundfysik 1.0.docx",
+      "facit_file": "Grundfysik/Prov/Facit prov grundfysik 1.0.docx",
+      "type": "prov_item",
+      "prompt": "Vad händer med trycket om kraften är densamma men ytan blir mindre?",
+      "options": [
+        "Trycket minskar",
+        "Trycket ökar",
+        "Trycket är oförändrat",
+        "Trycket försvinner",
+        "Trycket växlar"
+      ],
+      "facit": "Trycket ökar",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Prov/Prov grundfysik 1.0.docx",
+      "facit_file": "Grundfysik/Prov/Facit prov grundfysik 1.0.docx",
+      "type": "prov_item",
+      "prompt": "Vad kallas den kraft som motverkar rörelse mellan två ytor?",
+      "options": [
+        "Gravitation",
+        "Friktion",
+        "Tyngd",
+        "Acceleration",
+        "Kraftbalans"
+      ],
+      "facit": "Friktion",
+      "level": "E",
+      "point_value": 1
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Prov/Prov grundfysik 1.0.docx",
+      "facit_file": "Grundfysik/Prov/Facit prov grundfysik 1.0.docx",
+      "type": "prov_item",
+      "prompt": "11. Beräkna kraft (tyngdkraft) Ett föremål har massan 3 kg och påverkas av gravitationen. Formel: F = m × a (g = 10 m/s²) Svar: ___________________",
+      "options": null,
+      "facit": null,
+      "level": "E",
+      "point_value": null
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Prov/Prov grundfysik 1.0.docx",
+      "facit_file": "Grundfysik/Prov/Facit prov grundfysik 1.0.docx",
+      "type": "prov_item",
+      "prompt": "12. Beräkna tryck En vikt på 40 N ligger på en yta som är 0,2 m². Formel: p = F / A Svar: ___________________",
+      "options": null,
+      "facit": null,
+      "level": "E",
+      "point_value": null
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Prov/Prov grundfysik 1.0.docx",
+      "facit_file": "Grundfysik/Prov/Facit prov grundfysik 1.0.docx",
+      "type": "prov_item",
+      "prompt": "13. Beräkna densitet Ett föremål har massan 200 g och volymen 100 cm³. Formel: densitet = massa / volym Svar: ___________________",
+      "options": null,
+      "facit": null,
+      "level": "E",
+      "point_value": null
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Prov/Prov grundfysik 1.0.docx",
+      "facit_file": "Grundfysik/Prov/Facit prov grundfysik 1.0.docx",
+      "type": "prov_item",
+      "prompt": "14. Beräkna acceleration En cyklist ökar farten från 0 till 10 m/s på 5 sekunder. Formel: a = (v₂ – v₁) / t Svar: ___________________",
+      "options": null,
+      "facit": null,
+      "level": "E",
+      "point_value": null
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Prov/Prov grundfysik 1.0.docx",
+      "facit_file": "Grundfysik/Prov/Facit prov grundfysik 1.0.docx",
+      "type": "prov_item",
+      "prompt": "15. Beräkna moment Du trycker med en kraft på 20 N på en hävarm som är 1 meter lång. Formel: Moment = kraft × hävarm Svar: ___________________",
+      "options": null,
+      "facit": null,
+      "level": "E",
+      "point_value": null
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Prov/Prov grundfysik 1.0.docx",
+      "facit_file": "Grundfysik/Prov/Facit prov grundfysik 1.0.docx",
+      "type": "prov_item",
+      "prompt": "16. Gravitation Förklara vad som påverkar gravitationskraftens storlek och hur den skiljer sig mellan jorden och månen.",
+      "options": null,
+      "facit": null,
+      "level": "C-A",
+      "point_value": null
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Prov/Prov grundfysik 1.0.docx",
+      "facit_file": "Grundfysik/Prov/Facit prov grundfysik 1.0.docx",
+      "type": "prov_item",
+      "prompt": "17. Densitet i vardagen Du har två lika stora klossar – en i trä och en i bly. Vad händer när du lägger dem i vatten? Motivera med densitet.",
+      "options": null,
+      "facit": null,
+      "level": "C-A",
+      "point_value": null
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Prov/Prov grundfysik 1.0.docx",
+      "facit_file": "Grundfysik/Prov/Facit prov grundfysik 1.0.docx",
+      "type": "prov_item",
+      "prompt": "18. Krafter och rörelse En bil kör i 60 km/h och bromsar in. a) Vad kallas denna förändring?",
+      "options": null,
+      "facit": null,
+      "level": "C-A",
+      "point_value": null
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Prov/Prov grundfysik 1.0.docx",
+      "facit_file": "Grundfysik/Prov/Facit prov grundfysik 1.0.docx",
+      "type": "prov_item",
+      "prompt": "b) Vilka krafter är inblandade?",
+      "options": null,
+      "facit": null,
+      "level": "C-A",
+      "point_value": null
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Prov/Prov grundfysik 1.0.docx",
+      "facit_file": "Grundfysik/Prov/Facit prov grundfysik 1.0.docx",
+      "type": "prov_item",
+      "prompt": "c) Vad händer på halt underlag?",
+      "options": null,
+      "facit": null,
+      "level": "C-A",
+      "point_value": null
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Prov/Prov grundfysik 1.0.docx",
+      "facit_file": "Grundfysik/Prov/Facit prov grundfysik 1.0.docx",
+      "type": "prov_item",
+      "prompt": "19. Moment i balans En vikt på 40 N är placerad 1,5 m från vridpunkten. Hur stor kraft krävs vid 2 m på andra sidan för jämvikt? Formel: F₁ × l₁ = F₂ × l₂ Svar: ___________________",
+      "options": null,
+      "facit": null,
+      "level": "C-A",
+      "point_value": null
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Prov/Prov grundfysik 1.0.docx",
+      "facit_file": "Grundfysik/Prov/Facit prov grundfysik 1.0.docx",
+      "type": "prov_item",
+      "prompt": "20. Tryck och area En flicka väger 500 N och står på skridskor (yta = 0,01 m²). a) Vad blir trycket? Formel: p = F / A Svar: ____________",
+      "options": null,
+      "facit": null,
+      "level": "C-A",
+      "point_value": null
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Prov/Prov grundfysik 1.0.docx",
+      "facit_file": "Grundfysik/Prov/Facit prov grundfysik 1.0.docx",
+      "type": "prov_item",
+      "prompt": "b) Vad blir trycket med snöskor (yta = 0,2 m²)? Svar: ____________",
+      "options": null,
+      "facit": null,
+      "level": "C-A",
+      "point_value": null
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Prov/Prov grundfysik 1.0.docx",
+      "facit_file": "Grundfysik/Prov/Facit prov grundfysik 1.0.docx",
+      "type": "prov_item",
+      "prompt": "c) Vad händer med trycket när ytan ökar?",
+      "options": null,
+      "facit": null,
+      "level": "C-A",
+      "point_value": null
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Prov/Prov grundfysik 1.0.docx",
+      "facit_file": "Grundfysik/Prov/Facit prov grundfysik 1.0.docx",
+      "type": "prov_item",
+      "prompt": "21. Acceleration En bil ökar farten från 5 m/s till 25 m/s på 4 sekunder. Formel: a = (v₂ – v₁) / t a) Vad är accelerationen?",
+      "options": null,
+      "facit": null,
+      "level": "C-A",
+      "point_value": null
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Prov/Prov grundfysik 1.0.docx",
+      "facit_file": "Grundfysik/Prov/Facit prov grundfysik 1.0.docx",
+      "type": "prov_item",
+      "prompt": "b) Vad betyder det i praktiken?",
+      "options": null,
+      "facit": null,
+      "level": "C-A",
+      "point_value": null
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Prov/Prov grundfysik 1.0.docx",
+      "facit_file": "Grundfysik/Prov/Facit prov grundfysik 1.0.docx",
+      "type": "prov_item",
+      "prompt": "22. Densitet En kula väger 0,3 kg och har volymen 0,0001 m³. a) Densitet? Formel: densitet = massa / volym Svar: ____________",
+      "options": null,
+      "facit": null,
+      "level": "C-A",
+      "point_value": null
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Prov/Prov grundfysik 1.0.docx",
+      "facit_file": "Grundfysik/Prov/Facit prov grundfysik 1.0.docx",
+      "type": "prov_item",
+      "prompt": "b) Skulle den flyta i vatten? Förklara.",
+      "options": null,
+      "facit": null,
+      "level": "C-A",
+      "point_value": null
+    },
+    {
+      "area": "grundfysik",
+      "source_file": "Grundfysik/Prov/Prov grundfysik 1.0.docx",
+      "facit_file": "Grundfysik/Prov/Facit prov grundfysik 1.0.docx",
+      "type": "prov_item",
+      "prompt": "23.Sammanfatta Newtons tre lagar",
+      "options": null,
+      "facit": null,
+      "level": "C-A",
+      "point_value": null
+    }
+  ],
+  "excluded": [
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/Kryssprov atomfysik 1.0 (Svar).xlsx",
+      "reason": "google_form_response_dump_contains_student_emails_and_answers",
+      "student_response_rows_excluded": 20
+    },
+    {
+      "area": "atom",
+      "source_file": "Atomfysik/Provmaterial/Kryssprov atomfysik 2.0 (Svar).xlsx",
+      "reason": "google_form_response_dump_contains_student_emails_and_answers",
+      "student_response_rows_excluded": 21
+    }
+  ],
+  "missing_sources": []
+}

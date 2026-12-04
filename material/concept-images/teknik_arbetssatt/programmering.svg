@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<rect width="800" height="500" fill="white"/>
+<text x="400" y="35" font-family="Arial,sans-serif" font-size="22" fill="#1e40af" text-anchor="middle" font-weight="bold">Programmering (grundbegrepp)</text>
+<polygon points="400,80 480,120 400,160 320,120" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="400" y="125" font-family="Arial,sans-serif" font-size="12" fill="#2563eb" text-anchor="middle">Start</text>
+<line x1="400" y1="160" x2="400.0" y2="180.0" stroke="#1f2937" stroke-width="2"/>
+<polygon points="400,190 396.0,180.0 404.0,180.0" fill="#1f2937"/>
+<rect x="320" y="190" width="160" height="50" fill="#dcfce7" stroke="#16a34a" stroke-width="2" rx="3"/>
+<text x="400" y="220" font-family="Arial,sans-serif" font-size="12" fill="#16a34a" text-anchor="middle">Läs indata</text>
+<line x1="400" y1="240" x2="400.0" y2="260.0" stroke="#1f2937" stroke-width="2"/>
+<polygon points="400,270 396.0,260.0 404.0,260.0" fill="#1f2937"/>
+<polygon points="400,270 480,310 400,350 320,310" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+<text x="400" y="315" font-family="Arial,sans-serif" font-size="11" fill="#f59e0b" text-anchor="middle">Villkor?</text>
+<line x1="480" y1="310" x2="590.0" y2="310.0" stroke="#16a34a" stroke-width="2"/>
+<polygon points="600,310 590.0,314.0 590.0,306.0" fill="#16a34a"/>
+<text x="540" y="300" font-family="Arial,sans-serif" font-size="11" fill="#16a34a" text-anchor="middle">Ja</text>
+<rect x="600" y="285" width="130" height="50" fill="#dcfce7" stroke="#16a34a" stroke-width="2" rx="3"/>
+<text x="665" y="315" font-family="Arial,sans-serif" font-size="12" fill="#16a34a" text-anchor="middle">Utför A</text>
+<line x1="320" y1="310" x2="210.0" y2="310.0" stroke="#dc2626" stroke-width="2"/>
+<polygon points="200,310 210.0,306.0 210.0,314.0" fill="#dc2626"/>
+<text x="260" y="300" font-family="Arial,sans-serif" font-size="11" fill="#dc2626" text-anchor="middle">Nej</text>
+<rect x="80" y="285" width="130" height="50" fill="#fef2f2" stroke="#dc2626" stroke-width="2" rx="3"/>
+<text x="145" y="315" font-family="Arial,sans-serif" font-size="12" fill="#dc2626" text-anchor="middle">Utför B</text>
+<text x="400" y="420" font-family="Arial,sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">Programmering: ge datorn steg-för-steg-instruktioner</text>
+<text x="400" y="445" font-family="Arial,sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">Flödesschema visar programmets logik</text>
+
+</svg>

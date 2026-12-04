@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<rect width="800" height="500" fill="white"/>
+<text x="400" y="35" font-family="Arial,sans-serif" font-size="22" fill="#1e40af" text-anchor="middle" font-weight="bold">Isotoper</text>
+<text x="220" y="90" font-family="Arial,sans-serif" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">Kol-12 (¹²C)</text>
+<circle cx="220" cy="200" r="50" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="220" y="185" font-family="Arial,sans-serif" font-size="14" fill="#dc2626" text-anchor="middle">6p⁺</text>
+<text x="220" y="210" font-family="Arial,sans-serif" font-size="14" fill="#6b7280" text-anchor="middle">6n</text>
+<text x="220" y="270" font-family="Arial,sans-serif" font-size="12" fill="#16a34a" text-anchor="middle">Stabilt</text>
+<text x="220" y="290" font-family="Arial,sans-serif" font-size="12" fill="#1f2937" text-anchor="middle">Masstal: 12</text>
+<text x="560" y="90" font-family="Arial,sans-serif" font-size="16" fill="#dc2626" text-anchor="middle" font-weight="bold">Kol-14 (¹⁴C)</text>
+<circle cx="560" cy="200" r="50" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+<text x="560" y="185" font-family="Arial,sans-serif" font-size="14" fill="#dc2626" text-anchor="middle">6p⁺</text>
+<text x="560" y="210" font-family="Arial,sans-serif" font-size="14" fill="#6b7280" text-anchor="middle">8n</text>
+<text x="560" y="270" font-family="Arial,sans-serif" font-size="12" fill="#dc2626" text-anchor="middle">Radioaktivt!</text>
+<text x="560" y="290" font-family="Arial,sans-serif" font-size="12" fill="#1f2937" text-anchor="middle">Masstal: 14</text>
+<text x="390" y="195" font-family="Arial,sans-serif" font-size="12" fill="#1f2937" text-anchor="middle">Samma</text>
+<text x="390" y="215" font-family="Arial,sans-serif" font-size="12" fill="#1f2937" text-anchor="middle">grundämne!</text>
+<text x="400" y="360" font-family="Arial,sans-serif" font-size="14" fill="#1e40af" text-anchor="middle">Isotoper: samma antal protoner, olika antal neutroner</text>
+<text x="400" y="390" font-family="Arial,sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">Alla kolatomer har 6 protoner — det som ändras är neutronerna</text>
+<text x="400" y="420" font-family="Arial,sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">Kol-14 används för åldersbestämning (radiometrisk datering)</text>
+
+</svg>

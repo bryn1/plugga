@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<rect width="800" height="500" fill="white"/>
+<text x="400" y="35" font-family="Arial,sans-serif" font-size="22" fill="#1e40af" text-anchor="middle" font-weight="bold">Kraft — översikt</text>
+<text x="400" y="80" font-family="Arial,sans-serif" font-size="24" fill="#1e40af" text-anchor="middle" font-weight="bold">F = m · a</text>
+<text x="400" y="110" font-family="Arial,sans-serif" font-size="14" fill="#6b7280" text-anchor="middle">Kraft = massa × acceleration</text>
+<text x="400" y="135" font-family="Arial,sans-serif" font-size="13" fill="#6b7280" text-anchor="middle">Enhet: newton (N) = kg·m/s²</text>
+<rect x="300" y="200" width="100" height="60" fill="#dbeafe" stroke="#2563eb" stroke-width="2" rx="2"/>
+<text x="350" y="235" font-family="Arial,sans-serif" font-size="16" fill="#2563eb" text-anchor="middle">m</text>
+<line x1="405" y1="230" x2="510.0" y2="230.0" stroke="#dc2626" stroke-width="3"/>
+<polygon points="520,230 510.0,234.0 510.0,226.0" fill="#dc2626"/>
+<text x="465" y="215" font-family="Arial,sans-serif" font-size="18" fill="#dc2626" text-anchor="middle">F</text>
+<line x1="530" y1="230" x2="590.0" y2="230.0" stroke="#16a34a" stroke-width="2.5"/>
+<polygon points="600,230 590.0,234.0 590.0,226.0" fill="#16a34a"/>
+<text x="570" y="215" font-family="Arial,sans-serif" font-size="16" fill="#16a34a" text-anchor="middle">a</text>
+<text x="400" y="330" font-family="Arial,sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">Krafter:</text>
+<text x="400" y="360" font-family="Arial,sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">• Tyngdkraft (gravitation)</text>
+<text x="400" y="382" font-family="Arial,sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">• Normalkraft (från ytan)</text>
+<text x="400" y="404" font-family="Arial,sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">• Friktionskraft (motverkar rörelse)</text>
+<text x="400" y="426" font-family="Arial,sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">• Luftmotstånd (motverkar rörelse)</text>
+<text x="400" y="448" font-family="Arial,sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">• Fjäderkraft (elastisk)</text>
+
+</svg>

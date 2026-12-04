@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<rect width="800" height="500" fill="white"/>
+<text x="400" y="35" font-family="Arial,sans-serif" font-size="22" fill="#1e40af" text-anchor="middle" font-weight="bold">Fusion (kärnsammanslagning)</text>
+<circle cx="150" cy="200" r="30" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="150" y="195" font-family="Arial,sans-serif" font-size="14" fill="#2563eb" text-anchor="middle">²H</text>
+<text x="150" y="215" font-family="Arial,sans-serif" font-size="8" fill="#6b7280" text-anchor="middle">(deuterium)</text>
+<circle cx="150" cy="290" r="30" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="150" y="285" font-family="Arial,sans-serif" font-size="14" fill="#16a34a" text-anchor="middle">³H</text>
+<text x="150" y="305" font-family="Arial,sans-serif" font-size="8" fill="#6b7280" text-anchor="middle">(tritium)</text>
+<line x1="190" y1="230" x2="290.0" y2="230.0" stroke="#1f2937" stroke-width="3"/>
+<polygon points="300,230 290.0,234.0 290.0,226.0" fill="#1f2937"/>
+<text x="245" y="215" font-family="Arial,sans-serif" font-size="10" fill="#1f2937" text-anchor="middle">Sammansmältning</text>
+<circle cx="400" cy="230" r="40" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+<text x="400" y="220" font-family="Arial,sans-serif" font-size="16" fill="#f59e0b" text-anchor="middle">⁴He</text>
+<text x="400" y="245" font-family="Arial,sans-serif" font-size="9" fill="#6b7280" text-anchor="middle">(helium)</text>
+<circle cx="510" cy="160" r="8" fill="#6b7280" stroke="#6b7280" stroke-width="0"/>
+<text x="510" y="150" font-family="Arial,sans-serif" font-size="10" fill="#6b7280" text-anchor="middle">n</text>
+<line x1="445" y1="200" x2="491.56338512267894" y2="170.36875492193158" stroke="#6b7280" stroke-width="2"/>
+<polygon points="500,165 493.7,173.7 489.4,167.0" fill="#6b7280"/>
+<text x="600" y="230" font-family="Arial,sans-serif" font-size="18" fill="#f59e0b" text-anchor="middle" font-weight="bold">ENORMT</text>
+<text x="600" y="255" font-family="Arial,sans-serif" font-size="14" fill="#f59e0b" text-anchor="middle">med energi!</text>
+<text x="400" y="350" font-family="Arial,sans-serif" font-size="13" fill="#dc2626" text-anchor="middle">Kräver extremt hög temperatur (~100 miljoner °C)</text>
+<text x="400" y="380" font-family="Arial,sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">Sker i solen och andra stjärnor</text>
+<text x="400" y="410" font-family="Arial,sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">Framtida energikälla? → fusionsreaktor (under utveckling)</text>
+
+</svg>

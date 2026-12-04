@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<rect width="800" height="500" fill="white"/>
+<text x="400" y="35" font-family="Arial,sans-serif" font-size="22" fill="#1e40af" text-anchor="middle" font-weight="bold">Radioaktivitet</text>
+<circle cx="250" cy="220" r="60" fill="#fef2f2" stroke="#dc2626" stroke-width="3"/>
+<text x="250" y="200" font-family="Arial,sans-serif" font-size="12" fill="#dc2626" text-anchor="middle">Instabil</text>
+<text x="250" y="220" font-family="Arial,sans-serif" font-size="12" fill="#dc2626" text-anchor="middle">kärna</text>
+<text x="250" y="240" font-family="Arial,sans-serif" font-size="10" fill="#6b7280" text-anchor="middle">(för många n)</text>
+<line x1="315" y1="180" x2="440.8618845137974" y2="124.06138466053447" stroke="#dc2626" stroke-width="2.5"/>
+<polygon points="450,120 442.5,127.7 439.2,120.4" fill="#dc2626"/>
+<text x="460" y="115" font-family="Arial,sans-serif" font-size="12" fill="#dc2626" text-anchor="start">α (heliumkärna)</text>
+<line x1="315" y1="220" x2="440.0" y2="220.0" stroke="#2563eb" stroke-width="2.5"/>
+<polygon points="450,220 440.0,224.0 440.0,216.0" fill="#2563eb"/>
+<text x="460" y="215" font-family="Arial,sans-serif" font-size="12" fill="#2563eb" text-anchor="start">β (elektron)</text>
+<line x1="315" y1="260" x2="440.8618845137974" y2="315.9386153394655" stroke="#7c3aed" stroke-width="2.5"/>
+<polygon points="450,320 439.2,319.6 442.5,312.3" fill="#7c3aed"/>
+<text x="460" y="325" font-family="Arial,sans-serif" font-size="12" fill="#7c3aed" text-anchor="start">γ (elektromagnetisk strålning)</text>
+<path d="M 250 400 L 238 378 A 25 25 0 0 1 262 378 Z" fill="#f59e0b" opacity="0.7"/>
+<path d="M 250 400 L 275 401 A 25 25 0 0 1 263 421 Z" fill="#f59e0b" opacity="0.7"/>
+<path d="M 250 400 L 237 421 A 25 25 0 0 1 225 401 Z" fill="#f59e0b" opacity="0.7"/>
+<circle cx="250" cy="400" r="8" fill="#f59e0b" stroke="#f59e0b" stroke-width="0"/>
+<text x="400" y="400" font-family="Arial,sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">Radioaktivt sönderfall: kärnan omvandlas</text>
+<text x="400" y="425" font-family="Arial,sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">till en stabilare form genom att avge strålning</text>
+
+</svg>

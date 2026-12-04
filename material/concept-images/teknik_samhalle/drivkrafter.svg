@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<rect width="800" height="500" fill="white"/>
+<text x="400" y="35" font-family="Arial,sans-serif" font-size="22" fill="#1e40af" text-anchor="middle" font-weight="bold">Teknikutvecklingens drivkrafter</text>
+<rect x="80" y="190" width="130" height="60" fill="white" stroke="#dc2626" stroke-width="2" rx="3"/>
+<text x="145" y="225" font-family="Arial,sans-serif" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="bold">Behov</text>
+<rect x="260" y="190" width="130" height="60" fill="white" stroke="#f59e0b" stroke-width="2" rx="3"/>
+<text x="325" y="225" font-family="Arial,sans-serif" font-size="12" fill="#f59e0b" text-anchor="middle" font-weight="bold">Uppfinning</text>
+<rect x="440" y="190" width="130" height="60" fill="white" stroke="#16a34a" stroke-width="2" rx="3"/>
+<text x="505" y="225" font-family="Arial,sans-serif" font-size="12" fill="#16a34a" text-anchor="middle" font-weight="bold">Spridning</text>
+<rect x="600" y="190" width="130" height="60" fill="white" stroke="#2563eb" stroke-width="2" rx="3"/>
+<text x="665" y="225" font-family="Arial,sans-serif" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">Samhällseffekt</text>
+<line x1="215" y1="220" x2="245.0" y2="220.0" stroke="#1f2937" stroke-width="2"/>
+<polygon points="255,220 245.0,224.0 245.0,216.0" fill="#1f2937"/>
+<line x1="395" y1="220" x2="425.0" y2="220.0" stroke="#1f2937" stroke-width="2"/>
+<polygon points="435,220 425.0,224.0 425.0,216.0" fill="#1f2937"/>
+<line x1="575" y1="220" x2="585.0" y2="220.0" stroke="#1f2937" stroke-width="2"/>
+<polygon points="595,220 585.0,224.0 585.0,216.0" fill="#1f2937"/>
+<text x="400" y="310" font-family="Arial,sans-serif" font-size="12" fill="#1f2937" text-anchor="middle">Drivkrafter: nyfikenhet, ekonomi, behov, militärt, klimat</text>
+<text x="400" y="340" font-family="Arial,sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">Bromsande: kostnad, tradition, regelverk, etik</text>
+
+</svg>

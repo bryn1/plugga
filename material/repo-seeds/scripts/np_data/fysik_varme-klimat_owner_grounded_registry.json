@@ -1,0 +1,496 @@
+{
+  "_meta": {
+    "subject": "fysik",
+    "phase": "Phase-3 owner-grounded registry",
+    "area_hint": "värme, energi och klimat",
+    "owner_begrepp_seen": 14,
+    "matched_existing": 0,
+    "new_owner_rows": 14,
+    "owner_contexts": [
+      "strandmiljö (land/bris)",
+      "klimatpåverkan av drivmedel",
+      "solfångare och solceller",
+      "kokpunktens tryckberoende",
+      "Golfströmmens klimatroll",
+      "växthusgaser i atmosfären",
+      "termometervätskor",
+      "metallutvidgning i räls"
+    ],
+    "note": "NEW rows (source_anchor.owner_grounded) get seeded; enriched existing-term copies are NOT re-seeded (ON CONFLICT DO NOTHING protects the live NP row) — kept here for transparency."
+  },
+  "new_rows": [
+    {
+      "term": "Värme som partikelrörelse",
+      "definition": "Termisk energi definieras som atomers och molekylers kinetiska rörelse; högre temperatur innebär snabbare rörelse.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "absoluta nollpunkten"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "värme-som-partikelrörelse-ytlig",
+          "påstående": "Värme som partikelrörelse kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Värme som partikelrörelse ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Värmeförflyttning (Ledning, Strömning, Strålning)",
+      "definition": "De tre mekanismerna för hur termisk energi överförs: genom direkt kontakt i fasta ämnen, genom materiaflöde i vätskor/gaser och via elektromagnetiska vågor.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "solfångare vs element"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "värmeförflyttning-(ledning,-strömning,-s-ytlig",
+          "påstående": "Värmeförflyttning (Ledning, Strömning, Strålning) kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Värmeförflyttning (Ledning, Strömning, Strålning) ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Densitet och lufttryck",
+      "definition": "Luftens täthet påverkas av temperatur; varm luft är mindre tät och stiger, kall luft är tätare och sjunker, vilket skapar tryckskillnader.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "landbris och sjöbris"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "densitet-och-lufttryck-ytlig",
+          "påstående": "Densitet och lufttryck kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Densitet och lufttryck ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Fasövergångar och tryck",
+      "definition": "Ämnens tillstånd (fast, flytande, gas) och övergångar mellan dessa (kokpunkt, smältpunkt) är beroende av både temperatur och omgivande tryck.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "kokpunkt vid högt/lågt tryck"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "fasövergångar-och-tryck-ytlig",
+          "påstående": "Fasövergångar och tryck kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Fasövergångar och tryck ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Växthuseffekten (naturlig och förstärkt)",
+      "definition": "Gaser i atmosfären fångar in infraröd strålning; den naturliga effekten gör jorden beboelig, medan den förstärkta effekten leder till uppvärmning.",
+      "level_ceiling": "A",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": true,
+      "society_contexts": [
+        "koldioxid och livsmöjligheter"
+      ],
+      "everyday_contexts": [
+        "koldioxid och livsmöjligheter"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "växthuseffekten-(naturlig-och-förstärkt)-ytlig",
+          "påstående": "Växthuseffekten (naturlig och förstärkt) kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Växthuseffekten (naturlig och förstärkt) ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Klimatförändringar och kretslopp",
+      "definition": "Ökad växthuseffekt påverkar vattenkretsloppet, havens pH-värde (koldioxidupptag) och globala vädermönster.",
+      "level_ceiling": "A",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": true,
+      "society_contexts": [
+        "havens förmåga att lagra CO2"
+      ],
+      "everyday_contexts": [
+        "havens förmåga att lagra CO2"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "klimatförändringar-och-kretslopp-ytlig",
+          "påstående": "Klimatförändringar och kretslopp kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Klimatförändringar och kretslopp ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Väder och klimat",
+      "definition": "Åtskillnad mellan kortvariga atmosfäriska fenomen (väder) och långsiktiga statistiska medelvärden (klimat).",
+      "level_ceiling": "A",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": true,
+      "society_contexts": [
+        "väderprognoser vs klimatdata"
+      ],
+      "everyday_contexts": [
+        "väderprognoser vs klimatdata"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "väder-och-klimat-ytlig",
+          "påstående": "Väder och klimat kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Väder och klimat ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Värmekapacitet",
+      "definition": "Egenskap hos material som beskriver hur mycket energi som krävs för att höja temperaturen; påverkar hur snabbt land och hav reagerar på solvärme.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "land vs havs uppvärmning"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "värmekapacitet-ytlig",
+          "påstående": "Värmekapacitet kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Värmekapacitet ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Infraröd strålning",
+      "definition": "Värmestrålning som absorberas av växthusgaser och svarta ytor, vilket leder till uppvärmning.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "solsken och värmelampor"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "infraröd-strålning-ytlig",
+          "påstående": "Infraröd strålning kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Infraröd strålning ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Havsströmmar (t.ex. Golfströmmen)",
+      "definition": "Varmvattenströmmar transporterar värme från ekvatorn mot polerna och påverkar regionalt klimat avsevärt.",
+      "level_ceiling": "A",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": true,
+      "society_contexts": [
+        "klimatet i norra Europa"
+      ],
+      "everyday_contexts": [
+        "klimatet i norra Europa"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "havsströmmar-(t.ex.-golfströmmen)-ytlig",
+          "påstående": "Havsströmmar (t.ex. Golfströmmen) kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Havsströmmar (t.ex. Golfströmmen) ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Aggregationstillstånd",
+      "definition": "De fysiska formerna ett ämne kan anta beroende på partikelavstånd och rörelseenergi.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "is, vatten och ånga"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "aggregationstillstånd-ytlig",
+          "påstående": "Aggregationstillstånd kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Aggregationstillstånd ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Förnybara energikällor",
+      "definition": "Energikällor som inte tar slut och ofta har lägre klimatpåverkan än fossila bränslen.",
+      "level_ceiling": "A",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": true,
+      "society_contexts": [
+        "solceller och vindkraft"
+      ],
+      "everyday_contexts": [
+        "solceller och vindkraft"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "förnybara-energikällor-ytlig",
+          "påstående": "Förnybara energikällor kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Förnybara energikällor ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Temperaturskalor (Celsius/Kelvin)",
+      "definition": "System för att mäta temperatur, där Kelvin är den absoluta skalan med nollpunkt vid stillastående partiklar.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "vetenskaplig temperaturmätning"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "temperaturskalor-(celsius/kelvin)-ytlig",
+          "påstående": "Temperaturskalor (Celsius/Kelvin) kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Temperaturskalor (Celsius/Kelvin) ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Corioliseffekten",
+      "definition": "Jordens rotation som påverkar vindarnas och havsströmmarnas riktning.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "globala vindmönster"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "corioliseffekten-ytlig",
+          "påstående": "Corioliseffekten kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Corioliseffekten ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    }
+  ],
+  "enriched_existing": []
+}

@@ -1,0 +1,7 @@
+[
+  {"begrepp": "Algoritm", "area": "tek-styrning-reglering", "file": "algoritm.svg"},
+  {"begrepp": "Programmering", "area": "tek-styrning-reglering", "file": "programmering.svg"},
+  {"begrepp": "Variabel och loop", "area": "tek-styrning-reglering", "file": "variabel_loop.svg"},
+  {"begrepp": "Skiss och ritning", "area": "tek-konstruktion-stabilitet", "file": "skiss_ritning.svg"},
+  {"begrepp": "Teknikutvecklingsprocessen", "area": "tek-teknikhistoria", "file": "teknikutvecklingsprocessen.svg"}
+]

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<rect width="800" height="500" fill="white"/>
+<text x="400" y="35" font-family="Arial,sans-serif" font-size="22" fill="#1e40af" text-anchor="middle" font-weight="bold">Skiss och ritning</text>
+<text x="130" y="160" font-family="Arial,sans-serif" font-size="11" fill="#1f2937" text-anchor="middle">Framifrån</text>
+<text x="370" y="160" font-family="Arial,sans-serif" font-size="11" fill="#1f2937" text-anchor="middle">Från sidan</text>
+<text x="600" y="160" font-family="Arial,sans-serif" font-size="11" fill="#1f2937" text-anchor="middle">Uppifrån</text>
+<rect x="80" y="180" width="100" height="130" fill="#dbeafe" stroke="#2563eb" stroke-width="2" rx="3"/>
+<circle cx="130" cy="245" r="20" fill="white" stroke="#2563eb" stroke-width="2"/>
+<rect x="320" y="180" width="40" height="130" fill="#dcfce7" stroke="#16a34a" stroke-width="2" rx="3"/>
+<rect x="550" y="180" width="100" height="40" fill="#fef3c7" stroke="#f59e0b" stroke-width="2" rx="3"/>
+<circle cx="600" cy="200" r="20" fill="white" stroke="#f59e0b" stroke-width="2"/>
+<line x1="80" y1="330" x2="180" y2="330" stroke="#dc2626" stroke-width="1"/>
+<text x="130" y="348" font-family="Arial,sans-serif" font-size="10" fill="#dc2626" text-anchor="middle">100 mm</text>
+<text x="400" y="380" font-family="Arial,sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">Teknisk ritning: exakta mått, tre vyer</text>
+<text x="400" y="405" font-family="Arial,sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">Skiss: fri hand, snabb idé-kommunikation</text>
+
+</svg>

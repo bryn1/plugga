@@ -1,0 +1,499 @@
+{
+ "_meta": {
+  "bead": "sk2-cq1",
+  "source_subject": "fysik",
+  "target_area": "tek-energiomvandling",
+  "selection": "gate_status=passed fysik energy/work/power/efficiency/heat-systems/machines questions, classified for teknik energi-teknik relevance by vm153 Qwen3.6-35B (strict rubric: include energy-conversion-in-technical-solutions / energy systems / electrical power+efficiency / work-power-machines; exclude pure phase-change/molecular heat physics, weather/climate, geology, optics, acoustics)",
+  "count": 122
+ },
+ "items": [
+  {
+   "ext_id": "regen-el-magnet-0010",
+   "formaga": "begrepp"
+  },
+  {
+   "ext_id": "regen-el-magnet-0013",
+   "formaga": "begrepp"
+  },
+  {
+   "ext_id": "regen-el-magnet-0014",
+   "formaga": "begrepp"
+  },
+  {
+   "ext_id": "regen-el-magnet-0022",
+   "formaga": "begrepp"
+  },
+  {
+   "ext_id": "regen-el-magnet-0026",
+   "formaga": "begrepp"
+  },
+  {
+   "ext_id": "regen-el-magnet-0027",
+   "formaga": "begrepp"
+  },
+  {
+   "ext_id": "regen-el-magnet-0060",
+   "formaga": "begrepp"
+  },
+  {
+   "ext_id": "regen-el-magnet-0062",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-el-magnet-0066",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-el-magnet-0067",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-el-magnet-0079",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-el-magnet-0090",
+   "formaga": "begrepp"
+  },
+  {
+   "ext_id": "regen-el-magnet-0097",
+   "formaga": "konsekvens"
+  },
+  {
+   "ext_id": "regen-el-magnet-0098",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-el-magnet-0103",
+   "formaga": "begrepp"
+  },
+  {
+   "ext_id": "regen-el-magnet-0113",
+   "formaga": "konsekvens"
+  },
+  {
+   "ext_id": "regen-el-magnet-0114",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-el-magnet-0123",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-el-magnet-0124",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-el-magnet-0125",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-el-magnet-0129",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-el-magnet-0131",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-el-magnet-0133",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-el-magnet-0137",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-el-magnet-0145",
+   "formaga": "begrepp"
+  },
+  {
+   "ext_id": "regen-el-magnet-0147",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-el-magnet-0152",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-el-magnet-0154",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-el-magnet-0174",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-el-magnet-0175",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-el-magnet-0182",
+   "formaga": "konsekvens"
+  },
+  {
+   "ext_id": "regen-grundfysik-0004",
+   "formaga": "begrepp"
+  },
+  {
+   "ext_id": "regen-grundfysik-0094",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-grundfysik-0107",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-grundfysik-0111",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-mekanik-0004",
+   "formaga": "begrepp"
+  },
+  {
+   "ext_id": "regen-mekanik-0005",
+   "formaga": "begrepp"
+  },
+  {
+   "ext_id": "regen-mekanik-0033",
+   "formaga": "begrepp"
+  },
+  {
+   "ext_id": "regen-mekanik-0070",
+   "formaga": "konsekvens"
+  },
+  {
+   "ext_id": "regen-mekanik-0072",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-mekanik-0074",
+   "formaga": "begrepp"
+  },
+  {
+   "ext_id": "regen-mekanik-0085",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-mekanik-0091",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-mekanik-0125",
+   "formaga": "konsekvens"
+  },
+  {
+   "ext_id": "regen-mekanik-0129",
+   "formaga": "begrepp"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0001",
+   "formaga": "begrepp"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0004",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0006",
+   "formaga": "begrepp"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0007",
+   "formaga": "begrepp"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0008",
+   "formaga": "begrepp"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0009",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0013",
+   "formaga": "begrepp"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0019",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0023",
+   "formaga": "begrepp"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0024",
+   "formaga": "begrepp"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0029",
+   "formaga": "begrepp"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0030",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0032",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0038",
+   "formaga": "begrepp"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0042",
+   "formaga": "begrepp"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0045",
+   "formaga": "begrepp"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0046",
+   "formaga": "begrepp"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0053",
+   "formaga": "begrepp"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0054",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0055",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0057",
+   "formaga": "begrepp"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0058",
+   "formaga": "begrepp"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0063",
+   "formaga": "begrepp"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0064",
+   "formaga": "begrepp"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0066",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0067",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0069",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0070",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0071",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0072",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0074",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0075",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0077",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0079",
+   "formaga": "konsekvens"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0080",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0081",
+   "formaga": "konsekvens"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0086",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0089",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0092",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0094",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0095",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0097",
+   "formaga": "begrepp"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0100",
+   "formaga": "konsekvens"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0101",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0102",
+   "formaga": "konsekvens"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0103",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0104",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0105",
+   "formaga": "konsekvens"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0106",
+   "formaga": "konsekvens"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0107",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0110",
+   "formaga": "konsekvens"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0112",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0113",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0114",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0117",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0119",
+   "formaga": "begrepp"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0120",
+   "formaga": "konsekvens"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0121",
+   "formaga": "begrepp"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0122",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0124",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0127",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0137",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0138",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0145",
+   "formaga": "konsekvens"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0147",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0148",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0151",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0152",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0164",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0166",
+   "formaga": "konsekvens"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0168",
+   "formaga": "konsekvens"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0171",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0177",
+   "formaga": "begrepp"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0178",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0182",
+   "formaga": "konsekvens"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0185",
+   "formaga": "system"
+  },
+  {
+   "ext_id": "regen-varme-klimat-0192",
+   "formaga": "system"
+  }
+ ]
+}

@@ -1,0 +1,266 @@
+[
+  {
+    "term": "Friktion",
+    "definition": "En motverkande kraft som uppstår vid kontakt mellan rörliga ytor.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "bromsning, halt underlag, isbana"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "friktion-ytlig",
+        "påstående": "Friktion kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Friktion ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  },
+  {
+    "term": "Acceleration",
+    "definition": "Förändring av hastighet över tid, kan vara ökning eller minskning (retardation).",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "bil som ökar/förs sakta fart, cyklist"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "acceleration-ytlig",
+        "påstående": "Acceleration kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Acceleration ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  },
+  {
+    "term": "Tröghet",
+    "definition": "Egenskapen hos ett föremål att motstå förändring i sitt rörelsetillstånd.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "nyckelord: Newtons 1:a lag, föremål i vila/rörelse"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "tröghet-ytlig",
+        "påstående": "Tröghet kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Tröghet ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  },
+  {
+    "term": "Moment",
+    "definition": "Rotationskraft beräknad som kraft multiplicerat med avståndet till vridpunkten.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "hävarm, gungbräda, skiftnyckel"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "moment-ytlig",
+        "påstående": "Moment kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Moment ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  },
+  {
+    "term": "Balanserade krafter",
+    "definition": "Nättoeffekten av alla krafter är noll, föremålet ändrar inte rörelsetillstånd.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "jämviktsläge, stillastående föremål"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "balanserade-krafter-ytlig",
+        "påstående": "Balanserade krafter kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Balanserade krafter ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  },
+  {
+    "term": "Hävarm",
+    "definition": "Avståndet från vridpunkten till där kraften verkar, nyckel till mekanisk fördel.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "längd på arm, gungbräda"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "hävarm-ytlig",
+        "påstående": "Hävarm kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Hävarm ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  },
+  {
+    "term": "Newtons lagar",
+    "definition": "Tre grundläggande principer som beskriver sambandet mellan kraft, massa och rörelse.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "tröghetslagen, F=ma, verkan/motverkan"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "newtons-lagar-ytlig",
+        "påstående": "Newtons lagar kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Newtons lagar ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  },
+  {
+    "term": "Enhet",
+    "definition": "Standardiserad måttenhet som krävs för korrekta fysikaliska beräkningar.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "Pa, N, kg/m³, m/s²"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "enhet-ytlig",
+        "påstående": "Enhet kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Enhet ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  }
+]

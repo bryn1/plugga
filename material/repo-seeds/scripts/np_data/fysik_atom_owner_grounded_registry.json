@@ -1,0 +1,730 @@
+{
+  "_meta": {
+    "subject": "fysik",
+    "phase": "Phase-3 owner-grounded registry",
+    "area_hint": "Atom- och kärnfysik",
+    "owner_begrepp_seen": 14,
+    "matched_existing": 3,
+    "new_owner_rows": 11,
+    "owner_contexts": [
+      "väteatomens modell",
+      "tärningssimulering av sönderfall",
+      "röntgenbilder och blyskydd",
+      "gasurladdningsrör och färger",
+      "kol-14-datering av fornlämningar",
+      "kärnkraftverkets kedjereaktion",
+      "solen som fusionsreaktor",
+      "medicinsk cancerbehandling",
+      "uran-238 sönderfallskedja",
+      "spektroskopi för ämnesanalys"
+    ],
+    "note": "NEW rows (source_anchor.owner_grounded) get seeded; enriched existing-term copies are NOT re-seeded (ON CONFLICT DO NOTHING protects the live NP row) — kept here for transparency."
+  },
+  "new_rows": [
+    {
+      "term": "Atomens uppbyggnad",
+      "definition": "Atomen består av en central kärna med protoner och neutroner, omgiven av elektroner i skal. Kärnan innehåller nästan all massa, medan elektronerna bestämmer atomens storlek och kemi.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "Bohr-modellen, väteatomens enkelhet"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "atomens-uppbyggnad-ytlig",
+          "påstående": "Atomens uppbyggnad kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Atomens uppbyggnad ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Isotoper",
+      "definition": "Varianter av samma grundämne som har lika många protoner men olika antal neutroner, vilket ger olika masstal men liknande kemiska egenskaper.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "Väte (protium, deuterium, tritium)"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "isotoper-ytlig",
+          "påstående": "Isotoper kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Isotoper ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Radioaktivt sönderfall",
+      "definition": "En spontan process där en instabil atomkärna omvandlas till en stabilare kärna genom att utsända partiklar eller energi.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "Slumpmässighet, exponentiell nedgång"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "radioaktivt-sönderfall-ytlig",
+          "påstående": "Radioaktivt sönderfall kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Radioaktivt sönderfall ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Alfa-, beta- och gammastrålning",
+      "definition": "Tre typer av joniserande strålning från sönderfall. Alfa är tunga partiklar (låg genomträngning), beta är elektroner/positroner, gamma är högenergetisk elektromagnetisk strålning (hög genomträngning).",
+      "level_ceiling": "A",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": true,
+      "society_contexts": [
+        "Genomträngningsförmåga, skyddsmaterial"
+      ],
+      "everyday_contexts": [
+        "Genomträngningsförmåga, skyddsmaterial"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "alfa-,-beta--och-gammastrålning-ytlig",
+          "påstående": "Alfa-, beta- och gammastrålning kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Alfa-, beta- och gammastrålning ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Kärnklyvning (Fission)",
+      "definition": "Processen där en tung atomkärna klyvs i två lättare kärnor, vilket frigör enorm energi och neutroner som kan utlösa en kedjereaktion.",
+      "level_ceiling": "A",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": true,
+      "society_contexts": [
+        "Kärnkraftverk, uranklyvning"
+      ],
+      "everyday_contexts": [
+        "Kärnkraftverk, uranklyvning"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "kärnklyvning-(fission)-ytlig",
+          "påstående": "Kärnklyvning (Fission) kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Kärnklyvning (Fission) ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Kärnfusion",
+      "definition": "Processen där två lätta atomkärnor slås samman till en tyngre kärna, vilket frigör ännu mer energi per massa än fission.",
+      "level_ceiling": "A",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": true,
+      "society_contexts": [
+        "Solen, framtida energiproduktion"
+      ],
+      "everyday_contexts": [
+        "Solen, framtida energiproduktion"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "kärnfusion-ytlig",
+          "påstående": "Kärnfusion kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Kärnfusion ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Stark kärnkraft",
+      "definition": "Den fundamentala kraft som håller samman protoner och neutroner i atomkärnan trots den elektriska repulsionen mellan protonerna.",
+      "level_ceiling": "A",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": true,
+      "society_contexts": [
+        "Kärnans stabilitet"
+      ],
+      "everyday_contexts": [
+        "Kärnans stabilitet"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "stark-kärnkraft-ytlig",
+          "påstående": "Stark kärnkraft kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Stark kärnkraft ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Spektrum och ljusemission",
+      "definition": "När elektroner hoppar mellan energinivåer i atomen utsätts eller absorberas fotoner med specifika våglängder, vilket skär ett unikt spektrum för varje ämne.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "Gasurladdningsrör, analys av stjärnor"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "spektrum-och-ljusemission-ytlig",
+          "påstående": "Spektrum och ljusemission kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Spektrum och ljusemission ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Strålskydd",
+      "definition": "Åtgärder för att minimera exponering för joniserande strålning, baserat på strålningens typ och genomträngningsförmåga (t.ex. bly för gamma).",
+      "level_ceiling": "A",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": true,
+      "society_contexts": [
+        "Röntgenpersonal, skyddsrockar"
+      ],
+      "everyday_contexts": [
+        "Röntgenpersonal, skyddsrockar"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "strålskydd-ytlig",
+          "påstående": "Strålskydd kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Strålskydd ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Becquerel och Geigermätare",
+      "definition": "Becquerel är enheten för aktivitet (sönderfall per sekund). Geigermätaren är den instrument som detekterar och räknar dessa ioniserande händelser.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "Mätning av radioaktivitet"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "becquerel-och-geigermätare-ytlig",
+          "påstående": "Becquerel och Geigermätare kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Becquerel och Geigermätare ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Kärnkraftens samhällspåverkan",
+      "definition": "Avvägningen mellan kärnkraftens låga utsläpp av växthusgaser och höga energiproduktion å ena sidan, och riskerna med avfallshantering samt olycksfall å andra sidan.",
+      "level_ceiling": "A",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": true,
+      "society_contexts": [
+        "Fördelar och nackdelar, avfallsförvaring"
+      ],
+      "everyday_contexts": [
+        "Fördelar och nackdelar, avfallsförvaring"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "kärnkraftens-samhällspåverkan-ytlig",
+          "påstående": "Kärnkraftens samhällspåverkan kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Kärnkraftens samhällspåverkan ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    }
+  ],
+  "enriched_existing": [
+    {
+      "term": "Joniserande strålning",
+      "definition": "Strålning med tillräcklig energi för att slå loss elektroner från atomer och bilda joner. Exempel är alfa-, beta- och gammastrålning samt röntgenstrålning; dessa kan skada eller döda celler i kroppen.",
+      "level_ceiling": "A",
+      "is_measurable": true,
+      "measured_with": [
+        "Geiger-Müller-rör (GM-rör)",
+        "dosimeter",
+        "scintillationsdetektor"
+      ],
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": true,
+      "society_contexts": [
+        "strålsäkerhet vid medicinsk röntgen och strålterapi",
+        "kärnkraftsolyckor och strålskydd (t.ex. Tjernobyl, Fukushima)",
+        "radon i inomhusmiljö som hälsorisk",
+        "hantering av radioaktivt avfall"
+      ],
+      "everyday_contexts": [
+        "Medicinsk behandling, solbränna",
+        "blyförkläde vid tandläkarens röntgenundersökning",
+        "varningssymbol för radioaktivitet på sjukhus och laboratorier",
+        "radonmätning i bostäder",
+        "strålbehandling av cancertumörer"
+      ],
+      "diagram_types": [
+        "genomträngningsdiagram (alfa/beta/gamma vs material)",
+        "tabell över strålningstyper och egenskaper"
+      ],
+      "misconceptions": [
+        {
+          "id": "joniserande-vs-all-stralning",
+          "påstående": "All strålning, även synligt ljus och radiovågor, är joniserande och farlig.",
+          "varför_fel": "Synligt ljus och radiovågor har för låg fotonenergi för att jonisera atomer. Joniserande strålning kräver hög energi, som hos röntgen, gamma, alfa och beta.",
+          "rätt": "Bara strålning med tillräckligt hög energi (kort våglängd eller hög partikelenergi) kan jonisera atomer; radiovågor och synligt ljus är icke-joniserande."
+        },
+        {
+          "id": "stralning-smittar",
+          "påstående": "En person som utsatts för joniserande strålning blir själv radioaktiv och farlig för andra.",
+          "varför_fel": "Att utsättas för strålning gör normalt inte kroppen radioaktiv. Kontaminering med radioaktivt material är ett separat problem.",
+          "rätt": "Joniserande strålning kan skada celler men gör inte personen radioaktiv; det är radioaktiva partiklar på eller i kroppen som kan spridas vidare."
+        },
+        {
+          "id": "bly-enda-skyddet",
+          "påstående": "Bara bly kan stoppa joniserande strålning.",
+          "varför_fel": "Alfastrålning stoppas av ett papper eller några centimeter luft; betastrålning av några millimeter aluminium. Bly behövs främst för gammastrålning och röntgen.",
+          "rätt": "Olika strålningstyper kräver olika skärmning: alfa stoppas av papper, beta av aluminium, och gamma/röntgen av bly eller tjockt betong."
+        },
+        {
+          "id": "jonisering-bara-farlig",
+          "påstående": "Joniserande strålning används bara i skadliga sammanhang och har inga nyttiga tillämpningar.",
+          "varför_fel": "Joniserande strålning används medicinskt för diagnostik (röntgen, PET) och behandling (strålterapi mot cancer) samt inom industri och forskning.",
+          "rätt": "Joniserande strålning har viktiga medicinska och industriella tillämpningar; risken beror på dos och exponeringstid."
+        }
+      ],
+      "relation_edges": [
+        {
+          "mål": "Radioaktivitet",
+          "rel": "part_of",
+          "tillåter": [
+            "förklara",
+            "jämföra",
+            "ge exempel på"
+          ],
+          "not": "Radioaktivt sönderfall är en källa till joniserande strålning (alfa, beta, gamma)"
+        },
+        {
+          "mål": "Atomkärnan",
+          "rel": "causes",
+          "tillåter": [
+            "förklara",
+            "hur beror på"
+          ],
+          "not": "Joniserande strålning uppstår vid förändringar i atomkärnan eller vid energirika fotoner som växelverkar med elektronskal"
+        },
+        {
+          "mål": "Strålningsskydd",
+          "rel": "contrasts_with",
+          "tillåter": [
+            "värdera",
+            "jämföra",
+            "motivera val av"
+          ],
+          "not": "Val av skärmning beror på strålningstyp och energi — kopplar joniserande strålning till praktiska skyddsåtgärder"
+        }
+      ],
+      "prerequisite_terms": [
+        "Atom",
+        "Elektron",
+        "Atomkärnan",
+        "Radioaktivitet",
+        "Elektromagnetisk strålning"
+      ],
+      "source_anchor": {
+        "ugglansno_topics": [
+          "atom-och-karnfysik",
+          "radioaktivitet",
+          "joniserande-stralning",
+          "stralningsskydd"
+        ],
+        "np_source_temas": [
+          "Atom- och kärnfysik",
+          "Strålning och strålskydd"
+        ],
+        "ugglansno_chunk_ids": [],
+        "np_question_ids": [],
+        "note": "chunk_ids/np_ids resolved at gate time",
+        "owner_context_added": "Medicinsk behandling, solbränna"
+      }
+    },
+    {
+      "term": "Halveringstid",
+      "definition": "Halveringstiden är den tid det tar för hälften av atomkärnorna i ett radioaktivt prov att sönderfalla. Efter varje halveringstid halveras antalet kvarvarande radioaktiva kärnor och därmed även aktiviteten.",
+      "level_ceiling": "A",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": true,
+      "society_contexts": [
+        "Kärnavfallsförvaring: isotoper med lång halveringstid kräver säker lagring i tusentals år",
+        "Strålsäkerhet vid kärnkraftsolyckor: beräkning av hur länge ett område är farligt kontaminerat",
+        "Medicinsk diagnostik och behandling: kortlivade isotoper (t.ex. Tc-99m) väljs för att minimera stråldos",
+        "Datering av arkeologiska fynd med kol-14 (radiokoldatering)"
+      ],
+      "everyday_contexts": [
+        "Tärningssimulering, dateringsmetoder",
+        "Kol-14-datering av gamla träföremål eller ben i arkeologi",
+        "Radioaktivt jod efter kärnkraftsolycka – myndigheterna informerar om hur länge man ska stanna inomhus",
+        "Medicinsk isotopundersökning där läkaren väljer ett ämne som snabbt försvinner ur kroppen",
+        "Diskussion om hur länge kärnavfall från ett kärnkraftverk måste förvaras säkert"
+      ],
+      "diagram_types": [
+        "aktivitet-tid-graf (exponentiell avklingningskurva)",
+        "stapeldiagram över kvarvarande andel per halveringstid"
+      ],
+      "misconceptions": [
+        {
+          "id": "halveringstid-noll-efter-tva",
+          "påstående": "Efter två halveringstider har all radioaktivitet försvunnit.",
+          "varför_fel": "Varje halveringstid halverar det som finns kvar, men det når aldrig exakt noll. Efter två halveringstider återstår 25 % av ursprungsaktiviteten.",
+          "rätt": "Efter n halveringstider återstår (1/2)^n av ursprungsaktiviteten; den avtar asymptotiskt mot noll."
+        },
+        {
+          "id": "halveringstid-fast-antal-atomer",
+          "påstående": "Halveringstiden anger hur lång tid det tar tills exakt hälften av atomerna i ett prov har sönderfallat, oavsett hur stort provet är.",
+          "varför_fel": "Påståendet är i princip korrekt men elever tror ofta att det är ett fast antal atomer som sönderfaller per halveringstid, inte en fast andel. Det är alltid hälften av de kvarvarande kärnorna, inte hälften av originalmängden, som sönderfaller under nästa halveringstid.",
+          "rätt": "Under varje halveringstid sönderfaller hälften av de vid det tillfället kvarvarande radioaktiva kärnorna, inte hälften av ursprungsmängden."
+        },
+        {
+          "id": "halveringstid-paverkas-av-kemisk-form",
+          "påstående": "Man kan förkorta halveringstiden genom att blanda det radioaktiva ämnet med andra kemikalier eller värma upp det.",
+          "varför_fel": "Halveringstiden beror enbart på atomkärnans egenskaper och påverkas inte av kemiska bindningar, temperatur eller tryck.",
+          "rätt": "Halveringstiden är en konstant egenskap hos varje radioaktiv isotop och kan inte förändras med kemiska eller fysikaliska metoder."
+        },
+        {
+          "id": "halveringstid-samma-for-alla",
+          "påstående": "Alla radioaktiva ämnen har ungefär samma halveringstid.",
+          "varför_fel": "Halveringstider varierar enormt: från bråkdelar av en sekund (t.ex. vissa syntetiska isotoper) till miljarder år (t.ex. uran-238, ~4,5 miljarder år).",
+          "rätt": "Halveringstiden är isotopspecifik och spänner över ett extremt brett intervall, från under en sekund till miljarder år."
+        }
+      ],
+      "relation_edges": [
+        {
+          "mål": "Radioaktivitet",
+          "rel": "quantified_by",
+          "tillåter": [
+            "hur beror på",
+            "jämföra",
+            "vad händer om"
+          ],
+          "not": "Halveringstiden beskriver hur snabbt aktiviteten hos ett radioaktivt ämne minskar."
+        },
+        {
+          "mål": "Aktivitet",
+          "rel": "causes",
+          "tillåter": [
+            "beräkna",
+            "hur beror på",
+            "jämföra"
+          ],
+          "not": "Efter varje halveringstid halveras aktiviteten (antal sönderfall per sekund)."
+        },
+        {
+          "mål": "Joniserande strålning",
+          "rel": "depends_on",
+          "tillåter": [
+            "jämföra",
+            "värdera",
+            "vad händer om"
+          ],
+          "not": "Mängden joniserande strålning från ett prov minskar i takt med att halveringstiden fortskrider."
+        }
+      ],
+      "prerequisite_terms": [
+        "Radioaktivitet",
+        "Atomkärna",
+        "Isotop",
+        "Sönderfall",
+        "Aktivitet"
+      ],
+      "source_anchor": {
+        "ugglansno_topics": [
+          "atom-och-karnfysik",
+          "radioaktivitet",
+          "halveringstid"
+        ],
+        "np_source_temas": [
+          "Atom- och kärnfysik",
+          "Radioaktivitet och strålning"
+        ],
+        "ugglansno_chunk_ids": [],
+        "np_question_ids": [],
+        "note": "chunk_ids/np_ids resolved at gate time",
+        "owner_context_added": "Tärningssimulering, dateringsmetoder"
+      }
+    },
+    {
+      "term": "Kol-14-metoden",
+      "definition": "En radiometrisk dateringsmetod som utnyttjar att kol-14 (¹⁴C), ett radioaktivt kolisotop, sönderfaller med känd halveringstid (~5 730 år). Genom att mäta kvarvarande andel ¹⁴C i organiskt material kan man beräkna hur länge sedan organismen dog.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": true,
+      "society_contexts": [
+        "arkeologi och kulturarv – datering av fornfynd och historiska föremål",
+        "klimatforskning – datering av organiskt material i iskärnor och sediment",
+        "rättsmedicin – åldersbestämning av biologiska prover"
+      ],
+      "everyday_contexts": [
+        "Bestämma ålder på organiskt material",
+        "datering av ett gammalt ben funnet i skogen",
+        "bestämning av åldern på en mumie i ett museum",
+        "datering av träkol från en forntida eldstad vid en utgrävning",
+        "åldersbestämning av en gammal träbåt"
+      ],
+      "diagram_types": [
+        "sönderfallskurva (aktivitet vs tid)",
+        "halveringstidsdiagram"
+      ],
+      "misconceptions": [
+        {
+          "id": "kol14-allt-material",
+          "påstående": "Kol-14-metoden kan användas för att datera alla typer av föremål, även stenar och metaller.",
+          "varför_fel": "Metoden fungerar bara på organiskt material (saker som en gång levt), eftersom levande organismer ständigt tar upp kol från omgivningen. Stenar och metaller innehåller inte kol-14 på samma sätt.",
+          "rätt": "Kol-14-metoden är begränsad till organiskt material, t.ex. ben, trä, kol och textilier."
+        },
+        {
+          "id": "kol14-obegransad-tid",
+          "påstående": "Man kan använda kol-14-metoden för att datera hur gamla föremål som helst, även miljoner år gamla.",
+          "varför_fel": "Efter cirka 50 000–60 000 år är så lite ¹⁴C kvar att mängden inte längre kan mätas tillförlitligt. Metoden är alltså begränsad till ungefär de senaste 50 000 åren.",
+          "rätt": "Kol-14-metoden är tillförlitlig upp till ungefär 50 000 år; för äldre material används andra radiometriska metoder."
+        },
+        {
+          "id": "kol14-konstant-upptagning",
+          "påstående": "Kol-14-halten i atmosfären har alltid varit exakt densamma, så metoden är helt exakt.",
+          "varför_fel": "Halten ¹⁴C i atmosfären varierar något över tid på grund av kosmisk strålning och mänsklig aktivitet (t.ex. kärnvapenprov och fossila bränslen), vilket innebär att dateringarna måste kalibreras mot referenskurvor.",
+          "rätt": "Kol-14-metoden kräver kalibrering mot kända referensdata för att ge korrekta åldrar."
+        }
+      ],
+      "relation_edges": [
+        {
+          "mål": "Halveringstid",
+          "rel": "depends_on",
+          "tillåter": [
+            "förklara",
+            "hur beror på",
+            "jämföra"
+          ],
+          "not": "Dateringen bygger direkt på ¹⁴C:s halveringstid på ~5 730 år"
+        },
+        {
+          "mål": "Radioaktivt sönderfall",
+          "rel": "part_of",
+          "tillåter": [
+            "förklara",
+            "beskriva processen"
+          ],
+          "not": "Kol-14-metoden är en tillämpning av radioaktivt sönderfall"
+        },
+        {
+          "mål": "Isotop",
+          "rel": "quantified_by",
+          "tillåter": [
+            "identifiera",
+            "jämföra",
+            "förklara"
+          ],
+          "not": "¹⁴C är en radioaktiv isotop av grundämnet kol"
+        }
+      ],
+      "prerequisite_terms": [
+        "Radioaktivt sönderfall",
+        "Halveringstid",
+        "Isotop",
+        "Atomkärna"
+      ],
+      "source_anchor": {
+        "ugglansno_topics": [
+          "atom-och-karnfysik",
+          "radioaktivitet",
+          "halveringstid"
+        ],
+        "np_source_temas": [
+          "Atom- och kärnfysik",
+          "Radioaktivitet och strålning"
+        ],
+        "ugglansno_chunk_ids": [],
+        "np_question_ids": [],
+        "note": "chunk_ids/np_ids resolved at gate time",
+        "owner_context_added": "Bestämma ålder på organiskt material"
+      }
+    }
+  ]
+}

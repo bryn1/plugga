@@ -1,0 +1,309 @@
+[
+  {
+    "term": "Vibration",
+    "definition": "Den grundläggande rörelsen hos ett föremål som skapar ljud genom att knuffa till omgivande partiklar.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "gitarrsträng, trumma, dörrklocka"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "vibration-ytlig",
+        "påstående": "Vibration kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Vibration ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  },
+  {
+    "term": "Medium",
+    "definition": "Det material (fast, flytande eller gas) som krävs för att ljudvågor ska kunna färdas; ljud sprids inte i vakuum.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "rymden, vakuumpump, stål"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "medium-ytlig",
+        "påstående": "Medium kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Medium ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  },
+  {
+    "term": "Ljudhastighet",
+    "definition": "Hur snabbt ljudet färdas, vilket varierar kraftigt beroende på vilket medium det rör sig i.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "340 m/s i luft, ekolodning, blixt och muller"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "ljudhastighet-ytlig",
+        "påstående": "Ljudhastighet kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Ljudhastighet ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  },
+  {
+    "term": "Hörselomfång",
+    "definition": "Det frekvensintervall (20–20 000 Hz) som den mänskliga örat kan uppfatta.",
+    "level_ceiling": "A",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": true,
+    "society_contexts": [
+      "människans hörsel, jämförelse med djur"
+    ],
+    "everyday_contexts": [
+      "människans hörsel, jämförelse med djur"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "hörselomfång-ytlig",
+        "påstående": "Hörselomfång kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Hörselomfång ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  },
+  {
+    "term": "Ljudnivå (dB)",
+    "definition": "Ett mått på ljudets styrka eller intensitet, mätt på en logaritmisk skala.",
+    "level_ceiling": "A",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": true,
+    "society_contexts": [
+      "hörselskador, smärtgräns, buller"
+    ],
+    "everyday_contexts": [
+      "hörselskador, smärtgräns, buller"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "ljudnivå-(db)-ytlig",
+        "påstående": "Ljudnivå (dB) kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Ljudnivå (dB) ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  },
+  {
+    "term": "Egenfrekvens",
+    "definition": "Den naturliga svängningsfrekvens som ett specifikt föremål har.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "motorvarvtal, kaross, stämgaffel"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "egenfrekvens-ytlig",
+        "påstående": "Egenfrekvens kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Egenfrekvens ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  },
+  {
+    "term": "Ekolokalisering",
+    "definition": "Metoden att bestämma avstånd och position genom att mäta tiden det tar för ett ljud att reflekteras tillbaka.",
+    "level_ceiling": "A",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": true,
+    "society_contexts": [
+      "sonar, bergvägg, delfiner"
+    ],
+    "everyday_contexts": [
+      "sonar, bergvägg, delfiner"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "ekolokalisering-ytlig",
+        "påstående": "Ekolokalisering kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Ekolokalisering ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  },
+  {
+    "term": "Ljusets hastighet",
+    "definition": "En extremt hög hastighet som gör att ljus når oss nästan omedelbart jämfört med ljud.",
+    "level_ceiling": "A",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": true,
+    "society_contexts": [
+      "fyrverkeri, åska, rymden"
+    ],
+    "everyday_contexts": [
+      "fyrverkeri, åska, rymden"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "ljusets-hastighet-ytlig",
+        "påstående": "Ljusets hastighet kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Ljusets hastighet ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  },
+  {
+    "term": "Hörselriktning",
+    "definition": "Förmågan att lokalisera varifrån ett ljud kommer baserat på tidsskillnader mellan öronen.",
+    "level_ceiling": "A",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": true,
+    "society_contexts": [
+      "två öron, hjärnans bearbetning"
+    ],
+    "everyday_contexts": [
+      "två öron, hjärnans bearbetning"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "hörselriktning-ytlig",
+        "påstående": "Hörselriktning kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Hörselriktning ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  }
+]

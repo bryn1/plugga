@@ -1,0 +1,377 @@
+[
+  {
+    "term": "Atomens uppbyggnad",
+    "definition": "Atomen består av en central kärna med protoner och neutroner, omgiven av elektroner i skal. Kärnan innehåller nästan all massa, medan elektronerna bestämmer atomens storlek och kemi.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "Bohr-modellen, väteatomens enkelhet"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "atomens-uppbyggnad-ytlig",
+        "påstående": "Atomens uppbyggnad kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Atomens uppbyggnad ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  },
+  {
+    "term": "Isotoper",
+    "definition": "Varianter av samma grundämne som har lika många protoner men olika antal neutroner, vilket ger olika masstal men liknande kemiska egenskaper.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "Väte (protium, deuterium, tritium)"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "isotoper-ytlig",
+        "påstående": "Isotoper kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Isotoper ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  },
+  {
+    "term": "Radioaktivt sönderfall",
+    "definition": "En spontan process där en instabil atomkärna omvandlas till en stabilare kärna genom att utsända partiklar eller energi.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "Slumpmässighet, exponentiell nedgång"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "radioaktivt-sönderfall-ytlig",
+        "påstående": "Radioaktivt sönderfall kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Radioaktivt sönderfall ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  },
+  {
+    "term": "Alfa-, beta- och gammastrålning",
+    "definition": "Tre typer av joniserande strålning från sönderfall. Alfa är tunga partiklar (låg genomträngning), beta är elektroner/positroner, gamma är högenergetisk elektromagnetisk strålning (hög genomträngning).",
+    "level_ceiling": "A",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": true,
+    "society_contexts": [
+      "Genomträngningsförmåga, skyddsmaterial"
+    ],
+    "everyday_contexts": [
+      "Genomträngningsförmåga, skyddsmaterial"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "alfa-,-beta--och-gammastrålning-ytlig",
+        "påstående": "Alfa-, beta- och gammastrålning kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Alfa-, beta- och gammastrålning ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  },
+  {
+    "term": "Kärnklyvning (Fission)",
+    "definition": "Processen där en tung atomkärna klyvs i två lättare kärnor, vilket frigör enorm energi och neutroner som kan utlösa en kedjereaktion.",
+    "level_ceiling": "A",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": true,
+    "society_contexts": [
+      "Kärnkraftverk, uranklyvning"
+    ],
+    "everyday_contexts": [
+      "Kärnkraftverk, uranklyvning"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "kärnklyvning-(fission)-ytlig",
+        "påstående": "Kärnklyvning (Fission) kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Kärnklyvning (Fission) ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  },
+  {
+    "term": "Kärnfusion",
+    "definition": "Processen där två lätta atomkärnor slås samman till en tyngre kärna, vilket frigör ännu mer energi per massa än fission.",
+    "level_ceiling": "A",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": true,
+    "society_contexts": [
+      "Solen, framtida energiproduktion"
+    ],
+    "everyday_contexts": [
+      "Solen, framtida energiproduktion"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "kärnfusion-ytlig",
+        "påstående": "Kärnfusion kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Kärnfusion ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  },
+  {
+    "term": "Stark kärnkraft",
+    "definition": "Den fundamentala kraft som håller samman protoner och neutroner i atomkärnan trots den elektriska repulsionen mellan protonerna.",
+    "level_ceiling": "A",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": true,
+    "society_contexts": [
+      "Kärnans stabilitet"
+    ],
+    "everyday_contexts": [
+      "Kärnans stabilitet"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "stark-kärnkraft-ytlig",
+        "påstående": "Stark kärnkraft kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Stark kärnkraft ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  },
+  {
+    "term": "Spektrum och ljusemission",
+    "definition": "När elektroner hoppar mellan energinivåer i atomen utsätts eller absorberas fotoner med specifika våglängder, vilket skär ett unikt spektrum för varje ämne.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "Gasurladdningsrör, analys av stjärnor"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "spektrum-och-ljusemission-ytlig",
+        "påstående": "Spektrum och ljusemission kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Spektrum och ljusemission ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  },
+  {
+    "term": "Strålskydd",
+    "definition": "Åtgärder för att minimera exponering för joniserande strålning, baserat på strålningens typ och genomträngningsförmåga (t.ex. bly för gamma).",
+    "level_ceiling": "A",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": true,
+    "society_contexts": [
+      "Röntgenpersonal, skyddsrockar"
+    ],
+    "everyday_contexts": [
+      "Röntgenpersonal, skyddsrockar"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "strålskydd-ytlig",
+        "påstående": "Strålskydd kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Strålskydd ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  },
+  {
+    "term": "Becquerel och Geigermätare",
+    "definition": "Becquerel är enheten för aktivitet (sönderfall per sekund). Geigermätaren är den instrument som detekterar och räknar dessa ioniserande händelser.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "Mätning av radioaktivitet"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "becquerel-och-geigermätare-ytlig",
+        "påstående": "Becquerel och Geigermätare kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Becquerel och Geigermätare ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  },
+  {
+    "term": "Kärnkraftens samhällspåverkan",
+    "definition": "Avvägningen mellan kärnkraftens låga utsläpp av växthusgaser och höga energiproduktion å ena sidan, och riskerna med avfallshantering samt olycksfall å andra sidan.",
+    "level_ceiling": "A",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": true,
+    "society_contexts": [
+      "Fördelar och nackdelar, avfallsförvaring"
+    ],
+    "everyday_contexts": [
+      "Fördelar och nackdelar, avfallsförvaring"
+    ],
+    "diagram_types": null,
+    "misconceptions": [
+      {
+        "id": "kärnkraftens-samhällspåverkan-ytlig",
+        "påstående": "Kärnkraftens samhällspåverkan kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+        "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+        "rätt": "Kärnkraftens samhällspåverkan ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+      }
+    ],
+    "relation_edges": [],
+    "prerequisite_terms": [],
+    "source_anchor": {
+      "owner_grounded": true,
+      "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+    }
+  }
+]

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<rect width="800" height="500" fill="white"/>
+<text x="400" y="35" font-family="Arial,sans-serif" font-size="22" fill="#1e40af" text-anchor="middle" font-weight="bold">Hårdhet och elasticitet</text>
+<text x="220" y="90" font-family="Arial,sans-serif" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">Hårt material</text>
+<rect x="160" y="110" width="120" height="80" fill="#fef2f2" stroke="#dc2626" stroke-width="2" rx="3"/>
+<text x="220" y="155" font-family="Arial,sans-serif" font-size="10" fill="#dc2626" text-anchor="middle">Diamant/stål</text>
+<text x="220" y="210" font-family="Arial,sans-serif" font-size="10" fill="#6b7280" text-anchor="middle">Repas inte lätt</text>
+<text x="220" y="230" font-family="Arial,sans-serif" font-size="10" fill="#6b7280" text-anchor="middle">Men kan spricka</text>
+<text x="550" y="90" font-family="Arial,sans-serif" font-size="14" fill="#16a34a" text-anchor="middle" font-weight="bold">Elastiskt material</text>
+<path d="M 490 110 Q 520 130 550 110 Q 580 130 610 110 L 610 190 Q 580 170 550 190 Q 520 170 490 190 Z" stroke="#16a34a" stroke-width="2" fill="#dcfce7"/>
+<text x="550" y="155" font-family="Arial,sans-serif" font-size="10" fill="#16a34a" text-anchor="middle">Gummi</text>
+<text x="550" y="210" font-family="Arial,sans-serif" font-size="10" fill="#6b7280" text-anchor="middle">Böjs och återgår</text>
+<text x="550" y="230" font-family="Arial,sans-serif" font-size="10" fill="#6b7280" text-anchor="middle">till sin form</text>
+<text x="400" y="310" font-family="Arial,sans-serif" font-size="12" fill="#1f2937" text-anchor="middle">Hårdhet: motstår repning och intryckning</text>
+<text x="400" y="340" font-family="Arial,sans-serif" font-size="12" fill="#1f2937" text-anchor="middle">Elasticitet: återgår till originalform efter belastning</text>
+<text x="400" y="370" font-family="Arial,sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">Plasticitet: behåller ny form (lera, metall vid hög temp)</text>
+
+</svg>

@@ -1,0 +1,902 @@
+{
+  "_meta": {
+    "subject": "fysik",
+    "phase": "Phase-3 owner-grounded registry",
+    "area_hint": "Universum och astronomi",
+    "owner_begrepp_seen": 16,
+    "matched_existing": 5,
+    "new_owner_rows": 11,
+    "owner_contexts": [
+      "historisk världsbildsbyte",
+      "stjärnors födelse och död",
+      "jordbrukets koppling till himlen",
+      "teknologins roll i upptäckter",
+      "massans betydelse för fysikaliska processer",
+      "avståndsmätning i rymden",
+      "konsekvenser av nedslag",
+      "grundämnenas ursprung"
+    ],
+    "note": "NEW rows (source_anchor.owner_grounded) get seeded; enriched existing-term copies are NOT re-seeded (ON CONFLICT DO NOTHING protects the live NP row) — kept here for transparency."
+  },
+  "new_rows": [
+    {
+      "term": "Heliocentrisk världsbild",
+      "definition": "Modellen där solen är centrum och planeterna kretsar runt den, föreslagen av Copernicus.",
+      "level_ceiling": "A",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": true,
+      "society_contexts": [
+        "Copernicus och vetenskaplig revolution"
+      ],
+      "everyday_contexts": [
+        "Copernicus och vetenskaplig revolution"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "heliocentrisk-världsbild-ytlig",
+          "påstående": "Heliocentrisk världsbild kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Heliocentrisk världsbild ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Geocentrisk världsbild",
+      "definition": "Den historiska uppfattningen att jorden är universums stillastående centrum, kopplad till Ptolemaios.",
+      "level_ceiling": "A",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": true,
+      "society_contexts": [
+        "Ptolemaios och historisk världsbild"
+      ],
+      "everyday_contexts": [
+        "Ptolemaios och historisk världsbild"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "geocentrisk-världsbild-ytlig",
+          "påstående": "Geocentrisk världsbild kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Geocentrisk världsbild ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Stjärnors livscykel",
+      "definition": "Processen där stjärnor bildas av gasmoln, lever genom fusion och dör som vita dvärgar, neutronstjärnor eller svarta hål beroende på massa.",
+      "level_ceiling": "A",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": true,
+      "society_contexts": [
+        "massans betydelse för slutstadium"
+      ],
+      "everyday_contexts": [
+        "massans betydelse för slutstadium"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "stjärnors-livscykel-ytlig",
+          "påstående": "Stjärnors livscykel kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Stjärnors livscykel ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Fusion",
+      "definition": "Kärnreaktionen i stjärnor där lättare atomer (väte) smälter samman till tyngre (helium) och frigör energi.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "energiproduktion i solen"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "fusion-ytlig",
+          "påstående": "Fusion kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Fusion ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Gravitation",
+      "definition": "Den kraft som håller ihop solsystem, galaxer och styr himlakroppars rörelser.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "banrörelser och hållkrafter"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "gravitation-ytlig",
+          "påstående": "Gravitation kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Gravitation ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Solsystemets uppbyggnad",
+      "definition": "Strukturen med solen i centrum, de åtta planeterna (inre stenplaneter och yttre gasjättar) samt mindre himlakroppar.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "ordning från solen och planetkategorier"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "solsystemets-uppbyggnad-ytlig",
+          "påstående": "Solsystemets uppbyggnad kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Solsystemets uppbyggnad ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Asteroid och meteorit",
+      "definition": "Stenblock i rymden; asteroider kretsar runt solen, meteoriter är rester som når jordytan efter passage genom atmosfären.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "nedslag och dinosauriernas utdöende"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "asteroid-och-meteorit-ytlig",
+          "påstående": "Asteroid och meteorit kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Asteroid och meteorit ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Teleskop och rymdsonder",
+      "definition": "Hjälpmedel för att studera rymden, där teleskop samlar ljus från avstånd och sonder undersöker platser lokalt.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "teknologins påverkan på kunskap"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "teleskop-och-rymdsonder-ytlig",
+          "påstående": "Teleskop och rymdsonder kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Teleskop och rymdsonder ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Forntidens astronomi",
+      "definition": "Användningen av himlakroppar för att följa årstider, jordbruk och religion, samt kopplingen till byggnadsverk som pyramider.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "pyramiderna och jordbrukets kalender"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "forntidens-astronomi-ytlig",
+          "påstående": "Forntidens astronomi kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Forntidens astronomi ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Ljusår",
+      "definition": "En avståndsangivelse i rymden, definierad som hur långt ljuset färdas på ett år.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "mätning av kosmiska avstånd"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "ljusår-ytlig",
+          "påstående": "Ljusår kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Ljusår ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Keplers lagar",
+      "definition": "Upptäckten att planeterna rör sig i ellipser runt solen, vilket korrigerade den tidigare cirkulära banmodellen.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "Kepler och ellipsformade banor"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "keplers-lagar-ytlig",
+          "påstående": "Keplers lagar kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Keplers lagar ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    }
+  ],
+  "enriched_existing": [
+    {
+      "term": "Big Bang",
+      "definition": "Big Bang är den vetenskapliga teorin om att universum uppstod för ca 13,8 miljarder år sedan ur ett extremt hett och tätt tillstånd och sedan expanderade. Belägg inkluderar den kosmiska bakgrundsstrålningen och galaxernas rödförskjutning.",
+      "level_ceiling": "A",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": true,
+      "society_contexts": [
+        "Naturvetenskapens roll i samhällsdebatten om universums ursprung och religion",
+        "Rymdforskning och teleskopprojekt (t.ex. James Webb) finansierade av stater och internationella organisationer",
+        "Hur vetenskapliga modeller revideras när nya observationer tillkommer"
+      ],
+      "everyday_contexts": [
+        "universums ålder och expansion",
+        "Popcorn som plötsligt expanderar i mikrovågsugnen som en enkel analogi",
+        "En ballong som blåses upp – prickar på ballongen rör sig bort från varandra, likt galaxer",
+        "Nyhetsrapportering om James Webb-teleskopets bilder av tidiga galaxer",
+        "Diskussioner om universums ålder i populärvetenskapliga program"
+      ],
+      "diagram_types": [
+        "tidslinje för universums historia",
+        "expansionsdiagram (ballong-modell)",
+        "rödförskjutningsgraf"
+      ],
+      "misconceptions": [
+        {
+          "id": "big-bang-explosion-i-rymden",
+          "påstående": "Big Bang var en explosion som skedde på en specifik plats i ett redan existerande rum.",
+          "varför_fel": "Big Bang var inte en explosion i rymden utan en expansion av rymden själv. Det fanns ingen 'utanför' – rum, tid, materia och energi uppstod alla i samma händelse.",
+          "rätt": "Big Bang innebär att hela rumtiden expanderade från ett extremt tätt tillstånd; det skedde inte på en plats i ett befintligt universum."
+        },
+        {
+          "id": "big-bang-bevisad-sanning",
+          "påstående": "Big Bang är bara en gissning eftersom ingen var där och såg det.",
+          "varför_fel": "Big Bang är en vetenskaplig teori med starka observationella belägg: kosmisk bakgrundsstrålning, galaxernas rödförskjutning och den observerade fördelningen av lätta grundämnen stödjer alla modellen.",
+          "rätt": "Big Bang är den bäst underbyggda modellen för universums ursprung, stödd av flera oberoende observationer."
+        },
+        {
+          "id": "big-bang-galaxer-ror-sig-genom-rymden",
+          "påstående": "Galaxerna rör sig bort från varandra genom rymden, som om de kastades ut från en central punkt.",
+          "varför_fel": "Det är inte galaxerna som rör sig genom rymden utan rymden själv som expanderar. Det finns ingen central punkt som galaxerna flyr ifrån.",
+          "rätt": "Expansionen innebär att avståndet mellan galaxer ökar för att rymden sträcks ut, inte för att galaxerna har en rörelse mot en gemensam riktning."
+        },
+        {
+          "id": "big-bang-forklarar-inte-vad-som-kom-fore",
+          "påstående": "Big Bang-teorin förklarar vad som fanns innan Big Bang.",
+          "varför_fel": "Teorin beskriver vad som hände från och med Big Bang och framåt. Begreppet 'före' Big Bang saknar mening inom nuvarande fysik eftersom tiden själv uppstod i händelsen.",
+          "rätt": "Big Bang-teorin säger inget om ett 'före' – tid och rum uppstod i samma händelse och frågan är utanför teorins räckvidd."
+        }
+      ],
+      "relation_edges": [
+        {
+          "mål": "Rödförskjutning",
+          "rel": "causes",
+          "tillåter": [
+            "värdera belägg",
+            "dra slutsatser",
+            "jämföra modeller"
+          ],
+          "not": "Galaxernas rödförskjutning är ett av de viktigaste observationella beläggen för Big Bang och universums expansion"
+        },
+        {
+          "mål": "Universums expansion",
+          "rel": "part_of",
+          "tillåter": [
+            "generalisera",
+            "hur beror på",
+            "värdera belägg"
+          ],
+          "not": "Big Bang är startpunkten för den pågående expansionen av universum"
+        },
+        {
+          "mål": "Kosmisk bakgrundsstrålning",
+          "rel": "causes",
+          "tillåter": [
+            "värdera belägg",
+            "dra slutsatser",
+            "jämföra"
+          ],
+          "not": "Bakgrundsstrålningen är ett fossilt eko av Big Bang och ett centralt bevis för teorin"
+        }
+      ],
+      "prerequisite_terms": [
+        "Universum",
+        "Galax",
+        "Ljusår",
+        "Rödförskjutning",
+        "Strålning"
+      ],
+      "source_anchor": {
+        "ugglansno_topics": [
+          "universum",
+          "big-bang",
+          "universums-historia",
+          "astronomi"
+        ],
+        "np_source_temas": [
+          "Universum och rymden",
+          "Universums ursprung och utveckling"
+        ],
+        "ugglansno_chunk_ids": [],
+        "np_question_ids": [],
+        "note": "chunk_ids/np_ids resolved at gate time",
+        "owner_context_added": "universums ålder och expansion"
+      }
+    },
+    {
+      "term": "Galax",
+      "definition": "En galax är en jättestor samling av miljarder stjärnor, gas och stoft som hålls samman av gravitation. Vår galax heter Vintergatan och är en spiralgalax; universum innehåller uppskattningsvis över 100 miljarder galaxer.",
+      "level_ceiling": "A",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "Vintergatan och struktur i universum",
+        "Vintergatan syns som ett mjölkvitt band på en mörk stjärnklar natt långt från stadslampor",
+        "Sockerkornen som virvlar runt i teet liknar stjärnor i en liten galax",
+        "Bilder från rymdteleskopet James Webb visar tusentals galaxer i ett litet område av himlen",
+        "Andromedagalaxen är synlig för blotta ögat som en suddig fläck på höstkvällen"
+      ],
+      "diagram_types": [
+        "skalskiss över universum",
+        "strukturdiagram (galax–stjärna–solsystem)"
+      ],
+      "misconceptions": [
+        {
+          "id": "galax-vs-solsystem",
+          "påstående": "En galax och ett solsystem är ungefär samma sak.",
+          "varför_fel": "Ett solsystem består av en stjärna och dess planeter; en galax innehåller miljarder stjärnor, var och en potentiellt med egna solsystem, samt gas och stoft.",
+          "rätt": "En galax är en enorm samling av miljarder stjärnor och solsystem; ett solsystem är en liten del av en galax."
+        },
+        {
+          "id": "vintergatan-hela-universum",
+          "påstående": "Vintergatan är hela universum.",
+          "varför_fel": "Vintergatan är bara vår galax; universum innehåller uppskattningsvis över 100 miljarder galaxer utöver Vintergatan.",
+          "rätt": "Vintergatan är en av oräkneliga galaxer i universum."
+        },
+        {
+          "id": "galax-statisk",
+          "påstående": "Galaxer ligger stilla i universum.",
+          "varför_fel": "Universum expanderar, vilket innebär att galaxer rör sig bort från varandra; dessutom roterar stjärnorna inuti en galax runt dess centrum.",
+          "rätt": "Galaxer rör sig bort från varandra på grund av universums expansion, och stjärnorna i en galax kretsar runt galaxens centrum."
+        }
+      ],
+      "relation_edges": [
+        {
+          "mål": "Universum",
+          "rel": "part_of",
+          "tillåter": [
+            "jämföra",
+            "beskriva struktur",
+            "resonera om skala"
+          ],
+          "not": "Galaxer är byggstenar i universums storskaliga struktur"
+        },
+        {
+          "mål": "Gravitation",
+          "rel": "depends_on",
+          "tillåter": [
+            "förklara",
+            "resonera om orsak",
+            "vad händer om"
+          ],
+          "not": "Gravitationen håller samman stjärnorna i en galax"
+        },
+        {
+          "mål": "Stjärna",
+          "rel": "part_of",
+          "tillåter": [
+            "jämföra",
+            "beskriva struktur",
+            "resonera om skala"
+          ],
+          "not": "En galax består av miljarder stjärnor"
+        }
+      ],
+      "prerequisite_terms": [
+        "Stjärna",
+        "Solsystem",
+        "Gravitation",
+        "Universum"
+      ],
+      "source_anchor": {
+        "ugglansno_topics": [
+          "universum",
+          "astronomi",
+          "vintergatan",
+          "galaxer"
+        ],
+        "np_source_temas": [
+          "Universum och rymden",
+          "Astronomi"
+        ],
+        "ugglansno_chunk_ids": [],
+        "np_question_ids": [],
+        "note": "chunk_ids/np_ids resolved at gate time",
+        "owner_context_added": "Vintergatan och struktur i universum"
+      }
+    },
+    {
+      "term": "Komet",
+      "definition": "En komet är ett litet himlakropp bestående av is, stoft och gas som kretsar kring solen i en långsträckt elliptisk bana. När kometen närmar sig solen avdunstar isen och bildar en lysande koma och svans av gas och stoft som alltid pekar bort från solen.",
+      "level_ceiling": "A",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "Halleys komet och kometsvansar",
+        "En snöboll som kastas och lämnar ett spår av snöflingor liknar en liten komet",
+        "Historiska observationer av Halleys komet som återkommer ungefär vart 75–76 år",
+        "Nyhetsrapportering när en komet passerar nära solen och blir synlig med blotta ögat",
+        "Rymdsondar som Rosetta som landade på komet 67P/Churyumov–Gerasimenko"
+      ],
+      "diagram_types": [
+        "bandiagram (elliptisk omloppsbana)",
+        "pildiagram (svansens riktning bort från solen)"
+      ],
+      "misconceptions": [
+        {
+          "id": "svansen-pekar-bakåt",
+          "påstående": "Kometens svans pekar alltid bakåt i rörelseriktningen, som ett spår efter kometen.",
+          "varför_fel": "Svansen formas av solvindens tryck och strålningstryck som driver bort material från solen, oavsett kometens rörelseriktning. När kometen rör sig bort från solen pekar svansen alltså framåt i rörelseriktningen.",
+          "rätt": "Kometens svans pekar alltid bort från solen, inte bakåt längs banan."
+        },
+        {
+          "id": "komet-vs-asteroid",
+          "påstående": "Kometer och asteroider är samma sak — båda är bara stenar i rymden.",
+          "varför_fel": "Kometer består huvudsakligen av is, stoft och frusna gaser och bildar en synlig koma och svans nära solen. Asteroider är steniga eller metalliska kroppar utan is och bildar ingen svans.",
+          "rätt": "Kometer är isrika och bildar svans nära solen; asteroider är steniga och saknar svans."
+        },
+        {
+          "id": "komet-engangsfenomen",
+          "påstående": "En komet passerar solen bara en gång och försvinner sedan för alltid.",
+          "varför_fel": "De flesta kometer kretsar i slutna elliptiska banor och återkommer periodiskt, som Halleys komet. Endast hyperboliska kometer lämnar solsystemet permanent.",
+          "rätt": "Periodiska kometer kretsar i elliptiska banor och återkommer regelbundet till solsystemet."
+        }
+      ],
+      "relation_edges": [
+        {
+          "mål": "Solsystemet",
+          "rel": "part_of",
+          "tillåter": [
+            "jämföra",
+            "placera in",
+            "beskriva"
+          ],
+          "not": "Kometer är en av solsystemets beståndsdelar vid sidan av planeter och asteroider"
+        },
+        {
+          "mål": "Elliptisk bana",
+          "rel": "depends_on",
+          "tillåter": [
+            "jämföra",
+            "resonera om",
+            "hur beror på"
+          ],
+          "not": "Kometens omloppstid och närmaste avstånd till solen bestäms av banans form"
+        },
+        {
+          "mål": "Asteroid",
+          "rel": "contrasts_with",
+          "tillåter": [
+            "jämföra",
+            "skilja på",
+            "värdera"
+          ],
+          "not": "Båda är småkroppar i solsystemet men skiljer sig i sammansättning och utseende"
+        }
+      ],
+      "prerequisite_terms": [
+        "Solsystemet",
+        "Omloppsbana",
+        "Solen"
+      ],
+      "source_anchor": {
+        "ugglansno_topics": [
+          "universum",
+          "solsystemet",
+          "kometer-och-asteroider"
+        ],
+        "np_source_temas": [
+          "Universum och rymden",
+          "Solsystemet"
+        ],
+        "ugglansno_chunk_ids": [],
+        "np_question_ids": [],
+        "note": "chunk_ids/np_ids resolved at gate time",
+        "owner_context_added": "Halleys komet och kometsvansar"
+      }
+    },
+    {
+      "term": "Supernova",
+      "definition": "En supernova uppstår när en mycket massiv stjärna förbrukat sitt kärnbränsle och kollapsar under sin egen gravitation, varpå den exploderar i en enorm ljusblixt som tillfälligt kan överglänsa hela sin galax. Det utslungade materialet berikar rymden med tunga grundämnen och kan ge upphov till neutronstjärnor eller svarta hål.",
+      "level_ceiling": "A",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "skapande av nya solsystem och grundämnen",
+        "Astronomibilder från NASA/ESA som visar lysande gasnebulöser – rester efter supernovor",
+        "Nyhetsartikel om att astronomer observerat en supernova i en avlägsen galax",
+        "Planetarium-show som förklarar hur grundämnen som järn och guld bildades i supernovor",
+        "Läraren visar tidslapsfilm av en supernova som lyser upp sin galax under några dagar"
+      ],
+      "diagram_types": [
+        "ljuskurva (ljusstyrka–tid-graf)",
+        "stjärnans livscykel-diagram"
+      ],
+      "misconceptions": [
+        {
+          "id": "supernova-alla-stjarnor",
+          "påstående": "Alla stjärnor slutar som supernovor.",
+          "varför_fel": "Endast mycket massiva stjärnor (grovt sett mer än ca 8 solmassor) exploderar som supernovor. Solen och liknande stjärnor sväller till röda jättar och slutar som vita dvärgar utan explosion.",
+          "rätt": "Supernovor är slutet för de mest massiva stjärnorna; mindre stjärnor som solen avslutar sin bana som vita dvärgar."
+        },
+        {
+          "id": "supernova-solen-snart",
+          "påstående": "Solen kan bli en supernova och hota livet på jorden.",
+          "varför_fel": "Solen är för liten i massa för att explodera som supernova. Den kommer om ca 5 miljarder år att expandera till en röd jätte och sedan krympa till en vit dvärg.",
+          "rätt": "Solens massa är otillräcklig för en supernovaexplosion; den genomgår en annan, lugnare åldringsprocess."
+        },
+        {
+          "id": "supernova-omedelbar-explosion",
+          "påstående": "En supernova är en ögonblicklig händelse som varar bara en sekund.",
+          "varför_fel": "Själva kollapsen sker på sekunder, men ljusutsändningen (ljuskurvan) kan vara synlig i veckor till månader. Rester av supernovor, som nebulöser, syns i tusentals år.",
+          "rätt": "Kärnkollapsen är snabb, men supernovans ljusblixt och utspridning av material pågår under veckor–månader, och resterna finns kvar i tusentals år."
+        }
+      ],
+      "relation_edges": [
+        {
+          "mål": "Stjärnors livscykel",
+          "rel": "part_of",
+          "tillåter": [
+            "jämföra",
+            "förklara",
+            "vad händer om"
+          ],
+          "not": "Supernova är slutfasen för massiva stjärnor i livscykeln"
+        },
+        {
+          "mål": "Grundämnen",
+          "rel": "causes",
+          "tillåter": [
+            "förklara",
+            "resonera om",
+            "värdera belägg"
+          ],
+          "not": "Supernovor sprider och bildar tunga grundämnen som sedan ingår i nya stjärnor och planeter"
+        },
+        {
+          "mål": "Svart hål",
+          "rel": "causes",
+          "tillåter": [
+            "jämföra",
+            "förklara",
+            "vad händer om"
+          ],
+          "not": "De mest massiva supernovornas kollaps kan resultera i ett svart hål"
+        }
+      ],
+      "prerequisite_terms": [
+        "Stjärnors livscykel",
+        "Kärnfusion",
+        "Gravitation",
+        "Galax"
+      ],
+      "source_anchor": {
+        "ugglansno_topics": [
+          "universum",
+          "stjarnors-livscykel",
+          "astronomi"
+        ],
+        "np_source_temas": [
+          "Universum och rymden",
+          "Stjärnor och deras utveckling"
+        ],
+        "ugglansno_chunk_ids": [],
+        "np_question_ids": [],
+        "note": "chunk_ids/np_ids resolved at gate time",
+        "owner_context_added": "skapande av nya solsystem och grundämnen"
+      }
+    },
+    {
+      "term": "Dvärgplanet",
+      "definition": "En dvärgplanet är en himlakropp som kretsar kring solen, har tillräcklig massa för att vara ungefär sfärisk, men har inte rensat sin omloppsbana från andra objekt. Pluto, Eris och Ceres är exempel.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "Plutos omklassificering",
+        "Pluto omklassificerades från planet till dvärgplanet 2006, vilket väckte stor debatt",
+        "Skalmodell i klassrummet: pingisboll bredvid en fotboll illustrerar storleksskillnaden mot en planet",
+        "Rymdsondan New Horizons besökte Pluto 2015 och skickade bilder till Jorden",
+        "Asteroidbältet innehåller dvärgplaneten Ceres, som också är den största asteroiden"
+      ],
+      "diagram_types": [
+        "solsystemsschema",
+        "skalmodell av solsystemet"
+      ],
+      "misconceptions": [
+        {
+          "id": "pluto-fortfarande-planet",
+          "påstående": "Pluto är fortfarande en planet eftersom det alltid har räknats som en.",
+          "varför_fel": "IAU (Internationella astronomiska unionen) omdefinierade begreppet planet 2006. Pluto uppfyller inte kriteriet att ha rensat sin omloppsbana och klassificeras därför som dvärgplanet.",
+          "rätt": "Pluto är en dvärgplanet enligt den vetenskapliga definitionen som antogs 2006."
+        },
+        {
+          "id": "dvargplanet-ar-mane",
+          "påstående": "En dvärgplanet är en liten måne som kretsar kring en planet.",
+          "varför_fel": "En dvärgplanet kretsar kring solen, inte kring en planet. Månar kretsar kring planeter eller dvärgplaneter.",
+          "rätt": "Dvärgplaneter kretsar i en egen omloppsbana kring solen, precis som vanliga planeter."
+        },
+        {
+          "id": "dvargplanet-inte-rund",
+          "påstående": "Dvärgplaneter är oregelbundet formade, som asteroider.",
+          "varför_fel": "Ett av kriterierna för att klassas som dvärgplanet är just att kroppen har tillräcklig massa för att gravitationen ska forma den till en ungefärlig sfär.",
+          "rätt": "Dvärgplaneter är ungefär sfäriska tack vare sin egen gravitation, till skillnad från de flesta asteroider."
+        }
+      ],
+      "relation_edges": [
+        {
+          "mål": "Planet",
+          "rel": "contrasts_with",
+          "tillåter": [
+            "jämföra",
+            "klassificera",
+            "vad skiljer"
+          ],
+          "not": "Dvärgplaneten uppfyller inte kriteriet om rensat omloppsbaneutrymme som planeter gör"
+        },
+        {
+          "mål": "Solsystemet",
+          "rel": "part_of",
+          "tillåter": [
+            "placera in",
+            "beskriva",
+            "jämföra"
+          ],
+          "not": "Dvärgplaneter ingår i solsystemet och finns bl.a. i Kuiperbältet"
+        },
+        {
+          "mål": "Asteroid",
+          "rel": "contrasts_with",
+          "tillåter": [
+            "jämföra",
+            "klassificera",
+            "vad skiljer"
+          ],
+          "not": "Asteroider är oregelbundna och saknar tillräcklig massa för sfärisk form; dvärgplaneter är sfäriska"
+        }
+      ],
+      "prerequisite_terms": [
+        "Planet",
+        "Solsystemet",
+        "Omloppsbana",
+        "Gravitation"
+      ],
+      "source_anchor": {
+        "ugglansno_topics": [
+          "universum",
+          "solsystemet",
+          "planeter-och-dvargplaneter"
+        ],
+        "np_source_temas": [
+          "Universum och rymden",
+          "Solsystemet"
+        ],
+        "ugglansno_chunk_ids": [],
+        "np_question_ids": [],
+        "note": "chunk_ids/np_ids resolved at gate time",
+        "owner_context_added": "Plutos omklassificering"
+      }
+    }
+  ]
+}

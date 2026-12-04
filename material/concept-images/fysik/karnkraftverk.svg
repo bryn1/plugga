@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<rect width="800" height="500" fill="white"/>
+<text x="400" y="35" font-family="Arial,sans-serif" font-size="22" fill="#1e40af" text-anchor="middle" font-weight="bold">Kärnkraftverk</text>
+<rect x="100" y="180" width="120" height="80" fill="white" stroke="#dc2626" stroke-width="2" rx="2"/>
+<text x="160" y="225" font-family="Arial,sans-serif" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="bold">Reaktor</text>
+<rect x="280" y="180" width="120" height="80" fill="white" stroke="#f59e0b" stroke-width="2" rx="2"/>
+<text x="340" y="225" font-family="Arial,sans-serif" font-size="12" fill="#f59e0b" text-anchor="middle" font-weight="bold">Turbin</text>
+<rect x="440" y="180" width="120" height="80" fill="white" stroke="#16a34a" stroke-width="2" rx="2"/>
+<text x="500" y="225" font-family="Arial,sans-serif" font-size="12" fill="#16a34a" text-anchor="middle" font-weight="bold">Generator</text>
+<rect x="600" y="180" width="120" height="80" fill="white" stroke="#2563eb" stroke-width="2" rx="2"/>
+<text x="660" y="225" font-family="Arial,sans-serif" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">Elnät</text>
+<line x1="225" y1="220" x2="245.0" y2="220.0" stroke="#1f2937" stroke-width="2.5"/>
+<polygon points="255,220 245.0,224.0 245.0,216.0" fill="#1f2937"/>
+<line x1="405" y1="220" x2="425.0" y2="220.0" stroke="#1f2937" stroke-width="2.5"/>
+<polygon points="435,220 425.0,224.0 425.0,216.0" fill="#1f2937"/>
+<line x1="565" y1="220" x2="585.0" y2="220.0" stroke="#1f2937" stroke-width="2.5"/>
+<polygon points="595,220 585.0,224.0 585.0,216.0" fill="#1f2937"/>
+<text x="160" y="280" font-family="Arial,sans-serif" font-size="10" fill="#6b7280" text-anchor="middle">Kärnklyvning</text>
+<text x="160" y="295" font-family="Arial,sans-serif" font-size="10" fill="#6b7280" text-anchor="middle">→ värme</text>
+<text x="340" y="280" font-family="Arial,sans-serif" font-size="10" fill="#6b7280" text-anchor="middle">Ånga driver</text>
+<text x="340" y="295" font-family="Arial,sans-serif" font-size="10" fill="#6b7280" text-anchor="middle">turbinen</text>
+<text x="500" y="280" font-family="Arial,sans-serif" font-size="10" fill="#6b7280" text-anchor="middle">Rotation →</text>
+<text x="500" y="295" font-family="Arial,sans-serif" font-size="10" fill="#6b7280" text-anchor="middle">elektricitet</text>
+<path d="M 650 380 Q 660 350 650 320 Q 670 310 690 320 Q 680 350 690 380 Z" stroke="#9ca3af" stroke-width="2" fill="#e5e7eb"/>
+<text x="670" y="400" font-family="Arial,sans-serif" font-size="10" fill="#6b7280" text-anchor="middle">Kylning</text>
+<text x="400" y="440" font-family="Arial,sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">Kärnkraft: CO₂-fri men ger radioaktivt avfall</text>
+
+</svg>

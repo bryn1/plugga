@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<rect width="800" height="500" fill="white"/>
+<text x="400" y="35" font-family="Arial,sans-serif" font-size="22" fill="#1e40af" text-anchor="middle" font-weight="bold">Kommunikationssystem</text>
+<rect x="80" y="190" width="120" height="70" fill="#dbeafe" stroke="#2563eb" stroke-width="2" rx="3"/>
+<text x="140" y="230" font-family="Arial,sans-serif" font-size="13" fill="#2563eb" text-anchor="middle">Sändare</text>
+<rect x="550" y="190" width="150" height="70" fill="#dcfce7" stroke="#16a34a" stroke-width="2" rx="3"/>
+<text x="625" y="230" font-family="Arial,sans-serif" font-size="13" fill="#16a34a" text-anchor="middle">Mottagare</text>
+<line x1="205" y1="210" x2="535.0" y2="210.0" stroke="#f59e0b" stroke-width="2.5"/>
+<polygon points="545,210 535.0,214.0 535.0,206.0" fill="#f59e0b"/>
+<text x="375" y="200" font-family="Arial,sans-serif" font-size="11" fill="#f59e0b" text-anchor="middle">Signal (fiber/radio/kabel)</text>
+<polyline points="230,310 235,316 240,321 245,326 250,329 255,330 260,329 265,327 270,324 275,319 280,313 285,307 290,301 295,296 300,293 305,290 310,290 315,291 320,295 325,299 330,304 335,310 340,316 345,322 350,326 355,329 360,330 365,329 370,327 375,323 380,318 385,312 390,307 395,301 400,296 405,292 410,290 415,290 420,292 425,295 430,299 435,305 440,311 445,317 450,322 455,326 460,329 465,330 470,329 475,327 480,323 485,318 490,312 495,306 500,301 505,296 510,292 515,290 520,290 525,292" stroke="#dc2626" stroke-width="2" fill="none"/>
+<text x="250" y="290" font-family="Arial,sans-serif" font-size="11" fill="#dc2626" text-anchor="middle">Analog</text>
+<polyline points="230,360 240,360 240,360 250,360 250,360 260,360 260,390 270,390 270,390 280,390 280,390 290,390 290,360 300,360 300,360 310,360 310,360 320,360 320,390 330,390 330,390 340,390 340,390 350,390 350,360 360,360 360,360 370,360 370,360 380,360 380,390 390,390 390,390 400,390 400,390 410,390 410,360 420,360 420,360 430,360 430,360 440,360 440,390 450,390 450,390 460,390 460,390 470,390 470,360 480,360 480,360 490,360 490,360 500,360 500,390 510,390 510,390 520,390 520,390 530,390" stroke="#2563eb" stroke-width="2" fill="none"/>
+<text x="250" y="410" font-family="Arial,sans-serif" font-size="11" fill="#2563eb" text-anchor="middle">Digital</text>
+<text x="400" y="450" font-family="Arial,sans-serif" font-size="12" fill="#1f2937" text-anchor="middle">Digital signal: tåligare mot störningar (1 eller 0)</text>
+
+</svg>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<rect width="800" height="500" fill="white"/>
+<text x="400" y="35" font-family="Arial,sans-serif" font-size="22" fill="#1e40af" text-anchor="middle" font-weight="bold">Periodiska systemet (de 20 första)</text>
+<rect x="60" y="70" width="36" height="36" fill="white" stroke="#2563eb" stroke-width="1.5" rx="2"/>
+<text x="78.0" y="82" font-family="Arial,sans-serif" font-size="8" fill="#6b7280" text-anchor="middle">1</text>
+<text x="78.0" y="98" font-family="Arial,sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">H</text>
+<rect x="706" y="70" width="36" height="36" fill="white" stroke="#2563eb" stroke-width="1.5" rx="2"/>
+<text x="724.0" y="82" font-family="Arial,sans-serif" font-size="8" fill="#6b7280" text-anchor="middle">2</text>
+<text x="724.0" y="98" font-family="Arial,sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">He</text>
+<rect x="60" y="110" width="36" height="36" fill="white" stroke="#2563eb" stroke-width="1.5" rx="2"/>
+<text x="78.0" y="122" font-family="Arial,sans-serif" font-size="8" fill="#6b7280" text-anchor="middle">3</text>
+<text x="78.0" y="138" font-family="Arial,sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Li</text>
+<rect x="98" y="110" width="36" height="36" fill="white" stroke="#2563eb" stroke-width="1.5" rx="2"/>
+<text x="116.0" y="122" font-family="Arial,sans-serif" font-size="8" fill="#6b7280" text-anchor="middle">4</text>
+<text x="116.0" y="138" font-family="Arial,sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Be</text>
+<rect x="516" y="110" width="36" height="36" fill="white" stroke="#2563eb" stroke-width="1.5" rx="2"/>
+<text x="534.0" y="122" font-family="Arial,sans-serif" font-size="8" fill="#6b7280" text-anchor="middle">5</text>
+<text x="534.0" y="138" font-family="Arial,sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<rect x="554" y="110" width="36" height="36" fill="white" stroke="#2563eb" stroke-width="1.5" rx="2"/>
+<text x="572.0" y="122" font-family="Arial,sans-serif" font-size="8" fill="#6b7280" text-anchor="middle">6</text>
+<text x="572.0" y="138" font-family="Arial,sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">C</text>
+<rect x="592" y="110" width="36" height="36" fill="white" stroke="#2563eb" stroke-width="1.5" rx="2"/>
+<text x="610.0" y="122" font-family="Arial,sans-serif" font-size="8" fill="#6b7280" text-anchor="middle">7</text>
+<text x="610.0" y="138" font-family="Arial,sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">N</text>
+<rect x="630" y="110" width="36" height="36" fill="white" stroke="#2563eb" stroke-width="1.5" rx="2"/>
+<text x="648.0" y="122" font-family="Arial,sans-serif" font-size="8" fill="#6b7280" text-anchor="middle">8</text>
+<text x="648.0" y="138" font-family="Arial,sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">O</text>
+<rect x="668" y="110" width="36" height="36" fill="white" stroke="#2563eb" stroke-width="1.5" rx="2"/>
+<text x="686.0" y="122" font-family="Arial,sans-serif" font-size="8" fill="#6b7280" text-anchor="middle">9</text>
+<text x="686.0" y="138" font-family="Arial,sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">F</text>
+<rect x="706" y="110" width="36" height="36" fill="white" stroke="#2563eb" stroke-width="1.5" rx="2"/>
+<text x="724.0" y="122" font-family="Arial,sans-serif" font-size="8" fill="#6b7280" text-anchor="middle">10</text>
+<text x="724.0" y="138" font-family="Arial,sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Ne</text>
+<rect x="60" y="150" width="36" height="36" fill="white" stroke="#16a34a" stroke-width="1.5" rx="2"/>
+<text x="78.0" y="162" font-family="Arial,sans-serif" font-size="8" fill="#6b7280" text-anchor="middle">11</text>
+<text x="78.0" y="178" font-family="Arial,sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Na</text>
+<rect x="98" y="150" width="36" height="36" fill="white" stroke="#16a34a" stroke-width="1.5" rx="2"/>
+<text x="116.0" y="162" font-family="Arial,sans-serif" font-size="8" fill="#6b7280" text-anchor="middle">12</text>
+<text x="116.0" y="178" font-family="Arial,sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Mg</text>
+<rect x="516" y="150" width="36" height="36" fill="white" stroke="#16a34a" stroke-width="1.5" rx="2"/>
+<text x="534.0" y="162" font-family="Arial,sans-serif" font-size="8" fill="#6b7280" text-anchor="middle">13</text>
+<text x="534.0" y="178" font-family="Arial,sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Al</text>
+<rect x="554" y="150" width="36" height="36" fill="white" stroke="#16a34a" stroke-width="1.5" rx="2"/>
+<text x="572.0" y="162" font-family="Arial,sans-serif" font-size="8" fill="#6b7280" text-anchor="middle">14</text>
+<text x="572.0" y="178" font-family="Arial,sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Si</text>
+<rect x="592" y="150" width="36" height="36" fill="white" stroke="#16a34a" stroke-width="1.5" rx="2"/>
+<text x="610.0" y="162" font-family="Arial,sans-serif" font-size="8" fill="#6b7280" text-anchor="middle">15</text>
+<text x="610.0" y="178" font-family="Arial,sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">P</text>
+<rect x="630" y="150" width="36" height="36" fill="white" stroke="#16a34a" stroke-width="1.5" rx="2"/>
+<text x="648.0" y="162" font-family="Arial,sans-serif" font-size="8" fill="#6b7280" text-anchor="middle">16</text>
+<text x="648.0" y="178" font-family="Arial,sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">S</text>
+<rect x="668" y="150" width="36" height="36" fill="white" stroke="#16a34a" stroke-width="1.5" rx="2"/>
+<text x="686.0" y="162" font-family="Arial,sans-serif" font-size="8" fill="#6b7280" text-anchor="middle">17</text>
+<text x="686.0" y="178" font-family="Arial,sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Cl</text>
+<rect x="706" y="150" width="36" height="36" fill="white" stroke="#16a34a" stroke-width="1.5" rx="2"/>
+<text x="724.0" y="162" font-family="Arial,sans-serif" font-size="8" fill="#6b7280" text-anchor="middle">18</text>
+<text x="724.0" y="178" font-family="Arial,sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Ar</text>
+<rect x="60" y="190" width="36" height="36" fill="white" stroke="#f59e0b" stroke-width="1.5" rx="2"/>
+<text x="78.0" y="202" font-family="Arial,sans-serif" font-size="8" fill="#6b7280" text-anchor="middle">19</text>
+<text x="78.0" y="218" font-family="Arial,sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">K</text>
+<rect x="98" y="190" width="36" height="36" fill="white" stroke="#f59e0b" stroke-width="1.5" rx="2"/>
+<text x="116.0" y="202" font-family="Arial,sans-serif" font-size="8" fill="#6b7280" text-anchor="middle">20</text>
+<text x="116.0" y="218" font-family="Arial,sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Ca</text>
+<text x="40" y="91.0" font-family="Arial,sans-serif" font-size="10" fill="#6b7280" text-anchor="middle">1</text>
+<text x="40" y="131.0" font-family="Arial,sans-serif" font-size="10" fill="#6b7280" text-anchor="middle">2</text>
+<text x="40" y="171.0" font-family="Arial,sans-serif" font-size="10" fill="#6b7280" text-anchor="middle">3</text>
+<text x="40" y="211.0" font-family="Arial,sans-serif" font-size="10" fill="#6b7280" text-anchor="middle">4</text>
+<text x="40" y="60" font-family="Arial,sans-serif" font-size="8" fill="#6b7280" text-anchor="middle">Per.</text>
+<text x="400" y="290" font-family="Arial,sans-serif" font-size="14" fill="#1f2937" text-anchor="middle">Grundämnen ordnas efter atomnummer</text>
+<text x="400" y="315" font-family="Arial,sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">Period = rad (antal elektronskal)</text>
+<text x="400" y="340" font-family="Arial,sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">Grupp = kolumn (antal valenselektroner)</text>
+<text x="400" y="380" font-family="Arial,sans-serif" font-size="13" fill="#1e40af" text-anchor="middle">Ämnen i samma grupp har liknande egenskaper</text>
+
+</svg>

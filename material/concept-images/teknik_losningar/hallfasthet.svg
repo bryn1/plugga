@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<rect width="800" height="500" fill="white"/>
+<text x="400" y="35" font-family="Arial,sans-serif" font-size="22" fill="#1e40af" text-anchor="middle" font-weight="bold">Hållfasthet</text>
+<line x1="150" y1="200" x2="650" y2="200" stroke="#6b7280" stroke-width="6"/>
+<polygon points="200,200 185,230 215,230" fill="#6b7280"/>
+<polygon points="600,200 585,230 615,230" fill="#6b7280"/>
+<line x1="400" y1="130" x2="400.0" y2="185.0" stroke="#dc2626" stroke-width="3"/>
+<polygon points="400,195 396.0,185.0 404.0,185.0" fill="#dc2626"/>
+<text x="400" y="120" font-family="Arial,sans-serif" font-size="13" fill="#dc2626" text-anchor="middle">Belastning (F)</text>
+<path d="M 200 250 Q 400 300 600 250" stroke="#f59e0b" stroke-width="2" stroke-dasharray="6,3" fill="none"/>
+<text x="400" y="280" font-family="Arial,sans-serif" font-size="12" fill="#f59e0b" text-anchor="middle">Böjning</text>
+<text x="400" y="350" font-family="Arial,sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Hållfasthet = förmågan att motstå belastning</text>
+<text x="200" y="395" font-family="Arial,sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">• Tryck (kompression)</text>
+<text x="600" y="395" font-family="Arial,sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">• Drag (sträckning)</text>
+<text x="200" y="420" font-family="Arial,sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">• Böjning</text>
+<text x="600" y="420" font-family="Arial,sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">• Vridning (torsion)</text>
+
+</svg>

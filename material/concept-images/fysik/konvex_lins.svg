@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<rect width="800" height="500" fill="white"/>
+<text x="400.0" y="35.0" font-family="Arial,sans-serif" font-size="22" fill="#1e40af" text-anchor="middle" font-weight="bold">Konvex lins (samlingslins)</text>
+<ellipse cx="400" cy="250" rx="12" ry="150" stroke="#2563eb" stroke-width="3" fill="#dbeafe" opacity="0.4"/>
+<line x1="400.0" y1="100.0" x2="400.0" y2="400.0" stroke="#2563eb" stroke-width="1"/>
+<line x1="30.0" y1="250.0" x2="770.0" y2="250.0" stroke="#9ca3af" stroke-width="1" stroke-dasharray="8,5"/>
+<circle cx="250.0" cy="250.0" r="5" fill="#16a34a"/>
+<text x="250.0" y="275.0" font-family="Arial,sans-serif" font-size="14" fill="#16a34a" text-anchor="middle">F</text>
+<circle cx="550.0" cy="250.0" r="5" fill="#16a34a"/>
+<text x="550.0" y="275.0" font-family="Arial,sans-serif" font-size="14" fill="#16a34a" text-anchor="middle">F'</text>
+<line x1="120.0" y1="250.0" x2="120.0" y2="130.0" stroke="#1f2937" stroke-width="3"/>
+<polygon points="120.0,130.0 114.0,142.0 126.0,142.0" fill="#1f2937"/>
+<text x="120.0" y="270.0" font-family="Arial,sans-serif" font-size="12" fill="#1f2937" text-anchor="middle">Föremål</text>
+<line x1="120.0" y1="130.0" x2="400.0" y2="130.0" stroke="#dc2626" stroke-width="2.5"/>
+<polygon points="400.0,130.0 390.0,134.0 390.0,126.0" fill="#dc2626"/>
+<line x1="400.0" y1="130.0" x2="775.0" y2="430.0" stroke="#dc2626" stroke-width="2.5"/>
+<polygon points="775.0,430.0 764.7,426.9 769.7,420.6" fill="#dc2626"/>
+<line x1="120.0" y1="130.0" x2="750.0" y2="400.0" stroke="#16a34a" stroke-width="2.5"/>
+<polygon points="750.0,400.0 739.2,399.7 742.4,392.4" fill="#16a34a"/>
+<line x1="723.1" y1="250.0" x2="723.1" y2="388.5" stroke="#1f2937" stroke-width="2" stroke-dasharray="6,4"/>
+<polygon points="723.1,388.5 717.1,376.5 729.1,376.5" fill="#1f2937" opacity="0.6"/>
+<text x="723.1" y="406.5" font-family="Arial,sans-serif" font-size="11" fill="#6b7280" text-anchor="middle">Bild (verklig, omvänd)</text>
+<text x="400.0" y="470.0" font-family="Arial,sans-serif" font-size="13" fill="#6b7280" text-anchor="middle">Samlingslins: parallella strålar samlas i fokus</text>
+</svg>

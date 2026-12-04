@@ -1,0 +1,15 @@
+# chromadb-platform (:8002) minors-derived collections — NEVER staged, NEVER payload-queried.
+# Names + row counts from the scan ledger (arch-plan §1.1; scan VERIFIED counts 2026-12-03).
+# These 8 collections stay in the store until the FINAL GATE erases it (plan §6 F-2, after
+# the owner's last confirm). Counts were NOT re-queried for payloads; names only.
+
+skola_v2_fysik_student_anonymized	1858	minors-derived (student_anonymized)
+skola_v2_biologi_student_anonymized	534	minors-derived (student_anonymized)
+skola_v2_teknik_student_anonymized	531	minors-derived (student_anonymized)
+skola_v2_matematik_student_anonymized	158	minors-derived (student_anonymized)
+skola_v2_kemi_student_anonymized	23	minors-derived (student_anonymized)
+np_chat_cache	1918	student chat cache — minors-derived (INFERRED per plan §1.1; conservatively excluded)
+skola_fysik_grader_exemplars	2	consent-gated organic capture — minors-derived
+student_memory_ltm	0	per-student long-term memory (empty; still excluded)
+
+# sum = 5024 rows. Material collections export 16277. 16277 + 5024 = 21301 = store total (scan VERIFIED).

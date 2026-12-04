@@ -1,0 +1,907 @@
+{
+  "_meta": {
+    "subject": "fysik",
+    "phase": "Phase-3 owner-grounded registry",
+    "area_hint": "Elektricitet och magnetism",
+    "owner_begrepp_seen": 14,
+    "matched_existing": 4,
+    "new_owner_rows": 10,
+    "owner_contexts": [
+      "mobiltelefonens energiflöde",
+      "hushållsel och kostnad",
+      "åska och väderfenomen",
+      "bilens elektriska system",
+      "säkerhet vid åskväder",
+      "miljökonsekvenser av elproduktion",
+      "laborationer med kopplingsscheman"
+    ],
+    "note": "NEW rows (source_anchor.owner_grounded) get seeded; enriched existing-term copies are NOT re-seeded (ON CONFLICT DO NOTHING protects the live NP row) — kept here for transparency."
+  },
+  "new_rows": [
+    {
+      "term": "Energi och energiprincipen",
+      "definition": "Energi är förmågan att utföra arbete eller orsaka förändring; den kan varken skapas eller förstöras utan endast omvandlas mellan olika former.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "omvandling till värme"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "energi-och-energiprincipen-ytlig",
+          "påstående": "Energi och energiprincipen kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Energi och energiprincipen ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Elektrisk ström",
+      "definition": "Flödet av elektroner genom en ledare, definierat som antalet laddningar som passerar en punkt per tidsenhet.",
+      "level_ceiling": "A",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": true,
+      "society_contexts": [
+        "elektroner i ledning"
+      ],
+      "everyday_contexts": [
+        "elektroner i ledning"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "elektrisk-ström-ytlig",
+          "påstående": "Elektrisk ström kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Elektrisk ström ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Spänning (elektrisk potential)",
+      "definition": "Skillnaden i laddning mellan två punkter (t.ex. batteripoler) som driver elektronerna att röra sig.",
+      "level_ceiling": "A",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": true,
+      "society_contexts": [
+        "batteripoler"
+      ],
+      "everyday_contexts": [
+        "batteripoler"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "spänning-(elektrisk-potential)-ytlig",
+          "påstående": "Spänning (elektrisk potential) kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Spänning (elektrisk potential) ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Resistans (motstånd)",
+      "definition": "Det motstånd en ledare utövar mot strömmens flöde, vilket leder till energiförlust i form av värme.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "korridorens bredd"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "resistans-(motstånd)-ytlig",
+          "påstående": "Resistans (motstånd) kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Resistans (motstånd) ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Ledare och isolator",
+      "definition": "Material som lätt släpper igenom elektroner (metaller) respektive material som hindrar flödet (plast, gummi).",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "kabelns plastisolering"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "ledare-och-isolator-ytlig",
+          "påstående": "Ledare och isolator kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Ledare och isolator ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Magnetism och magnetfält",
+      "definition": "En kraftverkan som uppstår runt magneter eller strömförande ledare, synliggjord genom fältlinjer.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "järnfilspån på papper"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "magnetism-och-magnetfält-ytlig",
+          "påstående": "Magnetism och magnetfält kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Magnetism och magnetfält ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Generator och elmotor",
+      "definition": "En generator omvandlar mekanisk energi till elektrisk, medan en elmotor gör tvärtom.",
+      "level_ceiling": "A",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": true,
+      "society_contexts": [
+        "bilens drivsystem"
+      ],
+      "everyday_contexts": [
+        "bilens drivsystem"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "generator-och-elmotor-ytlig",
+          "påstående": "Generator och elmotor kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Generator och elmotor ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Serie- och parallellkoppling",
+      "definition": "Olika sätt att koppla ihop komponenter i en krets som påverkar hur ström och spänning fördelas.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "husets elinstallationer"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "serie--och-parallellkoppling-ytlig",
+          "påstående": "Serie- och parallellkoppling kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Serie- och parallellkoppling ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Säkerhet i elsystem",
+      "definition": "Åtgärder som proppar, säkringar och jordning för att skydda mot kortslutning och stötar.",
+      "level_ceiling": "A",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": true,
+      "society_contexts": [
+        "åskväderskydd"
+      ],
+      "everyday_contexts": [
+        "åskväderskydd"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "säkerhet-i-elsystem-ytlig",
+          "påstående": "Säkerhet i elsystem kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Säkerhet i elsystem ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Kvalitet på energi",
+      "definition": "Hur lätt en energiform kan omvandlas till annan användbar energi; elektricitet har hög kvalitet, värme låg.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "effektivitet i system"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "kvalitet-på-energi-ytlig",
+          "påstående": "Kvalitet på energi kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Kvalitet på energi ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    }
+  ],
+  "enriched_existing": [
+    {
+      "term": "Ohms lag",
+      "definition": "Ohms lag beskriver sambandet mellan spänning (U), ström (I) och resistans (R) i en elektrisk krets: U = R · I. Vid konstant resistans är strömmen proportionell mot spänningen.",
+      "level_ceiling": "A",
+      "is_measurable": true,
+      "measured_with": [
+        "voltmeter (spänning)",
+        "amperemeter (ström)",
+        "ohmmeter (resistans)"
+      ],
+      "is_classroom_experimentable": true,
+      "equipment": [
+        "batteri eller strömförsörjning",
+        "resistorer (motstånd)",
+        "amperemeter",
+        "voltmeter",
+        "kopplingssladdar",
+        "kopplingsbräda"
+      ],
+      "has_formula": true,
+      "formula_latex": "U = R \\cdot I",
+      "formula_variables": {
+        "U": {
+          "namn": "spänning",
+          "enhet": "V"
+        },
+        "R": {
+          "namn": "resistans",
+          "enhet": "Ω"
+        },
+        "I": {
+          "namn": "ström",
+          "enhet": "A"
+        }
+      },
+      "quantity_ranges": {
+        "U": {
+          "min": 0.5,
+          "max": 230,
+          "enhet": "V",
+          "typiskt": "1,5–12 V i åk-9-uppgifter"
+        },
+        "R": {
+          "min": 1,
+          "max": 10000,
+          "enhet": "Ω",
+          "typiskt": "10–1000 Ω i åk-9-uppgifter"
+        },
+        "I": {
+          "min": 0.001,
+          "max": 10,
+          "enhet": "A",
+          "typiskt": "0,01–2 A i åk-9-uppgifter"
+        }
+      },
+      "society_linked": true,
+      "society_contexts": [
+        "dimensionering av säkringar och ledningar i elnätet",
+        "energieffektivisering av hushållsapparater",
+        "design av laddare och batteridrivna produkter",
+        "elsäkerhet och kortslutningsrisker"
+      ],
+      "everyday_contexts": [
+        "beräkning av kretsar",
+        "ficklampan lyser svagare när batteriet laddas ur (lägre spänning ger lägre ström)",
+        "en glödlampa med hög resistans drar mindre ström vid samma spänning",
+        "laddkablar med låg resistans laddar telefonen snabbare",
+        "säkringen i hemmet löser ut när strömmen blir för hög"
+      ],
+      "diagram_types": [
+        "U-I-graf (linjär för ohmskt motstånd)",
+        "kopplingsschema",
+        "stapeldiagram för jämförelse av resistansvärden"
+      ],
+      "misconceptions": [
+        {
+          "id": "ohm-kausalitet",
+          "påstående": "Det är strömmen som skapar spänningen enligt Ohms lag.",
+          "varför_fel": "Spänningen är drivkraften som driver strömmen genom resistansen; kausaliteten går från spänningskälla till ström, inte tvärtom.",
+          "rätt": "Spänningen driver strömmen. Ohms lag beskriver ett samband, men i en krets är det spänningskällan som är orsaken till att ström flödar."
+        },
+        {
+          "id": "ohm-alla-komponenter",
+          "påstående": "Ohms lag gäller för alla elektriska komponenter.",
+          "varför_fel": "Ohms lag gäller bara för ohmskt motstånd där R är konstant. Komponenter som lysdioder och glödlampor (vid varierande temperatur) har icke-linjärt samband mellan U och I.",
+          "rätt": "Ohms lag gäller strikt för ohmskt motstånd. Många komponenter är icke-ohmskt och kräver andra modeller."
+        },
+        {
+          "id": "ohm-strom-spanning-samma",
+          "påstående": "Om spänningen fördubblas halveras strömmen.",
+          "varför_fel": "Vid konstant resistans är ström och spänning proportionella: dubbel spänning ger dubbel ström (I = U/R).",
+          "rätt": "Ström och spänning är direkt proportionella vid konstant resistans — dubbel spänning ger dubbel ström."
+        },
+        {
+          "id": "ohm-resistans-paverkas-av-strom",
+          "påstående": "Resistansen ökar när man ökar strömmen genom en resistor.",
+          "varför_fel": "För ett ohmskt motstånd är resistansen en materialegenskap som inte beror på strömstyrkan. Det är spänningen som ökar proportionellt med strömmen.",
+          "rätt": "Resistansen är konstant för ett ohmskt motstånd oavsett ström och spänning."
+        }
+      ],
+      "relation_edges": [
+        {
+          "mål": "Elektrisk resistans",
+          "rel": "quantified_by",
+          "tillåter": [
+            "beräkna",
+            "hur beror på",
+            "vad händer om",
+            "jämföra"
+          ],
+          "not": "R = U/I är definitionen av resistans och ingår direkt i Ohms lag"
+        },
+        {
+          "mål": "Elektrisk effekt",
+          "rel": "depends_on",
+          "tillåter": [
+            "beräkna",
+            "hur beror på",
+            "vad händer om"
+          ],
+          "not": "P = U · I kombineras ofta med Ohms lag för att beräkna effekt ur resistans och spänning"
+        },
+        {
+          "mål": "Elektrisk spänning",
+          "rel": "proportional_to",
+          "tillåter": [
+            "beräkna",
+            "hur beror på",
+            "jämföra",
+            "vad händer om"
+          ],
+          "not": "Vid konstant R är I proportionell mot U enligt U = R · I"
+        }
+      ],
+      "prerequisite_terms": [
+        "Elektrisk ström",
+        "Elektrisk spänning",
+        "Elektrisk resistans",
+        "Elektrisk krets"
+      ],
+      "source_anchor": {
+        "ugglansno_topics": [
+          "el-och-magnetism",
+          "ohms-lag",
+          "elektrisk-strom",
+          "elektrisk-spanning"
+        ],
+        "np_source_temas": [
+          "El och magnetism",
+          "Ohms lag och elektriska kretsar"
+        ],
+        "ugglansno_chunk_ids": [],
+        "np_question_ids": [],
+        "note": "chunk_ids/np_ids resolved at gate time",
+        "owner_context_added": "beräkning av kretsar"
+      }
+    },
+    {
+      "term": "Elektrisk effekt",
+      "definition": "Elektrisk effekt anger hur snabbt elektrisk energi omvandlas, mätt i watt (W). En apparat med effekten P drar P joule elektrisk energi per sekund: P = U · I.",
+      "level_ceiling": "A",
+      "is_measurable": true,
+      "measured_with": [
+        "wattmätare",
+        "voltmeter + amperemeter (beräknad som U·I)",
+        "energimätare med tidtagning"
+      ],
+      "is_classroom_experimentable": true,
+      "equipment": [
+        "voltmeter",
+        "amperemeter",
+        "strömkälla (batteri eller nätadapter)",
+        "glödlampa eller resistor",
+        "kopplingstrådar",
+        "kopplingsbräda"
+      ],
+      "has_formula": true,
+      "formula_latex": "P = U \\cdot I",
+      "formula_variables": {
+        "P": {
+          "namn": "elektrisk effekt",
+          "enhet": "W"
+        },
+        "U": {
+          "namn": "spänning",
+          "enhet": "V"
+        },
+        "I": {
+          "namn": "strömstyrka",
+          "enhet": "A"
+        }
+      },
+      "quantity_ranges": {
+        "P": {
+          "min": 0.001,
+          "max": 3000,
+          "enhet": "W",
+          "typiskt": "1–2000 W i åk-9-uppgifter"
+        },
+        "U": {
+          "min": 1.5,
+          "max": 230,
+          "enhet": "V",
+          "typiskt": "1,5–230 V"
+        },
+        "I": {
+          "min": 0.001,
+          "max": 13,
+          "enhet": "A",
+          "typiskt": "0,01–10 A"
+        }
+      },
+      "society_linked": true,
+      "society_contexts": [
+        "hushållens elförbrukning och elkostnad",
+        "energieffektivitetsmärkning av vitvaror (A+++)",
+        "dimensionering av säkringar och elinstallationer",
+        "förnybar elproduktion och effektbalans i elnätet"
+      ],
+      "everyday_contexts": [
+        "TV-tittande kostnad",
+        "hårtork (1800 W) värmer snabbt jämfört med en LED-lampa (8 W)",
+        "laddare till mobiltelefon anges i watt på etiketten",
+        "elräkning baseras på förbrukad effekt gånger tid (kWh)",
+        "säkringen i hemmet löser ut om för många högeffektsapparater kopplas in samtidigt"
+      ],
+      "diagram_types": [
+        "kopplingsschema",
+        "U-I-graf (P som lutning/area)",
+        "stapeldiagram över effektförbrukning"
+      ],
+      "misconceptions": [
+        {
+          "id": "effekt-vs-energi-forvaxling",
+          "påstående": "Effekt och energi är samma sak — en apparat med hög effekt förbrukar alltid mest energi.",
+          "varför_fel": "Effekt är energi per tidsenhet. En apparat med hög effekt som används kort tid kan förbruka mindre energi totalt än en lågeffektsapparat som är på länge.",
+          "rätt": "Energi = effekt × tid (E = P · t). Hög effekt innebär snabb energiomvandling, men den totala energin beror också på hur länge apparaten är igång."
+        },
+        {
+          "id": "effekt-bara-varme",
+          "påstående": "Elektrisk effekt handlar bara om hur mycket värme en apparat alstrar.",
+          "varför_fel": "Elektrisk effekt beskriver all elektrisk energiomvandling per sekund, oavsett om energin omvandlas till värme, ljus, rörelse eller ljud.",
+          "rätt": "P = U · I gäller för all elektrisk energiomvandling, inte enbart värmeutveckling."
+        },
+        {
+          "id": "hogre-spanning-alltid-hogre-effekt",
+          "påstående": "En apparat med högre spänning har alltid högre effekt.",
+          "varför_fel": "Effekten beror på både spänning och strömstyrka (P = U · I). En hög spänning med liten ström kan ge lägre effekt än en lägre spänning med stor ström.",
+          "rätt": "Effekten bestäms av produkten U · I; båda faktorerna måste beaktas."
+        }
+      ],
+      "relation_edges": [
+        {
+          "mål": "Spänning",
+          "rel": "proportional_to",
+          "tillåter": [
+            "beräkna",
+            "hur beror på",
+            "vad händer om"
+          ],
+          "not": "P = U · I; vid konstant I är P proportionell mot U"
+        },
+        {
+          "mål": "Elektrisk energi",
+          "rel": "quantified_by",
+          "tillåter": [
+            "beräkna",
+            "jämföra",
+            "hur beror på"
+          ],
+          "not": "E = P · t kopplar effekt till förbrukad energi över tid"
+        },
+        {
+          "mål": "Strömstyrka",
+          "rel": "proportional_to",
+          "tillåter": [
+            "beräkna",
+            "hur beror på",
+            "vad händer om"
+          ],
+          "not": "P = U · I; vid konstant U är P proportionell mot I"
+        }
+      ],
+      "prerequisite_terms": [
+        "Spänning",
+        "Strömstyrka",
+        "Elektrisk energi",
+        "Elektrisk krets"
+      ],
+      "source_anchor": {
+        "ugglansno_topics": [
+          "el-och-magnetism",
+          "elektrisk-effekt",
+          "spänning-och-ström"
+        ],
+        "np_source_temas": [
+          "El och magnetism",
+          "Elektrisk effekt och energi"
+        ],
+        "ugglansno_chunk_ids": [],
+        "np_question_ids": [],
+        "note": "chunk_ids/np_ids resolved at gate time",
+        "owner_context_added": "TV-tittande kostnad"
+      }
+    },
+    {
+      "term": "Statisk elektricitet",
+      "definition": "Elektriska laddningar (överskott av elektroner eller brist på elektroner) som ansamlas på ett isolerande föremåls yta och inte rör sig vidare. Uppstår vid friktion mellan material med olika förmåga att hålla kvar elektroner.",
+      "level_ceiling": "C",
+      "is_measurable": true,
+      "measured_with": [
+        "elektroskop",
+        "elektrometer"
+      ],
+      "is_classroom_experimentable": true,
+      "equipment": [
+        "plastlinjal eller plastballong",
+        "ylletyg eller hår",
+        "elektroskop",
+        "konfettibitar eller pappersremsor",
+        "vattenkran (tunn vattenstråle)"
+      ],
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": true,
+      "society_contexts": [
+        "Statisk elektricitet kan orsaka explosioner vid hantering av bränsle och damm i industrin – jordning används som skyddsåtgärd.",
+        "Blixtledare skyddar byggnader från blixtnedslag som är ett storskaligt statiskt urladdningsfenomen.",
+        "Elektrostatiska filter i industrin och luftrenare minskar partikelutsläpp och förbättrar luftkvalitet."
+      ],
+      "everyday_contexts": [
+        "åska och blixtar",
+        "Ylletröja som dras av i mörker ger knaster och gnistor.",
+        "Ballong gnids mot håret och fastnar sedan i taket.",
+        "Dörrhandtag ger en liten stöt efter att man gått på heltäckningsmatta.",
+        "Kläder som klibbar ihop ur torktumlaren."
+      ],
+      "diagram_types": [
+        "kraftpil",
+        "laddningsfördelningsdiagram"
+      ],
+      "misconceptions": [
+        {
+          "id": "statisk-el-ar-svag-strom",
+          "påstående": "Statisk elektricitet är bara en svagare form av vanlig elektrisk ström.",
+          "varför_fel": "Statisk elektricitet innebär laddningar som INTE rör sig kontinuerligt – det är en ansamling av laddning på en yta, inte ett flöde av elektroner i en krets. Vanlig ström kräver en sluten krets och kontinuerligt elektronflöde.",
+          "rätt": "Statisk elektricitet är stillastående laddning på en yta; elektrisk ström är ett kontinuerligt flöde av laddningar i en ledare."
+        },
+        {
+          "id": "friktion-skapar-laddning",
+          "påstående": "Friktion skapar ny elektrisk laddning.",
+          "varför_fel": "Laddning kan varken skapas eller förstöras (laddningsbevarande). Friktion överför bara elektroner från ett material till ett annat.",
+          "rätt": "Vid friktion överförs elektroner mellan materialen – det ena får överskott av elektroner (negativt laddat) och det andra får underskott (positivt laddat)."
+        },
+        {
+          "id": "bara-plast-laddas",
+          "påstående": "Bara plastföremål kan bli statiskt laddade.",
+          "varför_fel": "Alla isolerande material kan ansamla statisk laddning vid friktion, t.ex. glas, gummi, hår och tyg. Metaller laddas inte lika lätt eftersom de leder bort laddningen direkt.",
+          "rätt": "Isolerande material av många slag kan bli statiskt laddade; metaller leder bort laddningen för snabbt för att hålla kvar den."
+        },
+        {
+          "id": "lika-laddning-attraherar",
+          "påstående": "Två positivt laddade föremål drar till sig varandra.",
+          "varför_fel": "Lika laddningar repellerar varandra; det är bara olika laddningar (+ och –) som attraherar varandra.",
+          "rätt": "Lika laddningar stöter bort varandra; olika laddningar attraherar varandra."
+        }
+      ],
+      "relation_edges": [
+        {
+          "mål": "Elektrisk laddning",
+          "rel": "part_of",
+          "tillåter": [
+            "förklara",
+            "jämföra",
+            "hur beror på"
+          ],
+          "not": "Statisk elektricitet är ett tillstånd av ansamlad elektrisk laddning"
+        },
+        {
+          "mål": "Elektrisk ström",
+          "rel": "contrasts_with",
+          "tillåter": [
+            "jämföra",
+            "förklara",
+            "vad händer om"
+          ],
+          "not": "Statisk elektricitet = stillastående laddning; ström = rörliga laddningar i krets"
+        },
+        {
+          "mål": "Isolator",
+          "rel": "depends_on",
+          "tillåter": [
+            "förklara",
+            "jämföra",
+            "vad händer om"
+          ],
+          "not": "Statisk laddning stannar kvar just för att materialet är en isolator"
+        }
+      ],
+      "prerequisite_terms": [
+        "Elektrisk laddning",
+        "Elektron",
+        "Isolator",
+        "Ledare"
+      ],
+      "source_anchor": {
+        "ugglansno_topics": [
+          "el-och-magnetism",
+          "statisk-elektricitet",
+          "elektrisk-laddning"
+        ],
+        "np_source_temas": [
+          "El och magnetism",
+          "Elektriska kretsar och laddning"
+        ],
+        "ugglansno_chunk_ids": [],
+        "np_question_ids": [],
+        "note": "chunk_ids/np_ids resolved at gate time",
+        "owner_context_added": "åska och blixtar"
+      }
+    },
+    {
+      "term": "Elektromagnet",
+      "definition": "En elektromagnet består av en strömförande spole, ofta lindad runt en järnkärna. Magnetfältet uppstår enbart när elektrisk ström flödar genom spolen; stängs strömmen av försvinner magnetismen.",
+      "level_ceiling": "A",
+      "is_measurable": true,
+      "measured_with": [
+        "kompass (för att detektera magnetfält)",
+        "amperemeter (för strömmens styrka)",
+        "fjädervåg (för att mäta lyftkraft)"
+      ],
+      "is_classroom_experimentable": true,
+      "equipment": [
+        "isolerad koppartråd",
+        "järnbult eller järnkärna",
+        "batteri eller likspänningskälla",
+        "amperemeter",
+        "gem eller järnspån",
+        "strömbrytare"
+      ],
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": true,
+      "society_contexts": [
+        "Skrothantering och återvinning av metaller med elektromagneter",
+        "Elektriska motorer i elbilar och kollektivtrafik",
+        "MRI-maskiner (magnetröntgen) inom sjukvården",
+        "Magnetiska tåg (maglev) som energieffektivt transportmedel"
+      ],
+      "everyday_contexts": [
+        "teknisk utrustning",
+        "Skrotpressar och kranar på bilskrotar som lyfter och släpper bilar",
+        "Elektrisk ringklocka där en elektromagnet slår mot en klocka",
+        "Hörlurar och högtalare där en elektromagnet driver membranet",
+        "Magnetlås på säkerhetsdörrar som låses upp när strömmen bryts"
+      ],
+      "diagram_types": [
+        "kraftpil",
+        "kopplingsschema",
+        "fältlinjesdiagram för magnetfält"
+      ],
+      "misconceptions": [
+        {
+          "id": "elektromagnet-alltid-magnetisk",
+          "påstående": "En elektromagnet är magnetisk hela tiden, precis som en permanent magnet.",
+          "varför_fel": "Magnetismen i en elektromagnet beror helt på att ström flödar. Utan ström finns inget magnetfält.",
+          "rätt": "En elektromagnet är bara magnetisk när elektrisk ström passerar genom spolen."
+        },
+        {
+          "id": "fler-varv-ingen-skillnad",
+          "påstående": "Antalet varv på spolen spelar ingen roll för elektromagnetens styrka.",
+          "varför_fel": "Fler varv ger ett starkare magnetfält eftersom varje strömslinga bidrar till det totala fältet.",
+          "rätt": "Magnetfältets styrka ökar med antalet lindningsvarv och med strömstyrkan."
+        },
+        {
+          "id": "jarnkarna-onödig",
+          "påstående": "Järnkärnan i en elektromagnet är bara ett stöd för tråden och påverkar inte magnetismen.",
+          "varför_fel": "Järnkärnan förstärker magnetfältet kraftigt eftersom järn är ett ferromagnetiskt material som magnetiseras av spolfältet.",
+          "rätt": "Järnkärnan koncentrerar och förstärker magnetfältet avsevärt jämfört med en spole utan kärna."
+        },
+        {
+          "id": "elektromagnet-vs-permanent",
+          "påstående": "En elektromagnet och en permanent magnet fungerar på exakt samma sätt.",
+          "varför_fel": "En permanent magnet behåller sin magnetism utan ström; en elektromagnet kräver kontinuerlig ström och kan styras av och på.",
+          "rätt": "Elektromagneten är kontrollerbar via strömmen, medan en permanent magnet alltid är magnetisk."
+        }
+      ],
+      "relation_edges": [
+        {
+          "mål": "Elektrisk ström",
+          "rel": "causes",
+          "tillåter": [
+            "förklara",
+            "hur beror på",
+            "vad händer om"
+          ],
+          "not": "Magnetfältet uppstår direkt av den elektriska strömmen i spolen"
+        },
+        {
+          "mål": "Magnetfält",
+          "rel": "part_of",
+          "tillåter": [
+            "beskriva",
+            "jämföra",
+            "rita fältlinjer"
+          ],
+          "not": "Elektromagneten genererar ett magnetfält vars styrka beror på ström och varv"
+        },
+        {
+          "mål": "Elektrisk motor",
+          "rel": "part_of",
+          "tillåter": [
+            "förklara",
+            "jämföra",
+            "värdera"
+          ],
+          "not": "Elektromagneter är grundkomponenten i elektriska motorer"
+        }
+      ],
+      "prerequisite_terms": [
+        "Elektrisk ström",
+        "Magnetfält",
+        "Ledare och isolator",
+        "Krets"
+      ],
+      "source_anchor": {
+        "ugglansno_topics": [
+          "el-och-magnetism",
+          "elektromagnet",
+          "magnetfalt"
+        ],
+        "np_source_temas": [
+          "El och magnetism",
+          "Elektromagnetism"
+        ],
+        "ugglansno_chunk_ids": [],
+        "np_question_ids": [],
+        "note": "chunk_ids/np_ids resolved at gate time",
+        "owner_context_added": "teknisk utrustning"
+      }
+    }
+  ]
+}

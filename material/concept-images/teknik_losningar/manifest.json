@@ -1,0 +1,15 @@
+[
+  {"begrepp": "Böjning", "area": "tek-hallfasthet", "file": "bojning.svg"},
+  {"begrepp": "Draghållfasthet", "area": "tek-hallfasthet", "file": "draghallfasthet.svg"},
+  {"begrepp": "Hållfasthet", "area": "tek-hallfasthet", "file": "hallfasthet.svg"},
+  {"begrepp": "Hårdhet och elasticitet", "area": "tek-material-egenskaper", "file": "hardhet_elasticitet.svg"},
+  {"begrepp": "Tryckhållfasthet", "area": "tek-hallfasthet", "file": "tryckhallfasthet.svg"},
+  {"begrepp": "Vridning", "area": "tek-hallfasthet", "file": "vridning_torsion.svg"},
+  {"begrepp": "Elektronik", "area": "tek-elektroniska-komponenter", "file": "elektronik_komponenter.svg"},
+  {"begrepp": "Sensorer och styrning", "area": "tek-styrning-reglering", "file": "sensor_styrning.svg"},
+  {"begrepp": "Elnät", "area": "tek-elnatet", "file": "elnat_uppbyggnad.svg"},
+  {"begrepp": "Internet", "area": "tek-kommunikationssystem", "file": "internet.svg"},
+  {"begrepp": "Kommunikationssystem", "area": "tek-kommunikationssystem", "file": "kommunikationssystem.svg"},
+  {"begrepp": "Vatten- och avloppssystem", "area": "tek-infrastruktur", "file": "vatten_avlopp.svg"},
+  {"begrepp": "Industriell process", "area": "tek-ravara-produkt", "file": "industriell_process.svg"}
+]

@@ -1,0 +1,2708 @@
+[
+  {
+    "ext_id": "FY-legacy-01257ee19300",
+    "term": "ljud",
+    "old_prompt": "Beskriv ett enkelt experiment som visar ljud.",
+    "new_prompt": "Beskriv ett enkelt experiment som visar ljud genom att demonstrera ljudproduktion och spridning i olika material."
+  },
+  {
+    "ext_id": "FY-legacy-018308f1bddb",
+    "term": "friktion",
+    "old_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om friktion.",
+    "new_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om den friktion som uppstår vid rörelse mellan ytor."
+  },
+  {
+    "ext_id": "FY-legacy-024821cc17b5",
+    "term": "säkring",
+    "old_prompt": "Föreslå en undersökning som visar sambandet mellan säkring och jordfelsbrytare.",
+    "new_prompt": "Föreslå en undersökning som visar sambandet mellan den elektriska säkringen och jordfelsbrytare."
+  },
+  {
+    "ext_id": "FY-legacy-03f8c4426650",
+    "term": "grundämne",
+    "old_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av grundämne.",
+    "new_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av ett grundämnes beteende."
+  },
+  {
+    "ext_id": "FY-legacy-040cd507e1cc",
+    "term": "energiomvandling",
+    "old_prompt": "Vilka felkällor kan finnas i ett experiment om energiomvandling? Hur kan de påverka resultaten?",
+    "new_prompt": "Vilka felkällor kan uppstå vid ett experiment om energiomvandling, och hur kan de påverka resultatet?"
+  },
+  {
+    "ext_id": "FY-legacy-04afbe313899",
+    "term": "effekt",
+    "old_prompt": "Vilken utrustning behöver du för att undersöka effekt?",
+    "new_prompt": "Vilken utrustning behöver du för att undersöka den totala effekten i ett elektriskt krets?"
+  },
+  {
+    "ext_id": "FY-legacy-06e9f8867c12",
+    "term": "energiomvandling",
+    "old_prompt": "Föreslå en undersökning som visar sambandet mellan energiomvandling och energiprincipen.",
+    "new_prompt": "Föreslå en undersökning som visar sambandet mellan energiomvandling och energiprincipen genom praktisk demonstration."
+  },
+  {
+    "ext_id": "FY-legacy-07078718f458",
+    "term": "tabell",
+    "old_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av tabell.",
+    "new_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av hur en tabell kan användas i en undersökning."
+  },
+  {
+    "ext_id": "FY-legacy-0716f2bc0d35",
+    "term": "galax",
+    "old_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om galax.",
+    "new_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om galaxers bildning och rörelse."
+  },
+  {
+    "ext_id": "FY-legacy-0793b92f4b37",
+    "term": "mätning",
+    "old_prompt": "Vilka felkällor kan finnas i ett experiment om mätning? Hur kan de påverka resultaten?",
+    "new_prompt": "Vilka felkällor kan uppstå vid en mätning? Hur kan de påverka resultatet?"
+  },
+  {
+    "ext_id": "FY-legacy-07c40c31a11e",
+    "term": "hävstång",
+    "old_prompt": "Diskutera en samhällsfråga kopplad till hävstång där naturvetenskaplig kunskap och värderingar möts.",
+    "new_prompt": "Diskutera en samhällsfråga kopplad till hävstång där naturvetenskaplig kunskap och värderingar möts."
+  },
+  {
+    "ext_id": "FY-legacy-08f928266ca0",
+    "term": "densitet",
+    "old_prompt": "Diskutera en samhällsfråga kopplad till densitet där naturvetenskaplig kunskap och värderingar möts.",
+    "new_prompt": "Diskutera en samhällsfråga kopplad till den praktiska användningen av densitet där naturvetenskaplig kunskap och värderingar möts."
+  },
+  {
+    "ext_id": "FY-legacy-0a26983dd316",
+    "term": "tryck",
+    "old_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om tryck?",
+    "new_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om det tryck som verkar på ytor?"
+  },
+  {
+    "ext_id": "FY-legacy-0ae4658954eb",
+    "term": "planet",
+    "old_prompt": "Beskriv ett enkelt experiment som visar planet.",
+    "new_prompt": "Beskriv ett enkelt experiment som visar hur planet rör sig i förhållande till solen."
+  },
+  {
+    "ext_id": "FY-legacy-0af37fa8acd7",
+    "term": "planet",
+    "old_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om planet.",
+    "new_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om planetens egenskaper."
+  },
+  {
+    "ext_id": "FY-legacy-0b0a7e7b8415",
+    "term": "elektrisk ström",
+    "old_prompt": "Vilka felkällor kan finnas i ett experiment om elektrisk ström? Hur kan de påverka resultaten?",
+    "new_prompt": "Vilka felkällor kan finnas i ett experiment om elektrisk ström? Hur kan de påverka resultatet?"
+  },
+  {
+    "ext_id": "FY-legacy-0b1b6d7d2411",
+    "term": "friktion",
+    "old_prompt": "Hur kan olika intressen och perspektiv påverka hur friktion används i samhällsdebatten?",
+    "new_prompt": "Hur påverkar olika intressen och perspektiv användningen av friktion i samhällsdebatter?"
+  },
+  {
+    "ext_id": "FY-legacy-0be4ec922c4b",
+    "term": "värme",
+    "old_prompt": "Föreslå en undersökning som visar sambandet mellan värme och temperatur.",
+    "new_prompt": "Föreslå en undersökning som visar sambandet mellan värme och temperatur genom mätning av värmeändringar."
+  },
+  {
+    "ext_id": "FY-legacy-0c3f54dd9516",
+    "term": "hypotes",
+    "old_prompt": "Vilken utrustning behöver du för att undersöka hypotes?",
+    "new_prompt": "Vilken utrustning behöver du för att undersöka en hypotes?"
+  },
+  {
+    "ext_id": "FY-legacy-0c7eaf8302a8",
+    "term": "värmeledning",
+    "old_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om värmeledning.",
+    "new_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om värmeledning, t.ex. i byggnadsindustrin eller energieffektivitet."
+  },
+  {
+    "ext_id": "FY-legacy-0c83fb062c25",
+    "term": "galax",
+    "old_prompt": "Beskriv ett enkelt experiment som visar galax.",
+    "new_prompt": "Beskriv ett enkelt experiment som visar hur galaxer uppstår och struktureras."
+  },
+  {
+    "ext_id": "FY-legacy-0d7cf6296337",
+    "term": "tröghetslagen",
+    "old_prompt": "Vilka felkällor kan finnas i ett experiment om tröghetslagen? Hur kan de påverka resultaten?",
+    "new_prompt": "Vilka felkällor kan finnas i ett experiment om tröghetslagen? Hur kan de påverka resultatet av undersökningen?"
+  },
+  {
+    "ext_id": "FY-legacy-0e01b4444594",
+    "term": "värmeledning",
+    "old_prompt": "Vilken utrustning behöver du för att undersöka värmeledning?",
+    "new_prompt": "Vilken utrustning behöver du för att undersöka värmeledning i olika material?"
+  },
+  {
+    "ext_id": "FY-legacy-0e9612b9faa0",
+    "term": "tabell",
+    "old_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om tabell.",
+    "new_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om hur en tabell används för att redovisa data."
+  },
+  {
+    "ext_id": "FY-legacy-0ed1631425c3",
+    "term": "specifik värmekapacitet",
+    "old_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av specifik värmekapacitet.",
+    "new_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av den specifika värmekapaciteten hos metaller och isolerande material."
+  },
+  {
+    "ext_id": "FY-legacy-0f150de5248f",
+    "term": "hävstång",
+    "old_prompt": "Vad är viktigt att tänka på när man mäter hävstång?",
+    "new_prompt": "Vad är viktigt att tänka på när man mäter effekten av en hävstång i ett experiment?"
+  },
+  {
+    "ext_id": "FY-legacy-0f6643fd8ff2",
+    "term": "Ohms lag",
+    "old_prompt": "Vilken utrustning behöver du för att undersöka Ohms lag?",
+    "new_prompt": "Vilken utrustning behöver du för att undersöka Ohms lag i en elektrisk krets med spänningsmätare och amperemeter?"
+  },
+  {
+    "ext_id": "FY-legacy-0fcc332e4411",
+    "term": "tabell",
+    "old_prompt": "Vad är viktigt att tänka på när man mäter tabell?",
+    "new_prompt": "Vad är viktigt att tänka på när man använder en tabell för att sammanställa mätdata?"
+  },
+  {
+    "ext_id": "FY-legacy-105164dfc9db",
+    "term": "planet",
+    "old_prompt": "Planera en undersökning för att testa hur planet påverkas av måne. Beskriv hypotes och metod.",
+    "new_prompt": "Planera en undersökning för att testa hur planetens omloppsbana påverkas av månens gravitation. Beskriv hypotes och metod."
+  },
+  {
+    "ext_id": "FY-legacy-105240d52750",
+    "term": "fission",
+    "old_prompt": "Föreslå en undersökning som visar sambandet mellan fission och fusion.",
+    "new_prompt": "Föreslå en undersökning som visar sambandet mellan kärnfissionen och kärnfusionen."
+  },
+  {
+    "ext_id": "FY-legacy-115e40354017",
+    "term": "källkritik",
+    "old_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om källkritik?",
+    "new_prompt": "Hur skulle du utvärdera tillförlitligheten i resultat från en undersökning om källkritik?"
+  },
+  {
+    "ext_id": "FY-legacy-11619f1286c8",
+    "term": "värme",
+    "old_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om värme.",
+    "new_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om värme, t.ex. omställning till värme från förnybar energi."
+  },
+  {
+    "ext_id": "FY-legacy-117c96b47e6d",
+    "term": "elektromagnetisk strålning",
+    "old_prompt": "Vilken utrustning behöver du för att undersöka elektromagnetisk strålning?",
+    "new_prompt": "Vilken utrustning behöver du för att undersöka den elektromagnetiska strålningen?"
+  },
+  {
+    "ext_id": "FY-legacy-119a0c62c269",
+    "term": "växthuseffekt",
+    "old_prompt": "Beskriv ett enkelt experiment som visar växthuseffekt.",
+    "new_prompt": "Beskriv ett enkelt experiment som visar den pågående växthuseffekten i ett stängt system."
+  },
+  {
+    "ext_id": "FY-legacy-1209109f65ae",
+    "term": "spegel",
+    "old_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om spegel.",
+    "new_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om spegel, som tillämpning i trafiksäkerhet eller energieffektivitet."
+  },
+  {
+    "ext_id": "FY-legacy-133b7b8a43ab",
+    "term": "specifik värmekapacitet",
+    "old_prompt": "Hur kan olika intressen och perspektiv påverka hur specifik värmekapacitet används i samhällsdebatten?",
+    "new_prompt": "Hur kan olika intressen och perspektiv påverka hur den specifika värmekapaciteten används i samhällsdebatten om energieffektiva byggnader?"
+  },
+  {
+    "ext_id": "FY-legacy-13973391add2",
+    "term": "värme",
+    "old_prompt": "Beskriv ett enkelt experiment som visar värme.",
+    "new_prompt": "Beskriv ett enkelt experiment som visar hur värme överförs mellan föremål."
+  },
+  {
+    "ext_id": "FY-legacy-153bf98fd5f0",
+    "term": "friktion",
+    "old_prompt": "Planera en undersökning för att testa hur friktion påverkas av glidfriktion. Beskriv hypotes och metod.",
+    "new_prompt": "Planera en undersökning för att testa hur friktion påverkas av ytor med olika glidande egenskaper. Beskriv hypotes och metod."
+  },
+  {
+    "ext_id": "FY-legacy-160c339f5810",
+    "term": "Ohms lag",
+    "old_prompt": "Beskriv ett enkelt experiment som visar Ohms lag.",
+    "new_prompt": "Beskriv ett enkelt experiment som visar sambandet mellan spänning, ström och resistans enligt Ohms lag."
+  },
+  {
+    "ext_id": "FY-legacy-168b9d99ad9d",
+    "term": "halveringstid",
+    "old_prompt": "Vilken utrustning behöver du för att undersöka halveringstid?",
+    "new_prompt": "Vilken utrustning behöver du för att undersöka halveringstiden i ett radioaktivt förfall?"
+  },
+  {
+    "ext_id": "FY-legacy-17b1216d5a3d",
+    "term": "gravitation",
+    "old_prompt": "Vilken utrustning behöver du för att undersöka gravitation?",
+    "new_prompt": "Vilken utrustning behövs för att undersöka gravitation på ett tillförlitligt sätt?"
+  },
+  {
+    "ext_id": "FY-legacy-19e14c2ba90a",
+    "term": "friktion",
+    "old_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om friktion?",
+    "new_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om friktionens inverkan på rörelse?"
+  },
+  {
+    "ext_id": "FY-legacy-1c8e42fc155d",
+    "term": "kraft",
+    "old_prompt": "Vilken utrustning behöver du för att undersöka kraft?",
+    "new_prompt": "Vilken utrustning behöver du för att undersöka kraft i ett experiment?"
+  },
+  {
+    "ext_id": "FY-legacy-1e33161e0d37",
+    "term": "tabell",
+    "old_prompt": "Föreslå en undersökning som visar sambandet mellan tabell och diagram.",
+    "new_prompt": "Föreslå en undersökning som visar sambandet mellan användning av tabell och presentation av data i diagram."
+  },
+  {
+    "ext_id": "FY-legacy-1e455bb99606",
+    "term": "ljud",
+    "old_prompt": "Diskutera en samhällsfråga kopplad till ljud där naturvetenskaplig kunskap och värderingar möts.",
+    "new_prompt": "Diskutera en samhällsfråga kopplad till ljud där naturvetenskaplig kunskap och värderingar möts, som t.ex. buller från flygplatser eller byggdelen."
+  },
+  {
+    "ext_id": "FY-legacy-1f90662afddf",
+    "term": "stjärna",
+    "old_prompt": "Vilken utrustning behöver du för att undersöka stjärna?",
+    "new_prompt": "Vilken utrustning behöver du för att undersöka en stjärna?"
+  },
+  {
+    "ext_id": "FY-legacy-200c0552b010",
+    "term": "stjärna",
+    "old_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om stjärna.",
+    "new_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om en stjärna."
+  },
+  {
+    "ext_id": "FY-legacy-20bd76acc4cc",
+    "term": "magnet",
+    "old_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om magnet?",
+    "new_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om den magnetiska kraften?"
+  },
+  {
+    "ext_id": "FY-legacy-21ae648a4b86",
+    "term": "ljus",
+    "old_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om ljus.",
+    "new_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om det reflekterade ljusets effekter."
+  },
+  {
+    "ext_id": "FY-legacy-21b9bc05a516",
+    "term": "fossila bränslen",
+    "old_prompt": "Hur kan olika intressen och perspektiv påverka hur fossila bränslen används i samhällsdebatten?",
+    "new_prompt": "Hur kan olika intressen och perspektiv påverka hur fossila bränslen används i samhällsdebatten?"
+  },
+  {
+    "ext_id": "FY-legacy-21fd630828c1",
+    "term": "spegel",
+    "old_prompt": "Beskriv ett enkelt experiment som visar spegel.",
+    "new_prompt": "Beskriv ett enkelt experiment som visar hur en spegel reflekterar ljus."
+  },
+  {
+    "ext_id": "FY-legacy-22f0737f86a2",
+    "term": "gravitation",
+    "old_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om gravitation.",
+    "new_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om gravitation."
+  },
+  {
+    "ext_id": "FY-legacy-2435bf0d8bf9",
+    "term": "halveringstid",
+    "old_prompt": "Vilka felkällor kan finnas i ett experiment om halveringstid? Hur kan de påverka resultaten?",
+    "new_prompt": "Vilka felkällor kan finnas i ett experiment om halveringstiden? Hur kan de påverka resultatet vid mätning av strålning?"
+  },
+  {
+    "ext_id": "FY-legacy-2489de2c51d9",
+    "term": "fossila bränslen",
+    "old_prompt": "Föreslå en undersökning som visar sambandet mellan fossila bränslen och kärnkraft.",
+    "new_prompt": "Föreslå en undersökning som visar sambandet mellan användning av fossila bränslen och utsläpp av koldioxid."
+  },
+  {
+    "ext_id": "FY-legacy-24e586e6869d",
+    "term": "fast",
+    "old_prompt": "Beskriv ett enkelt experiment som visar fast.",
+    "new_prompt": "Beskriv ett enkelt experiment som visar den fasta kroppens egenskaper."
+  },
+  {
+    "ext_id": "FY-legacy-24fbc65832b3",
+    "term": "spegel",
+    "old_prompt": "Planera en undersökning för att testa hur spegel påverkas av lins. Beskriv hypotes och metod.",
+    "new_prompt": "Planera en undersökning för att testa hur en lins påverkar bildens egenskaper vid användning av spegel. Beskriv hypotes och metod."
+  },
+  {
+    "ext_id": "FY-legacy-258753398a43",
+    "term": "atom",
+    "old_prompt": "Vilken utrustning behöver du för att undersöka atom?",
+    "new_prompt": "Vilken utrustning behöver du för att undersöka atomer?"
+  },
+  {
+    "ext_id": "FY-legacy-25a27ea0a2e1",
+    "term": "tryck",
+    "old_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av tryck.",
+    "new_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av det tryck som uppstår i vätskor."
+  },
+  {
+    "ext_id": "FY-legacy-266dc3921184",
+    "term": "induktion",
+    "old_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om induktion?",
+    "new_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om elektrisk induktion?"
+  },
+  {
+    "ext_id": "FY-legacy-26833fcf35d9",
+    "term": "Ohms lag",
+    "old_prompt": "Hur kan olika intressen och perspektiv påverka hur Ohms lag används i samhällsdebatten?",
+    "new_prompt": "Hur påverkar olika intressen och perspektiv användningen av Ohms lag i samhällsdebatten?"
+  },
+  {
+    "ext_id": "FY-legacy-26ad1f7c2859",
+    "term": "alfastrålning",
+    "old_prompt": "Föreslå en undersökning som visar sambandet mellan alfastrålning och betastrålning.",
+    "new_prompt": "Föreslå en undersökning som visar sambandet mellan alfastrålning och betastrålningens intensitet."
+  },
+  {
+    "ext_id": "FY-legacy-277867cbbbab",
+    "term": "källkritik",
+    "old_prompt": "Vilka felkällor kan finnas i ett experiment om källkritik? Hur kan de påverka resultaten?",
+    "new_prompt": "Vilka felkällor kan uppstå vid en undersökning av källkritik? Hur kan de påverka bedömningen av källors tillförlitlighet?"
+  },
+  {
+    "ext_id": "FY-legacy-27af377006d1",
+    "term": "säkring",
+    "old_prompt": "Hur kan olika intressen och perspektiv påverka hur säkring används i samhällsdebatten?",
+    "new_prompt": "Hur påverkar olika intressen och perspektiv användningen av säkring i samhällsdebatten?"
+  },
+  {
+    "ext_id": "FY-legacy-288756f55f55",
+    "term": "atom",
+    "old_prompt": "Hur kan olika intressen och perspektiv påverka hur atom används i samhällsdebatten?",
+    "new_prompt": "Hur kan olika intressen och perspektiv påverka hur atomer används i samhällsdebatten?"
+  },
+  {
+    "ext_id": "FY-legacy-2a08c3e4db63",
+    "term": "tröghetslagen",
+    "old_prompt": "Vilken utrustning behöver du för att undersöka tröghetslagen?",
+    "new_prompt": "Vilken utrustning behöver du för att undersöka den bestämda tröghetslagen?"
+  },
+  {
+    "ext_id": "FY-legacy-2aac80e01411",
+    "term": "fission",
+    "old_prompt": "Beskriv ett enkelt experiment som visar fission.",
+    "new_prompt": "Beskriv ett enkelt experiment där du visar fission."
+  },
+  {
+    "ext_id": "FY-legacy-2b80e041f355",
+    "term": "fossila bränslen",
+    "old_prompt": "Beskriv ett enkelt experiment som visar fossila bränslen.",
+    "new_prompt": "Beskriv ett enkelt experiment som visar hur fossila bränslen förbränns och frigör energi."
+  },
+  {
+    "ext_id": "FY-legacy-2c0b29ab21e0",
+    "term": "tryck",
+    "old_prompt": "Föreslå en undersökning som visar sambandet mellan tryck och pascal.",
+    "new_prompt": "Föreslå en undersökning som visar sambandet mellan tryck och pascals princip i en hydraulisk system."
+  },
+  {
+    "ext_id": "FY-legacy-2c5e0a37d110",
+    "term": "magnet",
+    "old_prompt": "Vad är viktigt att tänka på när man mäter magnet?",
+    "new_prompt": "Vad är viktigt att tänka på när man mäter den magnetiska kraften?"
+  },
+  {
+    "ext_id": "FY-legacy-2c6c84d764e4",
+    "term": "seriekoppling",
+    "old_prompt": "Vilken utrustning behöver du för att undersöka seriekoppling?",
+    "new_prompt": "Vilken utrustning behöver du för att undersöka den elektriska seriekopplingen?"
+  },
+  {
+    "ext_id": "FY-legacy-2caff63676db",
+    "term": "alfastrålning",
+    "old_prompt": "Diskutera en samhällsfråga kopplad till alfastrålning där naturvetenskaplig kunskap och värderingar möts.",
+    "new_prompt": "Diskutera en samhällsfråga där kunskap om alfastrålning möter värderingar och etiska synpunkter."
+  },
+  {
+    "ext_id": "FY-legacy-2cf256bcf104",
+    "term": "friktion",
+    "old_prompt": "Föreslå en undersökning som visar sambandet mellan friktion och glidfriktion.",
+    "new_prompt": "Föreslå en undersökning som visar sambandet mellan friktion och den glidfriktion som uppstår vid kontakt mellan två ytor."
+  },
+  {
+    "ext_id": "FY-legacy-2dbfc5a8177e",
+    "term": "stjärna",
+    "old_prompt": "Diskutera en samhällsfråga kopplad till stjärna där naturvetenskaplig kunskap och värderingar möts.",
+    "new_prompt": "Diskutera en samhällsfråga kopplad till en stjärna där naturvetenskaplig kunskap och värderingar möts."
+  },
+  {
+    "ext_id": "FY-legacy-2dbfff90e23f",
+    "term": "Ohms lag",
+    "old_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om Ohms lag?",
+    "new_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om Ohms lag genom att analysera variationer i spänning och ström?"
+  },
+  {
+    "ext_id": "FY-legacy-2e38e92d9328",
+    "term": "spegel",
+    "old_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av spegel.",
+    "new_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av hur en spegel skapar bilder."
+  },
+  {
+    "ext_id": "FY-legacy-2f283115d3c9",
+    "term": "ljus",
+    "old_prompt": "Planera en undersökning för att testa hur ljus påverkas av reflektion. Beskriv hypotes och metod.",
+    "new_prompt": "Planera en undersökning för att testa hur det reflekterade ljuset påverkas av ytor. Beskriv hypotes och metod."
+  },
+  {
+    "ext_id": "FY-legacy-2f9247ee5cfd",
+    "term": "magnet",
+    "old_prompt": "Vilken utrustning behöver du för att undersöka magnet?",
+    "new_prompt": "Vilken utrustning behöver du för att undersöka den magnetiska kraften?"
+  },
+  {
+    "ext_id": "FY-legacy-3076d1d614f5",
+    "term": "energiomvandling",
+    "old_prompt": "Beskriv ett enkelt experiment som visar energiomvandling.",
+    "new_prompt": "Beskriv ett enkelt experiment som visar hur energiomvandling sker mellan olika energiformer."
+  },
+  {
+    "ext_id": "FY-legacy-31c2728147a8",
+    "term": "elektromagnetisk strålning",
+    "old_prompt": "Planera en undersökning för att testa hur elektromagnetisk strålning påverkas av synligt ljus. Beskriv hypotes och metod.",
+    "new_prompt": "Planera en undersökning för att testa hur den elektromagnetiska strålningen påverkas av synligt ljus. Beskriv hypotes och metod."
+  },
+  {
+    "ext_id": "FY-legacy-31eab5c24bf3",
+    "term": "värmeledning",
+    "old_prompt": "Beskriv ett enkelt experiment som visar värmeledning.",
+    "new_prompt": "Beskriv ett enkelt experiment som visar hur värmeledning sker genom olika material."
+  },
+  {
+    "ext_id": "FY-legacy-32c5f93b85e2",
+    "term": "specifik värmekapacitet",
+    "old_prompt": "Vilken utrustning behöver du för att undersöka specifik värmekapacitet?",
+    "new_prompt": "Vilken utrustning behöver du för att undersöka den specifika värmekapaciteten hos olika material?"
+  },
+  {
+    "ext_id": "FY-legacy-32d1d3237a47",
+    "term": "ljus",
+    "old_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av ljus.",
+    "new_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av det reflekterade ljusets beteende."
+  },
+  {
+    "ext_id": "FY-legacy-3392f148d524",
+    "term": "energianvändning",
+    "old_prompt": "Vilka felkällor kan finnas i ett experiment om energianvändning? Hur kan de påverka resultaten?",
+    "new_prompt": "Vilka felkällor kan finnas i ett experiment om energianvändning, och hur kan de påverka resultaten, till exempel felaktig mätning eller variation i användningstid?"
+  },
+  {
+    "ext_id": "FY-legacy-34dcf5850307",
+    "term": "induktion",
+    "old_prompt": "Vad är viktigt att tänka på när man mäter induktion?",
+    "new_prompt": "Vad är viktigt att tänka på när man mäter elektrisk induktion?"
+  },
+  {
+    "ext_id": "FY-legacy-3561d1129557",
+    "term": "värmeledning",
+    "old_prompt": "Vad är viktigt att tänka på när man mäter värmeledning?",
+    "new_prompt": "Vad är viktigt att tänka på när man mäter värmeledning, t.ex. temperatur, tid och materialens egenskaper?"
+  },
+  {
+    "ext_id": "FY-legacy-366346e2d570",
+    "term": "seriekoppling",
+    "old_prompt": "Vilka felkällor kan finnas i ett experiment om seriekoppling? Hur kan de påverka resultaten?",
+    "new_prompt": "Vilka felkällor kan finnas i ett experiment om seriekoppling? Hur kan de påverka resultatet?"
+  },
+  {
+    "ext_id": "FY-legacy-36c62766f2ce",
+    "term": "induktion",
+    "old_prompt": "Föreslå en undersökning som visar sambandet mellan induktion och generator.",
+    "new_prompt": "Föreslå en undersökning som visar sambandet mellan elektrisk induktion och generator."
+  },
+  {
+    "ext_id": "FY-legacy-372caa8f3de7",
+    "term": "elektromagnetisk strålning",
+    "old_prompt": "Diskutera en samhällsfråga kopplad till elektromagnetisk strålning där naturvetenskaplig kunskap och värderingar möts.",
+    "new_prompt": "Diskutera en samhällsfråga kopplad till den elektromagnetiska strålningen där naturvetenskaplig kunskap och värderingar möts."
+  },
+  {
+    "ext_id": "FY-legacy-3746b963d499",
+    "term": "atom",
+    "old_prompt": "Planera en undersökning för att testa hur atom påverkas av proton. Beskriv hypotes och metod.",
+    "new_prompt": "Planera en undersökning för att testa hur atomer påverkas av antalet protoner. Beskriv hypotes och metod."
+  },
+  {
+    "ext_id": "FY-legacy-37910e2d6c3c",
+    "term": "fast",
+    "old_prompt": "Diskutera en samhällsfråga kopplad till fast där naturvetenskaplig kunskap och värderingar möts.",
+    "new_prompt": "Diskutera en samhällsfråga kopplad till den fasta materiaens användning där naturvetenskaplig kunskap och värderingar möts."
+  },
+  {
+    "ext_id": "FY-legacy-380b11cae3a9",
+    "term": "densitet",
+    "old_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om densitet?",
+    "new_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultaten från en undersökning om den relativa densiteten hos olika kroppar?"
+  },
+  {
+    "ext_id": "FY-legacy-3853a00653a5",
+    "term": "seriekoppling",
+    "old_prompt": "Beskriv ett enkelt experiment som visar seriekoppling.",
+    "new_prompt": "Beskriv ett enkelt experiment som visar den elektriska seriekopplingen."
+  },
+  {
+    "ext_id": "FY-legacy-394dc8292117",
+    "term": "hörsel",
+    "old_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om hörsel?",
+    "new_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om hörselns påverkan på kognitiv prestation?"
+  },
+  {
+    "ext_id": "FY-legacy-397d80232644",
+    "term": "grundämne",
+    "old_prompt": "Hur kan olika intressen och perspektiv påverka hur grundämne används i samhällsdebatten?",
+    "new_prompt": "Hur kan olika intressen och perspektiv påverka hur ett grundämne används i samhällsdebatten?"
+  },
+  {
+    "ext_id": "FY-legacy-3983c0151698",
+    "term": "källkritik",
+    "old_prompt": "Vad är viktigt att tänka på när man mäter källkritik?",
+    "new_prompt": "Vad är viktigt att tänka på när man mäter källkritik i en undersökning?"
+  },
+  {
+    "ext_id": "FY-legacy-3af55f949020",
+    "term": "densitet",
+    "old_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om densitet.",
+    "new_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om den kritiska roll som densitet spelar i materialval och energieffektivitet."
+  },
+  {
+    "ext_id": "FY-legacy-3b4e548de564",
+    "term": "ljud",
+    "old_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om ljud.",
+    "new_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om ljud, t.ex. ljudnivåbegränsningar i stadsområden."
+  },
+  {
+    "ext_id": "FY-legacy-3bd42882cc74",
+    "term": "mätning",
+    "old_prompt": "Beskriv ett enkelt experiment som visar mätning.",
+    "new_prompt": "Beskriv ett enkelt experiment som visar hur en mätning genomförs."
+  },
+  {
+    "ext_id": "FY-legacy-3c04217a058e",
+    "term": "hypotes",
+    "old_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om hypotes?",
+    "new_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning av en hypotes?"
+  },
+  {
+    "ext_id": "FY-legacy-3cde2d3a6a7d",
+    "term": "effekt",
+    "old_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av effekt.",
+    "new_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av den elektriska effekten."
+  },
+  {
+    "ext_id": "FY-legacy-3d1febb065ff",
+    "term": "densitet",
+    "old_prompt": "Beskriv ett enkelt experiment som visar densitet.",
+    "new_prompt": "Beskriv ett enkelt experiment som visar hur densitet påverkar föremåls beteende i vätskor."
+  },
+  {
+    "ext_id": "FY-legacy-3d2969fa404e",
+    "term": "säkring",
+    "old_prompt": "Planera en undersökning för att testa hur säkring påverkas av jordfelsbrytare. Beskriv hypotes och metod.",
+    "new_prompt": "Planera en undersökning för att testa hur den elektriska säkringen påverkas av jordfelsbrytare. Beskriv hypotes och metod."
+  },
+  {
+    "ext_id": "FY-legacy-3d316d2c1801",
+    "term": "alfastrålning",
+    "old_prompt": "Vilka felkällor kan finnas i ett experiment om alfastrålning? Hur kan de påverka resultaten?",
+    "new_prompt": "Vilka felkällor kan uppstå vid ett experiment om alfastrålning och hur påverkar de resultatet?"
+  },
+  {
+    "ext_id": "FY-legacy-3d3f5acaea54",
+    "term": "tryck",
+    "old_prompt": "Planera en undersökning för att testa hur tryck påverkas av pascal. Beskriv hypotes och metod.",
+    "new_prompt": "Planera en undersökning för att testa hur trycket påverkas av pascals lag. Beskriv hypotes och metod."
+  },
+  {
+    "ext_id": "FY-legacy-3e31451c1afd",
+    "term": "kraft",
+    "old_prompt": "Vilka felkällor kan finnas i ett experiment om kraft? Hur kan de påverka resultaten?",
+    "new_prompt": "Vilka felkällor kan uppstå vid mätning av kraft, och hur kan de påverka resultatet i en undersökning?"
+  },
+  {
+    "ext_id": "FY-legacy-3ea7e3ce36b5",
+    "term": "hävstång",
+    "old_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om hävstång.",
+    "new_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om hävstångsverkan."
+  },
+  {
+    "ext_id": "FY-legacy-3f3f617aca05",
+    "term": "halveringstid",
+    "old_prompt": "Diskutera en samhällsfråga kopplad till halveringstid där naturvetenskaplig kunskap och värderingar möts.",
+    "new_prompt": "Diskutera en samhällsfråga kopplad till halveringstiden i kärnkraftsavfall där naturvetenskaplig kunskap och etiska värderingar möts."
+  },
+  {
+    "ext_id": "FY-legacy-3f550988acc2",
+    "term": "stjärna",
+    "old_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om stjärna?",
+    "new_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om en stjärna?"
+  },
+  {
+    "ext_id": "FY-legacy-410d9e56ba37",
+    "term": "kinetisk energi",
+    "old_prompt": "Diskutera en samhällsfråga kopplad till kinetisk energi där naturvetenskaplig kunskap och värderingar möts.",
+    "new_prompt": "Diskutera en samhällsfråga kopplad till kinetisk energi där naturvetenskaplig kunskap och värderingar möts, t.ex. i trafiksäkerhet."
+  },
+  {
+    "ext_id": "FY-legacy-412133dd1555",
+    "term": "galax",
+    "old_prompt": "Diskutera en samhällsfråga kopplad till galax där naturvetenskaplig kunskap och värderingar möts.",
+    "new_prompt": "Diskutera en samhällsfråga kopplad till galaxer där naturvetenskaplig kunskap och värderingar möts."
+  },
+  {
+    "ext_id": "FY-legacy-414a6e984d1f",
+    "term": "kinetisk energi",
+    "old_prompt": "Beskriv ett enkelt experiment som visar kinetisk energi.",
+    "new_prompt": "Beskriv ett enkelt experiment som visar hur kinetisk energi påverkar rörelse och energiomvandling."
+  },
+  {
+    "ext_id": "FY-legacy-4301188eaf07",
+    "term": "magnet",
+    "old_prompt": "Planera en undersökning för att testa hur magnet påverkas av elektromagnet. Beskriv hypotes och metod.",
+    "new_prompt": "Planera en undersökning för att testa hur den magnetiska kraften påverkas av elektromagnetisk kraft. Beskriv hypotes och metod."
+  },
+  {
+    "ext_id": "FY-legacy-43d739481c48",
+    "term": "seriekoppling",
+    "old_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av seriekoppling.",
+    "new_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av den elektriska seriekopplingen."
+  },
+  {
+    "ext_id": "FY-legacy-440b0dae42e7",
+    "term": "tabell",
+    "old_prompt": "Beskriv ett enkelt experiment som visar tabell.",
+    "new_prompt": "Beskriv ett enkelt experiment där du visar hur en tabell används för att redovisa mätdata."
+  },
+  {
+    "ext_id": "FY-legacy-45301c7e2c53",
+    "term": "hypotes",
+    "old_prompt": "Diskutera en samhällsfråga kopplad till hypotes där naturvetenskaplig kunskap och värderingar möts.",
+    "new_prompt": "Diskutera en samhällsfråga kopplad till en hypotes där naturvetenskaplig kunskap och värderingar möts."
+  },
+  {
+    "ext_id": "FY-legacy-45c09ee4e2a9",
+    "term": "energianvändning",
+    "old_prompt": "Beskriv ett enkelt experiment som visar energianvändning.",
+    "new_prompt": "Beskriv ett enkelt experiment som visar energianvändning genom att mäta hur mycket energi olika apparater förbrukar under en viss tid."
+  },
+  {
+    "ext_id": "FY-legacy-45d0b7da903e",
+    "term": "gravitation",
+    "old_prompt": "Diskutera en samhällsfråga kopplad till gravitation där naturvetenskaplig kunskap och värderingar möts.",
+    "new_prompt": "Diskutera en samhällsfråga kopplad till gravitation där naturvetenskaplig kunskap och värderingar möts."
+  },
+  {
+    "ext_id": "FY-legacy-46dfbfb7802c",
+    "term": "värme",
+    "old_prompt": "Vad är viktigt att tänka på när man mäter värme?",
+    "new_prompt": "Vad är viktigt att tänka på när man mäter värme med en termometer?"
+  },
+  {
+    "ext_id": "FY-legacy-47023ea231ec",
+    "term": "fossila bränslen",
+    "old_prompt": "Vilken utrustning behöver du för att undersöka fossila bränslen?",
+    "new_prompt": "Vilken utrustning behöver du för att undersöka egenskaper hos fossila bränslen?"
+  },
+  {
+    "ext_id": "FY-legacy-470acb21e7de",
+    "term": "växthuseffekt",
+    "old_prompt": "Diskutera en samhällsfråga kopplad till växthuseffekt där naturvetenskaplig kunskap och värderingar möts.",
+    "new_prompt": "Diskutera en samhällsfråga kopplad till växthuseffekten där naturvetenskaplig kunskap och värderingar möts i klimatpolitiska beslut."
+  },
+  {
+    "ext_id": "FY-legacy-4939ef387040",
+    "term": "värmeledning",
+    "old_prompt": "Planera en undersökning för att testa hur värmeledning påverkas av konvektion. Beskriv hypotes och metod.",
+    "new_prompt": "Planera en undersökning för att testa hur värmeledning påverkas av konvektion. Beskriv hypotes och metod med fokus på värmeledning."
+  },
+  {
+    "ext_id": "FY-legacy-49ef2eaeeb44",
+    "term": "kinetisk energi",
+    "old_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av kinetisk energi.",
+    "new_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av kinetisk energi genom jämförelse av experimentella resultat."
+  },
+  {
+    "ext_id": "FY-legacy-4a5b059e5e43",
+    "term": "induktion",
+    "old_prompt": "Vilken utrustning behöver du för att undersöka induktion?",
+    "new_prompt": "Vilken utrustning behöver du för att undersöka elektrisk induktion?"
+  },
+  {
+    "ext_id": "FY-legacy-4a631d830c89",
+    "term": "atom",
+    "old_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om atom?",
+    "new_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om atomers egenskaper?"
+  },
+  {
+    "ext_id": "FY-legacy-4b328130e0b1",
+    "term": "alfastrålning",
+    "old_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av alfastrålning.",
+    "new_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av alfastrålningens ursprung."
+  },
+  {
+    "ext_id": "FY-legacy-4b439dafeaef",
+    "term": "mätning",
+    "old_prompt": "Diskutera en samhällsfråga kopplad till mätning där naturvetenskaplig kunskap och värderingar möts.",
+    "new_prompt": "Diskutera en samhällsfråga kopplad till en mätning där naturvetenskaplig kunskap och värderingar möts."
+  },
+  {
+    "ext_id": "FY-legacy-4b649b259dd5",
+    "term": "effekt",
+    "old_prompt": "Vilka felkällor kan finnas i ett experiment om effekt? Hur kan de påverka resultaten?",
+    "new_prompt": "Vilka felkällor kan finnas i ett experiment om den mekaniska effekten? Hur kan de påverka resultaten?"
+  },
+  {
+    "ext_id": "FY-legacy-4ba29cbab37d",
+    "term": "Big Bang",
+    "old_prompt": "Beskriv ett enkelt experiment som visar Big Bang.",
+    "new_prompt": "Beskriv ett enkelt experiment som visar hur Big Bang kan förklara universums uppkomst."
+  },
+  {
+    "ext_id": "FY-legacy-4bc094e77acf",
+    "term": "fast",
+    "old_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om fast.",
+    "new_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om den fasta materia."
+  },
+  {
+    "ext_id": "FY-legacy-4c1f87bd7acd",
+    "term": "kraft",
+    "old_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om kraft.",
+    "new_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om kraft, till exempel i sammanhang med hållbar energi."
+  },
+  {
+    "ext_id": "FY-legacy-4cfc369a6232",
+    "term": "energiomvandling",
+    "old_prompt": "Vilken utrustning behöver du för att undersöka energiomvandling?",
+    "new_prompt": "Vilken utrustning behöver du för att undersöka energiomvandling i ett experiment?"
+  },
+  {
+    "ext_id": "FY-legacy-4d38a38bcf47",
+    "term": "densitet",
+    "old_prompt": "Föreslå en undersökning som visar sambandet mellan densitet och flytkraft.",
+    "new_prompt": "Föreslå en undersökning som visar sambandet mellan densitet och flytkraft genom jämförelse av olika material."
+  },
+  {
+    "ext_id": "FY-legacy-4d4741ed44c3",
+    "term": "seriekoppling",
+    "old_prompt": "Föreslå en undersökning som visar sambandet mellan seriekoppling och parallellkoppling.",
+    "new_prompt": "Föreslå en undersökning som visar sambandet mellan seriekoppling och parallellkoppling i elektriska kretsar."
+  },
+  {
+    "ext_id": "FY-legacy-4e2cef608ae0",
+    "term": "friktion",
+    "old_prompt": "Vilka felkällor kan finnas i ett experiment om friktion? Hur kan de påverka resultaten?",
+    "new_prompt": "Vilka felkällor kan uppstå vid ett experiment om friktion? Hur kan de påverka resultatet?"
+  },
+  {
+    "ext_id": "FY-legacy-4fa249c92ceb",
+    "term": "hörsel",
+    "old_prompt": "Vilka felkällor kan finnas i ett experiment om hörsel? Hur kan de påverka resultaten?",
+    "new_prompt": "Vilka felkällor kan finnas i ett experiment om hörsel? Hur kan de påverka resultatet av undersökningen om hörsel?"
+  },
+  {
+    "ext_id": "FY-legacy-500511ba9ede",
+    "term": "tröghetslagen",
+    "old_prompt": "Planera en undersökning för att testa hur tröghetslagen påverkas av accelerationslagen. Beskriv hypotes och metod.",
+    "new_prompt": "Planera en undersökning för att testa hur den bestämda tröghetslagen påverkas av accelerationslagen. Beskriv hypotes och metod."
+  },
+  {
+    "ext_id": "FY-legacy-51563380009f",
+    "term": "gravitation",
+    "old_prompt": "Planera en undersökning för att testa hur gravitation påverkas av omloppsbana. Beskriv hypotes och metod.",
+    "new_prompt": "Planera en undersökning för att testa hur gravitation påverkas av omloppsbana. Beskriv hypotes och metod."
+  },
+  {
+    "ext_id": "FY-legacy-53802ee538e7",
+    "term": "elektrisk ström",
+    "old_prompt": "Hur kan olika intressen och perspektiv påverka hur elektrisk ström används i samhällsdebatten?",
+    "new_prompt": "Hur påverkar olika intressen och perspektiv användningen av elektrisk ström i samhällsdebatten?"
+  },
+  {
+    "ext_id": "FY-legacy-53caa1f3ada8",
+    "term": "alfastrålning",
+    "old_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om alfastrålning.",
+    "new_prompt": "Argumentera för och emot en samhällsförändring som baseras på kunskap om alfastrålning."
+  },
+  {
+    "ext_id": "FY-legacy-53e09e215025",
+    "term": "elektrisk ström",
+    "old_prompt": "Beskriv ett enkelt experiment som visar elektrisk ström.",
+    "new_prompt": "Beskriv ett enkelt experiment som visar den elektriska strömmen."
+  },
+  {
+    "ext_id": "FY-legacy-53e4157975ca",
+    "term": "galax",
+    "old_prompt": "Vilken utrustning behöver du för att undersöka galax?",
+    "new_prompt": "Vilken utrustning behöver du för att undersöka galaxen?"
+  },
+  {
+    "ext_id": "FY-legacy-54948af3ea0b",
+    "term": "induktion",
+    "old_prompt": "Diskutera en samhällsfråga kopplad till induktion där naturvetenskaplig kunskap och värderingar möts.",
+    "new_prompt": "Diskutera en samhällsfråga kopplad till elektrisk induktion där naturvetenskaplig kunskap och värderingar möts."
+  },
+  {
+    "ext_id": "FY-legacy-54b3188d2740",
+    "term": "källkritik",
+    "old_prompt": "Föreslå en undersökning som visar sambandet mellan källkritik och naturvetenskapligt innehåll.",
+    "new_prompt": "Föreslå en undersökning som visar sambandet mellan naturvetenskapligt innehåll och källkritik."
+  },
+  {
+    "ext_id": "FY-legacy-553df5e0dd35",
+    "term": "Big Bang",
+    "old_prompt": "Föreslå en undersökning som visar sambandet mellan Big Bang och universums uppkomst.",
+    "new_prompt": "Föreslå en undersökning som visar sambandet mellan Big Bangs tidiga fas och universums uppkomst."
+  },
+  {
+    "ext_id": "FY-legacy-55443bca3fa2",
+    "term": "ljus",
+    "old_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om ljus?",
+    "new_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om det särskilda ljusets belysning?"
+  },
+  {
+    "ext_id": "FY-legacy-568af36e18c9",
+    "term": "stjärna",
+    "old_prompt": "Föreslå en undersökning som visar sambandet mellan stjärna och huvudserien.",
+    "new_prompt": "Föreslå en undersökning som visar sambandet mellan en stjärna och huvudserien."
+  },
+  {
+    "ext_id": "FY-legacy-56db051c9749",
+    "term": "induktion",
+    "old_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om induktion.",
+    "new_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om elektrisk induktion."
+  },
+  {
+    "ext_id": "FY-legacy-5769fc5c3966",
+    "term": "ljud",
+    "old_prompt": "Föreslå en undersökning som visar sambandet mellan ljud och frekvens.",
+    "new_prompt": "Föreslå en undersökning som visar sambandet mellan ljud och frekvens genom att mäta och jämföra ljudnivåer vid olika frekvenser."
+  },
+  {
+    "ext_id": "FY-legacy-57b14143870e",
+    "term": "tröghetslagen",
+    "old_prompt": "Hur kan olika intressen och perspektiv påverka hur tröghetslagen används i samhällsdebatten?",
+    "new_prompt": "Hur kan olika intressen och perspektiv påverka hur den bestämda tröghetslagen används i samhällsdebatten?"
+  },
+  {
+    "ext_id": "FY-legacy-57c2ed92bcd5",
+    "term": "hörsel",
+    "old_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om hörsel.",
+    "new_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om hörselens funktion i mänskliga kommunikationssystem."
+  },
+  {
+    "ext_id": "FY-legacy-5835a7c1bcf9",
+    "term": "fast",
+    "old_prompt": "Vad är viktigt att tänka på när man mäter fast?",
+    "new_prompt": "Vad är viktigt att tänka på när man mäter den fasta substansen?"
+  },
+  {
+    "ext_id": "FY-legacy-5866004a3ad5",
+    "term": "hävstång",
+    "old_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av hävstång.",
+    "new_prompt": "Designa en undersökning som visar skillnaden mellan två möjliga förklaringar av hur en hävstång fungerar."
+  },
+  {
+    "ext_id": "FY-legacy-5888d698c23f",
+    "term": "grundämne",
+    "old_prompt": "Vilka felkällor kan finnas i ett experiment om grundämne? Hur kan de påverka resultaten?",
+    "new_prompt": "Vilka felkällor kan finnas i ett experiment där ett grundämne undersöks? Hur kan de påverka resultaten?"
+  },
+  {
+    "ext_id": "FY-legacy-58ab54987949",
+    "term": "stjärna",
+    "old_prompt": "Beskriv ett enkelt experiment som visar stjärna.",
+    "new_prompt": "Beskriv ett enkelt experiment som visar hur en stjärna fungerar."
+  },
+  {
+    "ext_id": "FY-legacy-58d8b291ad01",
+    "term": "atom",
+    "old_prompt": "Vilka felkällor kan finnas i ett experiment om atom? Hur kan de påverka resultaten?",
+    "new_prompt": "Vilka felkällor kan finnas i ett experiment om atomers struktur? Hur kan de påverka resultatet?"
+  },
+  {
+    "ext_id": "FY-legacy-598f55cd92dd",
+    "term": "elektromagnetisk strålning",
+    "old_prompt": "Hur kan olika intressen och perspektiv påverka hur elektromagnetisk strålning används i samhällsdebatten?",
+    "new_prompt": "Hur påverkar olika intressen och perspektiv användningen av elektromagnetisk strålning i samhällsdebatten?"
+  },
+  {
+    "ext_id": "FY-legacy-59a7b0557db0",
+    "term": "värmeledning",
+    "old_prompt": "Hur kan olika intressen och perspektiv påverka hur värmeledning används i samhällsdebatten?",
+    "new_prompt": "Hur kan olika intressen och perspektiv påverka hur värmeledning används i samhällsdebatten, t.ex. mellan energibolag, byggbranschen och klimataktivister?"
+  },
+  {
+    "ext_id": "FY-legacy-5a379ad271ca",
+    "term": "spegel",
+    "old_prompt": "Föreslå en undersökning som visar sambandet mellan spegel och lins.",
+    "new_prompt": "Föreslå en undersökning som visar sambandet mellan spegel och lins genom att undersöka bildens storlek och läge."
+  },
+  {
+    "ext_id": "FY-legacy-5b64db501424",
+    "term": "halveringstid",
+    "old_prompt": "Vad är viktigt att tänka på när man mäter halveringstid?",
+    "new_prompt": "Vad är viktigt att tänka på när man mäter halveringstiden i ett radioaktivt förfall?"
+  },
+  {
+    "ext_id": "FY-legacy-5b9cd5ef3d80",
+    "term": "energianvändning",
+    "old_prompt": "Diskutera en samhällsfråga kopplad till energianvändning där naturvetenskaplig kunskap och värderingar möts.",
+    "new_prompt": "Diskutera en samhällsfråga kopplad till energianvändning där naturvetenskaplig kunskap och värderingar möts, till exempel energipolitik eller klimatåtgärder."
+  },
+  {
+    "ext_id": "FY-legacy-5bbb30c03342",
+    "term": "alfastrålning",
+    "old_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om alfastrålning?",
+    "new_prompt": "Hur utvärderar du tillförlitligheten i mätresultat från en undersökning om alfastrålning?"
+  },
+  {
+    "ext_id": "FY-legacy-5bdd6a0853f5",
+    "term": "ljud",
+    "old_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av ljud.",
+    "new_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av ljud genom att använda systematiska observationer och jämförelser."
+  },
+  {
+    "ext_id": "FY-legacy-5c607b05ea75",
+    "term": "elektromagnetisk strålning",
+    "old_prompt": "Beskriv ett enkelt experiment som visar elektromagnetisk strålning.",
+    "new_prompt": "Beskriv ett enkelt experiment som visar den elektromagnetiska strålningen."
+  },
+  {
+    "ext_id": "FY-legacy-5c92ac9cc411",
+    "term": "hävstång",
+    "old_prompt": "Vilka felkällor kan finnas i ett experiment om hävstång? Hur kan de påverka resultaten?",
+    "new_prompt": "Vilka felkällor kan uppstå vid ett experiment med hävstång? Förklara hur de kan påverka resultatet."
+  },
+  {
+    "ext_id": "FY-legacy-5d1ed2394b5e",
+    "term": "värmeledning",
+    "old_prompt": "Föreslå en undersökning som visar sambandet mellan värmeledning och konvektion.",
+    "new_prompt": "Föreslå en undersökning som visar sambandet mellan värmeledning och konvektion genom jämförelse av olika värmeöverföringsmetoder."
+  },
+  {
+    "ext_id": "FY-legacy-5d8fcf35ee35",
+    "term": "specifik värmekapacitet",
+    "old_prompt": "Planera en undersökning för att testa hur specifik värmekapacitet påverkas av energi. Beskriv hypotes och metod.",
+    "new_prompt": "Planera en undersökning för att testa hur specifik värmekapacitet påverkas av tillförd energi. Beskriv hypotes och metod."
+  },
+  {
+    "ext_id": "FY-legacy-5e88773b8f2c",
+    "term": "elektrisk ström",
+    "old_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om elektrisk ström.",
+    "new_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om den elektriska strömmen."
+  },
+  {
+    "ext_id": "FY-legacy-5ed5c9e74a37",
+    "term": "ljus",
+    "old_prompt": "Vilken utrustning behöver du för att undersöka ljus?",
+    "new_prompt": "Vilken utrustning behöver du för att undersöka det särskilda ljusets egenskaper?"
+  },
+  {
+    "ext_id": "FY-legacy-5ef9700285d6",
+    "term": "hävstång",
+    "old_prompt": "Föreslå en undersökning som visar sambandet mellan hävstång och mekanikens gyllene regel.",
+    "new_prompt": "Föreslå en undersökning som visar sambandet mellan hävstång och mekanikens gyllene regel."
+  },
+  {
+    "ext_id": "FY-legacy-5f3ea20d065d",
+    "term": "energiomvandling",
+    "old_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av energiomvandling.",
+    "new_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av energiomvandling genom jämförelse av resultat."
+  },
+  {
+    "ext_id": "FY-legacy-607a40818d15",
+    "term": "kraft",
+    "old_prompt": "Planera en undersökning för att testa hur kraft påverkas av gravitationskraft. Beskriv hypotes och metod.",
+    "new_prompt": "Planera en undersökning för att testa hur kraft påverkas av gravitationskraft. Beskriv hypotes och metod med fokus på kraftmätning."
+  },
+  {
+    "ext_id": "FY-legacy-6092f0cdee18",
+    "term": "Ohms lag",
+    "old_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om Ohms lag.",
+    "new_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om den elektriska strömmens relation till spänning och resistans enligt Ohms lag."
+  },
+  {
+    "ext_id": "FY-legacy-60d4314b7e51",
+    "term": "hypotes",
+    "old_prompt": "Hur kan olika intressen och perspektiv påverka hur hypotes används i samhällsdebatten?",
+    "new_prompt": "Hur kan olika intressen och perspektiv påverka hur en hypotes används i samhällsdebatten?"
+  },
+  {
+    "ext_id": "FY-legacy-616d06eff365",
+    "term": "atom",
+    "old_prompt": "Beskriv ett enkelt experiment som visar atom.",
+    "new_prompt": "Beskriv ett enkelt experiment som visar hur atomer är uppbyggda."
+  },
+  {
+    "ext_id": "FY-legacy-627a50371183",
+    "term": "Ohms lag",
+    "old_prompt": "Diskutera en samhällsfråga kopplad till Ohms lag där naturvetenskaplig kunskap och värderingar möts.",
+    "new_prompt": "Diskutera en samhällsfråga kopplad till Ohms lag där naturvetenskaplig kunskap om elektriska kretsar och etiska värderingar möts."
+  },
+  {
+    "ext_id": "FY-legacy-6391ae209b9b",
+    "term": "grundämne",
+    "old_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om grundämne?",
+    "new_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning av ett grundämnes egenskaper?"
+  },
+  {
+    "ext_id": "FY-legacy-63da0e11fef7",
+    "term": "grundämne",
+    "old_prompt": "Planera en undersökning för att testa hur grundämne påverkas av isotop. Beskriv hypotes och metod.",
+    "new_prompt": "Planera en undersökning för att testa hur en isotop påverkar ett grundämne. Beskriv hypotes och metod."
+  },
+  {
+    "ext_id": "FY-legacy-644fa941b9b6",
+    "term": "växthuseffekt",
+    "old_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om växthuseffekt?",
+    "new_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om den mätta växthuseffekten?"
+  },
+  {
+    "ext_id": "FY-legacy-64c9241f5290",
+    "term": "halveringstid",
+    "old_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av halveringstid.",
+    "new_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av halveringstiden i radioaktiva förfall."
+  },
+  {
+    "ext_id": "FY-legacy-64e5e6ec5956",
+    "term": "induktion",
+    "old_prompt": "Vilka felkällor kan finnas i ett experiment om induktion? Hur kan de påverka resultaten?",
+    "new_prompt": "Vilka felkällor kan finnas i ett experiment om elektrisk induktion? Hur kan de påverka resultaten?"
+  },
+  {
+    "ext_id": "FY-legacy-65f05459ec16",
+    "term": "värme",
+    "old_prompt": "Planera en undersökning för att testa hur värme påverkas av temperatur. Beskriv hypotes och metod.",
+    "new_prompt": "Planera en undersökning för att testa hur värme påverkas av temperatur. Beskriv hypotes och metod."
+  },
+  {
+    "ext_id": "FY-legacy-66516c77cbae",
+    "term": "alfastrålning",
+    "old_prompt": "Beskriv ett enkelt experiment som visar alfastrålning.",
+    "new_prompt": "Beskriv ett enkelt experiment som visar alfastrålningens egenskaper i ett radioaktivt system."
+  },
+  {
+    "ext_id": "FY-legacy-668634d1bfc4",
+    "term": "energiomvandling",
+    "old_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om energiomvandling?",
+    "new_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om energiomvandling?"
+  },
+  {
+    "ext_id": "FY-legacy-66ae6f17c6b8",
+    "term": "säkring",
+    "old_prompt": "Vilken utrustning behöver du för att undersöka säkring?",
+    "new_prompt": "Vilken utrustning behöver du för att undersöka den elektriska säkringen?"
+  },
+  {
+    "ext_id": "FY-legacy-680ffcefd030",
+    "term": "Big Bang",
+    "old_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om Big Bang?",
+    "new_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om Big Bangs bevis?"
+  },
+  {
+    "ext_id": "FY-legacy-6852b3d70b85",
+    "term": "växthuseffekt",
+    "old_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om växthuseffekt.",
+    "new_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om den mätta växthuseffekten."
+  },
+  {
+    "ext_id": "FY-legacy-6888fc13e1bf",
+    "term": "kraft",
+    "old_prompt": "Beskriv ett enkelt experiment som visar kraft.",
+    "new_prompt": "Beskriv ett enkelt experiment som visar hur kraft påverkar rörelse."
+  },
+  {
+    "ext_id": "FY-legacy-69a1608f7166",
+    "term": "tryck",
+    "old_prompt": "Vilken utrustning behöver du för att undersöka tryck?",
+    "new_prompt": "Vilken utrustning behöver du för att undersöka trycket i olika faser av materia?"
+  },
+  {
+    "ext_id": "FY-legacy-69d13d10ca34",
+    "term": "fossila bränslen",
+    "old_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om fossila bränslen.",
+    "new_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om fossila bränslen."
+  },
+  {
+    "ext_id": "FY-legacy-6a3adf59ef2e",
+    "term": "fission",
+    "old_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om fission.",
+    "new_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om kärnfissionen."
+  },
+  {
+    "ext_id": "FY-legacy-6b523c03686e",
+    "term": "seriekoppling",
+    "old_prompt": "Vad är viktigt att tänka på när man mäter seriekoppling?",
+    "new_prompt": "Vad är viktigt att tänka på när man mäter den elektriska seriekopplingen?"
+  },
+  {
+    "ext_id": "FY-legacy-6be929303596",
+    "term": "hävstång",
+    "old_prompt": "Beskriv ett enkelt experiment som visar hävstång.",
+    "new_prompt": "Beskriv ett enkelt experiment som visar hur en hävstång fungerar."
+  },
+  {
+    "ext_id": "FY-legacy-6c7d0d20cf4e",
+    "term": "alfastrålning",
+    "old_prompt": "Planera en undersökning för att testa hur alfastrålning påverkas av betastrålning. Beskriv hypotes och metod.",
+    "new_prompt": "Planera en undersökning för att testa hur alfastrålning påverkas av betastrålningens närhet. Beskriv hypotes och metod."
+  },
+  {
+    "ext_id": "FY-legacy-6cc9b9b064e9",
+    "term": "säkring",
+    "old_prompt": "Beskriv ett enkelt experiment som visar säkring.",
+    "new_prompt": "Beskriv ett enkelt experiment som visar hur säkring fungerar."
+  },
+  {
+    "ext_id": "FY-legacy-6d571c69903b",
+    "term": "grundämne",
+    "old_prompt": "Vad är viktigt att tänka på när man mäter grundämne?",
+    "new_prompt": "Vad är viktigt att tänka på när man undersöker egenskaper hos ett grundämne?"
+  },
+  {
+    "ext_id": "FY-legacy-6ef9de1ca9a8",
+    "term": "fast",
+    "old_prompt": "Vilka felkällor kan finnas i ett experiment om fast? Hur kan de påverka resultaten?",
+    "new_prompt": "Vilka felkällor kan finnas i ett experiment om den fasta substansen? Hur kan de påverka resultaten?"
+  },
+  {
+    "ext_id": "FY-legacy-6f380f2164bf",
+    "term": "tryck",
+    "old_prompt": "Vilka felkällor kan finnas i ett experiment om tryck? Hur kan de påverka resultaten?",
+    "new_prompt": "Vilka felkällor kan finnas i ett experiment om tryck i gaser? Hur kan de påverka resultaten?"
+  },
+  {
+    "ext_id": "FY-legacy-6f7d24d85fc7",
+    "term": "fast",
+    "old_prompt": "Hur kan olika intressen och perspektiv påverka hur fast används i samhällsdebatten?",
+    "new_prompt": "Hur kan olika intressen och perspektiv påverka hur den fasta materia används i samhällsdebatten?"
+  },
+  {
+    "ext_id": "FY-legacy-6fa1fb629f8a",
+    "term": "kraft",
+    "old_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av kraft.",
+    "new_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av hur kraft uppstår vid kontakt mellan föremål."
+  },
+  {
+    "ext_id": "FY-legacy-709f1e300b91",
+    "term": "elektrisk ström",
+    "old_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av elektrisk ström.",
+    "new_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av den elektriska strömmen."
+  },
+  {
+    "ext_id": "FY-legacy-71184c535d49",
+    "term": "växthuseffekt",
+    "old_prompt": "Vad är viktigt att tänka på när man mäter växthuseffekt?",
+    "new_prompt": "Vad är viktigt att tänka på när man mäter den globala växthuseffekten i olika miljöer?"
+  },
+  {
+    "ext_id": "FY-legacy-71b315879578",
+    "term": "hörsel",
+    "old_prompt": "Hur kan olika intressen och perspektiv påverka hur hörsel används i samhällsdebatten?",
+    "new_prompt": "Hur påverkar olika intressen och perspektiv användningen av hörsel i samhällsdebatter?"
+  },
+  {
+    "ext_id": "FY-legacy-724669dd3b8f",
+    "term": "tröghetslagen",
+    "old_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av tröghetslagen.",
+    "new_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av den bestämda tröghetslagen."
+  },
+  {
+    "ext_id": "FY-legacy-727fde2d2144",
+    "term": "hörsel",
+    "old_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av hörsel.",
+    "new_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av hur hörsel uppkommer i mänskliga öron."
+  },
+  {
+    "ext_id": "FY-legacy-72a064b8302c",
+    "term": "fast",
+    "old_prompt": "Föreslå en undersökning som visar sambandet mellan fast och flytande.",
+    "new_prompt": "Föreslå en undersökning som visar sambandet mellan den fasta materia och flytande."
+  },
+  {
+    "ext_id": "FY-legacy-72f6f42e5af0",
+    "term": "stjärna",
+    "old_prompt": "Hur kan olika intressen och perspektiv påverka hur stjärna används i samhällsdebatten?",
+    "new_prompt": "Hur kan olika intressen och perspektiv påverka hur en stjärna används i samhällsdebatten?"
+  },
+  {
+    "ext_id": "FY-legacy-730c7db1f303",
+    "term": "planet",
+    "old_prompt": "Föreslå en undersökning som visar sambandet mellan planet och måne.",
+    "new_prompt": "Föreslå en undersökning som visar sambandet mellan planetens banor och månens påverkan."
+  },
+  {
+    "ext_id": "FY-legacy-74d9c074d67f",
+    "term": "densitet",
+    "old_prompt": "Vad är viktigt att tänka på när man mäter densitet?",
+    "new_prompt": "Vad är viktigt att tänka på när man mäter densitet med hjälp av massa och volym?"
+  },
+  {
+    "ext_id": "FY-legacy-75d918a88d0a",
+    "term": "planet",
+    "old_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om planet?",
+    "new_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om planetens gravitation?"
+  },
+  {
+    "ext_id": "FY-legacy-76035557365a",
+    "term": "elektrisk ström",
+    "old_prompt": "Vad är viktigt att tänka på när man mäter elektrisk ström?",
+    "new_prompt": "Vad är viktigt att tänka på när man mäter den elektriska strömmen?"
+  },
+  {
+    "ext_id": "FY-legacy-7961cd807422",
+    "term": "mätning",
+    "old_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om mätning.",
+    "new_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om en mätning i klimatfrågor."
+  },
+  {
+    "ext_id": "FY-legacy-79a9edc1262b",
+    "term": "växthuseffekt",
+    "old_prompt": "Planera en undersökning för att testa hur växthuseffekt påverkas av klimatförändring. Beskriv hypotes och metod.",
+    "new_prompt": "Planera en undersökning för att testa hur växthuseffekten påverkas av klimatförändringar i olika geografiska regioner. Beskriv hypotes och metod."
+  },
+  {
+    "ext_id": "FY-legacy-7a7d709e05dc",
+    "term": "densitet",
+    "old_prompt": "Vilka felkällor kan finnas i ett experiment om densitet? Hur kan de påverka resultaten?",
+    "new_prompt": "Vilka felkällor kan finnas i ett experiment om densitet? Hur kan de påverka mätning av densitet?"
+  },
+  {
+    "ext_id": "FY-legacy-7ac4eb895aec",
+    "term": "kinetisk energi",
+    "old_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om kinetisk energi.",
+    "new_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om kinetisk energi, t.ex. reglering av hastighetsgränser eller utveckling av energieffektiva fordon."
+  },
+  {
+    "ext_id": "FY-legacy-7af188889e29",
+    "term": "fission",
+    "old_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av fission.",
+    "new_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av kärnfissionen."
+  },
+  {
+    "ext_id": "FY-legacy-7baaa65f5618",
+    "term": "ljud",
+    "old_prompt": "Vilken utrustning behöver du för att undersöka ljud?",
+    "new_prompt": "Vilken utrustning behöver du för att undersöka ljud, och hur används varje del för att få tillförlitliga resultat?"
+  },
+  {
+    "ext_id": "FY-legacy-7bc65059f5c1",
+    "term": "energianvändning",
+    "old_prompt": "Vad är viktigt att tänka på när man mäter energianvändning?",
+    "new_prompt": "Vad är viktigt att tänka på när man mäter energianvändning, som t.ex. mätningstid, enheter, noggrannhet och kontroll av förhållanden?"
+  },
+  {
+    "ext_id": "FY-legacy-7be891ec5c97",
+    "term": "magnet",
+    "old_prompt": "Vilka felkällor kan finnas i ett experiment om magnet? Hur kan de påverka resultaten?",
+    "new_prompt": "Vilka felkällor kan finnas i ett experiment om magnet? Hur kan de påverka resultatet?"
+  },
+  {
+    "ext_id": "FY-legacy-7c4046e7e4aa",
+    "term": "källkritik",
+    "old_prompt": "Vilken utrustning behöver du för att undersöka källkritik?",
+    "new_prompt": "Vilken utrustning behövs för att undersöka källkritik i praktiken?"
+  },
+  {
+    "ext_id": "FY-legacy-7c43cae4b50d",
+    "term": "alfastrålning",
+    "old_prompt": "Vad är viktigt att tänka på när man mäter alfastrålning?",
+    "new_prompt": "Vad är viktigt att tänka på när man mäter alfastrålningens intensitet i olika miljöer?"
+  },
+  {
+    "ext_id": "FY-legacy-7c7ce8a1dbdd",
+    "term": "hypotes",
+    "old_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om hypotes.",
+    "new_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om en hypotes."
+  },
+  {
+    "ext_id": "FY-legacy-7ccea8247d87",
+    "term": "magnet",
+    "old_prompt": "Beskriv ett enkelt experiment som visar magnet.",
+    "new_prompt": "Beskriv ett enkelt experiment som visar hur en magnet fungerar."
+  },
+  {
+    "ext_id": "FY-legacy-7cffa433f48a",
+    "term": "Big Bang",
+    "old_prompt": "Vad är viktigt att tänka på när man mäter Big Bang?",
+    "new_prompt": "Vad är viktigt att tänka på när man mäter Big Bangs efterverkningar?"
+  },
+  {
+    "ext_id": "FY-legacy-7dd7c5c005ac",
+    "term": "fission",
+    "old_prompt": "Hur kan olika intressen och perspektiv påverka hur fission används i samhällsdebatten?",
+    "new_prompt": "Hur påverkar olika intressen och perspektiv användningen av fission i samhällsdebatten?"
+  },
+  {
+    "ext_id": "FY-legacy-7e1b931aeac7",
+    "term": "fission",
+    "old_prompt": "Planera en undersökning för att testa hur fission påverkas av fusion. Beskriv hypotes och metod.",
+    "new_prompt": "Planera en undersökning för att testa hur kärnfissionen påverkas av kärnfusionen. Beskriv hypotes och metod."
+  },
+  {
+    "ext_id": "FY-legacy-7e25b47172df",
+    "term": "friktion",
+    "old_prompt": "Vad är viktigt att tänka på när man mäter friktion?",
+    "new_prompt": "Vad är viktigt att tänka på när man mäter friktionens storlek vid olika ytor och lastförhållanden?"
+  },
+  {
+    "ext_id": "FY-legacy-7eadb4de4cda",
+    "term": "effekt",
+    "old_prompt": "Vad är viktigt att tänka på när man mäter effekt?",
+    "new_prompt": "Vad är viktigt att tänka på när man mäter den termiska effekten i ett system?"
+  },
+  {
+    "ext_id": "FY-legacy-7ec76c7409b7",
+    "term": "ljus",
+    "old_prompt": "Diskutera en samhällsfråga kopplad till ljus där naturvetenskaplig kunskap och värderingar möts.",
+    "new_prompt": "Diskutera en samhällsfråga kopplad till det elektriska ljusets användning där naturvetenskaplig kunskap och värderingar möts."
+  },
+  {
+    "ext_id": "FY-legacy-7f4c3cc5c527",
+    "term": "grundämne",
+    "old_prompt": "Beskriv ett enkelt experiment som visar grundämne.",
+    "new_prompt": "Beskriv ett enkelt experiment som visar hur ett grundämne reagerar med andra ämnen."
+  },
+  {
+    "ext_id": "FY-legacy-7ff292a912f5",
+    "term": "elektrisk ström",
+    "old_prompt": "Föreslå en undersökning som visar sambandet mellan elektrisk ström och spänning.",
+    "new_prompt": "Föreslå en undersökning som visar sambandet mellan den elektriska strömmen och spänning."
+  },
+  {
+    "ext_id": "FY-legacy-808a40b74399",
+    "term": "mätning",
+    "old_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av mätning.",
+    "new_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av en mätning i ett naturvetenskapligt sammanhang."
+  },
+  {
+    "ext_id": "FY-legacy-819bbfbaefcd",
+    "term": "elektrisk ström",
+    "old_prompt": "Vilken utrustning behöver du för att undersöka elektrisk ström?",
+    "new_prompt": "Vilken utrustning behöver du för att undersöka den elektriska strömmen?"
+  },
+  {
+    "ext_id": "FY-legacy-82498abb83fd",
+    "term": "hypotes",
+    "old_prompt": "Vad är viktigt att tänka på när man mäter hypotes?",
+    "new_prompt": "Vad är viktigt att tänka på när man samlar data för att testa en hypotes?"
+  },
+  {
+    "ext_id": "FY-legacy-82a16657483a",
+    "term": "hävstång",
+    "old_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om hävstång?",
+    "new_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om hävstångsverkan?"
+  },
+  {
+    "ext_id": "FY-legacy-831de023daef",
+    "term": "hörsel",
+    "old_prompt": "Föreslå en undersökning som visar sambandet mellan hörsel och trumhinna.",
+    "new_prompt": "Föreslå en undersökning som visar sambandet mellan hörsel och trumhinnans vibrationer vid olika ljudnivåer."
+  },
+  {
+    "ext_id": "FY-legacy-8414f5669f5b",
+    "term": "värmeledning",
+    "old_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om värmeledning?",
+    "new_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om värmeledning, t.ex. genom upprepning eller kontroll av variabler?"
+  },
+  {
+    "ext_id": "FY-legacy-846257e62473",
+    "term": "värme",
+    "old_prompt": "Diskutera en samhällsfråga kopplad till värme där naturvetenskaplig kunskap och värderingar möts.",
+    "new_prompt": "Diskutera en samhällsfråga kopplad till värme där naturvetenskaplig kunskap och värderingar möts, t.ex. energiförbrukning i bostäder."
+  },
+  {
+    "ext_id": "FY-legacy-84f0e986c59a",
+    "term": "effekt",
+    "old_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om effekt?",
+    "new_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om den mekaniska effekten?"
+  },
+  {
+    "ext_id": "FY-legacy-850d306e47c4",
+    "term": "magnet",
+    "old_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om magnet.",
+    "new_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om den magnetiska kraften."
+  },
+  {
+    "ext_id": "FY-legacy-85e39dfabf24",
+    "term": "ljud",
+    "old_prompt": "Hur kan olika intressen och perspektiv påverka hur ljud används i samhällsdebatten?",
+    "new_prompt": "Hur kan olika intressen och perspektiv påverka hur ljud används i samhällsdebatten, t.ex. inom musik, trafik eller byggande?"
+  },
+  {
+    "ext_id": "FY-legacy-884e51e32fa5",
+    "term": "fission",
+    "old_prompt": "Vad är viktigt att tänka på när man mäter fission?",
+    "new_prompt": "Vad är viktigt att tänka på när man mäter kärnfissionen?"
+  },
+  {
+    "ext_id": "FY-legacy-8863dbc4e4a6",
+    "term": "specifik värmekapacitet",
+    "old_prompt": "Beskriv ett enkelt experiment som visar specifik värmekapacitet.",
+    "new_prompt": "Beskriv ett enkelt experiment där du visar hur specifik värmekapacitet påverkar temperaturförändringar vid energitillförsel."
+  },
+  {
+    "ext_id": "FY-legacy-88a590cc7897",
+    "term": "energianvändning",
+    "old_prompt": "Planera en undersökning för att testa hur energianvändning påverkas av hållbar utveckling. Beskriv hypotes och metod.",
+    "new_prompt": "Planera en undersökning för att testa hur energianvändning påverkas av hållbar utveckling. Beskriv hypotes och metod, t.ex. genom att jämföra energianvändning före och efter åtgärder."
+  },
+  {
+    "ext_id": "FY-legacy-899419689121",
+    "term": "stjärna",
+    "old_prompt": "Planera en undersökning för att testa hur stjärna påverkas av huvudserien. Beskriv hypotes och metod.",
+    "new_prompt": "Planera en undersökning för att testa hur en stjärna påverkas av huvudserien. Beskriv hypotes och metod."
+  },
+  {
+    "ext_id": "FY-legacy-89b55fd853c1",
+    "term": "kinetisk energi",
+    "old_prompt": "Vilken utrustning behöver du för att undersöka kinetisk energi?",
+    "new_prompt": "Vilken utrustning behöver du för att undersöka kinetisk energi i ett experiment?"
+  },
+  {
+    "ext_id": "FY-legacy-89cae9eac3ce",
+    "term": "kraft",
+    "old_prompt": "Föreslå en undersökning som visar sambandet mellan kraft och gravitationskraft.",
+    "new_prompt": "Föreslå en undersökning som visar sambandet mellan kraft och gravitationskraft genom jämförelse av vikt och kraft."
+  },
+  {
+    "ext_id": "FY-legacy-89d5f6f3d207",
+    "term": "alfastrålning",
+    "old_prompt": "Vilken utrustning behöver du för att undersöka alfastrålning?",
+    "new_prompt": "Vilken utrustning behöver du för att undersöka alfastrålningens påverkan på olika material?"
+  },
+  {
+    "ext_id": "FY-legacy-8a00d648a90f",
+    "term": "densitet",
+    "old_prompt": "Planera en undersökning för att testa hur densitet påverkas av flytkraft. Beskriv hypotes och metod.",
+    "new_prompt": "Planera en undersökning för att testa hur den bestämda densiteten påverkas av flytkraften i olika vätskor. Beskriv hypotes och metod."
+  },
+  {
+    "ext_id": "FY-legacy-8a2ebf15cdc1",
+    "term": "planet",
+    "old_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av planet.",
+    "new_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av planetens rörelse."
+  },
+  {
+    "ext_id": "FY-legacy-8a39121e37a2",
+    "term": "hörsel",
+    "old_prompt": "Vilken utrustning behöver du för att undersöka hörsel?",
+    "new_prompt": "Vilken utrustning behöver du för att undersöka hörselns reaktion på ljudvågor i olika miljöer?"
+  },
+  {
+    "ext_id": "FY-legacy-8b171d45e444",
+    "term": "Big Bang",
+    "old_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om Big Bang.",
+    "new_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om Big Bangs ursprung."
+  },
+  {
+    "ext_id": "FY-legacy-8b3c2f6300e4",
+    "term": "effekt",
+    "old_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om effekt.",
+    "new_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om den kumulativa effekten."
+  },
+  {
+    "ext_id": "FY-legacy-8d4d127cf90c",
+    "term": "ljud",
+    "old_prompt": "Vad är viktigt att tänka på när man mäter ljud?",
+    "new_prompt": "Vad är viktigt att tänka på när man mäter ljud för att säkerställa noggrannhet och jämförbarhet i resultatet?"
+  },
+  {
+    "ext_id": "FY-legacy-8e0cb3858f6f",
+    "term": "spegel",
+    "old_prompt": "Vilka felkällor kan finnas i ett experiment om spegel? Hur kan de påverka resultaten?",
+    "new_prompt": "Vilka felkällor kan finnas i ett experiment om spegel? Hur kan de påverka resultatet av mätningar av reflektionsvinklar?"
+  },
+  {
+    "ext_id": "FY-legacy-8e5dcbab752f",
+    "term": "värmeledning",
+    "old_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av värmeledning.",
+    "new_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av värmeledning, t.ex. genom att jämföra olika material eller temperaturförhållanden."
+  },
+  {
+    "ext_id": "FY-legacy-8e76bb4ca128",
+    "term": "elektromagnetisk strålning",
+    "old_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om elektromagnetisk strålning?",
+    "new_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om den elektromagnetiska strålningen?"
+  },
+  {
+    "ext_id": "FY-legacy-8e9cb4a9b51f",
+    "term": "galax",
+    "old_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av galax.",
+    "new_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av galaxers bildning."
+  },
+  {
+    "ext_id": "FY-legacy-8ea8d7bf4f85",
+    "term": "mätning",
+    "old_prompt": "Föreslå en undersökning som visar sambandet mellan mätning och mätosäkerhet.",
+    "new_prompt": "Föreslå en undersökning som visar sambandet mellan en noggrann mätning och mätosäkerheten i ett experiment."
+  },
+  {
+    "ext_id": "FY-legacy-8f8f8b6dab8b",
+    "term": "mätning",
+    "old_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om mätning?",
+    "new_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om en systematisk mätning?"
+  },
+  {
+    "ext_id": "FY-legacy-8fb80e6bacaf",
+    "term": "gravitation",
+    "old_prompt": "Vad är viktigt att tänka på när man mäter gravitation?",
+    "new_prompt": "Vad är viktigt att tänka på när man mäter gravitation i ett experiment?"
+  },
+  {
+    "ext_id": "FY-legacy-912105bd56a1",
+    "term": "gravitation",
+    "old_prompt": "Föreslå en undersökning som visar sambandet mellan gravitation och omloppsbana.",
+    "new_prompt": "Föreslå en undersökning som visar sambandet mellan gravitation och omloppsbana."
+  },
+  {
+    "ext_id": "FY-legacy-9331ac414648",
+    "term": "gravitation",
+    "old_prompt": "Beskriv ett enkelt experiment som visar gravitation.",
+    "new_prompt": "Beskriv ett enkelt experiment som visar hur gravitation påverkar föremål."
+  },
+  {
+    "ext_id": "FY-legacy-934840073860",
+    "term": "fossila bränslen",
+    "old_prompt": "Diskutera en samhällsfråga kopplad till fossila bränslen där naturvetenskaplig kunskap och värderingar möts.",
+    "new_prompt": "Diskutera en samhällsfråga kopplad till fossila bränslen där naturvetenskaplig kunskap och värderingar möts."
+  },
+  {
+    "ext_id": "FY-legacy-93842536faef",
+    "term": "hypotes",
+    "old_prompt": "Beskriv ett enkelt experiment som visar hypotes.",
+    "new_prompt": "Beskriv ett enkelt experiment som visar hur en hypotes kan testas."
+  },
+  {
+    "ext_id": "FY-legacy-94273f33f5d2",
+    "term": "seriekoppling",
+    "old_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om seriekoppling.",
+    "new_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om den elektriska seriekopplingen."
+  },
+  {
+    "ext_id": "FY-legacy-94e5df546e5f",
+    "term": "alfastrålning",
+    "old_prompt": "Hur kan olika intressen och perspektiv påverka hur alfastrålning används i samhällsdebatten?",
+    "new_prompt": "Hur påverkar olika intressen och perspektiv användningen av alfastrålning i samhällsdebatten?"
+  },
+  {
+    "ext_id": "FY-legacy-94efcf9c6af3",
+    "term": "specifik värmekapacitet",
+    "old_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om specifik värmekapacitet?",
+    "new_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultaten från en undersökning om den specifika värmekapaciteten i olika vätskor?"
+  },
+  {
+    "ext_id": "FY-legacy-95a3c0965d7e",
+    "term": "stjärna",
+    "old_prompt": "Vad är viktigt att tänka på när man mäter stjärna?",
+    "new_prompt": "Vad är viktigt att tänka på när man mäter en stjärna?"
+  },
+  {
+    "ext_id": "FY-legacy-965817657a90",
+    "term": "elektromagnetisk strålning",
+    "old_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om elektromagnetisk strålning.",
+    "new_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om den elektromagnetiska strålningen."
+  },
+  {
+    "ext_id": "FY-legacy-968b2607c569",
+    "term": "effekt",
+    "old_prompt": "Beskriv ett enkelt experiment som visar effekt.",
+    "new_prompt": "Beskriv ett enkelt experiment som visar den termiska effekten."
+  },
+  {
+    "ext_id": "FY-legacy-98348345b0a8",
+    "term": "elektromagnetisk strålning",
+    "old_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av elektromagnetisk strålning.",
+    "new_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av den elektromagnetiska strålningen."
+  },
+  {
+    "ext_id": "FY-legacy-98899aabd41d",
+    "term": "tabell",
+    "old_prompt": "Diskutera en samhällsfråga kopplad till tabell där naturvetenskaplig kunskap och värderingar möts.",
+    "new_prompt": "Diskutera en samhällsfråga kopplad till användningen av tabell där naturvetenskaplig kunskap och värderingar möts."
+  },
+  {
+    "ext_id": "FY-legacy-9949b692213c",
+    "term": "växthuseffekt",
+    "old_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av växthuseffekt.",
+    "new_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av den globala växthuseffekten."
+  },
+  {
+    "ext_id": "FY-legacy-9a83f6b2a5f8",
+    "term": "värme",
+    "old_prompt": "Hur kan olika intressen och perspektiv påverka hur värme används i samhällsdebatten?",
+    "new_prompt": "Hur kan olika intressen och perspektiv påverka hur värme används i samhällsdebatten om energi och klimat?"
+  },
+  {
+    "ext_id": "FY-legacy-9a94b49551d8",
+    "term": "värme",
+    "old_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av värme.",
+    "new_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av värme genom jämförelse av värmeöverföring."
+  },
+  {
+    "ext_id": "FY-legacy-9ac8a3f703dc",
+    "term": "densitet",
+    "old_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av densitet.",
+    "new_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av densitet genom kontrollerade jämförelser."
+  },
+  {
+    "ext_id": "FY-legacy-9acdb7e694f1",
+    "term": "fast",
+    "old_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om fast?",
+    "new_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om den fasta substansen?"
+  },
+  {
+    "ext_id": "FY-legacy-9bd0e7563f88",
+    "term": "mätning",
+    "old_prompt": "Planera en undersökning för att testa hur mätning påverkas av mätosäkerhet. Beskriv hypotes och metod.",
+    "new_prompt": "Planera en undersökning för att testa hur mätosäkerhet påverkar en mätning. Beskriv hypotes och metod."
+  },
+  {
+    "ext_id": "FY-legacy-9c5a2b0bc80c",
+    "term": "elektromagnetisk strålning",
+    "old_prompt": "Vad är viktigt att tänka på när man mäter elektromagnetisk strålning?",
+    "new_prompt": "Vad är viktigt att tänka på när man mäter den elektromagnetiska strålningen?"
+  },
+  {
+    "ext_id": "FY-legacy-9cadbb66e73c",
+    "term": "växthuseffekt",
+    "old_prompt": "Föreslå en undersökning som visar sambandet mellan växthuseffekt och klimatförändring.",
+    "new_prompt": "Föreslå en undersökning som visar sambandet mellan växthuseffekten och klimatförändringen i ett ekosystem."
+  },
+  {
+    "ext_id": "FY-legacy-9d1a1d308dfb",
+    "term": "tryck",
+    "old_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om tryck.",
+    "new_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om tryck i förbränningssystem."
+  },
+  {
+    "ext_id": "FY-legacy-9d4086578ada",
+    "term": "energiomvandling",
+    "old_prompt": "Hur kan olika intressen och perspektiv påverka hur energiomvandling används i samhällsdebatten?",
+    "new_prompt": "Hur kan olika intressen och perspektiv påverka hur energiomvandling används i samhällsdebatten?"
+  },
+  {
+    "ext_id": "FY-legacy-9e7dfe9409ec",
+    "term": "elektrisk ström",
+    "old_prompt": "Planera en undersökning för att testa hur elektrisk ström påverkas av spänning. Beskriv hypotes och metod.",
+    "new_prompt": "Planera en undersökning för att testa hur den elektriska strömmen påverkas av spänning. Beskriv hypotes och metod."
+  },
+  {
+    "ext_id": "FY-legacy-9ec6551cc5da",
+    "term": "hävstång",
+    "old_prompt": "Vilken utrustning behöver du för att undersöka hävstång?",
+    "new_prompt": "Vilken utrustning behöver du för att undersöka hur en hävstång fungerar?"
+  },
+  {
+    "ext_id": "FY-legacy-9f43e9d3f8e4",
+    "term": "kinetisk energi",
+    "old_prompt": "Vilka felkällor kan finnas i ett experiment om kinetisk energi? Hur kan de påverka resultaten?",
+    "new_prompt": "Vilka felkällor kan uppstå vid ett experiment om kinetisk energi? Förklara hur de kan påverka mätresultaten."
+  },
+  {
+    "ext_id": "FY-legacy-a0172aab900d",
+    "term": "halveringstid",
+    "old_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om halveringstid.",
+    "new_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om halveringstiden för radioaktiva isotoper."
+  },
+  {
+    "ext_id": "FY-legacy-a067e9f37a73",
+    "term": "Big Bang",
+    "old_prompt": "Diskutera en samhällsfråga kopplad till Big Bang där naturvetenskaplig kunskap och värderingar möts.",
+    "new_prompt": "Diskutera en samhällsfråga kopplad till Big Bangs teorier där naturvetenskaplig kunskap och värderingar möts."
+  },
+  {
+    "ext_id": "FY-legacy-a0a832cfdfca",
+    "term": "Big Bang",
+    "old_prompt": "Planera en undersökning för att testa hur Big Bang påverkas av universums uppkomst. Beskriv hypotes och metod.",
+    "new_prompt": "Planera en undersökning för att testa hur Big Bangs modeller påverkas av universums uppkomst. Beskriv hypotes och metod."
+  },
+  {
+    "ext_id": "FY-legacy-a0cb22a5cac5",
+    "term": "ljus",
+    "old_prompt": "Hur kan olika intressen och perspektiv påverka hur ljus används i samhällsdebatten?",
+    "new_prompt": "Hur kan olika intressen och perspektiv påverka hur det särskilda ljusets användning regleras i samhällsdebatten?"
+  },
+  {
+    "ext_id": "FY-legacy-a0d38c52b9dc",
+    "term": "fossila bränslen",
+    "old_prompt": "Vilka felkällor kan finnas i ett experiment om fossila bränslen? Hur kan de påverka resultaten?",
+    "new_prompt": "Vilka felkällor kan finnas i ett experiment om fossila bränslen? Hur kan de påverka mätresultaten?"
+  },
+  {
+    "ext_id": "FY-legacy-a12b78ef2ab4",
+    "term": "hörsel",
+    "old_prompt": "Beskriv ett enkelt experiment som visar hörsel.",
+    "new_prompt": "Beskriv ett enkelt experiment som visar hur hörsel fungerar."
+  },
+  {
+    "ext_id": "FY-legacy-a18f4dd4cb38",
+    "term": "tröghetslagen",
+    "old_prompt": "Diskutera en samhällsfråga kopplad till tröghetslagen där naturvetenskaplig kunskap och värderingar möts.",
+    "new_prompt": "Diskutera en samhällsfråga kopplad till den bestämda tröghetslagen där naturvetenskaplig kunskap och värderingar möts."
+  },
+  {
+    "ext_id": "FY-legacy-a23a4a1e12c6",
+    "term": "planet",
+    "old_prompt": "Hur kan olika intressen och perspektiv påverka hur planet används i samhällsdebatten?",
+    "new_prompt": "Hur kan olika intressen och perspektiv påverka hur planeten används i samhällsdebatten?"
+  },
+  {
+    "ext_id": "FY-legacy-a269cf2fbf5b",
+    "term": "friktion",
+    "old_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av friktion.",
+    "new_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av den friktion som verkar på rörliga föremål."
+  },
+  {
+    "ext_id": "FY-legacy-a3cde188dac9",
+    "term": "atom",
+    "old_prompt": "Diskutera en samhällsfråga kopplad till atom där naturvetenskaplig kunskap och värderingar möts.",
+    "new_prompt": "Diskutera en samhällsfråga kopplad till atomer där naturvetenskaplig kunskap och värderingar möts."
+  },
+  {
+    "ext_id": "FY-legacy-a501b21c0faf",
+    "term": "säkring",
+    "old_prompt": "Vad är viktigt att tänka på när man mäter säkring?",
+    "new_prompt": "Vad är viktigt att tänka på när man mäter den elektriska säkringen?"
+  },
+  {
+    "ext_id": "FY-legacy-a53b945d5802",
+    "term": "stjärna",
+    "old_prompt": "Vilka felkällor kan finnas i ett experiment om stjärna? Hur kan de påverka resultaten?",
+    "new_prompt": "Vilka felkällor kan finnas i ett experiment om en stjärna? Hur kan de påverka resultaten?"
+  },
+  {
+    "ext_id": "FY-legacy-a60d1448f5e8",
+    "term": "kraft",
+    "old_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om kraft?",
+    "new_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om kraft med hjälp av upprepade mätningar?"
+  },
+  {
+    "ext_id": "FY-legacy-a84bfb156d43",
+    "term": "planet",
+    "old_prompt": "Vilka felkällor kan finnas i ett experiment om planet? Hur kan de påverka resultaten?",
+    "new_prompt": "Vilka felkällor kan finnas i ett experiment om planetens rotation? Hur kan de påverka resultaten?"
+  },
+  {
+    "ext_id": "FY-legacy-a9d87f0c848c",
+    "term": "växthuseffekt",
+    "old_prompt": "Vilken utrustning behöver du för att undersöka växthuseffekt?",
+    "new_prompt": "Vilken utrustning behöver du för att undersöka växthuseffekten i ett laboratorieexperiment?"
+  },
+  {
+    "ext_id": "FY-legacy-aaed9391063d",
+    "term": "tabell",
+    "old_prompt": "Vilka felkällor kan finnas i ett experiment om tabell? Hur kan de påverka resultaten?",
+    "new_prompt": "Vilka felkällor kan finnas i ett experiment där en tabell används för att redovisa resultat? Hur kan de påverka tolkningen?"
+  },
+  {
+    "ext_id": "FY-legacy-ab40287c4750",
+    "term": "planet",
+    "old_prompt": "Diskutera en samhällsfråga kopplad till planet där naturvetenskaplig kunskap och värderingar möts.",
+    "new_prompt": "Diskutera en samhällsfråga kopplad till planetens påverkan där naturvetenskaplig kunskap och värderingar möts."
+  },
+  {
+    "ext_id": "FY-legacy-ac23a26e8be4",
+    "term": "säkring",
+    "old_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om säkring?",
+    "new_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om den elektriska säkringen?"
+  },
+  {
+    "ext_id": "FY-legacy-ac77cf2f522c",
+    "term": "atom",
+    "old_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av atom.",
+    "new_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av atomers uppbyggnad."
+  },
+  {
+    "ext_id": "FY-legacy-ad15a506e3a0",
+    "term": "spegel",
+    "old_prompt": "Vad är viktigt att tänka på när man mäter spegel?",
+    "new_prompt": "Vad är viktigt att tänka på när man mäter vinklar vid reflektion i en spegel?"
+  },
+  {
+    "ext_id": "FY-legacy-adab10b10d88",
+    "term": "tabell",
+    "old_prompt": "Hur kan olika intressen och perspektiv påverka hur tabell används i samhällsdebatten?",
+    "new_prompt": "Hur kan olika intressen och perspektiv påverka hur en tabell används i samhällsdebatten?"
+  },
+  {
+    "ext_id": "FY-legacy-af946e17a099",
+    "term": "induktion",
+    "old_prompt": "Hur kan olika intressen och perspektiv påverka hur induktion används i samhällsdebatten?",
+    "new_prompt": "Hur kan olika intressen och perspektiv påverka hur elektrisk induktion används i samhällsdebatten?"
+  },
+  {
+    "ext_id": "FY-legacy-afd5d8d23267",
+    "term": "ljus",
+    "old_prompt": "Vad är viktigt att tänka på när man mäter ljus?",
+    "new_prompt": "Vad är viktigt att tänka på när man mäter det elektriska ljusets intensitet?"
+  },
+  {
+    "ext_id": "FY-legacy-aff8a9c64f4d",
+    "term": "värme",
+    "old_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om värme?",
+    "new_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om värme?"
+  },
+  {
+    "ext_id": "FY-legacy-b0893b1efdda",
+    "term": "Big Bang",
+    "old_prompt": "Vilken utrustning behöver du för att undersöka Big Bang?",
+    "new_prompt": "Vilken utrustning behöver du för att undersöka Big Bangs fenomen?"
+  },
+  {
+    "ext_id": "FY-legacy-b19d5fe7e6a8",
+    "term": "gravitation",
+    "old_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av gravitation.",
+    "new_prompt": "Designa en undersökning som visar skillnaden mellan två möjliga förklaringar av gravitation."
+  },
+  {
+    "ext_id": "FY-legacy-b2bceeb3c971",
+    "term": "effekt",
+    "old_prompt": "Diskutera en samhällsfråga kopplad till effekt där naturvetenskaplig kunskap och värderingar möts.",
+    "new_prompt": "Diskutera en samhällsfråga kopplad till den miljöpåverkande effekten där naturvetenskaplig kunskap och värderingar möts."
+  },
+  {
+    "ext_id": "FY-legacy-b3b03c7373fd",
+    "term": "spegel",
+    "old_prompt": "Vilken utrustning behöver du för att undersöka spegel?",
+    "new_prompt": "Vilken utrustning behöver du för att undersöka ljusreflektion i en spegel, inklusive mätverktyg och stabila ställningar?"
+  },
+  {
+    "ext_id": "FY-legacy-b44b68c3ae34",
+    "term": "hörsel",
+    "old_prompt": "Diskutera en samhällsfråga kopplad till hörsel där naturvetenskaplig kunskap och värderingar möts.",
+    "new_prompt": "Diskutera en samhällsfråga kopplad till hörselens roll i utbildningssystemet där naturvetenskaplig kunskap och etiska värderingar möts."
+  },
+  {
+    "ext_id": "FY-legacy-b488e1ab5ec0",
+    "term": "densitet",
+    "old_prompt": "Hur kan olika intressen och perspektiv påverka hur densitet används i samhällsdebatten?",
+    "new_prompt": "Hur kan olika intressen och perspektiv påverka hur den vetenskapliga kunskapen om densitet används i samhällsdebatten?"
+  },
+  {
+    "ext_id": "FY-legacy-b5a54424f10a",
+    "term": "seriekoppling",
+    "old_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om seriekoppling?",
+    "new_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om den elektriska seriekopplingen?"
+  },
+  {
+    "ext_id": "FY-legacy-b6a8a547c45b",
+    "term": "ljus",
+    "old_prompt": "Vilka felkällor kan finnas i ett experiment om ljus? Hur kan de påverka resultaten?",
+    "new_prompt": "Vilka felkällor kan finnas i ett experiment om det särskilda ljusets belysning? Hur kan de påverka resultaten?"
+  },
+  {
+    "ext_id": "FY-legacy-b713cdf0f431",
+    "term": "tryck",
+    "old_prompt": "Vad är viktigt att tänka på när man mäter tryck?",
+    "new_prompt": "Vad är viktigt att tänka på när man mäter trycket i ett stängt system?"
+  },
+  {
+    "ext_id": "FY-legacy-b72f11489974",
+    "term": "spegel",
+    "old_prompt": "Hur kan olika intressen och perspektiv påverka hur spegel används i samhällsdebatten?",
+    "new_prompt": "Hur kan olika intressen och perspektiv påverka hur spegel används i samhällsdebatten, t.ex. i säkerhetssystem eller reklam?"
+  },
+  {
+    "ext_id": "FY-legacy-b74f707cd129",
+    "term": "magnet",
+    "old_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av magnet.",
+    "new_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av den magnetiska kraften."
+  },
+  {
+    "ext_id": "FY-legacy-b783119a0391",
+    "term": "kinetisk energi",
+    "old_prompt": "Hur kan olika intressen och perspektiv påverka hur kinetisk energi används i samhällsdebatten?",
+    "new_prompt": "Hur kan olika intressen och perspektiv påverka hur kinetisk energi används i samhällsdebatten, t.ex. inom fordonsteknik eller energipolitik?"
+  },
+  {
+    "ext_id": "FY-legacy-b836e6576a1e",
+    "term": "specifik värmekapacitet",
+    "old_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om specifik värmekapacitet.",
+    "new_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om den specifika värmekapaciteten i energilagringssystem."
+  },
+  {
+    "ext_id": "FY-legacy-b88632a78aaa",
+    "term": "magnet",
+    "old_prompt": "Föreslå en undersökning som visar sambandet mellan magnet och elektromagnet.",
+    "new_prompt": "Föreslå en undersökning som visar sambandet mellan magnet och elektromagnetisk kraft."
+  },
+  {
+    "ext_id": "FY-legacy-b909a44bb2fd",
+    "term": "energiomvandling",
+    "old_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om energiomvandling.",
+    "new_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om energiomvandling."
+  },
+  {
+    "ext_id": "FY-legacy-b987a8af96ea",
+    "term": "induktion",
+    "old_prompt": "Beskriv ett enkelt experiment som visar induktion.",
+    "new_prompt": "Beskriv ett enkelt experiment som visar elektrisk induktion."
+  },
+  {
+    "ext_id": "FY-legacy-bc97693195ce",
+    "term": "galax",
+    "old_prompt": "Planera en undersökning för att testa hur galax påverkas av Vintergatan. Beskriv hypotes och metod.",
+    "new_prompt": "Planera en undersökning för att testa hur galaxer påverkas av gravitationskrafter från Vintergatan. Beskriv hypotes och metod."
+  },
+  {
+    "ext_id": "FY-legacy-bd02b9d26095",
+    "term": "specifik värmekapacitet",
+    "old_prompt": "Diskutera en samhällsfråga kopplad till specifik värmekapacitet där naturvetenskaplig kunskap och värderingar möts.",
+    "new_prompt": "Diskutera en samhällsfråga kopplad till den specifika värmekapaciteten i byggmaterial där naturvetenskaplig kunskap och värderingar möts."
+  },
+  {
+    "ext_id": "FY-legacy-bd35d63de27c",
+    "term": "hypotes",
+    "old_prompt": "Planera en undersökning för att testa hur hypotes påverkas av experiment. Beskriv hypotes och metod.",
+    "new_prompt": "Planera en undersökning för att testa hur en hypotes påverkas av experimentella förändringar. Beskriv hypotesen och metoden."
+  },
+  {
+    "ext_id": "FY-legacy-be88fa292bc2",
+    "term": "atom",
+    "old_prompt": "Föreslå en undersökning som visar sambandet mellan atom och proton.",
+    "new_prompt": "Föreslå en undersökning som visar sambandet mellan atomers massa och antalet protoner."
+  },
+  {
+    "ext_id": "FY-legacy-bf12cefc612d",
+    "term": "mätning",
+    "old_prompt": "Vad är viktigt att tänka på när man mäter mätning?",
+    "new_prompt": "Vad är viktigt att tänka på när man gör en mätning?"
+  },
+  {
+    "ext_id": "FY-legacy-bf5e3f10ebb9",
+    "term": "källkritik",
+    "old_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av källkritik.",
+    "new_prompt": "Designa en undersökning som skiljer mellan två olika förklaringar av hur källkritik fungerar."
+  },
+  {
+    "ext_id": "FY-legacy-bff06c02dd34",
+    "term": "kraft",
+    "old_prompt": "Vad är viktigt att tänka på när man mäter kraft?",
+    "new_prompt": "Vad är viktigt att tänka på när man mäter kraft med en fjäderkraftmätare?"
+  },
+  {
+    "ext_id": "FY-legacy-c05a7ac8093d",
+    "term": "Ohms lag",
+    "old_prompt": "Vilka felkällor kan finnas i ett experiment om Ohms lag? Hur kan de påverka resultaten?",
+    "new_prompt": "Vilka felkällor kan uppstå vid ett experiment om Ohms lag? Hur kan de påverka resultatet?"
+  },
+  {
+    "ext_id": "FY-legacy-c0adb34e72b5",
+    "term": "seriekoppling",
+    "old_prompt": "Diskutera en samhällsfråga kopplad till seriekoppling där naturvetenskaplig kunskap och värderingar möts.",
+    "new_prompt": "Diskutera en samhällsfråga kopplad till den elektriska seriekopplingen där naturvetenskaplig kunskap och värderingar möts."
+  },
+  {
+    "ext_id": "FY-legacy-c113ca966288",
+    "term": "elektrisk ström",
+    "old_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om elektrisk ström?",
+    "new_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om den elektriska strömmen?"
+  },
+  {
+    "ext_id": "FY-legacy-c1222a77e486",
+    "term": "tryck",
+    "old_prompt": "Beskriv ett enkelt experiment som visar tryck.",
+    "new_prompt": "Beskriv ett enkelt experiment som visar hur tryck fungerar."
+  },
+  {
+    "ext_id": "FY-legacy-c1bd25ad4377",
+    "term": "galax",
+    "old_prompt": "Vilka felkällor kan finnas i ett experiment om galax? Hur kan de påverka resultaten?",
+    "new_prompt": "Vilka felkällor kan finnas i en undersökning om galaxer? Hur kan de påverka resultatet?"
+  },
+  {
+    "ext_id": "FY-legacy-c1c5691c450d",
+    "term": "magnet",
+    "old_prompt": "Diskutera en samhällsfråga kopplad till magnet där naturvetenskaplig kunskap och värderingar möts.",
+    "new_prompt": "Diskutera en samhällsfråga kopplad till den magnetiska kraften där naturvetenskaplig kunskap och värderingar möts."
+  },
+  {
+    "ext_id": "FY-legacy-c1caf9856da9",
+    "term": "halveringstid",
+    "old_prompt": "Planera en undersökning för att testa hur halveringstid påverkas av koldatering. Beskriv hypotes och metod.",
+    "new_prompt": "Planera en undersökning för att testa hur halveringstiden påverkas av förhållanden vid koldatering. Beskriv hypotes och metod."
+  },
+  {
+    "ext_id": "FY-legacy-c1dc702613a8",
+    "term": "spegel",
+    "old_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om spegel?",
+    "new_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om spegel med hjälp av upprepade mätningar och analys av variation?"
+  },
+  {
+    "ext_id": "FY-legacy-c2f420fa1aca",
+    "term": "fission",
+    "old_prompt": "Vilka felkällor kan finnas i ett experiment om fission? Hur kan de påverka resultaten?",
+    "new_prompt": "Vilka felkällor kan finnas i ett experiment om kärnfissionen? Hur kan de påverka resultaten?"
+  },
+  {
+    "ext_id": "FY-legacy-c32b7b7538cf",
+    "term": "källkritik",
+    "old_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om källkritik.",
+    "new_prompt": "Argumentera för och emot en samhällsförändring som grundas på kunskap om källkritik."
+  },
+  {
+    "ext_id": "FY-legacy-c353c0aa0c4f",
+    "term": "halveringstid",
+    "old_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om halveringstid?",
+    "new_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om halveringstiden för en radioaktiv isotop?"
+  },
+  {
+    "ext_id": "FY-legacy-c3c5d414295f",
+    "term": "ljud",
+    "old_prompt": "Planera en undersökning för att testa hur ljud påverkas av frekvens. Beskriv hypotes och metod.",
+    "new_prompt": "Planera en undersökning för att testa hur ljud påverkas av frekvens. Beskriv hypotes och metod med tydliga steg och kontrollerade variabler."
+  },
+  {
+    "ext_id": "FY-legacy-c48cb0cdb8cf",
+    "term": "ljud",
+    "old_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om ljud?",
+    "new_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om ljud genom att analysera variationer och upprepning av resultat?"
+  },
+  {
+    "ext_id": "FY-legacy-c52d36344efe",
+    "term": "densitet",
+    "old_prompt": "Vilken utrustning behöver du för att undersöka densitet?",
+    "new_prompt": "Vilken utrustning behöver du för att undersöka den bestämda densiteten hos olika material?"
+  },
+  {
+    "ext_id": "FY-legacy-c55349db873d",
+    "term": "kraft",
+    "old_prompt": "Diskutera en samhällsfråga kopplad till kraft där naturvetenskaplig kunskap och värderingar möts.",
+    "new_prompt": "Diskutera en samhällsfråga kopplad till kraft där naturvetenskaplig kunskap om kraft och etiska värderingar möts."
+  },
+  {
+    "ext_id": "FY-legacy-c586f9d6a1e7",
+    "term": "induktion",
+    "old_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av induktion.",
+    "new_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av elektrisk induktion."
+  },
+  {
+    "ext_id": "FY-legacy-c74693ee4554",
+    "term": "grundämne",
+    "old_prompt": "Diskutera en samhällsfråga kopplad till grundämne där naturvetenskaplig kunskap och värderingar möts.",
+    "new_prompt": "Diskutera en samhällsfråga kopplad till användning av ett grundämne där naturvetenskaplig kunskap och värderingar möts."
+  },
+  {
+    "ext_id": "FY-legacy-c748fc1f5ffc",
+    "term": "galax",
+    "old_prompt": "Hur kan olika intressen och perspektiv påverka hur galax används i samhällsdebatten?",
+    "new_prompt": "Hur kan olika intressen och perspektiv påverka hur galaxer används i samhällsdebatten?"
+  },
+  {
+    "ext_id": "FY-legacy-c7f54ec8fb47",
+    "term": "tröghetslagen",
+    "old_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om tröghetslagen?",
+    "new_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om den bestämda tröghetslagen?"
+  },
+  {
+    "ext_id": "FY-legacy-c9196776a860",
+    "term": "källkritik",
+    "old_prompt": "Beskriv ett enkelt experiment som visar källkritik.",
+    "new_prompt": "Beskriv ett enkelt experiment som visar hur källkritik används vid bedömning av information."
+  },
+  {
+    "ext_id": "FY-legacy-c975c7cb48c9",
+    "term": "fission",
+    "old_prompt": "Diskutera en samhällsfråga kopplad till fission där naturvetenskaplig kunskap och värderingar möts.",
+    "new_prompt": "Diskutera en samhällsfråga kopplad till kärnfissionen där naturvetenskaplig kunskap och värderingar möts."
+  },
+  {
+    "ext_id": "FY-legacy-ca7446eb5462",
+    "term": "kinetisk energi",
+    "old_prompt": "Föreslå en undersökning som visar sambandet mellan kinetisk energi och potentiell energi.",
+    "new_prompt": "Föreslå en undersökning som visar sambandet mellan kinetisk energi och potentiell energi genom mätning och analys."
+  },
+  {
+    "ext_id": "FY-legacy-cb0d95d99f4d",
+    "term": "specifik värmekapacitet",
+    "old_prompt": "Vad är viktigt att tänka på när man mäter specifik värmekapacitet?",
+    "new_prompt": "Vad är viktigt att tänka på när man mäter specifik värmekapacitet i ett experiment?"
+  },
+  {
+    "ext_id": "FY-legacy-cb38b7c23906",
+    "term": "fossila bränslen",
+    "old_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av fossila bränslen.",
+    "new_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar till hur fossila bränslen bildas."
+  },
+  {
+    "ext_id": "FY-legacy-cb396d7a9cd0",
+    "term": "säkring",
+    "old_prompt": "Diskutera en samhällsfråga kopplad till säkring där naturvetenskaplig kunskap och värderingar möts.",
+    "new_prompt": "Diskutera en samhällsfråga kopplad till den elektriska säkringen där naturvetenskaplig kunskap och värderingar möts."
+  },
+  {
+    "ext_id": "FY-legacy-cbc12035e1fe",
+    "term": "hypotes",
+    "old_prompt": "Vilka felkällor kan finnas i ett experiment om hypotes? Hur kan de påverka resultaten?",
+    "new_prompt": "Vilka felkällor kan påverka en undersökning av en hypotes? Hur kan de påverka resultatet?"
+  },
+  {
+    "ext_id": "FY-legacy-cbd4db6ae402",
+    "term": "tryck",
+    "old_prompt": "Diskutera en samhällsfråga kopplad till tryck där naturvetenskaplig kunskap och värderingar möts.",
+    "new_prompt": "Diskutera en samhällsfråga kopplad till det tryck som uppstår i atmosfären där naturvetenskaplig kunskap och värderingar möts."
+  },
+  {
+    "ext_id": "FY-legacy-cc0be447c685",
+    "term": "tröghetslagen",
+    "old_prompt": "Vad är viktigt att tänka på när man mäter tröghetslagen?",
+    "new_prompt": "Vad är viktigt att tänka på när man undersöker tröghetslagen?"
+  },
+  {
+    "ext_id": "FY-legacy-cc356d88466b",
+    "term": "energianvändning",
+    "old_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om energianvändning.",
+    "new_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om energianvändning, som t.ex. omställning till förnybar energi eller energieffektivisering."
+  },
+  {
+    "ext_id": "FY-legacy-cc43cce2311f",
+    "term": "planet",
+    "old_prompt": "Vad är viktigt att tänka på när man mäter planet?",
+    "new_prompt": "Vad är viktigt att tänka på när man mäter planetens position i en undersökning?"
+  },
+  {
+    "ext_id": "FY-legacy-cc9a6f1a86ff",
+    "term": "galax",
+    "old_prompt": "Föreslå en undersökning som visar sambandet mellan galax och Vintergatan.",
+    "new_prompt": "Föreslå en undersökning som visar sambandet mellan galaxers rörelse och Vintergatan."
+  },
+  {
+    "ext_id": "FY-legacy-cceb001139c2",
+    "term": "Ohms lag",
+    "old_prompt": "Vad är viktigt att tänka på när man mäter Ohms lag?",
+    "new_prompt": "Vad är viktigt att tänka på när man mäter Ohms lag i en stabil elektrisk krets med konstant temperatur?"
+  },
+  {
+    "ext_id": "FY-legacy-cd2165c14827",
+    "term": "källkritik",
+    "old_prompt": "Diskutera en samhällsfråga kopplad till källkritik där naturvetenskaplig kunskap och värderingar möts.",
+    "new_prompt": "Diskutera en samhällsfråga där källkritik möter naturvetenskaplig kunskap och värderingar."
+  },
+  {
+    "ext_id": "FY-legacy-cd9ed160475f",
+    "term": "induktion",
+    "old_prompt": "Planera en undersökning för att testa hur induktion påverkas av generator. Beskriv hypotes och metod.",
+    "new_prompt": "Planera en undersökning för att testa hur elektrisk induktion påverkas av generatorn. Beskriv hypotes och metod."
+  },
+  {
+    "ext_id": "FY-legacy-ce5bbc353911",
+    "term": "halveringstid",
+    "old_prompt": "Beskriv ett enkelt experiment som visar halveringstid.",
+    "new_prompt": "Beskriv ett enkelt experiment som visar halveringstiden för en radioaktiv isotop."
+  },
+  {
+    "ext_id": "FY-legacy-ceed72d4a2a9",
+    "term": "energianvändning",
+    "old_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av energianvändning.",
+    "new_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av energianvändning genom att jämföra olika metoder eller förhållanden i mätning av energianvändning."
+  },
+  {
+    "ext_id": "FY-legacy-cf3d693fbca8",
+    "term": "tabell",
+    "old_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om tabell?",
+    "new_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat som redovisas i en tabell?"
+  },
+  {
+    "ext_id": "FY-legacy-d00c16afe84e",
+    "term": "Big Bang",
+    "old_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av Big Bang.",
+    "new_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av Big Bangs utveckling."
+  },
+  {
+    "ext_id": "FY-legacy-d080514773d6",
+    "term": "Ohms lag",
+    "old_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av Ohms lag.",
+    "new_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av Ohms lag genom jämförelse av spänning och ström i olika ledare."
+  },
+  {
+    "ext_id": "FY-legacy-d220eb90194a",
+    "term": "Ohms lag",
+    "old_prompt": "Planera en undersökning för att testa hur Ohms lag påverkas av U=R*I. Beskriv hypotes och metod.",
+    "new_prompt": "Planera en undersökning för att testa Ohms lag utifrån sambandet U=R*I. Beskriv hypotes och metod."
+  },
+  {
+    "ext_id": "FY-legacy-d2b213ad043d",
+    "term": "källkritik",
+    "old_prompt": "Planera en undersökning för att testa hur källkritik påverkas av naturvetenskapligt innehåll. Beskriv hypotes och metod.",
+    "new_prompt": "Planera en undersökning för att testa hur naturvetenskapligt innehåll påverkar källkritik. Beskriv hypotes och metod."
+  },
+  {
+    "ext_id": "FY-legacy-d2f5c1a0c53d",
+    "term": "hypotes",
+    "old_prompt": "Föreslå en undersökning som visar sambandet mellan hypotes och experiment.",
+    "new_prompt": "Föreslå en undersökning som visar sambandet mellan en hypotes och experimentella resultat."
+  },
+  {
+    "ext_id": "FY-legacy-d4052219f545",
+    "term": "kraft",
+    "old_prompt": "Hur kan olika intressen och perspektiv påverka hur kraft används i samhällsdebatten?",
+    "new_prompt": "Hur kan olika intressen och perspektiv påverka hur kraft används i samhällsdebatten om tillgång till energi?"
+  },
+  {
+    "ext_id": "FY-legacy-d471c469534c",
+    "term": "säkring",
+    "old_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om säkring.",
+    "new_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om den elektriska säkringen."
+  },
+  {
+    "ext_id": "FY-legacy-d507841983a6",
+    "term": "halveringstid",
+    "old_prompt": "Hur kan olika intressen och perspektiv påverka hur halveringstid används i samhällsdebatten?",
+    "new_prompt": "Hur påverkar olika intressen och perspektiv användningen av halveringstid i samhällsdebatten?"
+  },
+  {
+    "ext_id": "FY-legacy-d5b4875da2df",
+    "term": "atom",
+    "old_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om atom.",
+    "new_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om atomers egenskaper."
+  },
+  {
+    "ext_id": "FY-legacy-d6047190b665",
+    "term": "kinetisk energi",
+    "old_prompt": "Vad är viktigt att tänka på när man mäter kinetisk energi?",
+    "new_prompt": "Vad är viktigt att tänka på när man mäter kinetisk energi i ett praktiskt experiment?"
+  },
+  {
+    "ext_id": "FY-legacy-d90bdc89f5fe",
+    "term": "källkritik",
+    "old_prompt": "Hur kan olika intressen och perspektiv påverka hur källkritik används i samhällsdebatten?",
+    "new_prompt": "Hur påverkar olika intressen och perspektiv källkritikens användning i samhällsdebatter?"
+  },
+  {
+    "ext_id": "FY-legacy-d9c61a227ca1",
+    "term": "ljus",
+    "old_prompt": "Beskriv ett enkelt experiment som visar ljus.",
+    "new_prompt": "Beskriv ett enkelt experiment som visar hur ljus reflekteras."
+  },
+  {
+    "ext_id": "FY-legacy-da247d04854a",
+    "term": "friktion",
+    "old_prompt": "Diskutera en samhällsfråga kopplad till friktion där naturvetenskaplig kunskap och värderingar möts.",
+    "new_prompt": "Diskutera en samhällsfråga kopplad till friktion där naturvetenskaplig kunskap möts med värderingar."
+  },
+  {
+    "ext_id": "FY-legacy-da8bf30eaebf",
+    "term": "seriekoppling",
+    "old_prompt": "Planera en undersökning för att testa hur seriekoppling påverkas av parallellkoppling. Beskriv hypotes och metod.",
+    "new_prompt": "Planera en undersökning för att testa hur den elektriska seriekopplingen påverkas av parallellkoppling. Beskriv hypotes och metod."
+  },
+  {
+    "ext_id": "FY-legacy-dac709210e1c",
+    "term": "planet",
+    "old_prompt": "Vilken utrustning behöver du för att undersöka planet?",
+    "new_prompt": "Vilken utrustning behöver du för att undersöka planetens rörelse?"
+  },
+  {
+    "ext_id": "FY-legacy-dafc019f5941",
+    "term": "tabell",
+    "old_prompt": "Planera en undersökning för att testa hur tabell påverkas av diagram. Beskriv hypotes och metod.",
+    "new_prompt": "Planera en undersökning för att testa hur en tabell kan användas för att visa samband mellan variabler. Beskriv hypotes och metod."
+  },
+  {
+    "ext_id": "FY-legacy-db826573fb60",
+    "term": "Big Bang",
+    "old_prompt": "Vilka felkällor kan finnas i ett experiment om Big Bang? Hur kan de påverka resultaten?",
+    "new_prompt": "Vilka felkällor kan finnas i en undersökning om Big Bang? Hur kan de påverka resultatet?"
+  },
+  {
+    "ext_id": "FY-legacy-dbf7217030d1",
+    "term": "mätning",
+    "old_prompt": "Vilken utrustning behöver du för att undersöka mätning?",
+    "new_prompt": "Vilken utrustning behöver du för att genomföra en mätning?"
+  },
+  {
+    "ext_id": "FY-legacy-dc4091721b58",
+    "term": "specifik värmekapacitet",
+    "old_prompt": "Vilka felkällor kan finnas i ett experiment om specifik värmekapacitet? Hur kan de påverka resultaten?",
+    "new_prompt": "Vilka felkällor kan uppstå vid ett experiment om specifik värmekapacitet? Hur kan de påverka mätresultaten?"
+  },
+  {
+    "ext_id": "FY-legacy-dcaf93d3f99e",
+    "term": "tröghetslagen",
+    "old_prompt": "Beskriv ett enkelt experiment som visar tröghetslagen.",
+    "new_prompt": "Beskriv ett enkelt experiment som visar den bestämda tröghetslagen."
+  },
+  {
+    "ext_id": "FY-legacy-dd1b961b5d1f",
+    "term": "elektromagnetisk strålning",
+    "old_prompt": "Föreslå en undersökning som visar sambandet mellan elektromagnetisk strålning och synligt ljus.",
+    "new_prompt": "Föreslå en undersökning som visar sambandet mellan den elektromagnetiska strålningen och synligt ljus."
+  },
+  {
+    "ext_id": "FY-legacy-de3cf67316c7",
+    "term": "mätning",
+    "old_prompt": "Hur kan olika intressen och perspektiv påverka hur mätning används i samhällsdebatten?",
+    "new_prompt": "Hur kan olika intressen och perspektiv påverka hur en mätning används i samhällsdebatten?"
+  },
+  {
+    "ext_id": "FY-legacy-de51c4cdb34e",
+    "term": "fossila bränslen",
+    "old_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om fossila bränslen?",
+    "new_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om fossila bränslen?"
+  },
+  {
+    "ext_id": "FY-legacy-e1cbf795a96e",
+    "term": "stjärna",
+    "old_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av stjärna.",
+    "new_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av en stjärna."
+  },
+  {
+    "ext_id": "FY-legacy-e1ebbf90d28e",
+    "term": "energianvändning",
+    "old_prompt": "Föreslå en undersökning som visar sambandet mellan energianvändning och hållbar utveckling.",
+    "new_prompt": "Föreslå en undersökning som visar sambandet mellan energianvändning och hållbar utveckling genom att jämföra energianvändning i olika samhällsdelar eller under olika åtgärder."
+  },
+  {
+    "ext_id": "FY-legacy-e3cb271b2873",
+    "term": "effekt",
+    "old_prompt": "Föreslå en undersökning som visar sambandet mellan effekt och watt.",
+    "new_prompt": "Föreslå en undersökning som visar sambandet mellan den elektriska effekten och watt."
+  },
+  {
+    "ext_id": "FY-legacy-e4614844e51c",
+    "term": "hypotes",
+    "old_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av hypotes.",
+    "new_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av en hypotes."
+  },
+  {
+    "ext_id": "FY-legacy-e4856be007c9",
+    "term": "tröghetslagen",
+    "old_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om tröghetslagen.",
+    "new_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om den bestämda tröghetslagen."
+  },
+  {
+    "ext_id": "FY-legacy-e5f607eee67c",
+    "term": "värmeledning",
+    "old_prompt": "Vilka felkällor kan finnas i ett experiment om värmeledning? Hur kan de påverka resultaten?",
+    "new_prompt": "Vilka felkällor kan finnas i ett experiment om värmeledning? Hur kan de påverka resultatet och vad kan göras för att minska dem?"
+  },
+  {
+    "ext_id": "FY-legacy-e675c54c2107",
+    "term": "ljud",
+    "old_prompt": "Vilka felkällor kan finnas i ett experiment om ljud? Hur kan de påverka resultaten?",
+    "new_prompt": "Vilka felkällor kan finnas i ett experiment om ljud? Hur kan de påverka resultatet och vad kan du göra för att minska dem?"
+  },
+  {
+    "ext_id": "FY-legacy-e6f3e8e1eee8",
+    "term": "energianvändning",
+    "old_prompt": "Vilken utrustning behöver du för att undersöka energianvändning?",
+    "new_prompt": "Vilken utrustning behöver du för att undersöka energianvändning, till exempel elmätare, termometrar eller kraftmätare, och hur används den?"
+  },
+  {
+    "ext_id": "FY-legacy-e80197e65251",
+    "term": "fossila bränslen",
+    "old_prompt": "Vad är viktigt att tänka på när man mäter fossila bränslen?",
+    "new_prompt": "Vad är viktigt att tänka på när du mäter energiutbytet från fossila bränslen?"
+  },
+  {
+    "ext_id": "FY-legacy-e802c04d1847",
+    "term": "hävstång",
+    "old_prompt": "Hur kan olika intressen och perspektiv påverka hur hävstång används i samhällsdebatten?",
+    "new_prompt": "Hur kan olika intressen och perspektiv påverka hur hävstång används i samhällsdebatten?"
+  },
+  {
+    "ext_id": "FY-legacy-e8c7f0dd667b",
+    "term": "energianvändning",
+    "old_prompt": "Hur kan olika intressen och perspektiv påverka hur energianvändning används i samhällsdebatten?",
+    "new_prompt": "Hur kan olika intressen och perspektiv påverka hur energianvändning tolkas och används i samhällsdebatten, t.ex. mellan industri, privatpersoner och myndigheter?"
+  },
+  {
+    "ext_id": "FY-legacy-ea4e690b86bc",
+    "term": "hörsel",
+    "old_prompt": "Vad är viktigt att tänka på när man mäter hörsel?",
+    "new_prompt": "Vad är viktigt att tänka på när man mäter hörselns känslighet vid olika frekvenser?"
+  },
+  {
+    "ext_id": "FY-legacy-eaec22b0a12c",
+    "term": "Big Bang",
+    "old_prompt": "Hur kan olika intressen och perspektiv påverka hur Big Bang används i samhällsdebatten?",
+    "new_prompt": "Hur påverkar olika intressen och perspektiv användningen av Big Bang i samhällsdebatten?"
+  },
+  {
+    "ext_id": "FY-legacy-eb33bacd93fc",
+    "term": "fast",
+    "old_prompt": "Planera en undersökning för att testa hur fast påverkas av flytande. Beskriv hypotes och metod.",
+    "new_prompt": "Planera en undersökning för att testa hur den fasta kroppens struktur påverkas av flytande."
+  },
+  {
+    "ext_id": "FY-legacy-eb77ceda9946",
+    "term": "värme",
+    "old_prompt": "Vilken utrustning behöver du för att undersöka värme?",
+    "new_prompt": "Vilken utrustning behöver du för att undersöka värme?"
+  },
+  {
+    "ext_id": "FY-legacy-ecf324bcc037",
+    "term": "Ohms lag",
+    "old_prompt": "Föreslå en undersökning som visar sambandet mellan Ohms lag och U=R*I.",
+    "new_prompt": "Föreslå en undersökning som visar sambandet mellan spänning, ström och resistans enligt Ohms lag: U=R*I."
+  },
+  {
+    "ext_id": "FY-legacy-ed800ada6ce3",
+    "term": "hävstång",
+    "old_prompt": "Planera en undersökning för att testa hur hävstång påverkas av mekanikens gyllene regel. Beskriv hypotes och metod.",
+    "new_prompt": "Planera en undersökning för att testa hur hävstång följer mekanikens gyllene regel. Beskriv hypotes och metod."
+  },
+  {
+    "ext_id": "FY-legacy-ed8568aff4bc",
+    "term": "tröghetslagen",
+    "old_prompt": "Föreslå en undersökning som visar sambandet mellan tröghetslagen och accelerationslagen.",
+    "new_prompt": "Föreslå en undersökning som visar sambandet mellan den bestämda tröghetslagen och accelerationslagen."
+  },
+  {
+    "ext_id": "FY-legacy-edb4c85374b7",
+    "term": "tabell",
+    "old_prompt": "Vilken utrustning behöver du för att undersöka tabell?",
+    "new_prompt": "Vilken utrustning behöver du för att undersöka hur en tabell används i mätningar?"
+  },
+  {
+    "ext_id": "FY-legacy-ee354cc621eb",
+    "term": "friktion",
+    "old_prompt": "Vilken utrustning behöver du för att undersöka friktion?",
+    "new_prompt": "Vilken utrustning behöver du för att undersöka friktionens effekter i praktiska situationer?"
+  },
+  {
+    "ext_id": "FY-legacy-efcc356ca7a4",
+    "term": "energiomvandling",
+    "old_prompt": "Diskutera en samhällsfråga kopplad till energiomvandling där naturvetenskaplig kunskap och värderingar möts.",
+    "new_prompt": "Diskutera en samhällsfråga kopplad till energiomvandling där naturvetenskaplig kunskap och värderingar möts."
+  },
+  {
+    "ext_id": "FY-legacy-f16172061da3",
+    "term": "kinetisk energi",
+    "old_prompt": "Planera en undersökning för att testa hur kinetisk energi påverkas av potentiell energi. Beskriv hypotes och metod.",
+    "new_prompt": "Planera en undersökning för att testa hur kinetisk energi påverkas av potentiell energi. Beskriv hypotes och metod med fokus på energiomvandling."
+  },
+  {
+    "ext_id": "FY-legacy-f2542f968a9c",
+    "term": "tryck",
+    "old_prompt": "Hur kan olika intressen och perspektiv påverka hur tryck används i samhällsdebatten?",
+    "new_prompt": "Hur kan olika intressen och perspektiv påverka hur trycket i kraftverk används i samhällsdebatten?"
+  },
+  {
+    "ext_id": "FY-legacy-f26840d12e8f",
+    "term": "värmeledning",
+    "old_prompt": "Diskutera en samhällsfråga kopplad till värmeledning där naturvetenskaplig kunskap och värderingar möts.",
+    "new_prompt": "Diskutera en samhällsfråga kopplad till värmeledning där naturvetenskaplig kunskap och värderingar möts, t.ex. i samband med isolering av bostäder."
+  },
+  {
+    "ext_id": "FY-legacy-f2f84caff326",
+    "term": "fast",
+    "old_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av fast.",
+    "new_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av de fasta kropparnas egenskaper."
+  },
+  {
+    "ext_id": "FY-legacy-f3ebeacf7ff9",
+    "term": "gravitation",
+    "old_prompt": "Vilka felkällor kan finnas i ett experiment om gravitation? Hur kan de påverka resultaten?",
+    "new_prompt": "Vilka felkällor kan uppstå vid ett experiment om gravitation och hur kan de påverka resultatet?"
+  },
+  {
+    "ext_id": "FY-legacy-f441fbc10ddb",
+    "term": "fossila bränslen",
+    "old_prompt": "Planera en undersökning för att testa hur fossila bränslen påverkas av kärnkraft. Beskriv hypotes och metod.",
+    "new_prompt": "Planera en undersökning för att testa hur fossila bränslen påverkar miljön jämfört med kärnkraft. Beskriv hypotes och metod."
+  },
+  {
+    "ext_id": "FY-legacy-f48c6259712b",
+    "term": "effekt",
+    "old_prompt": "Planera en undersökning för att testa hur effekt påverkas av watt. Beskriv hypotes och metod.",
+    "new_prompt": "Planera en undersökning för att testa hur den elektriska effekten påverkas av watt. Beskriv hypotes och metod."
+  },
+  {
+    "ext_id": "FY-legacy-f59aed10fbb7",
+    "term": "värme",
+    "old_prompt": "Vilka felkällor kan finnas i ett experiment om värme? Hur kan de påverka resultaten?",
+    "new_prompt": "Vilka felkällor kan finnas i ett experiment om värme? Hur kan de påverka mätresultaten?"
+  },
+  {
+    "ext_id": "FY-legacy-f60f40651f0f",
+    "term": "atom",
+    "old_prompt": "Vad är viktigt att tänka på när man mäter atom?",
+    "new_prompt": "Vad är viktigt att tänka på när man undersöker atomers egenskaper?"
+  },
+  {
+    "ext_id": "FY-legacy-f61a2aa54ba8",
+    "term": "seriekoppling",
+    "old_prompt": "Hur kan olika intressen och perspektiv påverka hur seriekoppling används i samhällsdebatten?",
+    "new_prompt": "Hur påverkar olika intressen och perspektiv användningen av seriekoppling i samhällsdebatten?"
+  },
+  {
+    "ext_id": "FY-legacy-f64e2a37d611",
+    "term": "växthuseffekt",
+    "old_prompt": "Hur kan olika intressen och perspektiv påverka hur växthuseffekt används i samhällsdebatten?",
+    "new_prompt": "Hur kan olika intressen och perspektiv påverka hur växthuseffekten används i samhällsdebatten om klimatpolitik?"
+  },
+  {
+    "ext_id": "FY-legacy-f6fe5f9472c5",
+    "term": "fission",
+    "old_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om fission?",
+    "new_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om kärnfissionen?"
+  },
+  {
+    "ext_id": "FY-legacy-f73be61db204",
+    "term": "energiomvandling",
+    "old_prompt": "Planera en undersökning för att testa hur energiomvandling påverkas av energiprincipen. Beskriv hypotes och metod.",
+    "new_prompt": "Planera en undersökning för att testa hur energiomvandling påverkas av energiprincipen. Beskriv hypotes och metod med fokus på energiomvandling."
+  },
+  {
+    "ext_id": "FY-legacy-f7fa79abfcb3",
+    "term": "gravitation",
+    "old_prompt": "Hur kan olika intressen och perspektiv påverka hur gravitation används i samhällsdebatten?",
+    "new_prompt": "Hur påverkar olika intressen och perspektiv användningen av gravitation i samhällsdebatten?"
+  },
+  {
+    "ext_id": "FY-legacy-f864ec387e4a",
+    "term": "halveringstid",
+    "old_prompt": "Föreslå en undersökning som visar sambandet mellan halveringstid och koldatering.",
+    "new_prompt": "Föreslå en undersökning som visar sambandet mellan halveringstid och koldatering av organiskt material."
+  },
+  {
+    "ext_id": "FY-legacy-f8ed6eed7483",
+    "term": "fission",
+    "old_prompt": "Vilken utrustning behöver du för att undersöka fission?",
+    "new_prompt": "Vilken utrustning behöver du för att undersöka kärnfissionen?"
+  },
+  {
+    "ext_id": "FY-legacy-f8ff141a40b7",
+    "term": "grundämne",
+    "old_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om grundämne.",
+    "new_prompt": "Argumentera för och emot en samhällsförändring som bygger på kunskap om ett grundämne."
+  },
+  {
+    "ext_id": "FY-legacy-f93a91f21cce",
+    "term": "galax",
+    "old_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om galax?",
+    "new_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om galaxers rörelse?"
+  },
+  {
+    "ext_id": "FY-legacy-f98a6d100a38",
+    "term": "specifik värmekapacitet",
+    "old_prompt": "Föreslå en undersökning som visar sambandet mellan specifik värmekapacitet och energi.",
+    "new_prompt": "Föreslå en undersökning som visar sambandet mellan specifik värmekapacitet och tillförd energi."
+  },
+  {
+    "ext_id": "FY-legacy-f9c83985f525",
+    "term": "galax",
+    "old_prompt": "Vad är viktigt att tänka på när man mäter galax?",
+    "new_prompt": "Vad är viktigt att tänka på när man undersöker galaxens egenskaper?"
+  },
+  {
+    "ext_id": "FY-legacy-fa596d928d62",
+    "term": "hörsel",
+    "old_prompt": "Planera en undersökning för att testa hur hörsel påverkas av trumhinna. Beskriv hypotes och metod.",
+    "new_prompt": "Planera en undersökning för att testa hur hörsel påverkas av trumhinna. Beskriv hypotes och metod för undersökning av hörsel."
+  },
+  {
+    "ext_id": "FY-legacy-fa751038d7f2",
+    "term": "elektrisk ström",
+    "old_prompt": "Diskutera en samhällsfråga kopplad till elektrisk ström där naturvetenskaplig kunskap och värderingar möts.",
+    "new_prompt": "Diskutera en samhällsfråga kopplad till den elektriska strömmen där naturvetenskaplig kunskap och värderingar möts."
+  },
+  {
+    "ext_id": "FY-legacy-fb7823971fae",
+    "term": "grundämne",
+    "old_prompt": "Vilken utrustning behöver du för att undersöka grundämne?",
+    "new_prompt": "Vilken utrustning behöver du för att undersöka ett grundämne?"
+  },
+  {
+    "ext_id": "FY-legacy-fbaff08bf70e",
+    "term": "växthuseffekt",
+    "old_prompt": "Vilka felkällor kan finnas i ett experiment om växthuseffekt? Hur kan de påverka resultaten?",
+    "new_prompt": "Vilka felkällor kan finnas i ett experiment om den mätta växthuseffekten? Hur kan de påverka resultaten?"
+  },
+  {
+    "ext_id": "FY-legacy-fcb048f3f803",
+    "term": "effekt",
+    "old_prompt": "Hur kan olika intressen och perspektiv påverka hur effekt används i samhällsdebatten?",
+    "new_prompt": "Hur kan olika intressen och perspektiv påverka hur den tekniska effekten används i samhällsdebatten?"
+  },
+  {
+    "ext_id": "FY-legacy-fcb83ba9dbd8",
+    "term": "gravitation",
+    "old_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om gravitation?",
+    "new_prompt": "Hur utvärderar du tillförlitligheten i mätresultat från en undersökning om gravitation?"
+  },
+  {
+    "ext_id": "FY-legacy-fcc127a3187a",
+    "term": "kinetisk energi",
+    "old_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om kinetisk energi?",
+    "new_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om kinetisk energi?"
+  },
+  {
+    "ext_id": "FY-legacy-fd52ba41d1a8",
+    "term": "elektromagnetisk strålning",
+    "old_prompt": "Vilka felkällor kan finnas i ett experiment om elektromagnetisk strålning? Hur kan de påverka resultaten?",
+    "new_prompt": "Vilka felkällor kan finnas i ett experiment om den elektromagnetiska strålningen? Hur kan de påverka resultaten?"
+  },
+  {
+    "ext_id": "FY-legacy-fd5a8105b791",
+    "term": "friktion",
+    "old_prompt": "Beskriv ett enkelt experiment som visar friktion.",
+    "new_prompt": "Beskriv ett enkelt experiment som visar hur friktion verkar på rörelse."
+  },
+  {
+    "ext_id": "FY-legacy-fd6421bf6ff2",
+    "term": "grundämne",
+    "old_prompt": "Föreslå en undersökning som visar sambandet mellan grundämne och isotop.",
+    "new_prompt": "Föreslå en undersökning som visar sambandet mellan ett grundämne och dess isotoper."
+  },
+  {
+    "ext_id": "FY-legacy-fe0358ee780f",
+    "term": "spegel",
+    "old_prompt": "Diskutera en samhällsfråga kopplad till spegel där naturvetenskaplig kunskap och värderingar möts.",
+    "new_prompt": "Diskutera en samhällsfråga kopplad till spegel där naturvetenskaplig kunskap om ljusreflektion möts med etiska eller ekonomiska värderingar."
+  },
+  {
+    "ext_id": "FY-legacy-fe2cddcd3391",
+    "term": "ljus",
+    "old_prompt": "Föreslå en undersökning som visar sambandet mellan ljus och reflektion.",
+    "new_prompt": "Föreslå en undersökning som visar sambandet mellan det reflekterade ljusets styrka och ytan."
+  },
+  {
+    "ext_id": "FY-legacy-fec55b4a97fb",
+    "term": "fast",
+    "old_prompt": "Vilken utrustning behöver du för att undersöka fast?",
+    "new_prompt": "Vilken utrustning behöver du för att undersöka den fasta substansen?"
+  },
+  {
+    "ext_id": "FY-legacy-ff423cfde390",
+    "term": "energianvändning",
+    "old_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om energianvändning?",
+    "new_prompt": "Hur skulle du utvärdera tillförlitligheten i mätresultat från en undersökning om energianvändning, t.ex. genom upprepade mätningar eller jämförelse med kända värden?"
+  },
+  {
+    "ext_id": "FY-legacy-ff633aa786a0",
+    "term": "magnet",
+    "old_prompt": "Hur kan olika intressen och perspektiv påverka hur magnet används i samhällsdebatten?",
+    "new_prompt": "Hur påverkar olika intressen och perspektiv användningen av magnet i samhällsdebatten?"
+  },
+  {
+    "ext_id": "FY-legacy-ff8b0dda9239",
+    "term": "energiomvandling",
+    "old_prompt": "Vad är viktigt att tänka på när man mäter energiomvandling?",
+    "new_prompt": "Vad är viktigt att tänka på när du mäter energiomvandling i ett fysikaliskt system?"
+  },
+  {
+    "ext_id": "FY-legacy-ffc466016ec1",
+    "term": "säkring",
+    "old_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av säkring.",
+    "new_prompt": "Designa en undersökning som skiljer mellan två möjliga förklaringar av den elektriska säkringen."
+  },
+  {
+    "ext_id": "FY-legacy-ffe3e9e79608",
+    "term": "säkring",
+    "old_prompt": "Vilka felkällor kan finnas i ett experiment om säkring? Hur kan de påverka resultaten?",
+    "new_prompt": "Vilka felkällor kan finnas i ett experiment om säkring? Hur kan de påverka resultatet?"
+  }
+]

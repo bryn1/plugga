@@ -1,0 +1,4253 @@
+[
+  {
+    "term": "Absorbera",
+    "definition": "När ett material tar upp ljudenergi i stället för att reflektera eller släppa igenom den, omvandlas ljudenergin till värme och ljudet dämpas. Porösa och mjuka material absorberar ljud effektivt.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": true,
+    "equipment": [
+      "smarttelefon med dB-mätarapp",
+      "ljudkälla (t.ex. högtalare eller metronom)",
+      "olika material (tyg, skumgummi, kartong, plåt)",
+      "kartong eller låda att placera material i"
+    ],
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": true,
+    "society_contexts": [
+      "bullerdämpning i stadsplanering och längs motorvägar",
+      "akustisk isolering i konsertsalar och inspelningsstudior",
+      "arbetsmiljöregler om buller i industri och skola"
+    ],
+    "everyday_contexts": [
+      "mjuka gardiner och mattor dämpar eko i vardagsrummet",
+      "ljudisolering i biografer med klädd vägg och tak",
+      "hörselskydd av skumgummi absorberar buller på byggarbetsplatser",
+      "tjocka bokhyllor längs väggar minskar ljud mellan rum"
+    ],
+    "diagram_types": [
+      "kraftpil (energiflödesdiagram för ljud: infallande, reflekterat, absorberat, transmitterat)"
+    ],
+    "misconceptions": [
+      {
+        "id": "absorbera-vs-reflektera-forsvinner",
+        "påstående": "När ett material absorberar ljud försvinner ljudenergin helt.",
+        "varför_fel": "Energi kan inte försvinna; den omvandlas i stället till värme i materialet enligt energiprincipen.",
+        "rätt": "Absorberat ljud omvandlas till värmeenergi i materialet, energin bevaras men byter form."
+      },
+      {
+        "id": "harda-material-absorberar",
+        "påstående": "Hårda och glatta material absorberar ljud bättre än mjuka material.",
+        "varför_fel": "Hårda ytor reflekterar ljud; det är porösa och mjuka material som bromsar luftrörelserna och omvandlar rörelseenergin till värme.",
+        "rätt": "Mjuka, porösa material som skumgummi och tyg absorberar ljud effektivt, medan hårda ytor reflekterar det."
+      },
+      {
+        "id": "absorbera-samma-som-isolera",
+        "påstående": "Att absorbera ljud och att isolera mot ljud är samma sak.",
+        "varför_fel": "Absorption minskar eko och efterklang inom ett rum; ljudisolering hindrar ljud från att passera mellan rum. Det är olika fenomen som kräver olika material och konstruktioner.",
+        "rätt": "Absorption dämpar ljud inuti ett rum; isolering hindrar ljud från att spridas till angränsande utrymmen."
+      }
+    ],
+    "relation_edges": [
+      {
+        "mål": "Reflektion (ljud)",
+        "rel": "contrasts_with",
+        "tillåter": [
+          "jämföra",
+          "vad händer om",
+          "hur beror på"
+        ],
+        "not": "Infallande ljud delas upp i absorberat, reflekterat och transmitterat; mer absorption ger mindre reflektion."
+      },
+      {
+        "mål": "Ljuddämpning",
+        "rel": "causes",
+        "tillåter": [
+          "förklara",
+          "jämföra",
+          "vad händer om"
+        ],
+        "not": "Absorption är den mekanism som orsakar dämpning av ljud i ett rum."
+      },
+      {
+        "mål": "Energiomvandling",
+        "rel": "part_of",
+        "tillåter": [
+          "förklara",
+          "jämföra"
+        ],
+        "not": "Absorption är en energiomvandling: ljudenergi → värmeenergi."
+      }
+    ],
+    "prerequisite_terms": [
+      "Ljud",
+      "Ljudenergi",
+      "Reflektion (ljud)",
+      "Energiomvandling"
+    ],
+    "source_anchor": {
+      "ugglansno_topics": [
+        "ljud",
+        "ljudets-egenskaper",
+        "absorption-och-reflektion"
+      ],
+      "np_source_temas": [
+        "Ljud och hörsel",
+        "Energi och energiomvandlingar"
+      ],
+      "ugglansno_chunk_ids": [],
+      "np_question_ids": [],
+      "note": "chunk_ids/np_ids resolved at gate time"
+    }
+  },
+  {
+    "term": "Akustisk",
+    "definition": "Akustisk betyder 'som har med ljud att göra'. I vardagligt bruk syftar det särskilt på ljud som alstras och sprids utan elektrisk förstärkning — t.ex. en akustisk gitarr där strängarnas svängningar förstärks mekaniskt av resonanslådan.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": true,
+    "equipment": [
+      "akustisk gitarr eller ukulele",
+      "elgitarr med förstärkare (för jämförelse)",
+      "stämgaffel",
+      "resonanslåda av trä"
+    ],
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "En akustisk gitarr låter via strängar och resonanslåda utan el",
+      "Ett akustiskt piano använder hammare och strängar, inte digitala ljud",
+      "En konsertsal byggs med akustik i åtanke för att ljud ska spridas jämnt",
+      "Akustiska instrument används i orkestrar utan mikrofoner"
+    ],
+    "diagram_types": [],
+    "misconceptions": [
+      {
+        "id": "akustisk-betyder-tyst",
+        "påstående": "Akustisk betyder att något låter tyst eller dämpat.",
+        "varför_fel": "Akustisk syftar på att ljudet alstras och sprids utan elektrisk förstärkning, inte på volymen. En akustisk gitarr kan låta både svagt och starkt beroende på hur hårt man spelar.",
+        "rätt": "Akustisk beskriver att ljudet uppstår och sprids mekaniskt, utan elektronik — volymen är en separat egenskap."
+      },
+      {
+        "id": "akustisk-bara-instrument",
+        "påstående": "Akustisk är ett begrepp som bara gäller musikinstrument.",
+        "varför_fel": "Akustik är ett brett fysikområde som handlar om alla slags ljud och ljudvågor, inklusive rummets ljudegenskaper, buller och ultraljud.",
+        "rätt": "Akustisk beskriver allt som rör ljud och ljudvågor, inte enbart musikinstrument."
+      },
+      {
+        "id": "akustisk-elektrisk-samma",
+        "påstående": "En elgitarr och en akustisk gitarr fungerar på samma sätt — båda använder strängarnas svängningar direkt.",
+        "varför_fel": "En elgitarr omvandlar strängarnas svängningar till elektriska signaler via en pickup och behöver förstärkare för att höras ordentligt. En akustisk gitarr förstärker svängningarna mekaniskt via resonanslådan.",
+        "rätt": "Den akustiska gitarren förstärker ljud mekaniskt; elgitarren kräver elektrisk signalkedja för att producera hörbart ljud."
+      }
+    ],
+    "relation_edges": [
+      {
+        "mål": "Resonans",
+        "rel": "depends_on",
+        "tillåter": [
+          "förklara",
+          "jämföra",
+          "hur beror på"
+        ],
+        "not": "Akustiska instrument utnyttjar resonans i lådan för att förstärka ljud mekaniskt"
+      },
+      {
+        "mål": "Ljudvåg",
+        "rel": "part_of",
+        "tillåter": [
+          "förklara",
+          "jämföra",
+          "beskriva"
+        ],
+        "not": "Akustisk ljud är mekaniska longitudinella vågor i luft eller annat medium"
+      },
+      {
+        "mål": "Amplitud",
+        "rel": "quantified_by",
+        "tillåter": [
+          "jämföra",
+          "hur beror på",
+          "vad händer om"
+        ],
+        "not": "Volymen hos ett akustiskt instrument beror på svängningarnas amplitud"
+      }
+    ],
+    "prerequisite_terms": [
+      "Ljudvåg",
+      "Svängning",
+      "Resonans"
+    ],
+    "source_anchor": {
+      "ugglansno_topics": [
+        "ljud",
+        "ljudvågor",
+        "musikinstrument-och-ljud"
+      ],
+      "np_source_temas": [
+        "Ljud och vågor"
+      ],
+      "ugglansno_chunk_ids": [],
+      "np_question_ids": [],
+      "note": "chunk_ids/np_ids resolved at gate time"
+    }
+  },
+  {
+    "term": "Amplitud",
+    "definition": "Amplituden är det maximala utslaget från viloläget i en vågrörelse, mätt i meter (m). För ljudvågor avgör amplituden ljudets styrka (volym): större amplitud ger starkare ljud, mindre amplitud ger svagare ljud.",
+    "level_ceiling": "C",
+    "is_measurable": true,
+    "measured_with": [
+      "oscilloskop",
+      "mikrofon kopplad till dator/datalogger",
+      "ljudnivåmätare (indirekt via dB)"
+    ],
+    "is_classroom_experimentable": true,
+    "equipment": [
+      "oscilloskop eller dator med mikrofon och signalanalysprogram",
+      "högtalare",
+      "stämgaffel",
+      "linjal (för mekaniska vågor i slinky)"
+    ],
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "Skruva upp volymen på mobilens högtalare – amplituden ökar och musiken hörs längre bort",
+      "En stämgaffel slagen hårt ger större amplitud och starkare ton än en lätt slagen",
+      "Hörselskador uppstår vid långvarig exponering för ljud med mycket stor amplitud",
+      "Subwoofern i en bil får fönsterrutor att vibrera tack vare sin stora amplitud"
+    ],
+    "diagram_types": [
+      "vågdiagram (utslag–tid)",
+      "oscilloskopbild"
+    ],
+    "misconceptions": [
+      {
+        "id": "amplitud-vs-frekvens",
+        "påstående": "Större amplitud betyder högre ton (högre frekvens).",
+        "varför_fel": "Amplitud och frekvens är oberoende egenskaper hos en våg. Amplituden styr styrkan (volymen), frekvensen styr tonhöjden. En hög ton kan ha liten amplitud och ett lågt dån kan ha stor amplitud.",
+        "rätt": "Amplituden bestämmer ljudets styrka; frekvensen bestämmer tonhöjden. De kan varieras oberoende av varandra."
+      },
+      {
+        "id": "amplitud-ar-vaglangd",
+        "påstående": "Amplituden är avståndet mellan två vågtoppar.",
+        "varför_fel": "Avståndet mellan två toppar är våglängden, inte amplituden. Amplituden är utslaget från viloläget till en topp (eller dal).",
+        "rätt": "Amplituden mäts från viloläget (nolllinjen) till vågtoppen, inte mellan två toppar."
+      },
+      {
+        "id": "amplitud-paverkar-hastighet",
+        "påstående": "Om man ökar amplituden färdas ljudet snabbare.",
+        "varför_fel": "Ljudhastigheten beror på mediet (t.ex. luft, vatten) och dess temperatur, inte på amplituden. En starkare ljudvåg rör sig lika snabbt som en svag i samma medium.",
+        "rätt": "Amplituden påverkar styrkan, inte hastigheten. Ljudhastigheten i luft är ~340 m/s oavsett amplitud."
+      }
+    ],
+    "relation_edges": [
+      {
+        "mål": "Frekvens",
+        "rel": "contrasts_with",
+        "tillåter": [
+          "jämföra",
+          "hur beror på",
+          "vad händer om"
+        ],
+        "not": "Amplitud styr styrka, frekvens styr tonhöjd – oberoende egenskaper hos samma våg"
+      },
+      {
+        "mål": "Ljudstyrka",
+        "rel": "causes",
+        "tillåter": [
+          "förklara",
+          "jämföra",
+          "vad händer om"
+        ],
+        "not": "Större amplitud ger starkare ljud (högre dB)"
+      },
+      {
+        "mål": "Våglängd",
+        "rel": "contrasts_with",
+        "tillåter": [
+          "jämföra",
+          "skilja mellan"
+        ],
+        "not": "Amplitud = utslag från viloläge; våglängd = avstånd mellan toppar – olika vågegenskaper"
+      }
+    ],
+    "prerequisite_terms": [
+      "Vågrörelse",
+      "Frekvens",
+      "Ljud"
+    ],
+    "source_anchor": {
+      "ugglansno_topics": [
+        "ljud",
+        "vagor-och-ljud",
+        "amplitud"
+      ],
+      "np_source_temas": [
+        "Ljud och vågor",
+        "Ljud och hörsel"
+      ],
+      "ugglansno_chunk_ids": [],
+      "np_question_ids": [],
+      "note": "chunk_ids/np_ids resolved at gate time"
+    }
+  },
+  {
+    "term": "Buller",
+    "definition": "Oönskat, störande ljud som kan orsaka trötthet, irritation eller hörselskada vid långvarig exponering. Buller mäts i decibel (dB) och bedöms utifrån både ljudnivå och exponeringstid.",
+    "level_ceiling": "C",
+    "is_measurable": true,
+    "measured_with": [
+      "ljudnivåmätare (dB-mätare)",
+      "smartphone-app med mikrofon"
+    ],
+    "is_classroom_experimentable": true,
+    "equipment": [
+      "smartphone med ljudnivåmätarapp",
+      "ljudnivåmätare",
+      "olika ljudkällor (radio, fläkt, trafik utanför fönster)"
+    ],
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": true,
+    "society_contexts": [
+      "trafikbuller längs motorvägar och järnvägar i tätorter",
+      "bullerregler på arbetsplatser (Arbetsmiljöverkets gränsvärden)",
+      "bullerskydd vid nybyggnation av bostäder nära flygplatser",
+      "hörselskador bland unga från höga musiknivåer i hörlurar och på konserter"
+    ],
+    "everyday_contexts": [
+      "gräsklippare utanför fönstret stör ett videosamtal",
+      "trafikbuller från en hårt trafikerad gata som stör sömnen",
+      "högt musik i hörlurar under lång tid skadar hörseln",
+      "byggarbetsplats intill skolan gör det svårt att koncentrera sig"
+    ],
+    "diagram_types": [
+      "stapeldiagram över dB-nivåer för olika ljudkällor",
+      "tidsgraf över ljudnivå (dB vs tid)"
+    ],
+    "misconceptions": [
+      {
+        "id": "buller-bara-hogljutt",
+        "påstående": "Buller är bara ljud som är väldigt högt, över 100 dB.",
+        "varför_fel": "Buller definieras som oönskat störande ljud, inte enbart högt ljud. Även relativt låga ljudnivåer (t.ex. 40–50 dB) kan vara buller om de är störande och pågår länge, exempelvis ett monotont ventilationsljud.",
+        "rätt": "Buller är oönskat ljud oavsett absolut nivå; bedömningen beror på om ljudet stör och hur länge man utsätts för det."
+      },
+      {
+        "id": "buller-omedelbar-horselskada",
+        "påstående": "Man märker direkt om man fått en hörselskada av buller.",
+        "varför_fel": "Hörselskador av buller är ofta gradvisa och smygande; man märker dem inte förrän skadan redan är stor och permanent.",
+        "rätt": "Bullerinducerade hörselskador utvecklas långsamt och är ofta irreversibla när de väl upptäcks."
+      },
+      {
+        "id": "buller-subjektivt-irrelevant",
+        "påstående": "Om man inte tycker att ett ljud är störande kan det inte skada hörseln.",
+        "varför_fel": "Hörselskada beror på ljudets intensitet och exponeringstid, inte på om man subjektivt upplever det som störande. Musik man gillar kan skada hörseln lika mycket som annat högt ljud.",
+        "rätt": "Hörselskada avgörs av dB-nivå och exponeringstid, oberoende av om lyssnaren upplever ljudet som trevligt eller störande."
+      }
+    ],
+    "relation_edges": [
+      {
+        "mål": "Ljudnivå",
+        "rel": "quantified_by",
+        "tillåter": [
+          "jämföra",
+          "beräkna",
+          "hur beror på"
+        ],
+        "not": "Buller mäts och jämförs med hjälp av ljudnivå i dB"
+      },
+      {
+        "mål": "Hörsel",
+        "rel": "causes",
+        "tillåter": [
+          "förklara konsekvenser av",
+          "värdera risk med",
+          "jämföra"
+        ],
+        "not": "Långvarigt buller kan orsaka permanent hörselskada"
+      },
+      {
+        "mål": "Ljud",
+        "rel": "part_of",
+        "tillåter": [
+          "definiera",
+          "jämföra",
+          "ge exempel på"
+        ],
+        "not": "Buller är en specifik kategori av ljud (det oönskade)"
+      }
+    ],
+    "prerequisite_terms": [
+      "Ljud",
+      "Ljudnivå",
+      "Decibel"
+    ],
+    "source_anchor": {
+      "ugglansno_topics": [
+        "ljud",
+        "buller-och-horsel",
+        "ljudniva"
+      ],
+      "np_source_temas": [
+        "Ljud och hörsel",
+        "Hälsa och miljö"
+      ],
+      "ugglansno_chunk_ids": [],
+      "np_question_ids": [],
+      "note": "chunk_ids/np_ids resolved at gate time"
+    }
+  },
+  {
+    "term": "Decibel",
+    "definition": "Decibel (dB) är enheten för ljudnivå och anger hur starkt ett ljud upplevs. Skalan är logaritmisk: en ökning med 10 dB innebär att ljudintensiteten är tio gånger högre, men upplevs ungefär dubbelt så starkt.",
+    "level_ceiling": "C",
+    "is_measurable": true,
+    "measured_with": [
+      "ljudnivåmätare (dB-mätare)",
+      "smartphone-app med mikrofon (t.ex. decibelmätare-app)"
+    ],
+    "is_classroom_experimentable": true,
+    "equipment": [
+      "smartphone med decibelmätare-app",
+      "ljudnivåmätare",
+      "olika ljudkällor (händer, linjal, högtalare)"
+    ],
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": true,
+    "society_contexts": [
+      "Bullerregler i arbetsmiljölagen (gräns 85 dB för arbetsplatser)",
+      "Hörselskador från höga ljudnivåer på konserter och i trafik",
+      "Trafikbuller och stadsplanering kring motorvägar och flygplatser",
+      "Hörselskydd och säkerhetsföreskrifter inom industrin"
+    ],
+    "everyday_contexts": [
+      "Viskning (~20–30 dB) jämfört med normalt samtal (~60 dB)",
+      "Rockkonsert eller högtalare på full volym (~110–120 dB)",
+      "Trafikbuller på en livlig gata (~70–80 dB)",
+      "Tyst sovrum på natten (~30 dB)"
+    ],
+    "diagram_types": [
+      "stapeldiagram över ljudnivåer för olika källor",
+      "linjediagram (dB vs avstånd från källa)"
+    ],
+    "misconceptions": [
+      {
+        "id": "decibel-linjär-skala",
+        "påstående": "Om ljudnivån ökar från 60 dB till 120 dB är ljudet dubbelt så starkt.",
+        "varför_fel": "Decibelskalan är logaritmisk, inte linjär. En ökning med 60 dB innebär att intensiteten är en miljon gånger högre, inte bara dubbelt.",
+        "rätt": "Varje ökning med 10 dB motsvarar tio gånger högre intensitet; 120 dB är alltså en miljon gånger intensivare än 60 dB."
+      },
+      {
+        "id": "decibel-negativ-omöjlig",
+        "påstående": "Det kan inte finnas negativa decibelvärden – noll dB betyder inget ljud alls.",
+        "varför_fel": "0 dB är referensnivån (hörtröskeln för ett ungt friskt öra), inte absolut tystnad. Värden under 0 dB är möjliga men ligger under normal hörtröskel.",
+        "rätt": "0 dB är en referenspunkt; negativa dB-värden existerar men är omärkbara för de flesta människor."
+      },
+      {
+        "id": "decibel-enhet-för-frekvens",
+        "påstående": "Decibel mäter hur högt (vilken ton) ett ljud har.",
+        "varför_fel": "Decibel mäter ljudnivå (styrka/intensitet), inte frekvens (tonhöjd). Frekvens mäts i hertz (Hz).",
+        "rätt": "Decibel anger ljudets styrka; tonhöjden anges med frekvens i hertz."
+      }
+    ],
+    "relation_edges": [
+      {
+        "mål": "Ljudintensitet",
+        "rel": "quantified_by",
+        "tillåter": [
+          "jämföra",
+          "hur beror på",
+          "vad händer om"
+        ],
+        "not": "Decibel är den praktiska enheten för att uttrycka ljudintensitet på en logaritmisk skala."
+      },
+      {
+        "mål": "Frekvens",
+        "rel": "contrasts_with",
+        "tillåter": [
+          "jämföra",
+          "skilja mellan"
+        ],
+        "not": "Decibel mäter styrka, frekvens mäter tonhöjd – två oberoende egenskaper hos ljud."
+      },
+      {
+        "mål": "Hörsel",
+        "rel": "causes",
+        "tillåter": [
+          "värdera",
+          "förklara konsekvenser av",
+          "jämföra"
+        ],
+        "not": "Höga dB-nivåer kan orsaka hörselskador; gränsvärden i dB används för att skydda hörseln."
+      }
+    ],
+    "prerequisite_terms": [
+      "Ljud",
+      "Ljudintensitet",
+      "Frekvens",
+      "Enhet"
+    ],
+    "source_anchor": {
+      "ugglansno_topics": [
+        "ljud",
+        "ljudnivå",
+        "decibel"
+      ],
+      "np_source_temas": [
+        "Ljud och hörsel",
+        "Ljudnivå och hörselskydd"
+      ],
+      "ugglansno_chunk_ids": [],
+      "np_question_ids": [],
+      "note": "chunk_ids/np_ids resolved at gate time"
+    }
+  },
+  {
+    "term": "Dopplereffekten",
+    "definition": "Dopplereffekten innebär att den upplevda frekvensen (tonen) hos ett ljud förändras när källan eller lyssnaren rör sig relativt varandra. En närmande källa ger högre upplevd frekvens (ljusare ton); en avlägsnande källa ger lägre upplevd frekvens (mörkare ton). Källans faktiska frekvens förändras inte.",
+    "level_ceiling": "A",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": true,
+    "equipment": [
+      "summerbuzzer eller liten högtalare med konstant ton",
+      "snöre (för att slunga källan i cirkel)",
+      "mobiltelefon med frekvensmätarapp (t.ex. spektrumanalysator)",
+      "stoppklocka"
+    ],
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": true,
+    "society_contexts": [
+      "Radarhastighetsmätning av bilar (polisens fartkamera bygger på Dopplereffekten för radiovågor)",
+      "Medicinskt ultraljud (dopplerultraljud mäter blodflödets hastighet)",
+      "Astronomisk rödförskjutning och bevis för universums expansion"
+    ],
+    "everyday_contexts": [
+      "Ambulansens siren låter högre i ton när den kör mot dig och lägre när den kör ifrån dig",
+      "Tågvisslan ändrar ton när tåget passerar plattformen",
+      "Racerbilens motorljud sjunker i ton när den passerar åskådarna",
+      "Polisens fartkamera använder Dopplereffekten för radiovågor för att mäta bilars hastighet"
+    ],
+    "diagram_types": [
+      "vågfrontsdiagram (komprimerade/utspridda vågfronter runt rörlig källa)",
+      "frekvens-tid-graf"
+    ],
+    "misconceptions": [
+      {
+        "id": "doppler-volym-inte-frekvens",
+        "påstående": "Ambulansen låter starkare (högre volym) när den närmar sig, och det är det som är Dopplereffekten.",
+        "varför_fel": "Volymen ökar visserligen när källan närmar sig (intensiteten ökar med minskat avstånd), men det är inte Dopplereffekten. Dopplereffekten handlar om förändringen i upplevd frekvens (ton/tonhöjd), inte i ljudstyrka.",
+        "rätt": "Dopplereffekten är en förändring i upplevd frekvens (tonhöjd), inte i ljudstyrka."
+      },
+      {
+        "id": "doppler-kälans-frekvens-andras",
+        "påstående": "Källan sänder ut ett ljud med högre frekvens när den rör sig mot lyssnaren.",
+        "varför_fel": "Källans egna sändningsfrekvens är konstant oavsett rörelse. Det är vågfronterna som packas ihop i rörelseriktningen, vilket gör att lyssnaren uppfattar fler svängningar per sekund — men källan ändrar inte sin frekvens.",
+        "rätt": "Källans frekvens är oförändrad; det är lyssnarens upplevda frekvens som ändras på grund av att vågfronterna komprimeras eller sträcks ut."
+      },
+      {
+        "id": "doppler-bara-ljud",
+        "påstående": "Dopplereffekten gäller bara för ljud.",
+        "varför_fel": "Dopplereffekten gäller alla typer av vågor, inklusive ljus och radiovågor. Astronomers observation av rödförskjutning och polisens fartkameror bygger på Dopplereffekten för elektromagnetiska vågor.",
+        "rätt": "Dopplereffekten gäller alla vågtyper — ljud, ljus och radiovågor."
+      }
+    ],
+    "relation_edges": [
+      {
+        "mål": "Frekvens",
+        "rel": "depends_on",
+        "tillåter": [
+          "förklara",
+          "jämföra",
+          "hur beror på",
+          "vad händer om"
+        ],
+        "not": "Den upplevda frekvensen ökar/minskar beroende på relativ rörelse mellan källa och lyssnare"
+      },
+      {
+        "mål": "Ljudvågor",
+        "rel": "part_of",
+        "tillåter": [
+          "förklara",
+          "generalisera",
+          "jämföra"
+        ],
+        "not": "Dopplereffekten är ett fenomen som uppstår för alla vågtyper, inklusive ljudvågor"
+      },
+      {
+        "mål": "Tonhöjd",
+        "rel": "causes",
+        "tillåter": [
+          "förklara",
+          "jämföra",
+          "vad händer om"
+        ],
+        "not": "Dopplereffekten ger en förändring i upplevd tonhöjd (lyssnarens uppfattade frekvens)"
+      }
+    ],
+    "prerequisite_terms": [
+      "Frekvens",
+      "Ljudvågor",
+      "Tonhöjd",
+      "Hastighet"
+    ],
+    "source_anchor": {
+      "ugglansno_topics": [
+        "ljud",
+        "ljudvågor",
+        "frekvens-och-tonhojd"
+      ],
+      "np_source_temas": [
+        "Ljud och ljudvågor",
+        "Frekvens och tonhöjd"
+      ],
+      "ugglansno_chunk_ids": [],
+      "np_question_ids": [],
+      "note": "chunk_ids/np_ids resolved at gate time"
+    }
+  },
+  {
+    "term": "Efterklang",
+    "definition": "Efterklang är det kvarstående ljudet i ett rum efter att ljudkällan tystnat, orsakat av upprepade reflektioner av ljudvågor mot väggar, tak och golv. Lång efterklang uppstår i stora, hårda rum; mjuka, absorberande material minskar den.",
+    "level_ceiling": "C",
+    "is_measurable": true,
+    "measured_with": [
+      "mikrofon kopplad till dator/oscilloskop",
+      "ljudnivåmätare (dB-mätare)",
+      "stoppur (grov uppskattning)"
+    ],
+    "is_classroom_experimentable": true,
+    "equipment": [
+      "mikrofon kopplad till dator med ljudanalysprogram",
+      "ljudkälla (t.ex. händerklapp eller startpistol)",
+      "stoppur",
+      "absorberande material (t.ex. filtar, kuddar) för jämförelse"
+    ],
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": true,
+    "society_contexts": [
+      "akustisk design av konsertsalar, teatrar och klassrum",
+      "bullerreducering i offentliga miljöer (sjukhus, skolor)",
+      "ljudisolering i stadsplanering"
+    ],
+    "everyday_contexts": [
+      "rop i en tom idrottshall som dröjer kvar länge",
+      "sång i duschen som låter fylligare på grund av reflektioner",
+      "kyrkorums långa efterklang som påverkar musikupplevelsen",
+      "konferensrum med dålig akustik där tal blir otydligt"
+    ],
+    "diagram_types": [
+      "amplitud-tid-graf (ljudnivå vs tid)",
+      "stråldiagram för ljudreflektioner"
+    ],
+    "misconceptions": [
+      {
+        "id": "efterklang-vs-eko",
+        "påstående": "Efterklang och eko är samma sak.",
+        "varför_fel": "Eko är en tydligt urskiljbar, fördröjd upprepning av ett ljud från en enskild reflektion på långt avstånd. Efterklang är en utdragen, sammansatt avklingning från många täta reflektioner i ett slutet rum.",
+        "rätt": "Efterklang uppstår av täta, överlappande reflektioner i ett rum; eko kräver tillräckligt avstånd för att hjärnan ska uppfatta upprepningen som separat."
+      },
+      {
+        "id": "efterklang-orsakas-av-ljud-i-luften",
+        "påstående": "Efterklang beror på att luften i rummet fortsätter att vibrera av sig självt.",
+        "varför_fel": "Det är inte luften som självständigt vibrerar; det är ljudvågorna som studsar upprepade gånger mot rummets hårda ytor och når örat med korta tidsfördröjningar.",
+        "rätt": "Efterklang orsakas av upprepade reflektioner av ljudvågor mot väggar, tak och golv, inte av att luften vibrerar självständigt."
+      },
+      {
+        "id": "stort-rum-alltid-lang-efterklang",
+        "påstående": "Ju större ett rum är, desto längre efterklang har det alltid.",
+        "varför_fel": "Rummets storlek spelar roll, men ytornas absorptionsförmåga är minst lika viktig. Ett stort rum med mjuka, absorberande ytor kan ha kortare efterklang än ett litet rum med hårda, reflekterande ytor.",
+        "rätt": "Efterklangens längd beror på både rummets volym och ytornas förmåga att absorbera eller reflektera ljud."
+      }
+    ],
+    "relation_edges": [
+      {
+        "mål": "Ljudreflektion",
+        "rel": "causes",
+        "tillåter": [
+          "förklara",
+          "jämföra",
+          "hur beror på"
+        ],
+        "not": "Efterklang är en direkt följd av upprepade ljudreflektioner i ett slutet utrymme."
+      },
+      {
+        "mål": "Ljudabsorption",
+        "rel": "contrasts_with",
+        "tillåter": [
+          "jämföra",
+          "vad händer om",
+          "förklara"
+        ],
+        "not": "Ökad absorption minskar efterklangens längd; kontrasterande begrepp vid akustikdesign."
+      },
+      {
+        "mål": "Ljudvåg",
+        "rel": "part_of",
+        "tillåter": [
+          "förklara",
+          "beskriva"
+        ],
+        "not": "Efterklang är ett fenomen som uppstår ur ljudvågors utbredning och reflektion."
+      }
+    ],
+    "prerequisite_terms": [
+      "Ljudvåg",
+      "Ljudreflektion",
+      "Ljudabsorption"
+    ],
+    "source_anchor": {
+      "ugglansno_topics": [
+        "ljud",
+        "ljudreflexion-och-akustik"
+      ],
+      "np_source_temas": [
+        "Ljud och akustik"
+      ],
+      "ugglansno_chunk_ids": [],
+      "np_question_ids": [],
+      "note": "chunk_ids/np_ids resolved at gate time"
+    }
+  },
+  {
+    "term": "Eko",
+    "definition": "Eko uppstår när ett ljud reflekteras mot en yta på tillräckligt stort avstånd och når örat minst 0,1 s efter det ursprungliga ljudet, så att hjärnan uppfattar det som en separat upprepning. Ekot är alltså en försenad reflektion av ljudvågen.",
+    "level_ceiling": "C",
+    "is_measurable": true,
+    "measured_with": [
+      "stoppur",
+      "ljudnivåmätare",
+      "mikrofon kopplad till oscilloskop eller dator"
+    ],
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": true,
+    "formula_latex": "s = v \\cdot t",
+    "formula_variables": {
+      "s": {
+        "namn": "sträcka (tur och retur till reflekterande yta)",
+        "enhet": "m"
+      },
+      "v": {
+        "namn": "ljudhastighet",
+        "enhet": "m/s"
+      },
+      "t": {
+        "namn": "tid från sändning till mottagning av ekot",
+        "enhet": "s"
+      }
+    },
+    "quantity_ranges": {
+      "s": {
+        "min": 34,
+        "max": 3400,
+        "enhet": "m",
+        "typiskt": "34–340 m (avstånd till yta 17–170 m)"
+      },
+      "v": {
+        "min": 330,
+        "max": 345,
+        "enhet": "m/s",
+        "typiskt": "340 m/s i luft vid ca 15 °C"
+      },
+      "t": {
+        "min": 0.1,
+        "max": 10,
+        "enhet": "s",
+        "typiskt": "0,1–2 s i åk-9-uppgifter"
+      }
+    },
+    "society_linked": true,
+    "society_contexts": [
+      "Ekolodning för sjöfart och fiske – mäter vattendjup med ljudreflektioner",
+      "Sonar i ubåtar och militär tillämpning",
+      "Medicinsk ultraljudsdiagnostik (samma princip, högre frekvens)",
+      "Bullerskärmar längs motorvägar – minska oönskade reflektioner"
+    ],
+    "everyday_contexts": [
+      "Ropa mot ett berg eller en klippvägg och höra rösten komma tillbaka",
+      "Höra eko i en stor tom kyrka eller tunnel",
+      "Ekolod på en fiskebåt som mäter bottendjupet",
+      "Fladdermöss som navigerar med ekolokalisation"
+    ],
+    "diagram_types": [
+      "s-t-graf",
+      "stråldiagram för ljudreflektion",
+      "tidsaxel med sändnings- och mottagningspuls"
+    ],
+    "misconceptions": [
+      {
+        "id": "eko-vs-efterklang",
+        "påstående": "Eko och efterklang (reverb) är samma sak.",
+        "varför_fel": "Efterklang är många tätt följande reflektioner som smälter samman till ett utdraget ljud; eko är en tydligt separat, försenad upprepning av det ursprungliga ljudet.",
+        "rätt": "Eko kräver att reflektionen når örat minst ~0,1 s efter originalet så att hjärnan uppfattar det som ett nytt ljud; efterklang är sammanslagning av snabba reflektioner."
+      },
+      {
+        "id": "eko-halvt-avstand",
+        "påstående": "Avståndet till väggen är lika med ljudhastigheten gånger ekotiden.",
+        "varför_fel": "Ljudet färdas fram och tillbaka, så den totala sträckan är v·t. Avståndet till väggen är därför v·t/2.",
+        "rätt": "Avstånd till reflekterande yta = (v · t) / 2, eftersom ljudet tillryggalägger dubbla avståndet."
+      },
+      {
+        "id": "eko-bara-i-berg",
+        "påstående": "Eko uppstår bara utomhus mot berg eller klippor.",
+        "varför_fel": "Eko kan uppstå mot vilken hård, plan yta som helst – en husvägg, en tunnelvägg eller en stor byggnad – om avståndet är tillräckligt stort.",
+        "rätt": "Eko uppstår när ljud reflekteras mot en hård yta på tillräckligt avstånd (minst ~17 m) för att fördröjningen ska överstiga 0,1 s."
+      }
+    ],
+    "relation_edges": [
+      {
+        "mål": "Ljudhastighet",
+        "rel": "quantified_by",
+        "tillåter": [
+          "beräkna",
+          "hur beror på",
+          "vad händer om"
+        ],
+        "not": "Ekotiden och avståndet till ytan kopplas via s = v·t, där v är ljudhastigheten"
+      },
+      {
+        "mål": "Reflektion",
+        "rel": "part_of",
+        "tillåter": [
+          "förklara",
+          "jämföra",
+          "ge exempel på"
+        ],
+        "not": "Eko är ett direkt resultat av ljudvågens reflektion mot en yta"
+      },
+      {
+        "mål": "Sträcka",
+        "rel": "depends_on",
+        "tillåter": [
+          "beräkna",
+          "hur beror på",
+          "vad händer om"
+        ],
+        "not": "Ekots fördröjning beror på avståndet till den reflekterande ytan"
+      }
+    ],
+    "prerequisite_terms": [
+      "Ljud",
+      "Ljudhastighet",
+      "Reflektion",
+      "Sträcka"
+    ],
+    "source_anchor": {
+      "ugglansno_topics": [
+        "ljud",
+        "ljudets-egenskaper",
+        "reflektion-av-ljud"
+      ],
+      "np_source_temas": [
+        "Ljud och ljusets egenskaper"
+      ],
+      "ugglansno_chunk_ids": [],
+      "np_question_ids": [],
+      "note": "chunk_ids/np_ids resolved at gate time"
+    }
+  },
+  {
+    "term": "Ekolod",
+    "definition": "Instrument som sänder ut ultraljudspulser under vatten och mäter den tid det tar för ekot att återvända; med hjälp av ljudets hastighet i vatten beräknas avstånd till botten eller objekt. Används inom sjöfart, fiske och havsforskning.",
+    "level_ceiling": "A",
+    "is_measurable": true,
+    "measured_with": [
+      "ekolodsenhet (transducer + tidmätare)",
+      "oscilloskop (i laborationsmiljö)",
+      "digitalt tidmätningssystem"
+    ],
+    "is_classroom_experimentable": true,
+    "equipment": [
+      "ultraljudssändare/-mottagare",
+      "vattenbehållare (akvarium eller hink)",
+      "stoppur eller digital tidmätare",
+      "linjal eller måttband"
+    ],
+    "has_formula": true,
+    "formula_latex": "s = v \\cdot t",
+    "formula_variables": {
+      "s": {
+        "namn": "sträcka (tur och retur, dela med 2 för enkelväg)",
+        "enhet": "m"
+      },
+      "v": {
+        "namn": "ljudets hastighet i vatten",
+        "enhet": "m/s"
+      },
+      "t": {
+        "namn": "tid för ekot att återvända",
+        "enhet": "s"
+      }
+    },
+    "quantity_ranges": {
+      "s": {
+        "min": 1,
+        "max": 11000,
+        "enhet": "m",
+        "typiskt": "10–500 m (djup i åk-9-uppgifter)"
+      },
+      "v": {
+        "min": 1400,
+        "max": 1560,
+        "enhet": "m/s",
+        "typiskt": "1500 m/s används som standardvärde"
+      },
+      "t": {
+        "min": 0.001,
+        "max": 15,
+        "enhet": "s",
+        "typiskt": "0.01–0.7 s i åk-9-uppgifter"
+      }
+    },
+    "society_linked": true,
+    "society_contexts": [
+      "Kartläggning av havsbotten och klimatforskning (t.ex. mätning av issmältning under glaciärer)",
+      "Kommersiellt fiske – lokalisering av fiskstim för effektivare fångst och hållbarhetsfrågor",
+      "Sjösäkerhet och navigation – undvika grundstötningar i farleder",
+      "Militär sonar och dess påverkan på valar och delfiner (miljöetik)"
+    ],
+    "everyday_contexts": [
+      "Fiskebåt som visar vattendjup och var fiskstim befinner sig",
+      "Färja som navigerar säkert i skärgården med hjälp av ekolod",
+      "Flodmätning för att kartlägga bottenprofil i ett vattendrag",
+      "Ubåt som använder sonar för att detektera hinder"
+    ],
+    "diagram_types": [
+      "s-t-graf",
+      "pulsdiagram (sändad och mottagen signal vs tid)",
+      "tvärsnittsprofil av havsbotten"
+    ],
+    "misconceptions": [
+      {
+        "id": "ekolod-enkelväg",
+        "påstående": "Djupet beräknas direkt som v × t utan någon korrektion.",
+        "varför_fel": "Ljudet reser tur och retur, så den uppmätta tiden t är dubbla sträckan. Djupet är v × t / 2.",
+        "rätt": "Djup = (v × t) / 2, eftersom ekot måste färdas ned och sedan upp igen."
+      },
+      {
+        "id": "ekolod-ljushastighet",
+        "påstående": "Ekolod fungerar med ljus, inte ljud.",
+        "varför_fel": "Ljus absorberas snabbt i vatten och når inte djupt. Ekolod använder ljudvågor (ultraljud) som fortplantar sig effektivt i vatten.",
+        "rätt": "Ekolod bygger på ljudvågor; ljud har en hastighet på ca 1500 m/s i vatten och dämpas mycket mindre än ljus."
+      },
+      {
+        "id": "ekolod-konstant-hastighet",
+        "påstående": "Ljudets hastighet i vatten är densamma som i luft, ca 340 m/s.",
+        "varför_fel": "Ljudhastigheten beror på mediet. I vatten är den ca 1500 m/s, ungefär fyra gånger högre än i luft.",
+        "rätt": "I vatten är ljudhastigheten ca 1500 m/s; detta värde måste användas vid ekolodsberäkningar."
+      }
+    ],
+    "relation_edges": [
+      {
+        "mål": "Ljudhastighet",
+        "rel": "depends_on",
+        "tillåter": [
+          "beräkna",
+          "hur beror på",
+          "vad händer om"
+        ],
+        "not": "Djupet beräknas via s = v·t/2; feltolkning av v ger fel djup"
+      },
+      {
+        "mål": "Ultraljud",
+        "rel": "part_of",
+        "tillåter": [
+          "förklara",
+          "jämföra",
+          "beskriva"
+        ],
+        "not": "Ekolod använder ultraljudspulser (frekvens > 20 kHz) för att undvika störningar"
+      },
+      {
+        "mål": "Reflektion (ljud)",
+        "rel": "causes",
+        "tillåter": [
+          "förklara",
+          "beskriva",
+          "vad händer om"
+        ],
+        "not": "Ekot uppstår när ljudvågen reflekteras mot botten eller ett objekt"
+      }
+    ],
+    "prerequisite_terms": [
+      "Ljudhastighet",
+      "Ultraljud",
+      "Reflektion (ljud)",
+      "Sträcka",
+      "Tid"
+    ],
+    "source_anchor": {
+      "ugglansno_topics": [
+        "ljud",
+        "ultraljud",
+        "ljudets-hastighet"
+      ],
+      "np_source_temas": [
+        "Ljud och ljudegenskaper",
+        "Ultraljud och tillämpningar"
+      ],
+      "ugglansno_chunk_ids": [],
+      "np_question_ids": [],
+      "note": "chunk_ids/np_ids resolved at gate time"
+    }
+  },
+  {
+    "term": "Fas",
+    "definition": "Var i sin svängning en våg befinner sig vid en given tidpunkt, uttryckt som en position i svängningscykeln. Två vågor i samma fas svänger i takt och förstärker varandra; är de i motfas tar de ut varandra.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": true,
+    "equipment": [
+      "två högtalare kopplade till samma ljudkälla",
+      "signalgenerator eller dator med tongenereringsprogram",
+      "öron/lyssnare",
+      "fasomkopplare eller kabel med omvänd polaritet"
+    ],
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "Två högtalare i ett stereopar spelar i fas och ger fylligare ljud vid lyssnarplatsen",
+      "Brusreducerande hörlurar skapar en motfasvåg som tar ut omgivningsljudet",
+      "Mikrofoner i en inspelningsstudio placeras för att undvika motfasproblem",
+      "Ekot i ett rum kan komma tillbaka i motfas och göra ljudet tunnare"
+    ],
+    "diagram_types": [
+      "vågdiagram (amplitud–tid)",
+      "vågdiagram med fasförskjutning"
+    ],
+    "misconceptions": [
+      {
+        "id": "fas-vs-frekvens",
+        "påstående": "Fas och frekvens är samma sak – om två vågor har samma frekvens är de automatiskt i fas.",
+        "varför_fel": "Frekvens anger hur många svängningar per sekund; fas anger var i cykeln vågen befinner sig just nu. Två vågor kan ha identisk frekvens men vara förskjutna i fas och därmed ta ut varandra.",
+        "rätt": "Samma frekvens är ett nödvändigt men inte tillräckligt villkor för att vara i fas – startpunkten i cykeln måste också stämma överens."
+      },
+      {
+        "id": "motfas-tystnad",
+        "påstående": "Om två lika starka vågor är i motfas hörs dubbelt så starkt ljud eftersom det finns dubbelt så mycket ljud.",
+        "varför_fel": "I motfas är tryckvariationerna lika stora men åt motsatt håll; de adderas till noll och resulterar i destruktiv interferens – tystnad, inte förstärkning.",
+        "rätt": "Motfas ger destruktiv interferens: vågorna tar ut varandra och ljudet minskar eller försvinner."
+      },
+      {
+        "id": "fas-bara-ljud",
+        "påstående": "Fas gäller bara för ljud.",
+        "varför_fel": "Fas är ett generellt vågbegrepp som gäller alla typer av vågor, inklusive ljusvågor och vattenvågor.",
+        "rätt": "Fas beskriver positionen i svängningscykeln för alla slags vågor, inte bara ljud."
+      }
+    ],
+    "relation_edges": [
+      {
+        "mål": "Interferens",
+        "rel": "causes",
+        "tillåter": [
+          "förklara",
+          "jämföra",
+          "vad händer om"
+        ],
+        "not": "Konstruktiv interferens uppstår när vågor är i fas; destruktiv när de är i motfas."
+      },
+      {
+        "mål": "Frekvens",
+        "rel": "depends_on",
+        "tillåter": [
+          "jämföra",
+          "hur beror på",
+          "förklara"
+        ],
+        "not": "Fasförhållandet mellan två vågor är stabilt bara om de har samma frekvens."
+      },
+      {
+        "mål": "Ljudvåg",
+        "rel": "part_of",
+        "tillåter": [
+          "beskriva",
+          "förklara",
+          "jämföra"
+        ],
+        "not": "Fas är en egenskap hos en våg som beskriver dess tillstånd i svängningscykeln."
+      }
+    ],
+    "prerequisite_terms": [
+      "Ljudvåg",
+      "Svängning",
+      "Frekvens",
+      "Amplitud"
+    ],
+    "source_anchor": {
+      "ugglansno_topics": [
+        "ljud",
+        "vagor",
+        "interferens"
+      ],
+      "np_source_temas": [
+        "Ljud och vågor"
+      ],
+      "ugglansno_chunk_ids": [],
+      "np_question_ids": [],
+      "note": "chunk_ids/np_ids resolved at gate time"
+    }
+  },
+  {
+    "term": "Frekvens",
+    "definition": "Antal svängningar per sekund hos en våg, mätt i hertz (Hz). Hög frekvens ger högt (ljust) ljud, låg frekvens ger lågt (mörkt) ljud.",
+    "level_ceiling": "A",
+    "is_measurable": true,
+    "measured_with": [
+      "oscilloskop",
+      "frekvensmätare",
+      "stämgaffel med referensfrekvens",
+      "mobilapp med mikrofon (t.ex. spektrumanalysator)"
+    ],
+    "is_classroom_experimentable": true,
+    "equipment": [
+      "stämgafflar med olika frekvenser",
+      "oscilloskop eller dator med mikrofon",
+      "linjal och sträng (monokord)",
+      "mobilapp med spektrumanalysator"
+    ],
+    "has_formula": true,
+    "formula_latex": "f = \\frac{1}{T}",
+    "formula_variables": {
+      "f": {
+        "namn": "frekvens",
+        "enhet": "Hz"
+      },
+      "T": {
+        "namn": "periodtid",
+        "enhet": "s"
+      }
+    },
+    "quantity_ranges": {
+      "f": {
+        "min": 20,
+        "max": 20000,
+        "enhet": "Hz",
+        "typiskt": "100–5000 Hz i åk-9-uppgifter om ljud"
+      },
+      "T": {
+        "min": 5e-05,
+        "max": 0.05,
+        "enhet": "s",
+        "typiskt": "0.0002–0.01 s"
+      }
+    },
+    "society_linked": true,
+    "society_contexts": [
+      "Hörselskador vid höga frekvenser och höga ljudnivåer på konserter och arbetsplatser",
+      "Ultraljud i medicinsk diagnostik (ultraljudsundersökning)",
+      "Bullerstörningar i stadsmiljö och trafikplanering",
+      "Frekvensband för mobilnät och radiosändningar"
+    ],
+    "everyday_contexts": [
+      "En visselpipa på fotbollsplanen har mycket högre frekvens än en djup mansröst",
+      "Höga tangenter på ett piano svänger snabbare än låga tangenter",
+      "Hundvisslor använder frekvenser över 20 000 Hz som människan inte hör",
+      "Basljudet från en subwoofer i en bil har låg frekvens och känns som vibrationer"
+    ],
+    "diagram_types": [
+      "vågdiagram (utslag–tid)",
+      "spektrumdiagram (amplitud–frekvens)",
+      "oscilloskopbild"
+    ],
+    "misconceptions": [
+      {
+        "id": "frekvens-vs-volym",
+        "påstående": "Hög frekvens betyder högt ljud (starkt ljud).",
+        "varför_fel": "Frekvens bestämmer tonhöjden (ljust eller mörkt ljud), inte styrkan. Styrkan (volymen) bestäms av amplituden.",
+        "rätt": "Hög frekvens ger högt tonläge; hög amplitud ger starkt (högt) ljud. Det är två olika egenskaper."
+      },
+      {
+        "id": "frekvens-vs-periodtid-proportional",
+        "påstående": "Om frekvensen fördubblas, fördubblas också periodtiden.",
+        "varför_fel": "Frekvens och periodtid är omvänt proportionella: f = 1/T. Om frekvensen fördubblas halveras periodtiden.",
+        "rätt": "Frekvens och periodtid är varandras reciprokvärden; de varierar omvänt."
+      },
+      {
+        "id": "frekvens-paverkar-hastighet",
+        "påstående": "En ton med högre frekvens rör sig snabbare genom luften.",
+        "varför_fel": "Ljudhastigheten i ett medium beror på mediet (temperatur, täthet), inte på frekvensen. Alla frekvenser färdas lika snabbt i samma medium.",
+        "rätt": "Ljudhastigheten är konstant i ett givet medium oavsett frekvens; högre frekvens ger kortare våglängd, inte högre hastighet."
+      }
+    ],
+    "relation_edges": [
+      {
+        "mål": "Periodtid",
+        "rel": "quantified_by",
+        "tillåter": [
+          "beräkna",
+          "hur beror på",
+          "vad händer om"
+        ],
+        "not": "f = 1/T; omvänt proportionella storheter"
+      },
+      {
+        "mål": "Tonhöjd",
+        "rel": "causes",
+        "tillåter": [
+          "jämföra",
+          "förklara",
+          "hur beror på"
+        ],
+        "not": "Frekvensen är den fysikaliska orsaken till den upplevda tonhöjden"
+      },
+      {
+        "mål": "Våglängd",
+        "rel": "depends_on",
+        "tillåter": [
+          "beräkna",
+          "jämföra",
+          "hur beror på"
+        ],
+        "not": "v = f·λ; vid konstant ljudhastighet ger högre frekvens kortare våglängd"
+      }
+    ],
+    "prerequisite_terms": [
+      "Svängning",
+      "Periodtid",
+      "Våg",
+      "Hertz"
+    ],
+    "source_anchor": {
+      "ugglansno_topics": [
+        "ljud",
+        "ljudets-egenskaper",
+        "frekvens-och-tonhojd"
+      ],
+      "np_source_temas": [
+        "Ljud och ljus",
+        "Vågor och frekvens"
+      ],
+      "ugglansno_chunk_ids": [],
+      "np_question_ids": [],
+      "note": "chunk_ids/np_ids resolved at gate time"
+    }
+  },
+  {
+    "term": "Förtunning",
+    "definition": "Den del av en longitudinell ljudvåg där luftmolekylerna är glesare fördelade än i vila, vilket ger ett lokalt undertryck. Förtunningar växlar med förtätningar och bildar tillsammans vågens tryckvariationer.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": true,
+    "equipment": [
+      "högtalare",
+      "oscilloskop eller datorprogram med mikrofon",
+      "slinky-fjäder (för att modellera longitudinella vågor)"
+    ],
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "Högtalarkonen rör sig inåt och skapar ett glest luftparti framför sig",
+      "Trumhinnans rörelse inåt skapar förtunning i hörselgången",
+      "Ljudvågor från ett musikinstrument som sprider sig i ett rum",
+      "Ultraljud i medicinsk avbildning där tryckvariationer sänds genom vävnad"
+    ],
+    "diagram_types": [
+      "longitudinell vågbild med förtätning och förtunning",
+      "tryckvariations-graf (p-x-graf)"
+    ],
+    "misconceptions": [
+      {
+        "id": "fortunning-vakuum",
+        "påstående": "En förtunning innebär att det inte finns några luftmolekyler alls i det området.",
+        "varför_fel": "Förtunning är bara en relativ gleshet jämfört med normaltrycket — molekylerna finns kvar men är lite mer utspridda, trycket är något lägre än atmosfärstrycket.",
+        "rätt": "I en förtunning är molekylerna glesare och trycket lägre än normalt, men det är fortfarande luft med molekyler."
+      },
+      {
+        "id": "fortunning-transversal",
+        "påstående": "Förtunningar uppstår i transversella vågor precis som i longitudinella.",
+        "varför_fel": "Transversella vågor (t.ex. ljusvågor) har svängningar vinkelrätt mot utbredningsriktningen och skapar inga tryckvariationer i ett medium. Förtunning är ett begrepp knutet till longitudinella tryckvågor.",
+        "rätt": "Förtunning är ett fenomen i longitudinella vågor, som ljudvågor, där partiklarna rör sig parallellt med utbredningsriktningen."
+      },
+      {
+        "id": "fortunning-riktning",
+        "påstående": "Förtunningen rör sig inte framåt — den sitter fast på ett ställe i luften.",
+        "varför_fel": "Förtunningen är en del av vågen och förflyttar sig med ljudhastigheten genom mediet, precis som förtätningen gör.",
+        "rätt": "Förtunningen propagerar med ljudhastigheten; det är tryckvariationsmönstret som rör sig, inte luftmolekylerna i sin helhet."
+      }
+    ],
+    "relation_edges": [
+      {
+        "mål": "Förtätning",
+        "rel": "contrasts_with",
+        "tillåter": [
+          "jämföra",
+          "förklara",
+          "vad händer om"
+        ],
+        "not": "Förtunning och förtätning är varandras motsatser och bildar tillsammans ljudvågens tryckvariationer."
+      },
+      {
+        "mål": "Ljudvåg",
+        "rel": "part_of",
+        "tillåter": [
+          "förklara",
+          "beskriva",
+          "jämföra"
+        ],
+        "not": "Förtunningen är en strukturell del av den longitudinella ljudvågen."
+      },
+      {
+        "mål": "Lufttryck",
+        "rel": "depends_on",
+        "tillåter": [
+          "förklara",
+          "hur beror på",
+          "jämföra"
+        ],
+        "not": "Förtunning innebär ett lokalt undertryck relativt normalt lufttryck."
+      }
+    ],
+    "prerequisite_terms": [
+      "Ljudvåg",
+      "Förtätning",
+      "Longitudinell våg",
+      "Lufttryck"
+    ],
+    "source_anchor": {
+      "ugglansno_topics": [
+        "ljud",
+        "ljudvagor",
+        "fortunning-fortatning"
+      ],
+      "np_source_temas": [
+        "Ljud och ljudvågor"
+      ],
+      "ugglansno_chunk_ids": [],
+      "np_question_ids": [],
+      "note": "chunk_ids/np_ids resolved at gate time"
+    }
+  },
+  {
+    "term": "Förtätning",
+    "definition": "Den del av en longitudinell ljudvåg där luftmolekylerna pressas ihop och trycket är lokalt förhöjt jämfört med omgivningen. Förtätningar omväxlar med förtunningar och bildar tillsammans vågrörelsen.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": true,
+    "equipment": [
+      "stämgaffel",
+      "linjal eller papper för att visualisera luftrörelser",
+      "oscilloskop eller mikrofon kopplad till dator (för att se tryckvariationer)"
+    ],
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "Klapp med händerna skapar en förtätning som sprider sig genom luften till öronen",
+      "Högtalarmembranet trycker ihop luften framför sig och skapar förtätningar",
+      "Åska – tryckvågen från blixten är en kraftig förtätning",
+      "Ultraljud i medicinska undersökningar bygger på förtätningar och förtunningar i vävnad"
+    ],
+    "diagram_types": [
+      "longitudinell vågbild med förtätningar och förtunningar",
+      "tryckvariations-graf (tryck–position)"
+    ],
+    "misconceptions": [
+      {
+        "id": "fortätning-är-luftflöde",
+        "påstående": "En förtätning innebär att luft strömmar från källan hela vägen till örat.",
+        "varför_fel": "Ljudvågor är tryckvågor; luftmolekylerna oscillerar fram och tillbaka kring sina ursprungspositioner och transporterar ingen massa, bara energi.",
+        "rätt": "Förtätningen är ett område av förhöjt tryck som förflyttar sig, inte luften i sig."
+      },
+      {
+        "id": "fortätning-transversell",
+        "påstående": "Förtätningar rör sig vinkelrätt mot vågutbredningsriktningen, precis som på en vattenvåg.",
+        "varför_fel": "Ljud är en longitudinell våg; partiklarna rör sig parallellt med vågutbredningsriktningen, inte vinkelrätt.",
+        "rätt": "I en longitudinell våg oscillerar partiklarna längs samma riktning som vågen fortplantar sig."
+      },
+      {
+        "id": "fortätning-enda-del",
+        "påstående": "En ljudvåg består bara av förtätningar.",
+        "varför_fel": "En fullständig ljudvåg kräver omväxlande förtätningar (högt tryck) och förtunningar (lågt tryck); utan båda finns ingen periodisk vågrörelse.",
+        "rätt": "Förtätning och förtunning är komplementära delar av samma longitudinella våg."
+      }
+    ],
+    "relation_edges": [
+      {
+        "mål": "Förtunning",
+        "rel": "contrasts_with",
+        "tillåter": [
+          "jämföra",
+          "förklara",
+          "hur beror på"
+        ],
+        "not": "Förtätning och förtunning är varandras motsatser i en ljudvåg"
+      },
+      {
+        "mål": "Ljudvåg",
+        "rel": "part_of",
+        "tillåter": [
+          "förklara",
+          "beskriva",
+          "jämföra"
+        ],
+        "not": "Förtätningen är en strukturell del av den longitudinella ljudvågen"
+      },
+      {
+        "mål": "Lufttryck",
+        "rel": "causes",
+        "tillåter": [
+          "förklara",
+          "hur beror på",
+          "jämföra"
+        ],
+        "not": "Förtätning innebär lokalt förhöjt lufttryck"
+      }
+    ],
+    "prerequisite_terms": [
+      "Ljudvåg",
+      "Longitudinell våg",
+      "Lufttryck",
+      "Partikel"
+    ],
+    "source_anchor": {
+      "ugglansno_topics": [
+        "ljud",
+        "ljudvagor",
+        "longitudinella-vagor"
+      ],
+      "np_source_temas": [
+        "Ljud och vågor"
+      ],
+      "ugglansno_chunk_ids": [],
+      "np_question_ids": [],
+      "note": "chunk_ids/np_ids resolved at gate time"
+    }
+  },
+  {
+    "term": "Grundton",
+    "definition": "Den lägsta svängningsfrekvensen i ett sammansatt ljud, som bestämmer den upplevda tonhöjden. Grundtonen är den dominerande komponenten; övertoner med högre frekvenser adderas och ger instrumentets klangfärg.",
+    "level_ceiling": "C",
+    "is_measurable": true,
+    "measured_with": [
+      "oscilloskop",
+      "frekvensmätare (app/mjukvara)",
+      "stämapparat"
+    ],
+    "is_classroom_experimentable": true,
+    "equipment": [
+      "gitarr eller annan sträng",
+      "stämgaffel",
+      "oscilloskop eller datorprogram med mikrofon",
+      "linjal (för att mäta stränglängd)"
+    ],
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "en gitarrsträng som knäpps ger en grundton som bestämmer om tonen låter hög eller låg",
+      "en sångares röst – grundtonen avgör om rösten uppfattas som bas eller sopran",
+      "ett pianotangent – grundtonen ger notvärdet, övertoner ger pianots karaktäristiska klang",
+      "en blåst flaska – grundtonen beror på luftpelarens längd"
+    ],
+    "diagram_types": [
+      "frekvens-amplitud-diagram (spektrum)",
+      "oscilloskopbild (tid-amplitud-graf)"
+    ],
+    "misconceptions": [
+      {
+        "id": "grundton-vs-overtoner-volym",
+        "påstående": "Grundtonen är den starkaste tonen, så ett instrument med starka övertoner har en svagare grundton.",
+        "varför_fel": "Grundtonen definieras av sin frekvens (lägst), inte av sin amplitud. Den kan i vissa instrument vara svagare i amplitud än vissa övertoner men är ändå grundton.",
+        "rätt": "Grundtonen är den lägsta frekvenskomponenten i ljudet, oavsett relativ amplitud."
+      },
+      {
+        "id": "grundton-samma-som-klangfarg",
+        "påstående": "Två instrument som spelar samma grundton låter likadant.",
+        "varför_fel": "Klangfärgen bestäms av övertonssammansättningen, inte enbart av grundtonen. En violin och en flöjt på samma not har samma grundton men olika klangfärg.",
+        "rätt": "Grundtonen ger tonhöjden; klangfärgen beror på vilka övertoner som finns och hur starka de är."
+      },
+      {
+        "id": "grundton-konstant",
+        "påstående": "Grundtonen på en gitarrsträng ändras inte om man ändrar strängens längd.",
+        "varför_fel": "Kortare sträng ger högre svängningsfrekvens och därmed högre grundton. Det är principen bakom att man trycker ned strängen på olika band.",
+        "rätt": "Grundtonens frekvens ökar när stränglängden minskar."
+      }
+    ],
+    "relation_edges": [
+      {
+        "mål": "Frekvens",
+        "rel": "quantified_by",
+        "tillåter": [
+          "beräkna",
+          "jämföra",
+          "hur beror på"
+        ],
+        "not": "Grundtonens frekvens är den lägsta frekvenskomponenten och mäts i Hz"
+      },
+      {
+        "mål": "Övertoner",
+        "rel": "contrasts_with",
+        "tillåter": [
+          "jämföra",
+          "förklara skillnad",
+          "vad händer om"
+        ],
+        "not": "Grundton + övertoner bildar tillsammans klangfärgen"
+      },
+      {
+        "mål": "Tonhöjd",
+        "rel": "causes",
+        "tillåter": [
+          "förklara",
+          "jämföra",
+          "hur beror på"
+        ],
+        "not": "Grundtonens frekvens är det som uppfattas som tonhöjd"
+      }
+    ],
+    "prerequisite_terms": [
+      "Frekvens",
+      "Svängning",
+      "Tonhöjd",
+      "Ljud"
+    ],
+    "source_anchor": {
+      "ugglansno_topics": [
+        "ljud",
+        "tonhojd-och-frekvens",
+        "klangfarg"
+      ],
+      "np_source_temas": [
+        "Ljud och vågor",
+        "Tonhöjd och frekvens"
+      ],
+      "ugglansno_chunk_ids": [],
+      "np_question_ids": [],
+      "note": "chunk_ids/np_ids resolved at gate time"
+    }
+  },
+  {
+    "term": "Hammaren, städet och stigbygeln",
+    "definition": "Tre små ben (ossiklar) i mellanörat som mekaniskt fortplantar och förstärker trumhinnans vibrationer vidare till hörselsnäckans ovala fönster. De bildar en hävarmsmekanism som ökar trycket på vätskan i innerörat.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "Väckarklockan ringer och örats ben vidarebefordrar ljudet så att du vaknar",
+      "Hörselskador från höga konserter kan skada dessa ben och ge nedsatt hörsel",
+      "Hörapparat kompenserar när ossiklarna inte fungerar optimalt",
+      "Läkare undersöker mellanörat vid öroninflammation som kan påverka benens rörlighet"
+    ],
+    "diagram_types": [
+      "anatomisk skiss av örat",
+      "kraftpil"
+    ],
+    "misconceptions": [
+      {
+        "id": "ossiklar-skapar-ljud",
+        "påstående": "Hammaren, städet och stigbygeln skapar själva ljudet inne i örat.",
+        "varför_fel": "Benen skapar inget ljud; de är enbart mekaniska mellanled som vidarebefordrar och förstärker vibrationer från trumhinnan till hörselsnäckan.",
+        "rätt": "Ossiklarna fortplantar och förstärker befintliga vibrationer – ljudet uppstår inte i benen utan omvandlas till nervimpulser först i hörselsnäckan."
+      },
+      {
+        "id": "ossiklar-i-innerörat",
+        "påstående": "Hammaren, städet och stigbygeln sitter i innerörat.",
+        "varför_fel": "De tre benen finns i mellanörat, inte innerörat. Innerörat består av hörselsnäckan och båggångarna.",
+        "rätt": "Ossiklarna är belägna i mellanörat och bildar bryggan mellan trumhinnan och innerörats ovala fönster."
+      },
+      {
+        "id": "ossiklar-elektrisk-signal",
+        "påstående": "Ossiklarna omvandlar ljudvågor till elektriska signaler.",
+        "varför_fel": "Omvandlingen till elektriska nervimpulser sker i hörselsnäckan (cochlea), inte i ossiklarna. Ossiklarna arbetar rent mekaniskt.",
+        "rätt": "Ossiklarna för vidare mekaniska vibrationer; det är hårcellerna i hörselsnäckan som omvandlar rörelsen till elektriska signaler."
+      }
+    ],
+    "relation_edges": [
+      {
+        "mål": "Trumhinnan",
+        "rel": "depends_on",
+        "tillåter": [
+          "förklara",
+          "jämföra",
+          "hur beror på"
+        ],
+        "not": "Hammaren tar emot vibrationer direkt från trumhinnan"
+      },
+      {
+        "mål": "Hörselsnäckan",
+        "rel": "causes",
+        "tillåter": [
+          "förklara",
+          "beskriva kedjan",
+          "vad händer om"
+        ],
+        "not": "Stigbygeln överför vibrationer till hörselsnäckans ovala fönster"
+      },
+      {
+        "mål": "Ljudvåg",
+        "rel": "part_of",
+        "tillåter": [
+          "förklara",
+          "beskriva kedjan"
+        ],
+        "not": "Ossiklarna är en länk i ljudets väg från luftvåg till nervimpuls"
+      }
+    ],
+    "prerequisite_terms": [
+      "Ljudvåg",
+      "Trumhinnan",
+      "Hörselsnäckan",
+      "Vibration"
+    ],
+    "source_anchor": {
+      "ugglansno_topics": [
+        "ljud",
+        "orat-och-horsel",
+        "mellanörat"
+      ],
+      "np_source_temas": [
+        "Ljud och hörsel"
+      ],
+      "ugglansno_chunk_ids": [],
+      "np_question_ids": [],
+      "note": "chunk_ids/np_ids resolved at gate time"
+    }
+  },
+  {
+    "term": "Hertz (Hz)",
+    "definition": "Enheten för frekvens; 1 Hz = en svängning per sekund. Anger hur många gånger per sekund ett medium oscillerar, t.ex. en ljudvåg.",
+    "level_ceiling": "C",
+    "is_measurable": true,
+    "measured_with": [
+      "oscilloskop",
+      "frekvensmätare",
+      "ljudanalysapp (t.ex. spektrumanalysator på mobiltelefon)"
+    ],
+    "is_classroom_experimentable": true,
+    "equipment": [
+      "stämgafflar med känd frekvens",
+      "oscilloskop eller ljudanalysapp",
+      "mikrofon",
+      "dator/surfplatta"
+    ],
+    "has_formula": true,
+    "formula_latex": "f = \\frac{1}{T}",
+    "formula_variables": {
+      "f": {
+        "namn": "frekvens",
+        "enhet": "Hz"
+      },
+      "T": {
+        "namn": "periodtid",
+        "enhet": "s"
+      }
+    },
+    "quantity_ranges": {
+      "f": {
+        "min": 20,
+        "max": 20000,
+        "enhet": "Hz",
+        "typiskt": "20–20 000 Hz för hörbara ljud; 440 Hz = kammerton A"
+      },
+      "T": {
+        "min": 5e-05,
+        "max": 0.05,
+        "enhet": "s",
+        "typiskt": "0.0023 s vid 440 Hz"
+      }
+    },
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "Bastrumma med låg frekvens (~60–100 Hz) mot sångröst med hög frekvens (~1000–3000 Hz)",
+      "Radiosändare och mobilnät använder MHz och GHz (miljoner resp. miljarder Hz)",
+      "Hörselskydd på arbetsplatser dimensioneras efter frekvensinnehållet i buller",
+      "Stämning av instrument – kammertonen A = 440 Hz"
+    ],
+    "diagram_types": [
+      "oscilloskopbild (amplitud–tid)",
+      "frekvensspektrum (amplitud–frekvens)"
+    ],
+    "misconceptions": [
+      {
+        "id": "hz-ar-styrka",
+        "påstående": "Högt antal hertz betyder att ljudet är starkt.",
+        "varför_fel": "Hertz mäter frekvens (antal svängningar per sekund), inte amplitud eller ljudstyrka. Ett ljud kan ha hög frekvens men låg amplitud och därmed vara svagt.",
+        "rätt": "Hertz anger tonhöjd (frekvens); ljudstyrka mäts i decibel och beror på amplituden."
+      },
+      {
+        "id": "hz-och-periodtid-samma-riktning",
+        "påstående": "Om frekvensen ökar, ökar också periodtiden.",
+        "varför_fel": "Frekvens och periodtid är omvändt proportionella: f = 1/T. Högre frekvens ger kortare periodtid.",
+        "rätt": "När frekvensen fördubblas halveras periodtiden."
+      },
+      {
+        "id": "hz-bara-for-ljud",
+        "påstående": "Hertz används bara för ljud.",
+        "varför_fel": "Hz är enheten för alla periodiska förlopp: ljusvågor, radiovågor, elektrisk växelström m.m.",
+        "rätt": "Hertz är SI-enheten för frekvens och gäller alla typer av svängningar och vågor."
+      }
+    ],
+    "relation_edges": [
+      {
+        "mål": "Frekvens",
+        "rel": "quantified_by",
+        "tillåter": [
+          "beräkna",
+          "jämföra",
+          "vad händer om"
+        ],
+        "not": "Hz är enheten som kvantifierar frekvens"
+      },
+      {
+        "mål": "Periodtid",
+        "rel": "proportional_to",
+        "tillåter": [
+          "beräkna",
+          "hur beror på",
+          "vad händer om"
+        ],
+        "not": "f = 1/T; omvändt proportionella storheter"
+      },
+      {
+        "mål": "Tonhöjd",
+        "rel": "causes",
+        "tillåter": [
+          "jämföra",
+          "förklara",
+          "hur beror på"
+        ],
+        "not": "Högre frekvens (fler Hz) upplevs som högre tonhöjd"
+      }
+    ],
+    "prerequisite_terms": [
+      "Frekvens",
+      "Periodtid",
+      "Svängning",
+      "Ljudvåg"
+    ],
+    "source_anchor": {
+      "ugglansno_topics": [
+        "ljud",
+        "frekvens-och-tonhojd",
+        "vagar"
+      ],
+      "np_source_temas": [
+        "Ljud och hörsel",
+        "Frekvens och tonhöjd"
+      ],
+      "ugglansno_chunk_ids": [],
+      "np_question_ids": [],
+      "note": "chunk_ids/np_ids resolved at gate time"
+    }
+  },
+  {
+    "term": "Hörselgång",
+    "definition": "Den smala kanalen från ytterörat in till trumhinnan, där ljudvågorna leds in i huvudet. Hörselgången fungerar som en akustisk ledare och skyddar trumhinnan.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": true,
+    "society_contexts": [
+      "hörselskador från högt ljud (konserter, hörlurar) som kan skada strukturer i örat",
+      "riktlinjer för lyssningsnivåer och hörselskydd i arbetsmiljö och skola"
+    ],
+    "everyday_contexts": [
+      "bomullspinnar som inte bör föras djupt in i hörselgången",
+      "hörlurar som placeras i eller vid hörselgångens öppning",
+      "vaxpropp i hörselgången som dämpar hörseln",
+      "läkaren lyser in i hörselgången med ett otoskop vid öronkontroll"
+    ],
+    "diagram_types": [
+      "anatomisk skiss av örats delar"
+    ],
+    "misconceptions": [
+      {
+        "id": "horselgang-forstarker-ljud",
+        "påstående": "Hörselgången förstärker ljudet aktivt, precis som en högtalare.",
+        "varför_fel": "Hörselgången är en passiv kanal som leder ljudvågor mekaniskt till trumhinnan; den innehåller inga aktiva förstärkningsmekanismer.",
+        "rätt": "Hörselgången leder ljudvågorna passivt fram till trumhinnan utan aktiv förstärkning."
+      },
+      {
+        "id": "horselgang-skapar-ljud",
+        "påstående": "Ljudet uppstår i hörselgången.",
+        "varför_fel": "Ljud är tryckvariationer som uppstår vid en källa utanför kroppen; hörselgången transporterar bara dessa vågor vidare.",
+        "rätt": "Hörselgången transporterar redan befintliga ljudvågor från ytterörat till trumhinnan."
+      },
+      {
+        "id": "horselgang-del-av-innerora",
+        "påstående": "Hörselgången är en del av innerörat.",
+        "varför_fel": "Hörselgången tillhör ytterörat; innerörat består av snäckan och båggångarna och sitter innanför trumhinnan.",
+        "rätt": "Hörselgången är en del av ytterörat och slutar vid trumhinnan, som skiljer ytterörat från mellanörat."
+      }
+    ],
+    "relation_edges": [
+      {
+        "mål": "Trumhinna",
+        "rel": "part_of",
+        "tillåter": [
+          "beskriva",
+          "jämföra",
+          "förklara hur ljud leds"
+        ],
+        "not": "Hörselgången leder ljudvågorna fram till trumhinnan som sätts i svängning"
+      },
+      {
+        "mål": "Ljudvåg",
+        "rel": "depends_on",
+        "tillåter": [
+          "förklara hur ljud leds",
+          "beskriva vad som händer om"
+        ],
+        "not": "Hörselgångens funktion bygger på att ljudvågor är mekaniska tryckvariationer som kan ledas i luft"
+      },
+      {
+        "mål": "Hörsel",
+        "rel": "part_of",
+        "tillåter": [
+          "beskriva",
+          "förklara hur ljud leds",
+          "jämföra"
+        ],
+        "not": "Hörselgången är en anatomisk del i hörselprocessens kedja"
+      }
+    ],
+    "prerequisite_terms": [
+      "Ljudvåg",
+      "Ytteröra",
+      "Trumhinna"
+    ],
+    "source_anchor": {
+      "ugglansno_topics": [
+        "ljud",
+        "hoersel",
+        "orats-uppbyggnad"
+      ],
+      "np_source_temas": [
+        "Ljud och hörsel"
+      ],
+      "ugglansno_chunk_ids": [],
+      "np_question_ids": [],
+      "note": "chunk_ids/np_ids resolved at gate time"
+    }
+  },
+  {
+    "term": "Hörselsnäckan",
+    "definition": "Det snäckformade organet i innerörat som omvandlar mekaniska vibrationer (från trumhinnan via hörselbenen) till elektriska nervsignaler som hjärnan tolkar som ljud.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": true,
+    "society_contexts": [
+      "hörselskador från höga ljudnivåer (konserter, industrimiljö)",
+      "cochleaimplantat som teknisk ersättning vid skadad hörselsnäcka",
+      "bullerregler på arbetsplatser och i skolan"
+    ],
+    "everyday_contexts": [
+      "att höra musik i hörlurar – hörselsnäckan omvandlar vibrationerna till nervsignaler",
+      "hörselskada efter lång tids exponering för högt buller",
+      "cochleaimplantat hos personer med skadad hörselsnäcka",
+      "att uppfatta tal i ett bullrigt klassrum"
+    ],
+    "diagram_types": [
+      "anatomisk skiss av örat (ytteröra–mellanöra–inneröra)",
+      "flödesschema: ljudvåg → trumhinna → hörselben → hörselsnäcka → nervsignal"
+    ],
+    "misconceptions": [
+      {
+        "id": "horselsnackan-skapar-ljud",
+        "påstående": "Hörselsnäckan förstärker ljudet så att vi hör bättre.",
+        "varför_fel": "Hörselsnäckan förstärker inte ljudet – det är hörselbenen i mellanörat som förstärker vibrationen. Hörselsnäckans funktion är att omvandla vibrationer till nervsignaler, inte att öka amplituden.",
+        "rätt": "Hörselsnäckan omvandlar mekaniska vibrationer till elektriska nervsignaler; förstärkningen sker i mellanörat."
+      },
+      {
+        "id": "horselsnackan-trumhinnan-samma",
+        "påstående": "Hörselsnäckan och trumhinnan är samma sak.",
+        "varför_fel": "Trumhinnan sitter i mellanörat och vibrerar när ljudvågor träffar den. Hörselsnäckan sitter i innerörat och tar emot vibrationerna via hörselbenen för att sedan omvandla dem till nervsignaler.",
+        "rätt": "Trumhinnan och hörselsnäckan är separata organ med olika funktioner i hörselsystemet."
+      },
+      {
+        "id": "horselsnackan-uppfattar-alla-frekvenser-lika",
+        "påstående": "Hörselsnäckan uppfattar alla ljudfrekvenser lika bra.",
+        "varför_fel": "Olika delar av hörselsnäckan är känsliga för olika frekvenser; höga frekvenser registreras nära ingången och låga frekvenser längre in. Dessutom är det mänskliga hörselsystemet känsligast runt 1 000–4 000 Hz.",
+        "rätt": "Hörselsnäckan är frekvenssorterad och människan uppfattar inte alla frekvenser lika starkt."
+      }
+    ],
+    "relation_edges": [
+      {
+        "mål": "Ljud",
+        "rel": "part_of",
+        "tillåter": [
+          "förklara",
+          "beskriva hur",
+          "jämföra"
+        ],
+        "not": "Hörselsnäckan är den biologiska mottagaren av ljudvågor i hörselsystemet"
+      },
+      {
+        "mål": "Frekvens",
+        "rel": "depends_on",
+        "tillåter": [
+          "förklara",
+          "hur beror på",
+          "jämföra"
+        ],
+        "not": "Olika delar av hörselsnäckan reagerar på olika frekvenser; hörselskador kan vara frekvensselektiva"
+      },
+      {
+        "mål": "Trumhinnan",
+        "rel": "part_of",
+        "tillåter": [
+          "beskriva hur",
+          "förklara",
+          "jämföra"
+        ],
+        "not": "Trumhinnan och hörselsnäckan ingår i samma signalkedja: ytteröra → trumhinna → hörselben → hörselsnäcka"
+      }
+    ],
+    "prerequisite_terms": [
+      "Ljud",
+      "Ljudvåg",
+      "Frekvens",
+      "Trumhinnan"
+    ],
+    "source_anchor": {
+      "ugglansno_topics": [
+        "ljud",
+        "horsel",
+        "orat-och-horsel"
+      ],
+      "np_source_temas": [
+        "Ljud och hörsel"
+      ],
+      "ugglansno_chunk_ids": [],
+      "np_question_ids": [],
+      "note": "chunk_ids/np_ids resolved at gate time"
+    }
+  },
+  {
+    "term": "Infraljud",
+    "definition": "Ljud med frekvens under 20 Hz, vilket ligger under människans hörtröskeln. Infraljud kan fortplanta sig långa sträckor och uppstår bland annat vid jordbävningar, vindkraftverk och hos vissa djur.",
+    "level_ceiling": "C",
+    "is_measurable": true,
+    "measured_with": [
+      "mikrofon med lågfrekvensrespons",
+      "oscilloskop",
+      "datalogger med trycksensor"
+    ],
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": true,
+    "society_contexts": [
+      "vindkraftverk avger infraljud som diskuteras i samband med placering nära bostäder",
+      "jordbävningsövervakning och tsunamivarning använder infraljudssensorer",
+      "militär och industriell bullermätning"
+    ],
+    "everyday_contexts": [
+      "elefanter kommunicerar med infraljud på djurparken utan att vi hör något",
+      "vindkraftverk genererar infraljud som kan kännas som vibrationer",
+      "jordbävningar och explosioner skapar infraljudsvågor",
+      "tunga lastbilar och tåg ger upphov till infraljud vid passage"
+    ],
+    "diagram_types": [
+      "frekvens-amplitud-diagram",
+      "hörselkurva med frekvensaxel"
+    ],
+    "misconceptions": [
+      {
+        "id": "infraljud-finns-inte",
+        "påstående": "Om man inte kan höra ett ljud finns det inte i luften.",
+        "varför_fel": "Infraljud är verkliga tryckvariationer i luften med frekvens under 20 Hz; de existerar och kan mätas trots att örat inte uppfattar dem.",
+        "rätt": "Infraljud är ljudvågor som fortplantar sig i luft och andra medier, men deras frekvens är för låg för att aktivera hörselcellerna i örat."
+      },
+      {
+        "id": "infraljud-farligt-alltid",
+        "påstående": "Infraljud är alltid farligt för människor.",
+        "varför_fel": "Infraljud vid låga nivåer är ofarligt; det är vid mycket höga intensiteter som det kan påverka kroppen negativt. Vardagliga källor som vindkraftverk ger normalt sett mycket låga nivåer.",
+        "rätt": "Infraljud kan vara skadligt vid extremt höga intensiteter, men de nivåer som förekommer i vardagen är i allmänhet ofarliga."
+      },
+      {
+        "id": "infraljud-lika-ultraljud",
+        "påstående": "Infraljud och ultraljud är samma sak eftersom båda är ohörbara.",
+        "varför_fel": "Infraljud har frekvens under 20 Hz (för låg), medan ultraljud har frekvens över 20 000 Hz (för hög). De befinner sig på var sin sida om det hörbara området.",
+        "rätt": "Infraljud: f < 20 Hz; hörbart ljud: 20 Hz – 20 000 Hz; ultraljud: f > 20 000 Hz."
+      }
+    ],
+    "relation_edges": [
+      {
+        "mål": "Frekvens",
+        "rel": "depends_on",
+        "tillåter": [
+          "jämföra",
+          "hur beror på",
+          "vad händer om"
+        ],
+        "not": "Infraljud definieras av att frekvensen understiger 20 Hz"
+      },
+      {
+        "mål": "Ultraljud",
+        "rel": "contrasts_with",
+        "tillåter": [
+          "jämföra",
+          "skilja på"
+        ],
+        "not": "Båda är ohörbara men befinner sig på motsatta sidor av det hörbara frekvensområdet"
+      },
+      {
+        "mål": "Ljudvåg",
+        "rel": "part_of",
+        "tillåter": [
+          "förklara",
+          "kategorisera"
+        ],
+        "not": "Infraljud är en typ av longitudinell tryckvåg precis som hörbart ljud"
+      }
+    ],
+    "prerequisite_terms": [
+      "Frekvens",
+      "Ljudvåg",
+      "Hörselområde"
+    ],
+    "source_anchor": {
+      "ugglansno_topics": [
+        "ljud",
+        "frekvens-och-tonhojd",
+        "infraljud-och-ultraljud"
+      ],
+      "np_source_temas": [
+        "Ljud och hörsel",
+        "Frekvens"
+      ],
+      "ugglansno_chunk_ids": [],
+      "np_question_ids": [],
+      "note": "chunk_ids/np_ids resolved at gate time"
+    }
+  },
+  {
+    "term": "Klangfärg",
+    "definition": "Klangfärg är den egenskap hos ett ljud som gör att samma ton låter olika på olika instrument eller röster. Den bestäms av vilka övertoner (harmoniska frekvenser) som finns med och hur starka de är i förhållande till grundtonen.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": true,
+    "equipment": [
+      "olika musikinstrument (t.ex. gitarr, flöjt, blockflöjt)",
+      "stämgafflar av olika material",
+      "mikrofon kopplad till oscilloskop eller datorprogram (t.ex. Audacity)",
+      "dator med ljudanalysapp"
+    ],
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "Igenkänning av en väns röst i telefon trots att tonen är densamma som en annans",
+      "Skillnaden i ljud mellan en gitarr och en violin som spelar samma not",
+      "Sångares unika röstkaraktär som skiljer dem åt",
+      "Skillnad i klang mellan ett piano och en klarinett på samma tangent/ton"
+    ],
+    "diagram_types": [
+      "oscilloskopbild (vågform)",
+      "frekvensspektrum (stapeldiagram över övertoner)"
+    ],
+    "misconceptions": [
+      {
+        "id": "klangfarg-vs-tonhojd",
+        "påstående": "Klangfärg och tonhöjd är samma sak – ett instrument med högre klangfärg har högre ton.",
+        "varför_fel": "Tonhöjd bestäms enbart av grundfrekvensen, medan klangfärg bestäms av övertonssammansättningen. Två instrument kan spela exakt samma ton (samma frekvens) men ändå låta helt olika tack vare olika klangfärg.",
+        "rätt": "Klangfärg och tonhöjd är skilda egenskaper: tonhöjd = grundfrekvens, klangfärg = övertonssammansättning."
+      },
+      {
+        "id": "klangfarg-bara-volym",
+        "påstående": "Klangfärgen beror på hur högt (starkt) instrumentet spelar.",
+        "varför_fel": "Styrkan på ljudet kallas amplitud och påverkar ljudnivån (volym), inte klangfärgen. Klangfärgen handlar om vilka frekvenser som ingår, inte hur stark grundtonen är.",
+        "rätt": "Klangfärg beror på övertonsstrukturen, inte på amplituden/volymen."
+      },
+      {
+        "id": "klangfarg-utan-overtoner",
+        "påstående": "En ren sinuston och ett instruments ton av samma frekvens låter likadant.",
+        "varför_fel": "En ren sinuston saknar övertoner och låter 'platt' eller 'elektronisk'. Instrumentets ton innehåller övertoner som ger den dess karakteristiska klangfärg.",
+        "rätt": "Övertoner är det som skapar klangfärgen; utan dem låter alla toner av samma frekvens identiska."
+      }
+    ],
+    "relation_edges": [
+      {
+        "mål": "Övertoner",
+        "rel": "depends_on",
+        "tillåter": [
+          "förklara",
+          "jämföra",
+          "hur beror på"
+        ],
+        "not": "Klangfärgen bestäms direkt av övertonssammansättningen"
+      },
+      {
+        "mål": "Frekvens",
+        "rel": "contrasts_with",
+        "tillåter": [
+          "jämföra",
+          "skilja på",
+          "förklara skillnad"
+        ],
+        "not": "Frekvens (grundton) ger tonhöjd; klangfärg ges av frekvenssammansättningen av flera toner"
+      },
+      {
+        "mål": "Ljudvåg",
+        "rel": "part_of",
+        "tillåter": [
+          "förklara",
+          "tolka oscilloskopbild"
+        ],
+        "not": "Klangfärgen syns som vågformens komplexitet i ett oscilloskop"
+      }
+    ],
+    "prerequisite_terms": [
+      "Frekvens",
+      "Tonhöjd",
+      "Ljudvåg",
+      "Övertoner"
+    ],
+    "source_anchor": {
+      "ugglansno_topics": [
+        "ljud",
+        "ljud-och-musik",
+        "overtoner-och-klangfarg"
+      ],
+      "np_source_temas": [
+        "Ljud och ljusets egenskaper"
+      ],
+      "ugglansno_chunk_ids": [],
+      "np_question_ids": [],
+      "note": "chunk_ids/np_ids resolved at gate time"
+    }
+  },
+  {
+    "term": "Ljud",
+    "definition": "Mekaniska tryckvågor som uppstår när ett föremål vibrerar och sprider sig genom ett medium (luft, vatten eller fast material). Ljudet når örat och får trumhinnan att vibrera, vilket uppfattas som ett ljud.",
+    "level_ceiling": "A",
+    "is_measurable": true,
+    "measured_with": [
+      "ljudnivåmätare (dB-mätare)",
+      "oscilloskop med mikrofon",
+      "smartphone-app med mikrofon"
+    ],
+    "is_classroom_experimentable": true,
+    "equipment": [
+      "stämgaffel",
+      "linjal eller måttband",
+      "oscilloskop med mikrofon",
+      "smartphone med ljudmätnings-app",
+      "vattenbehållare (för ljud i vatten)",
+      "högtalare och signalagenerator"
+    ],
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": true,
+    "society_contexts": [
+      "bullerskydd vid motorvägar och järnvägar",
+      "hörselskador i arbetsmiljö och vid konserter",
+      "bullerreglering i stadsplanering",
+      "ljudisolering i byggnader för energi- och miljöhänsyn"
+    ],
+    "everyday_contexts": [
+      "Cykelklocka vars ljud varnar fotgängare på trottoaren",
+      "Musik från hörlurar som läcker ut och stör omgivningen",
+      "Åska som hörs efter blixten på grund av ljudets lägre hastighet",
+      "Ekot när man ropar mot en bergvägg"
+    ],
+    "diagram_types": [
+      "vågdiagram (amplitud–tid)",
+      "oscilloskopbild",
+      "frekvens-amplitud-spektrum"
+    ],
+    "misconceptions": [
+      {
+        "id": "ljud-i-vakuum",
+        "påstående": "Ljud kan färdas genom vakuum, precis som ljus.",
+        "varför_fel": "Ljud är en mekanisk våg som kräver ett medium (materia) att sprida sig i. I vakuum finns inga partiklar att vibrera, så ljudet kan inte fortplanta sig.",
+        "rätt": "Ljud kräver ett medium och kan inte färdas i vakuum, till skillnad från elektromagnetiska vågor som ljus."
+      },
+      {
+        "id": "hogre-amplitud-hogre-frekvens",
+        "påstående": "Ett högt (starkt) ljud har alltid hög frekvens.",
+        "varför_fel": "Amplituden bestämmer styrkan (volymen) och frekvensen bestämmer tonhöjden. De är oberoende egenskaper hos en ljudvåg.",
+        "rätt": "Amplitud styr ljudstyrkan och frekvens styr tonhöjden; de kan variera oberoende av varandra."
+      },
+      {
+        "id": "ljud-sprids-snabbast-i-luft",
+        "påstående": "Ljud sprider sig snabbast i luft eftersom luft är genomskinlig och öppen.",
+        "varför_fel": "Ljud sprider sig faktiskt snabbare i täta media. I vatten är hastigheten ca 1500 m/s och i stål ca 5000 m/s, jämfört med ca 340 m/s i luft.",
+        "rätt": "Ljud sprider sig snabbare i vatten och fasta material än i luft, eftersom partiklarna sitter tätare och kan överföra vibrationer effektivare."
+      },
+      {
+        "id": "ljud-ar-transversalvag",
+        "påstående": "Ljud är en transversalvåg, precis som ljus.",
+        "varför_fel": "Ljud är en longitudinell våg där partiklarna rör sig parallellt med utbredningsriktningen (tryckväxlingar). Ljus är en transversalvåg.",
+        "rätt": "Ljud är en longitudinell (längs-) våg med omväxlande kompressioner och förtunningar i mediet."
+      }
+    ],
+    "relation_edges": [
+      {
+        "mål": "Frekvens",
+        "rel": "quantified_by",
+        "tillåter": [
+          "jämföra",
+          "hur beror på",
+          "beräkna"
+        ],
+        "not": "Frekvensen bestämmer tonhöjden hos ett ljud; höga frekvenser ger höga toner."
+      },
+      {
+        "mål": "Amplitud",
+        "rel": "depends_on",
+        "tillåter": [
+          "jämföra",
+          "hur beror på",
+          "vad händer om"
+        ],
+        "not": "Amplituden hos ljudvågen bestämmer ljudstyrkan (volymen)."
+      },
+      {
+        "mål": "Våg",
+        "rel": "part_of",
+        "tillåter": [
+          "jämföra",
+          "generalisera",
+          "förklara"
+        ],
+        "not": "Ljud är ett exempel på mekaniska vågor och delar egenskaper med andra vågfenomen."
+      }
+    ],
+    "prerequisite_terms": [
+      "Vibration",
+      "Våg",
+      "Frekvens",
+      "Amplitud",
+      "Medium"
+    ],
+    "source_anchor": {
+      "ugglansno_topics": [
+        "ljud",
+        "ljudvågor",
+        "frekvens-och-amplitud"
+      ],
+      "np_source_temas": [
+        "Ljud och ljus",
+        "Vågor"
+      ],
+      "ugglansno_chunk_ids": [],
+      "np_question_ids": [],
+      "note": "chunk_ids/np_ids resolved at gate time"
+    }
+  },
+  {
+    "term": "Ljudstyrka",
+    "definition": "Hur starkt eller svagt ett ljud upplevs, vilket beror på ljudvågens amplitud. Större amplitud ger större tryckvariation i luften och upplevs som ett starkare ljud.",
+    "level_ceiling": "C",
+    "is_measurable": true,
+    "measured_with": [
+      "ljudnivåmätare (dB-mätare)",
+      "mikrofon kopplad till oscilloskop eller dator"
+    ],
+    "is_classroom_experimentable": true,
+    "equipment": [
+      "ljudnivåmätare",
+      "mikrofon",
+      "dator med ljudanalys-mjukvara",
+      "oscilloskop",
+      "högtalare eller stämgaffel"
+    ],
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": true,
+    "society_contexts": [
+      "bullerreglering vid arbetsplatser och trafikmiljöer",
+      "hörselskador till följd av höga ljudnivåer i industri och på konserter",
+      "bullernormer för bostadsområden nära flygplatser och motorvägar"
+    ],
+    "everyday_contexts": [
+      "sänka volymen på tv:n för att inte störa sovande syskon",
+      "höga ljudnivåer på en konsert eller festival",
+      "viskning jämfört med att ropa",
+      "trafikbuller utanför ett fönster"
+    ],
+    "diagram_types": [
+      "oscilloskopbild (amplitud–tid-graf)"
+    ],
+    "misconceptions": [
+      {
+        "id": "ljudstyrka-vs-tonhojd",
+        "påstående": "Hög ljudstyrka och hög tonhöjd är samma sak.",
+        "varför_fel": "Ljudstyrka beror på amplituden (hur stor tryckvariationen är), medan tonhöjd beror på frekvensen (hur många svängningar per sekund). Ett ljud kan vara starkt och mörkt (hög amplitud, låg frekvens) eller svagt och ljust (låg amplitud, hög frekvens).",
+        "rätt": "Ljudstyrka och tonhöjd är oberoende egenskaper: styrkan styrs av amplituden, tonhöjden av frekvensen."
+      },
+      {
+        "id": "ljudstyrka-avstand",
+        "påstående": "Ljudstyrkan är densamma oavsett hur långt bort man befinner sig från källan.",
+        "varför_fel": "Ljudvågen sprider sig åt alla håll och energin fördelas över en allt större yta, vilket gör att amplituden och därmed upplevd styrka minskar med avståndet.",
+        "rätt": "Ljudstyrkan minskar när avståndet till källan ökar, eftersom ljudenergin sprids ut över en större area."
+      },
+      {
+        "id": "ljudstyrka-subjektiv",
+        "påstående": "Ljudstyrka är enbart en subjektiv känsla och kan inte mätas objektivt.",
+        "varför_fel": "Ljudnivån kan mätas objektivt i decibel (dB) med en ljudnivåmätare. Den subjektiva upplevelsen påverkas av frekvens och individ, men den fysikaliska storheten är mätbar.",
+        "rätt": "Ljudnivån mäts objektivt i decibel; den subjektiva upplevelsen kan skilja sig åt men den fysikaliska amplituden är mätbar."
+      }
+    ],
+    "relation_edges": [
+      {
+        "mål": "Amplitud",
+        "rel": "proportional_to",
+        "tillåter": [
+          "jämföra",
+          "hur beror på",
+          "vad händer om"
+        ],
+        "not": "Större amplitud hos ljudvågen ger högre upplevd ljudstyrka"
+      },
+      {
+        "mål": "Frekvens",
+        "rel": "contrasts_with",
+        "tillåter": [
+          "jämföra",
+          "skilja mellan"
+        ],
+        "not": "Frekvens bestämmer tonhöjd, amplitud bestämmer styrka – viktigt att hålla isär"
+      },
+      {
+        "mål": "Ljudvåg",
+        "rel": "part_of",
+        "tillåter": [
+          "förklara",
+          "beskriva samband"
+        ],
+        "not": "Ljudstyrka är en egenskap hos ljudvågen"
+      }
+    ],
+    "prerequisite_terms": [
+      "Ljudvåg",
+      "Amplitud",
+      "Frekvens"
+    ],
+    "source_anchor": {
+      "ugglansno_topics": [
+        "ljud",
+        "ljudvågor",
+        "amplitud-och-frekvens"
+      ],
+      "np_source_temas": [
+        "Ljud och ljusets egenskaper"
+      ],
+      "ugglansno_chunk_ids": [],
+      "np_question_ids": [],
+      "note": "chunk_ids/np_ids resolved at gate time"
+    }
+  },
+  {
+    "term": "Ljudvåg",
+    "definition": "En longitudinell mekanisk våg som består av omväxlande förtätningar och förtunningar i ett medium (t.ex. luft). Ljudvågen uppstår när ett föremål vibrerar och sprider sig som tryckvariationer från källan till mottagaren.",
+    "level_ceiling": "A",
+    "is_measurable": true,
+    "measured_with": [
+      "mikrofon kopplad till oscilloskop",
+      "ljudnivåmätare (dB-mätare)",
+      "frekvensmätare/stämapparat"
+    ],
+    "is_classroom_experimentable": true,
+    "equipment": [
+      "stämgaffel",
+      "mikrofon",
+      "oscilloskop eller datorprogram (t.ex. Audacity)",
+      "linjal/måttband för att mäta avstånd",
+      "högtalare",
+      "ljudnivåmätare"
+    ],
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": true,
+    "society_contexts": [
+      "Bullerskydd och trafikbuller i stadsplanering",
+      "Hörselskador vid höga ljudnivåer på konserter och arbetsplatser",
+      "Ultraljud i medicinsk diagnostik",
+      "Sonar för havsbottenkartläggning och ubåtsdetektering"
+    ],
+    "everyday_contexts": [
+      "Stänga en dörr skapar en ljudvåg som hörs i nästa rum",
+      "Musik från en högtalare når örat som tryckvariationer i luften",
+      "Åska sprider sig som en ljudvåg från blixtnedslaget",
+      "En stämgaffel som slår mot ett bord sätter luften i vibration"
+    ],
+    "diagram_types": [
+      "tryckvariations-graf (tryck mot tid)",
+      "vågdiagram (förtätning/förtunning)",
+      "oscilloskopbild (amplitud mot tid)"
+    ],
+    "misconceptions": [
+      {
+        "id": "ljudvag-transversell",
+        "påstående": "Ljudvågor är transversella, precis som ljusvågor.",
+        "varför_fel": "Ljudvågor är longitudinella – luftmolekylerna rör sig parallellt med vågens utbredningsriktning, inte vinkelrätt mot den.",
+        "rätt": "Ljudvågor är longitudinella vågor där mediet komprimeras och expanderar längs rörelseriktningen."
+      },
+      {
+        "id": "ljudvag-vakuum",
+        "påstående": "Ljud kan färdas genom vakuum, precis som ljus.",
+        "varför_fel": "Ljud är en mekanisk våg och kräver ett medium (gas, vätska eller fast ämne) att sprida sig i. I vakuum finns inga molekyler att vibrera.",
+        "rätt": "Ljud kräver ett medium och kan inte färdas i vakuum."
+      },
+      {
+        "id": "ljudvag-molekylflode",
+        "påstående": "Luftmolekylerna transporteras med ljudvågen från källan till örat.",
+        "varför_fel": "Molekylerna oscillerar bara fram och tillbaka kring sina vilolägen; det är energin (tryckvariationerna) som transporteras, inte molekylerna själva.",
+        "rätt": "Ljudvågen transporterar energi, inte materia. Molekylerna stannar kvar nära sina ursprungspositioner."
+      },
+      {
+        "id": "hogre-amplitud-hogre-frekvens",
+        "påstående": "Ett högt ljud (hög volym) har automatiskt hög frekvens.",
+        "varför_fel": "Amplitud och frekvens är oberoende egenskaper. Amplituden bestämmer styrkan (volymen) och frekvensen bestämmer tonhöjden.",
+        "rätt": "Hög amplitud ger högt ljud (stark volym); hög frekvens ger högt ljud (hög tonhöjd). De är separata egenskaper."
+      }
+    ],
+    "relation_edges": [
+      {
+        "mål": "Frekvens",
+        "rel": "quantified_by",
+        "tillåter": [
+          "jämföra",
+          "hur beror på",
+          "beräkna"
+        ],
+        "not": "Frekvensen bestämmer tonhöjden hos en ljudvåg"
+      },
+      {
+        "mål": "Amplitud",
+        "rel": "quantified_by",
+        "tillåter": [
+          "jämföra",
+          "hur beror på",
+          "vad händer om"
+        ],
+        "not": "Amplituden bestämmer ljudstyrkan (volymen)"
+      },
+      {
+        "mål": "Ljud­hastighet",
+        "rel": "depends_on",
+        "tillåter": [
+          "beräkna",
+          "jämföra",
+          "hur beror på"
+        ],
+        "not": "Ljudvågens utbredningshastighet beror på mediet och temperaturen"
+      }
+    ],
+    "prerequisite_terms": [
+      "Vibration",
+      "Frekvens",
+      "Amplitud",
+      "Mekanisk våg"
+    ],
+    "source_anchor": {
+      "ugglansno_topics": [
+        "ljud",
+        "ljudvågor",
+        "vagor-och-ljud"
+      ],
+      "np_source_temas": [
+        "Ljud och hörsel",
+        "Vågor"
+      ],
+      "ugglansno_chunk_ids": [],
+      "np_question_ids": [],
+      "note": "chunk_ids/np_ids resolved at gate time"
+    }
+  },
+  {
+    "term": "Mach",
+    "definition": "Mach är ett dimensionslöst tal som anger ett föremåls hastighet i förhållande till ljudhastigheten i samma medium. Mach 1 motsvarar ljudhastigheten (~340 m/s i luft vid 20 °C); Mach 2 är dubbla ljudhastigheten.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": true,
+    "society_contexts": [
+      "Militärflyg och stridsflygplan som bryter ljudvallen och orsakar ljudbang",
+      "Överskottsbullerproblem kring flygbaser och flygrutter",
+      "Rymdfärjors och raketuppskjutningars hastigheter vid återinträde i atmosfären"
+    ],
+    "everyday_contexts": [
+      "Stridsflygplan på flygdagar som passerar med en kraftig knall (sonic boom)",
+      "Nyhetsrapportering om supersoniska passagerarplan (t.ex. Concorde)",
+      "Rymdraketer som accelererar till flera Mach vid uppskjutning",
+      "Kulor från skjutvapen som färdas i Mach 2–3"
+    ],
+    "diagram_types": [],
+    "misconceptions": [
+      {
+        "id": "mach-fast-varde",
+        "påstående": "Mach 1 är alltid exakt 340 m/s oavsett var man befinner sig.",
+        "varför_fel": "Ljudhastigheten beror på temperatur, tryck och medium. På hög höjd där luften är kallare är ljudhastigheten lägre, så Mach 1 motsvarar en lägre hastighet i m/s.",
+        "rätt": "Mach 1 är ljudhastigheten i det aktuella mediet och varierar med temperatur och höjd; ~340 m/s gäller vid 20 °C vid havsytan."
+      },
+      {
+        "id": "mach-enhet",
+        "påstående": "Mach är en hastighetsenhet precis som m/s eller km/h.",
+        "varför_fel": "Mach är ett dimensionslöst tal (ett förhållande), inte en enhet med dimension. Det anger hur många gånger snabbare ett föremål rör sig jämfört med ljudet.",
+        "rätt": "Mach är ett tal utan enhet som beskriver förhållandet mellan föremålets hastighet och ljudhastigheten."
+      },
+      {
+        "id": "mach-knall-vid-mach1",
+        "påstående": "Ljudbanget (sonic boom) hörs bara i det ögonblick planet bryter ljudvallen och når Mach 1.",
+        "varför_fel": "Chockvågen bildas kontinuerligt så länge planet färdas snabbare än ljudet. Knallen hörs av en observatör när chockvågskonen passerar, inte bara vid accelerationen till Mach 1.",
+        "rätt": "Sonic boom uppstår och sprids hela tiden planet är supersoniskt; observatören hör knallen när chockvågen sveper förbi."
+      }
+    ],
+    "relation_edges": [
+      {
+        "mål": "Ljudhastighet",
+        "rel": "quantified_by",
+        "tillåter": [
+          "jämföra",
+          "hur beror på",
+          "beräkna"
+        ],
+        "not": "Mach = v_föremål / v_ljud; Mach-talet är direkt definierat via ljudhastigheten"
+      },
+      {
+        "mål": "Ljudvåg",
+        "rel": "causes",
+        "tillåter": [
+          "förklara",
+          "jämföra",
+          "vad händer om"
+        ],
+        "not": "Överskridande av Mach 1 ger upphov till chockvåg/sonic boom"
+      },
+      {
+        "mål": "Hastighet",
+        "rel": "depends_on",
+        "tillåter": [
+          "beräkna",
+          "jämföra",
+          "hur beror på"
+        ],
+        "not": "Mach-talet beräknas som kvoten av föremålets hastighet och ljudhastigheten"
+      }
+    ],
+    "prerequisite_terms": [
+      "Hastighet",
+      "Ljudhastighet",
+      "Ljudvåg"
+    ],
+    "source_anchor": {
+      "ugglansno_topics": [
+        "ljud",
+        "ljudhastighet",
+        "supersoniskt-flyg"
+      ],
+      "np_source_temas": [
+        "Ljud och ljudvågor",
+        "Hastighet och fart"
+      ],
+      "ugglansno_chunk_ids": [],
+      "np_question_ids": [],
+      "note": "chunk_ids/np_ids resolved at gate time"
+    }
+  },
+  {
+    "term": "Medsvängning",
+    "definition": "Medsvängning (resonans) uppstår när ett föremål utsätts för ett ljud eller en svängning vars frekvens sammanfaller med föremålets egenfrekvens, varvid föremålet börjar vibrera med ökande amplitud av sig självt. Fenomenet förklarar varför ett specifikt föremål kan börja svänga utan direkt kontakt.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": true,
+    "equipment": [
+      "stämgafflar med samma frekvens",
+      "resonanslådor",
+      "ljudkälla (t.ex. högtalare eller stämgaffel)",
+      "linjal eller papper för att visa vibration"
+    ],
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "Fönsterrutan börjar vibrera när en tung lastbil kör förbi",
+      "En sångare slår sönder ett glas genom att sjunga på glasets egenfrekvens",
+      "Broar kan börja svänga farligt om vind eller marschtramp träffar deras egenfrekvens",
+      "Gitarrens trälåda förstärker strängens ton via medsvängning"
+    ],
+    "diagram_types": [
+      "amplitud-frekvens-graf"
+    ],
+    "misconceptions": [
+      {
+        "id": "medsvangning-alla-frekvenser",
+        "påstående": "Ett föremål kan börja svänga i medsvängning vid vilken frekvens som helst om ljudet är tillräckligt starkt.",
+        "varför_fel": "Medsvängning kräver att den drivande frekvensen stämmer överens med föremålets egenfrekvens. Hög ljudstyrka vid fel frekvens ger ingen eller mycket liten medsvängning.",
+        "rätt": "Medsvängning uppstår bara när den yttre frekvensen matchar föremålets egenfrekvens, oavsett hur starkt ljudet är."
+      },
+      {
+        "id": "medsvangning-direkt-kontakt",
+        "påstående": "Föremålet måste röras vid för att börja svänga.",
+        "varför_fel": "Medsvängning sker via luftburna tryckvågor; föremålet behöver inte beröras fysiskt utan sätts i rörelse av ljudvågornas tryckväxlingar.",
+        "rätt": "Medsvängning kan ske på avstånd genom att ljudvågor med rätt frekvens träffar föremålet."
+      },
+      {
+        "id": "medsvangning-samma-som-eko",
+        "påstående": "Medsvängning och eko är samma sak.",
+        "varför_fel": "Eko är reflektion av ljud mot en yta; medsvängning är att ett föremål börjar vibrera på grund av en matchande frekvens. Det är två helt olika fenomen.",
+        "rätt": "Eko handlar om ljudreflektion; medsvängning handlar om att ett föremål absorberar energi och börjar svänga vid sin egenfrekvens."
+      }
+    ],
+    "relation_edges": [
+      {
+        "mål": "Frekvens",
+        "rel": "depends_on",
+        "tillåter": [
+          "förklara",
+          "jämföra",
+          "hur beror på"
+        ],
+        "not": "Medsvängning uppstår bara när drivfrekvensen matchar egenfrekvensen"
+      },
+      {
+        "mål": "Amplitud",
+        "rel": "causes",
+        "tillåter": [
+          "förklara",
+          "vad händer om",
+          "jämföra"
+        ],
+        "not": "Vid resonans ökar amplituden kraftigt"
+      },
+      {
+        "mål": "Ljud",
+        "rel": "part_of",
+        "tillåter": [
+          "förklara",
+          "ge exempel på"
+        ],
+        "not": "Medsvängning är ett fenomen inom ljudläran"
+      }
+    ],
+    "prerequisite_terms": [
+      "Frekvens",
+      "Svängning",
+      "Amplitud",
+      "Ljud"
+    ],
+    "source_anchor": {
+      "ugglansno_topics": [
+        "ljud",
+        "svangningar-och-vagor",
+        "resonans"
+      ],
+      "np_source_temas": [
+        "Ljud och vågor"
+      ],
+      "ugglansno_chunk_ids": [],
+      "np_question_ids": [],
+      "note": "chunk_ids/np_ids resolved at gate time"
+    }
+  },
+  {
+    "term": "Membran",
+    "definition": "Ett tunt, spänt skikt (skinn eller skiva) som vibrerar när ljudvågor träffar det. Membranet omvandlar lufttryckvariationer till mekaniska svängningar eller tvärtom, och för därmed vidare eller skapar ljud.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": true,
+    "equipment": [
+      "trumma eller plastfilm spänd över burk",
+      "saltkornar eller sandkorn (för att visualisera vibrationer)",
+      "högtalare",
+      "mikrofon kopplad till oscilloskop eller dator"
+    ],
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "Mikrofonen i en mobiltelefon innehåller ett membran som omvandlar röstljud till elektriska signaler",
+      "Trumskinnets yta fungerar som ett membran som sätts i svängning av trumstocken",
+      "Högtalarens papperskorg är ett membran som skapar ljud genom att röra sig fram och tillbaka",
+      "Trumhinnan i örat (trumhinnan) är ett biologiskt membran som vidarebefordrar ljudvågor till innerörat"
+    ],
+    "diagram_types": [
+      "kraftpil",
+      "svängningsdiagram (amplitud–tid)"
+    ],
+    "misconceptions": [
+      {
+        "id": "membran-skapar-ljud-sjalvt",
+        "påstående": "Membranet skapar ljud av sig självt utan att något sätter det i rörelse.",
+        "varför_fel": "Ett membran är passivt; det måste träffas av en yttre störning (lufttryckvariationer, slag eller elektrisk signal) för att börja vibrera och producera eller vidarebefordra ljud.",
+        "rätt": "Membranet reagerar på en inkommande energikälla och omvandlar eller för vidare svängningarna."
+      },
+      {
+        "id": "membran-bara-i-mikrofon",
+        "påstående": "Membran finns bara i mikrofoner.",
+        "varför_fel": "Membran förekommer i alla enheter som omvandlar ljud: högtalare, hörlurar, trumskinn, trumhinnan i örat och telefoner.",
+        "rätt": "Membran är en generell komponent i alla ljud­omvandlare och finns i både tekniska apparater och biologiska organ."
+      },
+      {
+        "id": "membran-vibrerar-inte-vid-svagt-ljud",
+        "påstående": "Membranet vibrerar bara om ljudet är tillräckligt högt för att man ska höra det.",
+        "varför_fel": "Membranet vibrerar vid alla ljudtryckvariationer, även vid mycket svaga ljud under hörselgränsen; amplituden är bara mycket liten.",
+        "rätt": "Membranets svängningsamplitud är proportionell mot ljudtrycket och kan vara omätbart liten men är aldrig exakt noll vid en ljudvåg."
+      }
+    ],
+    "relation_edges": [
+      {
+        "mål": "Ljudvåg",
+        "rel": "causes",
+        "tillåter": [
+          "förklara",
+          "jämföra",
+          "vad händer om"
+        ],
+        "not": "Inkommande ljudvåg sätter membranet i svängning med samma frekvens"
+      },
+      {
+        "mål": "Frekvens",
+        "rel": "depends_on",
+        "tillåter": [
+          "jämföra",
+          "hur beror på",
+          "förklara"
+        ],
+        "not": "Membranets svängningsfrekvens bestämmer tonhöjden på det ljud som skapas eller vidarebefordras"
+      },
+      {
+        "mål": "Amplitud",
+        "rel": "proportional_to",
+        "tillåter": [
+          "jämföra",
+          "hur beror på",
+          "förklara"
+        ],
+        "not": "Större utslag hos membranet ger högre ljudstyrka (volym)"
+      }
+    ],
+    "prerequisite_terms": [
+      "Ljudvåg",
+      "Svängning",
+      "Frekvens",
+      "Amplitud"
+    ],
+    "source_anchor": {
+      "ugglansno_topics": [
+        "ljud",
+        "ljud-och-svangningar",
+        "mikrofon-hogtalare"
+      ],
+      "np_source_temas": [
+        "Ljud och svängningar"
+      ],
+      "ugglansno_chunk_ids": [],
+      "np_question_ids": [],
+      "note": "chunk_ids/np_ids resolved at gate time"
+    }
+  },
+  {
+    "term": "Resonans",
+    "definition": "Resonans uppstår när ett föremål utsätts för en yttre svängning vars frekvens sammanfaller med föremålets egenfrekvens, vilket leder till kraftigt ökad svängningsamplitud. Fenomenet förekommer i akustiska, mekaniska och elektriska system.",
+    "level_ceiling": "A",
+    "is_measurable": true,
+    "measured_with": [
+      "frekvensräknare",
+      "oscilloskop",
+      "mikrofon kopplad till dator",
+      "stämgaffel med frekvensangivelse"
+    ],
+    "is_classroom_experimentable": true,
+    "equipment": [
+      "stämgafflar med resonanslådor",
+      "gitarr eller annan sträng­instrument",
+      "pendlar av olika längd (Bartons pendlar)",
+      "mikrofon och dator med spektrumanalys",
+      "ljudgenerator och högtalare"
+    ],
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": true,
+    "society_contexts": [
+      "Broars konstruktion – resonans kan orsaka strukturella haverier (Tacoma Narrows-bryggan)",
+      "Byggnaders jordbävningssäkring – resonansfrekvenser måste undvikas",
+      "Medicinsk ultraljudsdiagnostik och MRI bygger på resonansfenomen",
+      "Akustisk design av konserthallar och musikinstrument"
+    ],
+    "everyday_contexts": [
+      "Fönsterrutan skallrar när en tung lastbil kör förbi",
+      "En stämgaffel får en annan stämgaffel med samma ton att börja ljuda utan beröring",
+      "Vinglas kan spricka om en sångare sjunger på rätt frekvens",
+      "Gungan svänger kraftigast om man knuffar i takt med dess egenfrekvens"
+    ],
+    "diagram_types": [
+      "amplitud-frekvens-diagram",
+      "s-t-graf för svängning",
+      "spektrumdiagram"
+    ],
+    "misconceptions": [
+      {
+        "id": "resonans-alla-frekvenser",
+        "påstående": "Ett föremål kan börja svänga kraftigt oavsett vilken frekvens den yttre svängningen har.",
+        "varför_fel": "Resonans kräver att den yttre frekvensen stämmer överens med föremålets egenfrekvens. Andra frekvenser ger bara svag eller ingen respons.",
+        "rätt": "Kraftig resonans uppstår endast när den yttre frekvensen matchar föremålets egenfrekvens."
+      },
+      {
+        "id": "resonans-kräver-kontakt",
+        "påstående": "Resonans kan bara uppstå om de två föremålen vidrör varandra.",
+        "varför_fel": "Resonans kan överföras via luft eller annat medium – en stämgaffel kan sätta igång en annan på avstånd via ljudvågor.",
+        "rätt": "Resonans kan uppstå utan direkt kontakt, exempelvis via luftburna ljudvågor."
+      },
+      {
+        "id": "resonans-samma-som-eko",
+        "påstående": "Resonans och eko är samma sak.",
+        "varför_fel": "Eko är en reflektion av ett ljud mot en yta. Resonans är en förstärkning av svängningar när frekvenserna stämmer överens – helt olika fenomen.",
+        "rätt": "Eko handlar om reflektion av ljud; resonans handlar om frekvensanpassad förstärkning av svängningar."
+      }
+    ],
+    "relation_edges": [
+      {
+        "mål": "Frekvens",
+        "rel": "depends_on",
+        "tillåter": [
+          "förklara",
+          "jämföra",
+          "hur beror på",
+          "vad händer om"
+        ],
+        "not": "Resonans uppstår när yttre frekvens = egenfrekvens; ändrad frekvens bryter resonansen"
+      },
+      {
+        "mål": "Amplitude",
+        "rel": "causes",
+        "tillåter": [
+          "förklara",
+          "jämföra",
+          "vad händer om"
+        ],
+        "not": "Resonans leder till kraftigt ökad amplitud i det resonerande föremålet"
+      },
+      {
+        "mål": "Svängning",
+        "rel": "part_of",
+        "tillåter": [
+          "förklara",
+          "generalisera",
+          "jämföra"
+        ],
+        "not": "Resonans är ett specialfall av tvingad svängning vid matchande frekvens"
+      }
+    ],
+    "prerequisite_terms": [
+      "Svängning",
+      "Frekvens",
+      "Amplitude",
+      "Ljudvåg",
+      "Egenfrekvens"
+    ],
+    "source_anchor": {
+      "ugglansno_topics": [
+        "ljud",
+        "svangningar-och-vagor",
+        "resonans"
+      ],
+      "np_source_temas": [
+        "Ljud och vågor",
+        "Svängningar"
+      ],
+      "ugglansno_chunk_ids": [],
+      "np_question_ids": [],
+      "note": "chunk_ids/np_ids resolved at gate time"
+    }
+  },
+  {
+    "term": "Resonanslåda",
+    "definition": "Ett ihåligt utrymme vars luftpelare och väggar svänger med vid en viss frekvens och därigenom förstärker svaga ljud. Resonanslådan ökar ljudets styrka utan att tillföra extra energi – den kopplar strängens svängningsenergi effektivare till omgivande luft.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": true,
+    "equipment": [
+      "stämgaffel",
+      "träask eller resonanslåda till stämgaffel",
+      "gitarr eller ukulele",
+      "linjal (för att mäta lådans dimensioner)",
+      "decibelmätare eller mobilapp för ljudnivå"
+    ],
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "Gitarrens trälåda förstärker strängarnas svaga svängningar så att ljudet hörs i hela rummet",
+      "Fiolens och cellons kropp fungerar som resonanslåda för strängarnas toner",
+      "Pianots träkåpa och inre utrymme förstärker hammarnas slag mot strängarna",
+      "En stämgaffel låter knappt hörbar i luften men hörs tydligt när den placeras mot ett bord eller en resonanslåda"
+    ],
+    "diagram_types": [
+      "kraftpil (svängningsriktning)",
+      "frekvens-amplitud-diagram"
+    ],
+    "misconceptions": [
+      {
+        "id": "resonanslada-skapar-energi",
+        "påstående": "Resonanslådan skapar mer ljud­energi och gör strängen starkare.",
+        "varför_fel": "Resonanslådan tillför ingen energi; den överför strängens svängningsenergi mer effektivt till luften. Strängen tystnar faktiskt snabbare när resonanslådan används.",
+        "rätt": "Resonanslådan omvandlar och sprider befintlig svängningsenergi effektivare – den förstärker utan att skapa ny energi."
+      },
+      {
+        "id": "resonanslada-alla-frekvenser",
+        "påstående": "En resonanslåda förstärker alla ljud lika bra oavsett frekvens.",
+        "varför_fel": "Resonanslådan har en eller flera egenfrekvenser bestämda av dess form och storlek; ljud nära dessa frekvenser förstärks mest, övriga frekvenser förstärks mindre.",
+        "rätt": "Resonanslådan förstärker ljud bäst vid de frekvenser som matchar lådans egensvängningar."
+      },
+      {
+        "id": "resonanslada-samma-som-eko",
+        "påstående": "Resonanslådan fungerar som ett eko – ljudet studsar fram och tillbaka inne i lådan.",
+        "varför_fel": "Eko är reflektion av ett ljud med tidsfördröjning. Resonans är att luften inne i lådan svänger i takt med källan och därigenom förstärker den pågående svängningen.",
+        "rätt": "Resonans innebär att luftpelaren svänger i fas med ljudkällan och förstärker den, inte att ljudet reflekteras med fördröjning."
+      }
+    ],
+    "relation_edges": [
+      {
+        "mål": "Resonans",
+        "rel": "part_of",
+        "tillåter": [
+          "förklara",
+          "jämföra",
+          "vad händer om"
+        ],
+        "not": "Resonanslådan är ett praktiskt tillämpningsexempel på resonansfenomenet"
+      },
+      {
+        "mål": "Frekvens",
+        "rel": "depends_on",
+        "tillåter": [
+          "jämföra",
+          "hur beror på",
+          "förklara"
+        ],
+        "not": "Lådans dimensioner bestämmer vilka frekvenser som förstärks effektivast"
+      },
+      {
+        "mål": "Ljudstyrka",
+        "rel": "causes",
+        "tillåter": [
+          "jämföra",
+          "mäta",
+          "vad händer om"
+        ],
+        "not": "Resonanslådan ökar upplevd och mätbar ljudstyrka genom effektivare energiöverföring"
+      }
+    ],
+    "prerequisite_terms": [
+      "Svängning",
+      "Frekvens",
+      "Resonans",
+      "Ljudvåg",
+      "Ljudstyrka"
+    ],
+    "source_anchor": {
+      "ugglansno_topics": [
+        "ljud",
+        "resonans",
+        "musikinstrument"
+      ],
+      "np_source_temas": [
+        "Ljud och ljudegenskaper",
+        "Svängningar och vågor"
+      ],
+      "ugglansno_chunk_ids": [],
+      "np_question_ids": [],
+      "note": "chunk_ids/np_ids resolved at gate time"
+    }
+  },
+  {
+    "term": "Sinnescell",
+    "definition": "En sinnescell är en specialiserad cell i ett sinnesorgan som omvandlar ett fysikaliskt stimulus (t.ex. ljudvågor, ljus) till en nervimpuls som skickas till hjärnan. I örat sitter hårceller som sinnesceller och reagerar på mekaniska vibrationer.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": true,
+    "society_contexts": [
+      "Hörselskador från högt ljud (t.ex. konserter, hörlurar) förstör hårceller permanent",
+      "Bullermiljöer på arbetsplatser och i trafik regleras av arbetsmiljölagstiftning",
+      "Hörselskydd som samhällsskyddsfråga för unga"
+    ],
+    "everyday_contexts": [
+      "Hårceller i snäckan reagerar när hörlurarna spelar musik",
+      "Sinnesceller i ögat (stavar och tappar) aktiveras av ljus",
+      "Sinnesceller i huden känner av tryck och temperatur",
+      "Hörselskada efter konsert när hårceller överstimuleras"
+    ],
+    "diagram_types": [
+      "schematisk bild av örats anatomi",
+      "flödesschema signal-väg (stimulus → sinnescell → nerv → hjärna)"
+    ],
+    "misconceptions": [
+      {
+        "id": "sinnescell-regenererar",
+        "påstående": "Sinnesceller i örat kan växa tillbaka om de skadas av högt ljud.",
+        "varför_fel": "Hos människor kan hårcellerna i innerörat inte regenerera; skadan är permanent, till skillnad från t.ex. fåglar som kan återbilda hårceller.",
+        "rätt": "Skadade hårceller i det mänskliga innerörat ersätts inte, vilket gör hörselskador bestående."
+      },
+      {
+        "id": "sinnescell-skapar-ljud",
+        "påstående": "Sinnescellen skapar ljudet vi hör.",
+        "varför_fel": "Sinnescellen omvandlar bara ett mekaniskt stimulus till en nervimpuls; det är hjärnan som tolkar signalen som ljud.",
+        "rätt": "Sinnescellen är en omvandlare (transduktor) – den skapar en elektrisk signal, inte ljudet i sig."
+      },
+      {
+        "id": "sinnescell-hela-oredet",
+        "påstående": "Hela örat är en sinnescell.",
+        "varför_fel": "Örat är ett sinnesorgan som består av många strukturer; sinnescellerna (hårcellerna) är bara en liten del, placerade i snäckan i innerörat.",
+        "rätt": "Sinnescellerna är enskilda celler inuti sinnesorganet, inte organet i sin helhet."
+      }
+    ],
+    "relation_edges": [
+      {
+        "mål": "Ljud",
+        "rel": "causes",
+        "tillåter": [
+          "förklara",
+          "jämföra",
+          "vad händer om"
+        ],
+        "not": "Ljudvågor är det stimulus som aktiverar hårcellerna som sinnesceller i örat"
+      },
+      {
+        "mål": "Frekvens",
+        "rel": "depends_on",
+        "tillåter": [
+          "förklara",
+          "jämföra",
+          "hur beror på"
+        ],
+        "not": "Olika hårceller svarar på olika frekvenser; hörselomfånget 20–20 000 Hz begränsas av sinnescellernas känslighet"
+      },
+      {
+        "mål": "Ljudnivå",
+        "rel": "depends_on",
+        "tillåter": [
+          "förklara",
+          "vad händer om",
+          "jämföra"
+        ],
+        "not": "För hög ljudnivå (dB) kan permanent skada sinnescellerna i innerörat"
+      }
+    ],
+    "prerequisite_terms": [
+      "Ljud",
+      "Ljudvåg",
+      "Frekvens",
+      "Örat"
+    ],
+    "source_anchor": {
+      "ugglansno_topics": [
+        "ljud",
+        "hoersel",
+        "sinnesorgan"
+      ],
+      "np_source_temas": [
+        "Ljud och hörsel",
+        "Kroppen och sinnen"
+      ],
+      "ugglansno_chunk_ids": [],
+      "np_question_ids": [],
+      "note": "chunk_ids/np_ids resolved at gate time"
+    }
+  },
+  {
+    "term": "Sinuskurva",
+    "definition": "En sinuskurva är en periodisk, mjukt vågig kurva som beskriver en ren harmonisk svängning. Den visar hur ett svängande systems utslag varierar med tiden och karaktäriseras av amplitud och period.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": true,
+    "equipment": [
+      "oscilloskop eller datorprogram med mikrofon (t.ex. Audacity)",
+      "stämgaffel",
+      "högtalare med signalgenerator",
+      "smarttelefon med ljudanalysapp"
+    ],
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "En gunga som svänger fram och tillbaka ritar en sinuskurva om man plottar utslaget mot tid",
+      "En ren ton från en stämgaffel visas som en sinuskurva på ett oscilloskop",
+      "Växelströmmen i ett eluttag har en sinusformad spänningskurva",
+      "Havsvågor med jämn vind kan approximeras med sinuskurvor"
+    ],
+    "diagram_types": [
+      "amplitud-tid-graf",
+      "oscilloskopbild",
+      "vågdiagram"
+    ],
+    "misconceptions": [
+      {
+        "id": "sinuskurva-alla-ljud",
+        "påstående": "Alla ljud ser ut som sinuskurvor på ett oscilloskop.",
+        "varför_fel": "Endast rena toner (enkla harmoniska svängningar) ger en sinuskurva. Verkliga ljud, t.ex. en röst eller ett instrument, är sammansatta av flera frekvenser och ger en oregelbunden kurva.",
+        "rätt": "En sinuskurva representerar en ren ton med en enda frekvens; de flesta verkliga ljud är sammansättningar av flera sinuskurvor."
+      },
+      {
+        "id": "sinuskurva-amplitud-frekvens-samma",
+        "påstående": "En högre ton (högre frekvens) innebär automatiskt en större amplitud på sinuskurvan.",
+        "varför_fel": "Frekvens och amplitud är oberoende egenskaper. Frekvensen bestämmer tonhöjden och syns som tätheten av svängningarna, medan amplituden bestämmer ljudstyrkan och syns som kurvans höjd.",
+        "rätt": "Frekvens (antal svängningar per sekund) och amplitud (utslagens storlek) är separata egenskaper hos en sinuskurva."
+      },
+      {
+        "id": "sinuskurva-ritar-vagen",
+        "påstående": "Sinuskurvan visar hur ljudvågen ser ut i rummet vid ett givet ögonblick.",
+        "varför_fel": "Sinuskurvan i ett oscilloskop visar hur trycket (eller utslaget) varierar med TIDEN på ett ställe, inte hur vågen ser ut i rummet längs en linje.",
+        "rätt": "En sinuskurva i ett amplitud-tid-diagram visar tidsförloppet av svängningen på en punkt, inte rummets ögonblicksbild."
+      }
+    ],
+    "relation_edges": [
+      {
+        "mål": "Frekvens",
+        "rel": "quantified_by",
+        "tillåter": [
+          "jämföra",
+          "hur beror på",
+          "avläsa från diagram"
+        ],
+        "not": "Frekvensen avläses som antal hela svängningar per sekund på sinuskurvan"
+      },
+      {
+        "mål": "Amplitud",
+        "rel": "quantified_by",
+        "tillåter": [
+          "jämföra",
+          "avläsa från diagram",
+          "hur beror på"
+        ],
+        "not": "Amplituden är sinuskurvans maximala utslag och kopplas till ljudstyrka"
+      },
+      {
+        "mål": "Ljudvåg",
+        "rel": "part_of",
+        "tillåter": [
+          "beskriva",
+          "jämföra",
+          "förklara"
+        ],
+        "not": "En ren ljudvåg representeras grafiskt som en sinuskurva"
+      }
+    ],
+    "prerequisite_terms": [
+      "Svängning",
+      "Amplitud",
+      "Frekvens",
+      "Period"
+    ],
+    "source_anchor": {
+      "ugglansno_topics": [
+        "ljud",
+        "svangningar-och-vagor",
+        "tonhojd-och-ljudstyrka"
+      ],
+      "np_source_temas": [
+        "Ljud och svängningar",
+        "Vågor"
+      ],
+      "ugglansno_chunk_ids": [],
+      "np_question_ids": [],
+      "note": "chunk_ids/np_ids resolved at gate time"
+    }
+  },
+  {
+    "term": "Stämgaffel",
+    "definition": "Metallföremål med två armar som vid anslag vibrerar med en bestämd frekvens och avger en ren sinuston. Används som referensfrekvens vid stämning av instrument.",
+    "level_ceiling": "C",
+    "is_measurable": true,
+    "measured_with": [
+      "oscilloskop",
+      "mikrofon kopplad till dator/app",
+      "frekvensmätare (app)"
+    ],
+    "is_classroom_experimentable": true,
+    "equipment": [
+      "stämgaffel",
+      "resonanslåda",
+      "oscilloskop eller datorapp med mikrofon",
+      "vattenglas (för att visa resonans)"
+    ],
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "Musiklärare slår stämgaffeln mot bordet för att stämma piano eller gitarr",
+      "Orkestermusiker stämmer sina instrument mot en stämgaffel inför konsert",
+      "Fysiklektion där stämgaffeln hålls mot ett vattenglas för att visa vibrationer",
+      "Körledare använder stämgaffel för att ge kören rätt startton"
+    ],
+    "diagram_types": [
+      "oscilloskopbild (sinusvåg)",
+      "s-t-graf för ljudvåg"
+    ],
+    "misconceptions": [
+      {
+        "id": "stamgaffel-flera-frekvenser",
+        "påstående": "En stämgaffel ger flera toner samtidigt, precis som en gitarrsträng.",
+        "varför_fel": "En stämgaffel är konstruerad för att i princip bara vibrera vid sin grundfrekvens och saknar de övertoner som ger stränginstrument deras klangfärg.",
+        "rätt": "En stämgaffel avger en nästan ren sinuston med en enda bestämd frekvens."
+      },
+      {
+        "id": "stamgaffel-volym-frekvens",
+        "påstående": "Om man slår hårdare på stämgaffeln höjs tonens frekvens.",
+        "varför_fel": "Frekvensen bestäms av stämgaffelns form och material, inte av slagkraften. Hårdare slag ökar amplituden (volymen) men ändrar inte frekvensen.",
+        "rätt": "Hårdare slag ger högre ljudstyrka (större amplitud) men samma frekvens och därmed samma tonhöjd."
+      },
+      {
+        "id": "stamgaffel-ljud-vakuum",
+        "påstående": "Stämgaffelns ton sprids lika bra i vakuum som i luft.",
+        "varför_fel": "Ljud är en mekanisk våg som kräver ett medium för att fortplanta sig; i vakuum når inga ljudvågor örat.",
+        "rätt": "Stämgaffelns vibrationer måste överföras via ett medium (t.ex. luft eller ett bord) för att höras."
+      }
+    ],
+    "relation_edges": [
+      {
+        "mål": "Frekvens",
+        "rel": "quantified_by",
+        "tillåter": [
+          "jämföra",
+          "hur beror på",
+          "beräkna"
+        ],
+        "not": "Varje stämgaffel har en fix frekvens, t.ex. 440 Hz för kammartonen A"
+      },
+      {
+        "mål": "Resonans",
+        "rel": "causes",
+        "tillåter": [
+          "förklara",
+          "jämföra",
+          "vad händer om"
+        ],
+        "not": "Stämgaffeln kan sätta ett föremål med samma egenfrekvens i resonans"
+      },
+      {
+        "mål": "Ljudvåg",
+        "rel": "part_of",
+        "tillåter": [
+          "förklara",
+          "jämföra"
+        ],
+        "not": "Stämgaffelns vibrationer skapar longitudinella ljudvågor i luften"
+      }
+    ],
+    "prerequisite_terms": [
+      "Frekvens",
+      "Ljudvåg",
+      "Vibration",
+      "Amplitud"
+    ],
+    "source_anchor": {
+      "ugglansno_topics": [
+        "ljud",
+        "ljudets-egenskaper",
+        "frekvens-och-tonhojd"
+      ],
+      "np_source_temas": [
+        "Ljud och vågor"
+      ],
+      "ugglansno_chunk_ids": [],
+      "np_question_ids": [],
+      "note": "chunk_ids/np_ids resolved at gate time"
+    }
+  },
+  {
+    "term": "Svängning",
+    "definition": "En svängning är en periodisk rörelse som upprepas fram och tillbaka runt ett jämviktsläge. Ljud uppstår när ett föremål svänger och sätter omgivande medium i rörelse; antalet svängningar per sekund kallas frekvens och bestämmer tonhöjden.",
+    "level_ceiling": "A",
+    "is_measurable": true,
+    "measured_with": [
+      "oscilloskop",
+      "mikrofon kopplad till dator",
+      "stroboskop",
+      "frekvensmätare"
+    ],
+    "is_classroom_experimentable": true,
+    "equipment": [
+      "gummiband",
+      "linjal",
+      "stämgaffel",
+      "mikrofon och dator med oscilloskop-mjukvara",
+      "pendel (snöre och tyngd)",
+      "stoppur"
+    ],
+    "has_formula": true,
+    "formula_latex": "f = \\frac{1}{T}",
+    "formula_variables": {
+      "f": {
+        "namn": "frekvens",
+        "enhet": "Hz"
+      },
+      "T": {
+        "namn": "periodtid",
+        "enhet": "s"
+      }
+    },
+    "quantity_ranges": {
+      "f": {
+        "min": 0.1,
+        "max": 20000,
+        "enhet": "Hz",
+        "typiskt": "20–20 000 Hz för hörbara ljud; 1–5 Hz för pendel i klassrum"
+      },
+      "T": {
+        "min": 5e-05,
+        "max": 10,
+        "enhet": "s",
+        "typiskt": "0.2–2 s för pendel i klassrum"
+      }
+    },
+    "society_linked": true,
+    "society_contexts": [
+      "Bullerskydd och hörselskador i arbetsmiljö och trafik",
+      "Ultraljud i medicinsk diagnostik (t.ex. ultraljudsundersökning)",
+      "Jordbävningsdetektering och seismologi",
+      "Akustisk design av konsertsalar och skolor"
+    ],
+    "everyday_contexts": [
+      "Gummiband som knäpps och vibrerar synligt mellan fingrarna",
+      "Gitarrsträng som svänger och ger ifrån sig ett ljud",
+      "Pendel på en väggklocka som svänger fram och tillbaka",
+      "Stämgaffel som sätts mot ett bord och förstärker ljudet"
+    ],
+    "diagram_types": [
+      "oscilloskopbild (tid–amplitud-graf)",
+      "s-t-graf för pendel",
+      "frekvens-amplitud-spektrum"
+    ],
+    "misconceptions": [
+      {
+        "id": "svangning-vs-ljud-i-vakuum",
+        "påstående": "Ljud kan färdas i vakuum eftersom källan svänger.",
+        "varför_fel": "Svängningen hos källan skapar tryckvariationer i ett medium; utan medium (vakuum) finns inga molekyler att överföra rörelsen, och inget ljud når fram.",
+        "rätt": "Ljud kräver ett medium – svängningen måste sätta omgivande materia i rörelse för att ljud ska uppstå och spridas."
+      },
+      {
+        "id": "hogre-frekvens-storre-amplitud",
+        "påstående": "En snabbare svängning (högre frekvens) ger automatiskt ett starkare ljud.",
+        "varför_fel": "Frekvens och amplitud är oberoende egenskaper. Frekvensen bestämmer tonhöjden; amplituden (svängningens storlek) bestämmer styrkan/volymen.",
+        "rätt": "Hög frekvens ger hög ton; stor amplitud ger starkt ljud. De kan variera oberoende av varandra."
+      },
+      {
+        "id": "svangning-upphör-direkt",
+        "påstående": "En svängning slutar omedelbart när man slutar tillföra energi.",
+        "varför_fel": "Svängningen avtar gradvis på grund av dämpning (friktion, luftmotstånd), men upphör inte momentant – energin försvinner successivt.",
+        "rätt": "En svängning dämpas och minskar i amplitud över tid tills all rörelseenergi omvandlats till värme."
+      }
+    ],
+    "relation_edges": [
+      {
+        "mål": "Frekvens",
+        "rel": "quantified_by",
+        "tillåter": [
+          "beräkna",
+          "hur beror på",
+          "jämföra",
+          "vad händer om"
+        ],
+        "not": "Antalet svängningar per sekund definierar frekvensen f = 1/T"
+      },
+      {
+        "mål": "Ljud",
+        "rel": "causes",
+        "tillåter": [
+          "förklara",
+          "jämföra",
+          "hur beror på"
+        ],
+        "not": "Svängning hos ett föremål sätter omgivande medium i rörelse och skapar ljud"
+      },
+      {
+        "mål": "Amplitud",
+        "rel": "depends_on",
+        "tillåter": [
+          "jämföra",
+          "hur beror på",
+          "vad händer om"
+        ],
+        "not": "Svängningens storlek (amplitud) bestämmer ljudets styrka, oberoende av frekvens"
+      }
+    ],
+    "prerequisite_terms": [
+      "Rörelse",
+      "Frekvens",
+      "Periodtid",
+      "Energi"
+    ],
+    "source_anchor": {
+      "ugglansno_topics": [
+        "ljud",
+        "svangningar-och-vagor",
+        "frekvens-och-periodtid"
+      ],
+      "np_source_temas": [
+        "Ljud och hörsel",
+        "Svängningar och vågor"
+      ],
+      "ugglansno_chunk_ids": [],
+      "np_question_ids": [],
+      "note": "chunk_ids/np_ids resolved at gate time"
+    }
+  },
+  {
+    "term": "Tinnitus",
+    "definition": "Tinnitus är en upplevelse av ljud – vanligen pip, sus eller ringning – utan yttre ljudkälla. Tillståndet uppstår ofta efter exponering för höga ljudnivåer som skadar hårcellerna i innerörat.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": true,
+    "society_contexts": [
+      "Hörselskador bland unga till följd av höga ljudnivåer vid konserter och via hörlurar",
+      "Folkhälsofrågor kring bullermiljöer i trafik och industri",
+      "Lagstiftning om maximala ljudnivåer på musikevenemang och arbetsplatser"
+    ],
+    "everyday_contexts": [
+      "Pip i öronen efter en konsert eller festival",
+      "Sus i öronen efter att ha lyssnat länge på hög musik via hörlurar",
+      "Ringning i öronen efter ett högt smällskott eller fyrverkeri",
+      "Kvarstående ljud i öronen efter en lång bilresa med hög stereovolym"
+    ],
+    "diagram_types": [],
+    "misconceptions": [
+      {
+        "id": "tinnitus-forsvinner-alltid",
+        "påstående": "Tinnitus försvinner alltid av sig självt efter ett tag.",
+        "varför_fel": "Akut tinnitus efter ett enstaka bullertillfälle kan vara tillfällig, men om hårcellerna i innerörat skadats permanent försvinner inte tinnitus. Skadan är irreversibel.",
+        "rätt": "Tinnitus kan vara bestående om hårcellerna i innerörat har skadats permanent av höga ljudnivåer."
+      },
+      {
+        "id": "tinnitus-bara-aldre",
+        "påstående": "Tinnitus drabbar bara äldre personer.",
+        "varför_fel": "Tinnitus kan drabba personer i alla åldrar, inklusive ungdomar, om de utsätts för tillräckligt höga ljudnivåer under tillräckligt lång tid.",
+        "rätt": "Tinnitus kan uppstå i alla åldrar och är i dag vanligt bland unga som lyssnar på hög musik."
+      },
+      {
+        "id": "tinnitus-inte-farligt",
+        "påstående": "Tinnitus är bara irriterande men innebär ingen verklig skada.",
+        "varför_fel": "Tinnitus är ett symptom på att hårceller i innerörat har skadats. Dessa celler kan inte läka eller ersättas, vilket innebär en permanent hörselskada.",
+        "rätt": "Tinnitus signalerar en skada på hårcellerna i innerörat – en skada som inte kan repareras av kroppen."
+      }
+    ],
+    "relation_edges": [
+      {
+        "mål": "Ljudnivå",
+        "rel": "causes",
+        "tillåter": [
+          "förklara",
+          "jämföra",
+          "hur beror på"
+        ],
+        "not": "Höga ljudnivåer (hög dB) under lång tid orsakar de hårcellsskador som leder till tinnitus."
+      },
+      {
+        "mål": "Hörsel",
+        "rel": "part_of",
+        "tillåter": [
+          "förklara",
+          "jämföra",
+          "vad händer om"
+        ],
+        "not": "Tinnitus är ett symptom på nedsatt eller skadad hörsel och hänger direkt ihop med örats funktion."
+      },
+      {
+        "mål": "Frekvens",
+        "rel": "depends_on",
+        "tillåter": [
+          "beskriva",
+          "jämföra"
+        ],
+        "not": "Det pip eller sus man hör vid tinnitus har en viss frekvens (tonhöjd), ofta i det höga frekvensregistret."
+      }
+    ],
+    "prerequisite_terms": [
+      "Ljud",
+      "Ljudnivå",
+      "Frekvens",
+      "Hörsel"
+    ],
+    "source_anchor": {
+      "ugglansno_topics": [
+        "ljud",
+        "horsel-och-horselskador",
+        "ljudniva-och-decibel"
+      ],
+      "np_source_temas": [
+        "Ljud och hörsel",
+        "Hälsa och fysik"
+      ],
+      "ugglansno_chunk_ids": [],
+      "np_question_ids": [],
+      "note": "chunk_ids/np_ids resolved at gate time"
+    }
+  },
+  {
+    "term": "Tonhöjd",
+    "definition": "Tonhöjd beskriver om ett ljud upplevs som ljust (högt) eller mörkt (lågt) och bestäms av ljudvågens frekvens. Hög frekvens (många svängningar per sekund) ger hög tonhöjd; låg frekvens ger låg tonhöjd.",
+    "level_ceiling": "C",
+    "is_measurable": true,
+    "measured_with": [
+      "frekvensräknare",
+      "oscilloskop",
+      "mikrofon kopplad till dator med ljudanalysprogram",
+      "stämgaffel med känd frekvens (referensmätning)"
+    ],
+    "is_classroom_experimentable": true,
+    "equipment": [
+      "stämgafflar med olika frekvenser",
+      "gitarr eller annan sträng­instrument",
+      "glas med vatten (fyll på successivt)",
+      "mikrofon och dator med oscilloskop-/spektrumprogram",
+      "linjal för att variera stränglängd"
+    ],
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "Glas fylls med vatten – tonhöjden stiger ju mer vatten som hälls i",
+      "Sångare sjunger från djupa basnoter till höga diskantnoter",
+      "Gitarrist trycker ned strängen för att förkorta den och höja tonhöjden",
+      "Ambulansens siren upplevs med högre tonhöjd när den närmar sig (Dopplereffekt)"
+    ],
+    "diagram_types": [
+      "oscilloskopbild (tid–amplitud-graf)",
+      "frekvensspektrum"
+    ],
+    "misconceptions": [
+      {
+        "id": "tonhojd-vs-styrka",
+        "påstående": "En hög tonhöjd betyder att ljudet är starkt (högt volym).",
+        "varför_fel": "Tonhöjd beror på frekvens, inte på amplitud. Ett svagt ljud kan ha hög frekvens och ett starkt ljud kan ha låg frekvens – de är oberoende egenskaper.",
+        "rätt": "Tonhöjd bestäms av frekvensen (svängningar per sekund); ljudstyrka bestäms av amplituden (svängningarnas storlek)."
+      },
+      {
+        "id": "tonhojd-snabbare-ljud",
+        "påstående": "Ljud med hög tonhöjd rör sig snabbare i luft än ljud med låg tonhöjd.",
+        "varför_fel": "Ljudhastigheten i ett givet medium beror på mediet (temperatur, täthet), inte på frekvensen. Alla frekvenser färdas med samma hastighet i samma medium.",
+        "rätt": "Alla tonhöjder har samma ljudhastighet i samma medium; det är våglängden som skiljer sig, inte hastigheten."
+      },
+      {
+        "id": "tonhojd-mer-vatten-lagre",
+        "påstående": "När man fyller ett glas med vatten sjunker tonhöjden på luftsöylans ljud eftersom vattnet är tyngre.",
+        "varför_fel": "Mer vatten förkortar luftkolumnen ovanför vattnet, vilket ökar frekvensen och höjer tonhöjden – inte sänker den.",
+        "rätt": "Kortare luftkolumn svänger snabbare → högre frekvens → högre tonhöjd."
+      }
+    ],
+    "relation_edges": [
+      {
+        "mål": "Frekvens",
+        "rel": "quantified_by",
+        "tillåter": [
+          "beräkna",
+          "jämföra",
+          "hur beror på",
+          "vad händer om"
+        ],
+        "not": "Tonhöjd är den subjektiva upplevelsen av frekvens; högre frekvens (Hz) = högre tonhöjd"
+      },
+      {
+        "mål": "Våglängd",
+        "rel": "depends_on",
+        "tillåter": [
+          "jämföra",
+          "hur beror på"
+        ],
+        "not": "Vid konstant ljudhastighet ger högre frekvens kortare våglängd, vilket påverkar tonhöjden"
+      },
+      {
+        "mål": "Ljudstyrka",
+        "rel": "contrasts_with",
+        "tillåter": [
+          "jämföra",
+          "skilja på"
+        ],
+        "not": "Tonhöjd (frekvens) och ljudstyrka (amplitud) är oberoende egenskaper hos ett ljud"
+      }
+    ],
+    "prerequisite_terms": [
+      "Frekvens",
+      "Svängning",
+      "Ljudvåg",
+      "Amplitud"
+    ],
+    "source_anchor": {
+      "ugglansno_topics": [
+        "ljud",
+        "tonhojd-och-frekvens",
+        "ljudvågor"
+      ],
+      "np_source_temas": [
+        "Ljud och ljusets egenskaper",
+        "Vågor och svängningar"
+      ],
+      "ugglansno_chunk_ids": [],
+      "np_question_ids": [],
+      "note": "chunk_ids/np_ids resolved at gate time"
+    }
+  },
+  {
+    "term": "Tonläge",
+    "definition": "Tonläge beskriver om ett ljud upplevs som högt eller lågt, och bestäms av ljudvågens frekvens. Hög frekvens ger högt tonläge (diskant), låg frekvens ger lågt tonläge (bas).",
+    "level_ceiling": "C",
+    "is_measurable": true,
+    "measured_with": [
+      "frekvensräknare",
+      "oscilloskop med mikrofon",
+      "smarttelefon-app med spektrumanalysator"
+    ],
+    "is_classroom_experimentable": true,
+    "equipment": [
+      "stämgafflar av olika frekvens",
+      "oscilloskop eller dator med mikrofon och ljudanalys-app",
+      "gitarr eller flöjt",
+      "linjal som vibrerar på bordskant"
+    ],
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "barn pratar i högre tonläge än vuxna",
+      "en gitarrs tjunna strängar ger högre tonläge än de tjocka",
+      "en visselpipa ger högre tonläge än en tuba",
+      "rösten sänks medvetet när man berättar en spökhistoria"
+    ],
+    "diagram_types": [
+      "oscilloskop-kurva (tid–amplitud)",
+      "frekvensspektrum"
+    ],
+    "misconceptions": [
+      {
+        "id": "tonlage-vs-volym",
+        "påstående": "Högt tonläge och hög volym är samma sak.",
+        "varför_fel": "Tonläge beror på frekvens (antal svängningar per sekund), medan volym beror på amplituden (svängningens storlek). Man kan ha ett högt tonläge med svag volym och tvärtom.",
+        "rätt": "Tonläge = frekvens; volym = amplitud. De är oberoende egenskaper hos ett ljud."
+      },
+      {
+        "id": "tonlage-storlek",
+        "påstående": "Stora instrument har alltid lägre tonläge än små instrument.",
+        "varför_fel": "Storleken påverkar ofta tonläget, men det är den vibrerande delens längd, spänning och massa som avgör frekvensen. En liten trumma kan stämmas till lägre tonläge än en stor om skinnet är slakare.",
+        "rätt": "Tonläget bestäms av frekvensen hos den vibrerande delen, inte enbart av instrumentets totala storlek."
+      },
+      {
+        "id": "tonlage-subjektivt",
+        "påstående": "Tonläge är bara en subjektiv känsla och kan inte mätas.",
+        "varför_fel": "Upplevelsen av högt/lågt tonläge är visserligen perceptuell, men den korresponderar direkt mot den mätbara fysikaliska storheten frekvens (Hz).",
+        "rätt": "Tonläge har en objektiv fysikalisk grund i frekvensen och kan mätas med oscilloskop eller frekvensräknare."
+      }
+    ],
+    "relation_edges": [
+      {
+        "mål": "Frekvens",
+        "rel": "quantified_by",
+        "tillåter": [
+          "beräkna",
+          "jämföra",
+          "hur beror på"
+        ],
+        "not": "Högt tonläge = hög frekvens (Hz); de två begreppen beskriver samma egenskap från varsitt perspektiv"
+      },
+      {
+        "mål": "Ljudvåg",
+        "rel": "part_of",
+        "tillåter": [
+          "förklara",
+          "jämföra"
+        ],
+        "not": "Tonläget är en egenskap hos ljudvågen som helhet"
+      },
+      {
+        "mål": "Amplitud",
+        "rel": "contrasts_with",
+        "tillåter": [
+          "jämföra",
+          "skilja på"
+        ],
+        "not": "Tonläge (frekvens) och amplitud (volym) är de två oberoende huvudegenskaperna hos ett ljud"
+      }
+    ],
+    "prerequisite_terms": [
+      "Frekvens",
+      "Ljudvåg",
+      "Svängning"
+    ],
+    "source_anchor": {
+      "ugglansno_topics": [
+        "ljud",
+        "frekvens-och-tonlage",
+        "ljudets-egenskaper"
+      ],
+      "np_source_temas": [
+        "Ljud och vågor",
+        "Frekvens"
+      ],
+      "ugglansno_chunk_ids": [],
+      "np_question_ids": [],
+      "note": "chunk_ids/np_ids resolved at gate time"
+    }
+  },
+  {
+    "term": "Ultraljud",
+    "definition": "Ultraljud är mekaniska longitudinella vågor med frekvens över 20 000 Hz, vilket överstiger den övre gränsen för mänsklig hörsel. Används av djur (fladdermöss, delfiner) för ekolokalisering och av tekniska apparater för mätning, rengöring och medicinsk avbildning.",
+    "level_ceiling": "C",
+    "is_measurable": true,
+    "measured_with": [
+      "frekvensräknare",
+      "oscilloskop med ultraljudsmikrofon",
+      "ultraljudssensor"
+    ],
+    "is_classroom_experimentable": true,
+    "equipment": [
+      "ultraljudssändare och -mottagare",
+      "oscilloskop eller dator med datalogger",
+      "linjal eller måttband"
+    ],
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": true,
+    "society_contexts": [
+      "medicinsk ultraljudsdiagnostik (t.ex. fosterundersökning)",
+      "industriell oförstörande provning av material och svetsfogar",
+      "ultraljudsrengöring av känsliga komponenter",
+      "avståndsmätning i fordon (parkeringssensorer)"
+    ],
+    "everyday_contexts": [
+      "hundvisslor och larm som hundar reagerar på men inte människor",
+      "fladdermöss som navigerar i mörker med ekolokalisering",
+      "parkeringssensorer i bilar som mäter avstånd till hinder",
+      "ultraljudsundersökning på sjukhus"
+    ],
+    "diagram_types": [
+      "frekvens-amplitud-diagram",
+      "vågdiagram (longitudinell våg)"
+    ],
+    "misconceptions": [
+      {
+        "id": "ultraljud-osynlig-ljusvag",
+        "påstående": "Ultraljud är en sorts ljusvåg som vi inte kan se.",
+        "varför_fel": "Ultraljud är mekaniska tryckvågor (ljudvågor) som kräver ett medium för att fortplanta sig; det är inte elektromagnetisk strålning och har inget med ljus att göra.",
+        "rätt": "Ultraljud är ljudvågor med frekvens över 20 000 Hz — samma typ av mekanisk vågrörelse som hörbart ljud, men med för hög frekvens för mänsklig hörsel."
+      },
+      {
+        "id": "ultraljud-farligt-som-rontgen",
+        "påstående": "Ultraljudsundersökning på sjukhus är farligt precis som röntgen eftersom det är strålning.",
+        "varför_fel": "Ultraljud är mekaniska vågor, inte joniserande elektromagnetisk strålning. Det anses ofarligt vid normala diagnostiska effektnivåer.",
+        "rätt": "Ultraljud är tryckvågor och inte strålning i den mening som röntgen är; det joniserar inte vävnad."
+      },
+      {
+        "id": "ultraljud-bara-djur",
+        "påstående": "Bara djur kan producera och använda ultraljud.",
+        "varför_fel": "Tekniska apparater som parkeringssensorer, ultraljudsrengörare och medicinska ultraljudssonder producerar och använder ultraljud.",
+        "rätt": "Både djur och tekniska apparater kan sända och ta emot ultraljud."
+      }
+    ],
+    "relation_edges": [
+      {
+        "mål": "Frekvens",
+        "rel": "depends_on",
+        "tillåter": [
+          "jämföra",
+          "hur beror på",
+          "förklara varför"
+        ],
+        "not": "Ultraljud definieras av att frekvensen överstiger 20 000 Hz, vilket är utanför mänsklig hörsel"
+      },
+      {
+        "mål": "Ljudvåg",
+        "rel": "part_of",
+        "tillåter": [
+          "jämföra",
+          "förklara skillnad",
+          "ge exempel"
+        ],
+        "not": "Ultraljud är en delmängd av ljudvågor — samma fysikaliska fenomen men med frekvens utanför hörbart område"
+      },
+      {
+        "mål": "Ekolokalisering",
+        "rel": "causes",
+        "tillåter": [
+          "förklara hur",
+          "ge exempel",
+          "jämföra"
+        ],
+        "not": "Ultraljud möjliggör ekolokalisering hos djur och avståndsmätning i tekniska system"
+      }
+    ],
+    "prerequisite_terms": [
+      "Ljudvåg",
+      "Frekvens",
+      "Hörselområde"
+    ],
+    "source_anchor": {
+      "ugglansno_topics": [
+        "ljud",
+        "ljudvågor",
+        "frekvens-och-tonhöjd"
+      ],
+      "np_source_temas": [
+        "Ljud och hörsel",
+        "Vågor och frekvens"
+      ],
+      "ugglansno_chunk_ids": [],
+      "np_question_ids": [],
+      "note": "chunk_ids/np_ids resolved at gate time"
+    }
+  },
+  {
+    "term": "Våglängd",
+    "definition": "Våglängd är avståndet mellan två på varandra följande toppar (eller dalar) i en våg, betecknas λ och mäts i meter. För ljud gäller att låg frekvens ger lång våglängd och hög frekvens ger kort våglängd.",
+    "level_ceiling": "A",
+    "is_measurable": true,
+    "measured_with": [
+      "linjal (på oscilloskopbild eller vattenvågor)",
+      "oscilloskop med mikrofon",
+      "frekvensanalysator (app)"
+    ],
+    "is_classroom_experimentable": true,
+    "equipment": [
+      "oscilloskop eller datorprogram med mikrofon",
+      "stämgafflar",
+      "högtalare och signalgenerator",
+      "linjal",
+      "vattenvågstank"
+    ],
+    "has_formula": true,
+    "formula_latex": "\\lambda = \\frac{v}{f}",
+    "formula_variables": {
+      "\\lambda": {
+        "namn": "våglängd",
+        "enhet": "m"
+      },
+      "v": {
+        "namn": "vågutbredningshastighet",
+        "enhet": "m/s"
+      },
+      "f": {
+        "namn": "frekvens",
+        "enhet": "Hz"
+      }
+    },
+    "quantity_ranges": {
+      "\\lambda": {
+        "min": 0.017,
+        "max": 17,
+        "enhet": "m",
+        "typiskt": "0.017–17 m för hörbara ljud (20 Hz–20 kHz)"
+      },
+      "v": {
+        "min": 340,
+        "max": 340,
+        "enhet": "m/s",
+        "typiskt": "340 m/s i luft vid rumstemperatur"
+      },
+      "f": {
+        "min": 20,
+        "max": 20000,
+        "enhet": "Hz",
+        "typiskt": "20–20 000 Hz för hörbara ljud"
+      }
+    },
+    "society_linked": true,
+    "society_contexts": [
+      "Ultraljud i medicinska undersökningar använder korta våglängder för hög upplösning",
+      "Buller och ljudisolering i stadsplanering – låga frekvenser (långa våglängder) är svårare att dämpa",
+      "Sonar och ekolodning i sjöfart och fiske"
+    ],
+    "everyday_contexts": [
+      "Bastrumman i musik ger långa våglängder som känns i bröstet nära en högtalare",
+      "Höga toner från en visselpipa har korta våglängder",
+      "Vattenvågor på en sjö där man kan se avstånd mellan vågkammar",
+      "Ultraljud från hundvisslor har så korta våglängder att människor inte hör dem"
+    ],
+    "diagram_types": [
+      "transversell vågbild med markerad våglängd",
+      "frekvens-våglängd-graf",
+      "oscilloskopbild"
+    ],
+    "misconceptions": [
+      {
+        "id": "vaglangd-vs-amplitud",
+        "påstående": "Lång våglängd betyder att ljudet är starkt.",
+        "varför_fel": "Våglängd beskriver tonhöjd (frekvens), inte styrka. Styrkan bestäms av amplituden – hur mycket luften komprimeras – inte av avståndet mellan topparna.",
+        "rätt": "Lång våglängd innebär låg frekvens och låg ton; ljudstyrkan beror på amplituden, inte våglängden."
+      },
+      {
+        "id": "vaglangd-andras-med-hastighet",
+        "påstående": "Om ljudet går snabbare ökar frekvensen men våglängden är densamma.",
+        "varför_fel": "Frekvensen bestäms av källan och ändras inte. När vågutbredningshastigheten ökar (t.ex. i varmare luft) ökar våglängden proportionellt enligt λ = v/f.",
+        "rätt": "Frekvensen är konstant; det är våglängden som ändras när hastigheten ändras."
+      },
+      {
+        "id": "vaglangd-avstand-till-kalla",
+        "påstående": "Våglängden är avståndet från källan till lyssnaren.",
+        "varför_fel": "Våglängd är ett periodiskt avstånd inne i vågen – mellan två toppar – och är oberoende av hur långt bort källan befinner sig.",
+        "rätt": "Våglängd är avståndet mellan två intilliggande toppar (eller dalar) i vågen, inte källans avstånd."
+      }
+    ],
+    "relation_edges": [
+      {
+        "mål": "Frekvens",
+        "rel": "proportional_to",
+        "tillåter": [
+          "beräkna",
+          "hur beror på",
+          "vad händer om",
+          "jämföra"
+        ],
+        "not": "λ = v/f: våglängd och frekvens är omvänt proportionella vid konstant vågutbredningshastighet"
+      },
+      {
+        "mål": "Tonhöjd",
+        "rel": "causes",
+        "tillåter": [
+          "förklara",
+          "jämföra",
+          "hur beror på"
+        ],
+        "not": "Kort våglängd (hög frekvens) upplevs som hög ton"
+      },
+      {
+        "mål": "Ljudhastighet",
+        "rel": "depends_on",
+        "tillåter": [
+          "beräkna",
+          "vad händer om",
+          "hur beror på"
+        ],
+        "not": "v = λ·f; vid känd hastighet och frekvens beräknas våglängden"
+      }
+    ],
+    "prerequisite_terms": [
+      "Frekvens",
+      "Ljudhastighet",
+      "Ton och tonhöjd"
+    ],
+    "source_anchor": {
+      "ugglansno_topics": [
+        "ljud",
+        "vagor",
+        "frekvens-och-vaglangd"
+      ],
+      "np_source_temas": [
+        "Ljud och vågor",
+        "Frekvens och tonhöjd"
+      ],
+      "ugglansno_chunk_ids": [],
+      "np_question_ids": [],
+      "note": "chunk_ids/np_ids resolved at gate time"
+    }
+  },
+  {
+    "term": "Överljudsfart",
+    "definition": "Överljudsfart innebär att ett föremål rör sig snabbare än ljudets hastighet i samma medium (ca 340 m/s i luft vid 20 °C). När föremålet passerar bildas en tryckvåg som upplevs som en kraftig knall, en så kallad ljudbang.",
+    "level_ceiling": "C",
+    "is_measurable": true,
+    "measured_with": [
+      "hastighetsmätare (radar/doppler)",
+      "Mach-mätare (i flygplan)"
+    ],
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": true,
+    "society_contexts": [
+      "militärflyg och stridsflygplan som flyger i överljudsfart nära bebyggelse",
+      "översoniska passagerarplan (t.ex. Concorde) och buller- och miljöpåverkan",
+      "reglering av flygkorridorer för att minska ljudbangens påverkan på befolkning"
+    ],
+    "everyday_contexts": [
+      "stridsflygplan som orsakar en kraftig smäll när det passerar i överljudsfart",
+      "en pisksnärt vars spets bryter ljudvallen och ger ett knallljud",
+      "rymdkapslar som återvänder genom atmosfären i överljudsfart",
+      "nyhetsrapportering om supersoniska flygplan och deras ljudbang"
+    ],
+    "diagram_types": [
+      "vågfrontsdiagram (Mach-kon)"
+    ],
+    "misconceptions": [
+      {
+        "id": "overljud-ingen-ljud",
+        "påstående": "Ett föremål i överljudsfart hörs inte alls eftersom det rör sig snabbare än ljudet.",
+        "varför_fel": "Föremålet alstrar fortfarande ljud och tryckvågor; dessa samlas ihop till en kraftig chockvåg (ljudbang) som hörs tydligt när vågfronten passerar lyssnaren.",
+        "rätt": "Föremålet hörs inte i förväg, men när chockvågen passerar lyssnaren uppstår en mycket kraftig smäll."
+      },
+      {
+        "id": "overljud-konstant-knall",
+        "påstående": "Ljudbangen hörs bara en gång, precis när planet bryter ljudvallen.",
+        "varför_fel": "Chockvågen följer med planet kontinuerligt så länge det flyger i överljudsfart; alla som befinner sig längs flygbanan hör smällen när vågfronten passerar dem.",
+        "rätt": "Ljudbangen är en kontinuerlig chockvåg som hörs av alla längs flygbanan, inte bara vid ett enstaka tillfälle."
+      },
+      {
+        "id": "overljud-bara-flyg",
+        "påstående": "Överljudsfart är bara möjligt för flygplan.",
+        "varför_fel": "Alla föremål kan i princip nå överljudsfart om de ges tillräcklig kraft; exempel är pisksnärtens spets, kulor och rymdkapslar.",
+        "rätt": "Överljudsfart kan uppnås av vilket föremål som helst som rör sig snabbare än ljudhastigheten i det aktuella mediet."
+      }
+    ],
+    "relation_edges": [
+      {
+        "mål": "Ljudhastighet",
+        "rel": "contrasts_with",
+        "tillåter": [
+          "jämföra",
+          "hur beror på",
+          "vad händer om"
+        ],
+        "not": "Överljudsfart definieras som hastighet > ljudhastigheten i mediet"
+      },
+      {
+        "mål": "Ljudvåg",
+        "rel": "causes",
+        "tillåter": [
+          "förklara",
+          "jämföra",
+          "vad händer om"
+        ],
+        "not": "Sammantryckning av ljudvågor vid överljudsfart ger upphov till chockvåg/ljudbang"
+      },
+      {
+        "mål": "Hastighet",
+        "rel": "part_of",
+        "tillåter": [
+          "beräkna",
+          "jämföra",
+          "hur beror på"
+        ],
+        "not": "Överljudsfart är ett specialfall av hastighet där v > v_ljud"
+      }
+    ],
+    "prerequisite_terms": [
+      "Ljudhastighet",
+      "Ljudvåg",
+      "Hastighet"
+    ],
+    "source_anchor": {
+      "ugglansno_topics": [
+        "ljud",
+        "ljudhastighet",
+        "overljudsfart"
+      ],
+      "np_source_temas": [
+        "Ljud och ljudvågor"
+      ],
+      "ugglansno_chunk_ids": [],
+      "np_question_ids": [],
+      "note": "chunk_ids/np_ids resolved at gate time"
+    }
+  },
+  {
+    "term": "Överton",
+    "definition": "En överton är en svängning vars frekvens är ett heltalsmultipel av grundtonens frekvens och som klingar samtidigt med grundtonen. Sammansättningen av övertoner bestämmer ett ljuds klangfärg och gör att olika instrument låter olika trots samma grundton.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": true,
+    "equipment": [
+      "gitarr eller annan sträng­instrument",
+      "stämgafflar med olika frekvenser",
+      "oscilloskop eller ljudanalys-app (t.ex. PhyPhox)",
+      "dator med mikrofon"
+    ],
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": [
+      "Gitarr och piano spelar samma not men låter olika på grund av olika övertonssammansättning",
+      "En sångares röstklang beror på vilka övertoner stämbanden och resonanskaviteterna förstärker",
+      "Blåsinstrument som trumpet och flöjt har karaktäristiska klanger skapade av deras övertoner",
+      "Autotune och digitala synthesizers efterliknar instrument genom att simulera deras övertonsstruktur"
+    ],
+    "diagram_types": [
+      "frekvens-amplitud-diagram (spektrumdiagram)",
+      "vågform-tidsgraf"
+    ],
+    "misconceptions": [
+      {
+        "id": "overton-hogre-volym",
+        "påstående": "Övertoner gör att tonen låter starkare (högre volym).",
+        "varför_fel": "Övertoner påverkar klangfärgen, inte nödvändigtvis volymen. Styrkan beror på amplituden hos svängningen, inte på antalet övertoner.",
+        "rätt": "Övertoner förändrar ljudets klangfärg (timbre) men behöver inte öka den totala ljudstyrkan."
+      },
+      {
+        "id": "overton-annan-ton",
+        "påstående": "Övertoner är separata toner som man hör tydligt var för sig.",
+        "varför_fel": "Övertoner smälter samman med grundtonen i hjärnan och upplevs som en enda sammansatt klang, inte som distinkta separata toner.",
+        "rätt": "Övertoner upplevs normalt inte som enskilda toner utan bidrar sammantaget till instrumentets karakteristiska klang."
+      },
+      {
+        "id": "overton-grundton-samma",
+        "påstående": "Grundtonen och övertonen har samma frekvens.",
+        "varför_fel": "En överton har per definition en frekvens som är ett heltalsmultipel (2×, 3×, 4× …) av grundtonens frekvens, alltså alltid högre.",
+        "rätt": "Övertonernas frekvenser är 2f, 3f, 4f … där f är grundtonens frekvens."
+      }
+    ],
+    "relation_edges": [
+      {
+        "mål": "Frekvens",
+        "rel": "depends_on",
+        "tillåter": [
+          "jämföra",
+          "hur beror på",
+          "förklara"
+        ],
+        "not": "Övertonens frekvens är ett heltalsmultipel av grundtonens frekvens"
+      },
+      {
+        "mål": "Klangfärg",
+        "rel": "causes",
+        "tillåter": [
+          "förklara",
+          "jämföra",
+          "vad händer om"
+        ],
+        "not": "Sammansättningen av övertoner bestämmer ett ljuds klangfärg"
+      },
+      {
+        "mål": "Grundton",
+        "rel": "part_of",
+        "tillåter": [
+          "jämföra",
+          "förklara",
+          "skilja mellan"
+        ],
+        "not": "Överton och grundton klingar samtidigt och bildar tillsammans det sammansatta ljudet"
+      }
+    ],
+    "prerequisite_terms": [
+      "Frekvens",
+      "Grundton",
+      "Svängning",
+      "Ljud"
+    ],
+    "source_anchor": {
+      "ugglansno_topics": [
+        "ljud",
+        "klangfarg",
+        "overtoner"
+      ],
+      "np_source_temas": [
+        "Ljud och vågor"
+      ],
+      "ugglansno_chunk_ids": [],
+      "np_question_ids": [],
+      "note": "chunk_ids/np_ids resolved at gate time"
+    }
+  }
+]

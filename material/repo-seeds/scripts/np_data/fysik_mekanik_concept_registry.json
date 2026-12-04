@@ -1,0 +1,976 @@
+[
+  {
+    "term": "Sträcka",
+    "definition": "Hur långt ett föremål förflyttar sig, mätt i meter (m). Sträckan är en längd och säger inget om riktning.",
+    "level_ceiling": "C",
+    "is_measurable": true,
+    "measured_with": ["måttband", "linjal", "trundhjul"],
+    "is_classroom_experimentable": true,
+    "equipment": ["måttband", "markeringskäglor"],
+    "has_formula": true,
+    "formula_latex": "s = v \\cdot t",
+    "formula_variables": {"s": {"namn": "sträcka", "enhet": "m"}, "v": {"namn": "hastighet", "enhet": "m/s"}, "t": {"namn": "tid", "enhet": "s"}},
+    "quantity_ranges": {"s": {"min": 0.1, "max": 100000, "enhet": "m", "typiskt": "1–2000 m i åk-9-uppgifter"}, "v": {"min": 0.1, "max": 30, "enhet": "m/s"}, "t": {"min": 1, "max": 7200, "enhet": "s"}},
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": ["gå till skolan", "löparbana", "bilresa mellan två orter"],
+    "diagram_types": ["s-t-graf"],
+    "misconceptions": [
+      {"id": "stracka-vs-forflyttning", "påstående": "Sträcka och förflyttning (läge) är alltid samma sak.", "varför_fel": "Sträckan är hela vägen man rört sig; förflyttningen är avståndet mellan start och slut. En löpare på ett varv har en sträcka men noll förflyttning.", "rätt": "Sträcka mäter hela vägen, förflyttning mäter läge­ändringen rakt mellan punkterna."}
+    ],
+    "relation_edges": [
+      {"mål": "Hastighet", "rel": "proportional_to", "tillåter": ["beräkna", "hur beror på", "vad händer om"], "not": "s = v·t vid likformig rörelse"},
+      {"mål": "Tid", "rel": "proportional_to", "tillåter": ["beräkna", "hur beror på"], "not": "s = v·t"},
+      {"mål": "Medelhastighet", "rel": "quantified_by", "tillåter": ["beräkna"], "not": "medelhastighet = total sträcka / total tid"}
+    ],
+    "prerequisite_terms": [],
+    "source_anchor": {"ugglansno_topics": ["rorelse", "fart-och-hastighet"], "np_source_temas": ["Hastighet och fart — skalär kontra vektor"], "ugglansno_chunk_ids": [], "np_question_ids": [], "note": "chunk_ids/np_ids resolved at gate time against skola_fysik ChromaDB + question_bank area_slug='rorelse'"}
+  },
+  {
+    "term": "Tid",
+    "definition": "Hur länge ett förlopp pågår, mätt i sekunder (s). Grundenhet vid rörelseberäkningar.",
+    "level_ceiling": "C",
+    "is_measurable": true,
+    "measured_with": ["tidtagarur", "fotocell", "stoppur"],
+    "is_classroom_experimentable": true,
+    "equipment": ["tidtagarur", "fotocell"],
+    "has_formula": true,
+    "formula_latex": "t = \\dfrac{s}{v}",
+    "formula_variables": {"t": {"namn": "tid", "enhet": "s"}, "s": {"namn": "sträcka", "enhet": "m"}, "v": {"namn": "hastighet", "enhet": "m/s"}},
+    "quantity_ranges": {"t": {"min": 0.01, "max": 7200, "enhet": "s", "typiskt": "1–600 s"}, "s": {"min": 0.1, "max": 100000, "enhet": "m"}, "v": {"min": 0.1, "max": 30, "enhet": "m/s"}},
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": ["restid", "100-meterslopp", "koka ägg"],
+    "diagram_types": ["s-t-graf", "v-t-graf"],
+    "misconceptions": [
+      {"id": "tid-enhet-blandning", "påstående": "Man kan räkna med tiden i minuter direkt i s = v·t när v är i m/s.", "varför_fel": "Enheterna måste passa ihop: m/s kräver tid i sekunder, annars blir svaret 60 gånger fel.", "rätt": "Gör om till SI-enheter (sekunder) innan du sätter in i formeln."}
+    ],
+    "relation_edges": [
+      {"mål": "Hastighet", "rel": "inversely_proportional_to", "tillåter": ["beräkna", "hur beror på", "vad händer om"], "not": "vid given sträcka: kortare tid ⇒ högre fart"},
+      {"mål": "Sträcka", "rel": "proportional_to", "tillåter": ["beräkna"], "not": "s = v·t"}
+    ],
+    "prerequisite_terms": [],
+    "source_anchor": {"ugglansno_topics": ["rorelse", "fart-och-hastighet"], "np_source_temas": ["Hastighet och fart — skalär kontra vektor"], "ugglansno_chunk_ids": [], "np_question_ids": [], "note": "chunk_ids/np_ids resolved at gate time"}
+  },
+  {
+    "term": "Hastighet",
+    "definition": "Hur fort ett föremål rör sig och åt vilket håll. Farten är hastighetens storlek, mätt i meter per sekund (m/s). Hastighet är en vektor (storlek + riktning), fart är en skalär.",
+    "level_ceiling": "A",
+    "is_measurable": true,
+    "measured_with": ["fartmätare", "fotocell + tidtagarur", "radar"],
+    "is_classroom_experimentable": true,
+    "equipment": ["fotocell", "vagn", "spårbana", "tidtagarur", "måttband"],
+    "has_formula": true,
+    "formula_latex": "v = \\dfrac{s}{t}",
+    "formula_variables": {"v": {"namn": "hastighet (fart)", "enhet": "m/s"}, "s": {"namn": "sträcka", "enhet": "m"}, "t": {"namn": "tid", "enhet": "s"}},
+    "quantity_ranges": {"v": {"min": 0.1, "max": 30, "enhet": "m/s", "typiskt": "1,4 m/s gång, 8 m/s cykel, 25 m/s bil (90 km/h)"}, "s": {"min": 0.1, "max": 100000, "enhet": "m"}, "t": {"min": 0.1, "max": 7200, "enhet": "s"}},
+    "society_linked": true,
+    "society_contexts": ["hastighetsgränser i trafiken", "reaktions- och bromssträcka"],
+    "everyday_contexts": ["cykla", "springa", "köra bil", "km/h på vägskylt"],
+    "diagram_types": ["s-t-graf", "v-t-graf"],
+    "misconceptions": [
+      {"id": "fart-vs-acceleration", "påstående": "Hög fart betyder hög acceleration.", "varför_fel": "Ett föremål kan ha mycket hög konstant fart med noll acceleration; acceleration handlar om hur farten ändras.", "rätt": "Fart är hur fort du rör dig nu; acceleration är hur snabbt farten ändras."},
+      {"id": "stor-stracka-hog-fart", "påstående": "Den som åkt längst har alltid haft högst fart.", "varför_fel": "Farten beror på både sträcka och tid; en längre sträcka på längre tid kan ge lägre fart.", "rätt": "Jämför fart med v = s/t, inte bara sträckan."},
+      {"id": "fart-vektor-skalar", "påstående": "Två bilar med samma fart åt olika håll har samma hastighet.", "varför_fel": "Hastighet inkluderar riktning; samma fart åt olika håll är olika hastigheter.", "rätt": "Fart = storlek, hastighet = storlek + riktning."}
+    ],
+    "relation_edges": [
+      {"mål": "Sträcka", "rel": "proportional_to", "tillåter": ["beräkna", "hur beror på", "vad händer om", "läs av graf"], "not": "v = s/t"},
+      {"mål": "Tid", "rel": "inversely_proportional_to", "tillåter": ["beräkna", "hur beror på"], "not": "v = s/t"},
+      {"mål": "Acceleration", "rel": "rate_of_change", "tillåter": ["jämför", "förklara skillnad"], "not": "acceleration = förändring av hastighet per tid; licensierar JÄMFÖRELSE, inte att likställa begreppen"},
+      {"mål": "Rörelseenergi", "rel": "contributes_to", "tillåter": ["hur beror på", "resonera"], "not": "E_k = ½mv²; rörelseenergin beror kvadratiskt på farten"}
+    ],
+    "prerequisite_terms": ["Sträcka", "Tid"],
+    "source_anchor": {"ugglansno_topics": ["rorelse", "fart-och-hastighet"], "np_source_temas": ["Hastighet och fart — skalär kontra vektor"], "ugglansno_chunk_ids": [], "np_question_ids": [], "note": "chunk_ids/np_ids resolved at gate time"}
+  },
+  {
+    "term": "Medelhastighet",
+    "definition": "Den jämna fart som ger samma sträcka på samma tid som hela den verkliga rörelsen. Räknas som total sträcka delat med total tid.",
+    "level_ceiling": "C",
+    "is_measurable": true,
+    "measured_with": ["fotocell + tidtagarur", "måttband + tidtagarur"],
+    "is_classroom_experimentable": true,
+    "equipment": ["vagn", "spårbana", "tidtagarur", "måttband"],
+    "has_formula": true,
+    "formula_latex": "v_{medel} = \\dfrac{s_{total}}{t_{total}}",
+    "formula_variables": {"v_medel": {"namn": "medelhastighet", "enhet": "m/s"}, "s_total": {"namn": "total sträcka", "enhet": "m"}, "t_total": {"namn": "total tid", "enhet": "s"}},
+    "quantity_ranges": {"v_medel": {"min": 0.1, "max": 30, "enhet": "m/s"}, "s_total": {"min": 1, "max": 100000, "enhet": "m"}, "t_total": {"min": 1, "max": 7200, "enhet": "s"}},
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": ["en bilresa med rast", "ett lopp med olika delsträckor"],
+    "diagram_types": ["s-t-graf"],
+    "misconceptions": [
+      {"id": "medel-av-farter", "påstående": "Medelhastigheten är medelvärdet av de olika farterna.", "varför_fel": "Om man kör olika länge på varje fart väger de olika tungt; medelhastighet = total sträcka / total tid, inte (v1+v2)/2.", "rätt": "Lägg ihop alla sträckor och alla tider, dela sedan."}
+    ],
+    "relation_edges": [
+      {"mål": "Hastighet", "rel": "aggregate_of", "tillåter": ["beräkna", "jämför"], "not": "medelhastighet är ett genomsnitt av momentanhastigheten"},
+      {"mål": "Sträcka", "rel": "proportional_to", "tillåter": ["beräkna"], "not": "v_medel = s_total/t_total"}
+    ],
+    "prerequisite_terms": ["Hastighet", "Sträcka", "Tid"],
+    "source_anchor": {"ugglansno_topics": ["rorelse", "fart-och-hastighet"], "np_source_temas": ["Hastighet och fart — skalär kontra vektor"], "ugglansno_chunk_ids": [], "np_question_ids": [], "note": "chunk_ids/np_ids resolved at gate time"}
+  },
+  {
+    "term": "Acceleration",
+    "definition": "Hur snabbt hastigheten ändras, mätt i meter per sekund i kvadrat (m/s²). Positiv acceleration ökar farten, negativ (retardation) minskar den.",
+    "level_ceiling": "A",
+    "is_measurable": true,
+    "measured_with": ["fotocell (flera punkter)", "accelerometer", "ticker-tape"],
+    "is_classroom_experimentable": true,
+    "equipment": ["vagn", "lutande plan", "fotoceller", "tidtagarur"],
+    "has_formula": true,
+    "formula_latex": "a = \\dfrac{\\Delta v}{\\Delta t}",
+    "formula_variables": {"a": {"namn": "acceleration", "enhet": "m/s²"}, "\\Delta v": {"namn": "hastighetsändring", "enhet": "m/s"}, "\\Delta t": {"namn": "tidsändring", "enhet": "s"}},
+    "quantity_ranges": {"a": {"min": 0.1, "max": 10, "enhet": "m/s²", "typiskt": "bil 0–100 km/h ≈ 3 m/s²; g ≈ 9,82 m/s²"}, "\\Delta v": {"min": 0.1, "max": 30, "enhet": "m/s"}, "\\Delta t": {"min": 0.1, "max": 60, "enhet": "s"}},
+    "society_linked": true,
+    "society_contexts": ["bromssträcka och trafiksäkerhet", "krockkrafter"],
+    "everyday_contexts": ["gasa en bil", "bromsa", "släppa en boll som faller"],
+    "diagram_types": ["v-t-graf"],
+    "misconceptions": [
+      {"id": "acc-ar-fart", "påstående": "Acceleration betyder samma sak som hög fart.", "varför_fel": "Ett föremål med konstant hög fart har acceleration noll; acceleration är ändring av farten.", "rätt": "Acceleration = hur mycket farten ändras per sekund."},
+      {"id": "negativ-acc-backa", "påstående": "Negativ acceleration betyder att föremålet rör sig bakåt.", "varför_fel": "Negativ acceleration (retardation) betyder att farten minskar, inte att riktningen är bakåt.", "rätt": "Negativ acceleration bromsar; riktningen kan fortfarande vara framåt."}
+    ],
+    "relation_edges": [
+      {"mål": "Hastighet", "rel": "rate_of_change", "tillåter": ["beräkna", "hur beror på", "läs av graf", "jämför"], "not": "a = Δv/Δt; lutningen i v-t-grafen"},
+      {"mål": "Newtons andra lag", "rel": "governed_by", "tillåter": ["resonera", "beräkna"], "not": "a = F/m enligt Newton II"},
+      {"mål": "Resulterande kraft", "rel": "proportional_to", "tillåter": ["hur beror på", "resonera"], "not": "acceleration är proportionell mot den resulterande kraften"}
+    ],
+    "prerequisite_terms": ["Hastighet", "Tid"],
+    "source_anchor": {"ugglansno_topics": ["rorelse", "krafter"], "np_source_temas": ["Newton II — $F = ma$ och variablernas innebörd"], "ugglansno_chunk_ids": [], "np_question_ids": [], "note": "chunk_ids/np_ids resolved at gate time"}
+  },
+  {
+    "term": "Likformig rörelse",
+    "definition": "Rörelse med konstant fart längs en rät linje. Ingen resulterande kraft verkar, så accelerationen är noll och s-t-grafen är en rät linje.",
+    "level_ceiling": "C",
+    "is_measurable": true,
+    "measured_with": ["fotocell + tidtagarur"],
+    "is_classroom_experimentable": true,
+    "equipment": ["luftkuddebana", "vagn", "fotoceller"],
+    "has_formula": true,
+    "formula_latex": "s = v \\cdot t",
+    "formula_variables": {"s": {"namn": "sträcka", "enhet": "m"}, "v": {"namn": "konstant fart", "enhet": "m/s"}, "t": {"namn": "tid", "enhet": "s"}},
+    "quantity_ranges": {"s": {"min": 0.1, "max": 10000, "enhet": "m"}, "v": {"min": 0.1, "max": 30, "enhet": "m/s"}, "t": {"min": 0.1, "max": 3600, "enhet": "s"}},
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": ["bil i marschfart på motorväg", "rulltrappa", "tåg i konstant fart"],
+    "diagram_types": ["s-t-graf", "v-t-graf"],
+    "misconceptions": [
+      {"id": "konstant-fart-kraft", "påstående": "Det krävs en framåtriktad resulterande kraft för att hålla konstant fart.", "varför_fel": "Vid likformig rörelse är resulterande kraften noll (Newton I); drivkraften balanserar bara friktion och luftmotstånd.", "rätt": "Konstant fart ⇒ resulterande kraft = 0."}
+    ],
+    "relation_edges": [
+      {"mål": "Tröghet", "rel": "explained_by", "tillåter": ["resonera", "förklara"], "not": "likformig rörelse är tröghetslagens följd när resulterande kraften är noll"},
+      {"mål": "Kraftjämvikt", "rel": "requires", "tillåter": ["resonera"], "not": "likformig rörelse förutsätter kraftjämvikt"}
+    ],
+    "prerequisite_terms": ["Hastighet"],
+    "source_anchor": {"ugglansno_topics": ["rorelse", "krafter"], "np_source_temas": ["Newton I — tröghetslagen"], "ugglansno_chunk_ids": [], "np_question_ids": [], "note": "chunk_ids/np_ids resolved at gate time"}
+  },
+  {
+    "term": "Kraft",
+    "definition": "En påverkan som kan ändra ett föremåls fart, riktning eller form. Mäts i newton (N) och har både storlek och riktning (vektor).",
+    "level_ceiling": "C",
+    "is_measurable": true,
+    "measured_with": ["dynamometer (newtonmeter)", "kraftgivare"],
+    "is_classroom_experimentable": true,
+    "equipment": ["dynamometer", "vikter", "fjäder"],
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": {"F": {"min": 0.1, "max": 1000, "enhet": "N", "typiskt": "tyngd av 1 kg ≈ 9,82 N; handkraft 1–100 N"}},
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": ["dra i ett rep", "knuffa en vagn", "lyfta en kasse"],
+    "diagram_types": ["kraftpilar (fri-kropp-diagram)"],
+    "misconceptions": [
+      {"id": "kraft-ar-rorelse", "påstående": "Ett föremål som rör sig har alltid en kraft i rörelseriktningen.", "varför_fel": "Ett föremål kan röra sig med konstant fart utan resulterande kraft; kraft behövs bara för att ändra rörelsen.", "rätt": "Kraft ändrar rörelse; den behövs inte för att bibehålla den."},
+      {"id": "kraft-bara-storlek", "påstående": "Två krafter på 10 N tar alltid ut varandra.", "varför_fel": "Krafter är vektorer; de tar bara ut varandra om de är lika stora OCH motriktade.", "rätt": "Ange alltid både storlek och riktning för en kraft."}
+    ],
+    "relation_edges": [
+      {"mål": "Resulterande kraft", "rel": "component_of", "tillåter": ["beräkna", "rita", "resonera"], "not": "krafter adderas (med riktning) till en resulterande kraft"},
+      {"mål": "Newtons andra lag", "rel": "input_to", "tillåter": ["beräkna", "resonera"], "not": "F = m·a"},
+      {"mål": "Tyngd", "rel": "specializes", "tillåter": ["jämför", "ge exempel"], "not": "tyngd är en speciell kraft (gravitationen)"}
+    ],
+    "prerequisite_terms": [],
+    "source_anchor": {"ugglansno_topics": ["krafter", "kraft-och-rorelse"], "np_source_temas": ["Kraft som vektorstorhet — magnitud och riktning", "Kontaktkrafter och fältkrafter — distinktion"], "ugglansno_chunk_ids": [], "np_question_ids": [], "note": "chunk_ids/np_ids resolved at gate time"}
+  },
+  {
+    "term": "Massa",
+    "definition": "Mängden materia i ett föremål, mätt i kilogram (kg). Massan är densamma överallt och är ett mått på trögheten.",
+    "level_ceiling": "C",
+    "is_measurable": true,
+    "measured_with": ["balansvåg", "elektronisk våg"],
+    "is_classroom_experimentable": true,
+    "equipment": ["våg", "vikter"],
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": {"m": {"min": 0.001, "max": 2000, "enhet": "kg", "typiskt": "0,1–50 kg i klassrumsuppgifter"}},
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": ["väga mjöl", "kroppsvikt på badrumsvåg", "bagagevikt"],
+    "diagram_types": null,
+    "misconceptions": [
+      {"id": "massa-ar-tyngd", "påstående": "Massa och tyngd är samma sak.", "varför_fel": "Massa (kg) är mängd materia och är konstant; tyngd (N) är gravitationskraften och ändras med g (t.ex. på månen).", "rätt": "Massa mäts i kg och är konstant; tyngd mäts i N och beror på g."},
+      {"id": "viktlos-ingen-massa", "påstående": "I rymden blir ett föremål viktlöst för att det förlorar sin massa.", "varför_fel": "Massan är oförändrad; det är tyngden (kraften) som blir nästan noll i fritt fall.", "rätt": "Viktlöshet betyder noll tyngd, inte noll massa."}
+    ],
+    "relation_edges": [
+      {"mål": "Tyngd", "rel": "proportional_to", "tillåter": ["beräkna", "jämför", "hur beror på"], "not": "F_tyngd = m·g; licensierar jämförelse massa↔tyngd"},
+      {"mål": "Tröghet", "rel": "quantifies", "tillåter": ["resonera", "förklara"], "not": "större massa ⇒ större tröghet"},
+      {"mål": "Newtons andra lag", "rel": "input_to", "tillåter": ["beräkna", "resonera"], "not": "a = F/m"},
+      {"mål": "Densitet", "rel": "component_of", "tillåter": ["beräkna"], "not": "ρ = m/V"}
+    ],
+    "prerequisite_terms": [],
+    "source_anchor": {"ugglansno_topics": ["krafter", "tyngdkraft"], "np_source_temas": ["Tröghet — definition och samband med massa"], "ugglansno_chunk_ids": [], "np_question_ids": [], "note": "chunk_ids/np_ids resolved at gate time"}
+  },
+  {
+    "term": "Tyngd",
+    "definition": "Den gravitationskraft som drar ett föremål mot jorden, mätt i newton (N). Beror på föremålets massa och tyngdaccelerationen g.",
+    "level_ceiling": "A",
+    "is_measurable": true,
+    "measured_with": ["dynamometer (newtonmeter)"],
+    "is_classroom_experimentable": true,
+    "equipment": ["dynamometer", "vikter"],
+    "has_formula": true,
+    "formula_latex": "F_t = m \\cdot g",
+    "formula_variables": {"F_t": {"namn": "tyngd", "enhet": "N"}, "m": {"namn": "massa", "enhet": "kg"}, "g": {"namn": "tyngdacceleration", "enhet": "N/kg"}},
+    "quantity_ranges": {"F_t": {"min": 0.1, "max": 20000, "enhet": "N"}, "m": {"min": 0.01, "max": 2000, "enhet": "kg"}, "g": {"min": 1.6, "max": 9.82, "enhet": "N/kg", "typiskt": "9,82 på jorden; 1,6 på månen"}},
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": ["väga en kasse i handen", "känna sig tung", "astronauter på månen"],
+    "diagram_types": ["kraftpilar (fri-kropp-diagram)"],
+    "misconceptions": [
+      {"id": "tyngd-konstant-overallt", "påstående": "Ett föremåls tyngd är densamma överallt i universum.", "varför_fel": "Tyngden beror på g, som är mindre på månen och i omloppsbana; massan är däremot konstant.", "rätt": "Tyngd = m·g; den minskar där g är mindre."},
+      {"id": "tyngd-i-kg", "påstående": "Tyngd mäts i kilogram.", "varför_fel": "Tyngd är en kraft och mäts i newton; kilogram är enhet för massa.", "rätt": "Tyngd i N, massa i kg."}
+    ],
+    "relation_edges": [
+      {"mål": "Massa", "rel": "proportional_to", "tillåter": ["beräkna", "jämför", "hur beror på"], "not": "F_t = m·g"},
+      {"mål": "Tyngdacceleration", "rel": "proportional_to", "tillåter": ["beräkna", "vad händer om"], "not": "F_t = m·g; jämför jorden/månen"},
+      {"mål": "Lägesenergi", "rel": "input_to", "tillåter": ["beräkna", "resonera"], "not": "E_p = m·g·h"},
+      {"mål": "Normalkraft", "rel": "balances", "tillåter": ["resonera", "rita"], "not": "på vågrätt underlag balanserar normalkraften tyngden"}
+    ],
+    "prerequisite_terms": ["Massa", "Kraft"],
+    "source_anchor": {"ugglansno_topics": ["krafter", "tyngdkraft"], "np_source_temas": ["Kontaktkrafter och fältkrafter — distinktion"], "ugglansno_chunk_ids": [], "np_question_ids": [], "note": "chunk_ids/np_ids resolved at gate time"}
+  },
+  {
+    "term": "Tyngdacceleration",
+    "definition": "Den acceleration som tyngdkraften ger ett fritt fallande föremål nära jordytan, ungefär 9,82 m/s² (eller 9,82 N/kg). Betecknas g.",
+    "level_ceiling": "C",
+    "is_measurable": true,
+    "measured_with": ["fallförsök med fotocell", "pendel"],
+    "is_classroom_experimentable": true,
+    "equipment": ["fotoceller", "fallrör", "kula"],
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": {"g": {"min": 1.6, "max": 24.8, "enhet": "m/s²", "typiskt": "9,82 jorden, 1,6 månen, 3,7 Mars"}},
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": ["en boll som faller", "hoppa från ett bord", "vatten som rinner nedför"],
+    "diagram_types": ["v-t-graf"],
+    "misconceptions": [
+      {"id": "tunga-faller-fortare", "påstående": "Tunga föremål faller snabbare än lätta.", "varför_fel": "I vakuum faller alla föremål med samma g; i luft är det luftmotståndet, inte tyngden, som gör att t.ex. en fjäder faller långsammare.", "rätt": "Utan luftmotstånd faller allt med samma acceleration g."}
+    ],
+    "relation_edges": [
+      {"mål": "Tyngd", "rel": "proportional_to", "tillåter": ["beräkna", "jämför"], "not": "F_t = m·g"},
+      {"mål": "Luftmotstånd", "rel": "modified_by", "tillåter": ["resonera", "jämför"], "not": "luftmotstånd förklarar varför verkliga fall avviker från fritt fall"}
+    ],
+    "prerequisite_terms": ["Acceleration", "Tyngd"],
+    "source_anchor": {"ugglansno_topics": ["krafter", "tyngdkraft", "rorelse"], "np_source_temas": ["Kontaktkrafter och fältkrafter — distinktion"], "ugglansno_chunk_ids": [], "np_question_ids": [], "note": "chunk_ids/np_ids resolved at gate time"}
+  },
+  {
+    "term": "Normalkraft",
+    "definition": "Den vinkelräta kraft som ett underlag trycker tillbaka med mot ett föremål som vilar på det. Riktas alltid bort från ytan.",
+    "level_ceiling": "A",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": ["bok som ligger på ett bord", "stå på golvet", "låda på ett lutande plan"],
+    "diagram_types": ["kraftpilar (fri-kropp-diagram)"],
+    "misconceptions": [
+      {"id": "normalkraft-alltid-lika-tyngd", "påstående": "Normalkraften är alltid lika stor som tyngden.", "varför_fel": "Bara på ett vågrätt underlag utan andra lodräta krafter; på ett lutande plan eller om man trycker nedåt blir den annorlunda.", "rätt": "Normalkraften balanserar den del av andra krafter som är vinkelrät mot ytan."},
+      {"id": "normalkraft-motkraft-tyngd", "påstående": "Normalkraften är tyngdkraftens motkraft enligt Newton III.", "varför_fel": "Newton III-paret till tyngden är föremålets dragning i jorden; normalkraften och tyngden verkar på samma föremål.", "rätt": "Normalkraft och tyngd är två krafter på samma kropp, inte ett kraft–motkraft-par."}
+    ],
+    "relation_edges": [
+      {"mål": "Tyngd", "rel": "balances", "tillåter": ["resonera", "rita", "jämför"], "not": "på vågrätt underlag: N = F_tyngd"},
+      {"mål": "Friktion", "rel": "determines", "tillåter": ["resonera", "hur beror på"], "not": "friktionskraften beror på normalkraftens storlek"},
+      {"mål": "Kraftjämvikt", "rel": "component_of", "tillåter": ["rita", "resonera"], "not": "normalkraften ingår i kraftjämvikten för ett vilande föremål"}
+    ],
+    "prerequisite_terms": ["Kraft", "Tyngd"],
+    "source_anchor": {"ugglansno_topics": ["krafter"], "np_source_temas": ["Kontaktkrafter och fältkrafter — distinktion", "Resulterande kraft och kraftjämvikt"], "ugglansno_chunk_ids": [], "np_question_ids": [], "note": "chunk_ids/np_ids resolved at gate time"}
+  },
+  {
+    "term": "Friktion",
+    "definition": "En bromsande kraft som uppstår mellan två ytor som rör sig eller försöker röra sig mot varandra. Riktas alltid mot rörelsen.",
+    "level_ceiling": "A",
+    "is_measurable": true,
+    "measured_with": ["dynamometer"],
+    "is_classroom_experimentable": true,
+    "equipment": ["dynamometer", "träkloss", "vikter", "olika underlag (sandpapper, glas, trä)"],
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": {"F_friktion": {"min": 0.1, "max": 500, "enhet": "N", "typiskt": "dras med dynamometer i klassrumsförsök"}},
+    "society_linked": true,
+    "society_contexts": ["bromssträcka och vinterdäck i trafiken", "halkbekämpning", "slitage och smörjning i maskiner"],
+    "everyday_contexts": ["gnida händerna varma", "halka på is", "bromsa en cykel"],
+    "diagram_types": ["kraftpilar (fri-kropp-diagram)"],
+    "misconceptions": [
+      {"id": "friktion-beror-yta", "påstående": "Friktionskraften beror på hur stor kontaktytan är.", "varför_fel": "Friktionen beror på normalkraften och ytornas material, inte på kontaktytans storlek.", "rätt": "Friktion beror på underlagets råhet och normalkraften, inte ytans area."},
+      {"id": "tyngre-storre-friktionstal", "påstående": "Tyngre föremål har alltid större friktionstal.", "varför_fel": "Friktionstalet beror på materialen; tyngre föremål får större friktions­kraft via större normalkraft, men talet är detsamma.", "rätt": "Större tyngd ⇒ större friktionskraft, men samma friktionstal."},
+      {"id": "friktion-alltid-dalig", "påstående": "Friktion är alltid något negativt som man vill bli av med.", "varför_fel": "Utan friktion kunde vi inte gå, bromsa eller hålla i saker; den behövs ofta.", "rätt": "Friktion är ibland önskad (grepp, bromsar), ibland oönskad (slitage)."}
+    ],
+    "relation_edges": [
+      {"mål": "Normalkraft", "rel": "depends_on", "tillåter": ["hur beror på", "beräkna förändring", "resonera"], "not": "större normalkraft ⇒ större friktion"},
+      {"mål": "Luftmotstånd", "rel": "contrasts_with", "tillåter": ["jämför", "förklara skillnad"], "not": "båda är bromsande, men luftmotstånd verkar i gas, friktion mellan fasta ytor"},
+      {"mål": "Rörelseenergi", "rel": "converts_to", "tillåter": ["resonera", "förklara"], "not": "friktion omvandlar rörelseenergi till värme"},
+      {"mål": "Resulterande kraft", "rel": "component_of", "tillåter": ["rita", "beräkna", "resonera"], "not": "friktion ingår i kraftsummeringen"}
+    ],
+    "prerequisite_terms": ["Kraft", "Normalkraft"],
+    "source_anchor": {"ugglansno_topics": ["krafter", "friktion"], "np_source_temas": ["Statisk och kinetisk friktion — definition och skillnad", "Friktionskoefficient ($\\mu$) — fysikalisk betydelse och beroenden"], "ugglansno_chunk_ids": [], "np_question_ids": [], "note": "friktionstal/μ kvantitativt = fördjupning; kvalitativt åk-9. chunk_ids/np_ids resolved at gate time"}
+  },
+  {
+    "term": "Luftmotstånd",
+    "definition": "Den bromsande kraft som luften utövar på ett föremål som rör sig genom den. Ökar med farten och med föremålets storlek och form.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": true,
+    "equipment": ["fläkt", "pappersark/kaffefilter", "tidtagarur"],
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": true,
+    "society_contexts": ["bränsleförbrukning och bilars aerodynamik", "fallskärmar"],
+    "everyday_contexts": ["cykla i motvind", "ett löv som dalar", "fallskärm"],
+    "diagram_types": ["kraftpilar (fri-kropp-diagram)"],
+    "misconceptions": [
+      {"id": "luftmotstand-konstant", "påstående": "Luftmotståndet är lika stort oavsett hur fort man åker.", "varför_fel": "Luftmotståndet växer kraftigt med farten, därför är det stort vid höga hastigheter.", "rätt": "Luftmotståndet ökar med farten."},
+      {"id": "tungt-ingen-luftmotstand", "påstående": "Tunga föremål påverkas inte av luftmotstånd.", "varför_fel": "Alla föremål påverkas; det märks bara mindre när tyngden är stor jämfört med luftmotståndet.", "rätt": "Luftmotstånd verkar på allt, men dominerar för lätta/stora föremål."}
+    ],
+    "relation_edges": [
+      {"mål": "Friktion", "rel": "contrasts_with", "tillåter": ["jämför", "förklara skillnad"], "not": "luftmotstånd är friktion mot gas"},
+      {"mål": "Tyngdacceleration", "rel": "modifies", "tillåter": ["resonera", "förklara"], "not": "luftmotstånd gör att fall avviker från fritt fall (terminalhastighet)"}
+    ],
+    "prerequisite_terms": ["Kraft", "Hastighet"],
+    "source_anchor": {"ugglansno_topics": ["krafter", "friktion"], "np_source_temas": ["Kontaktkrafter och fältkrafter — distinktion"], "ugglansno_chunk_ids": [], "np_question_ids": [], "note": "chunk_ids/np_ids resolved at gate time"}
+  },
+  {
+    "term": "Resulterande kraft",
+    "definition": "Summan av alla krafter som verkar på ett föremål, med hänsyn till riktning. Avgör om och hur föremålets rörelse ändras.",
+    "level_ceiling": "A",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": {"F_res": {"min": 0, "max": 1000, "enhet": "N"}},
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": ["dragkamp", "bil som accelererar", "en bok som ligger still"],
+    "diagram_types": ["kraftpilar (fri-kropp-diagram)"],
+    "misconceptions": [
+      {"id": "rorelse-kraver-resulterande", "påstående": "Om ett föremål rör sig måste det finnas en resulterande kraft framåt.", "varför_fel": "Vid konstant fart är resulterande kraften noll; den behövs bara för att ändra rörelsen.", "rätt": "Resulterande kraft ≠ 0 ger acceleration; konstant fart ⇒ resulterande = 0."},
+      {"id": "summa-utan-riktning", "påstående": "Man räknar ut resulterande kraften genom att bara addera krafternas storlekar.", "varför_fel": "Krafter är vektorer; motriktade krafter ska subtraheras.", "rätt": "Ta hänsyn till riktning: motriktade krafter minskar summan."}
+    ],
+    "relation_edges": [
+      {"mål": "Kraft", "rel": "aggregate_of", "tillåter": ["beräkna", "rita", "resonera"], "not": "resulterande = vektorsumma av enskilda krafter"},
+      {"mål": "Newtons andra lag", "rel": "input_to", "tillåter": ["beräkna", "resonera"], "not": "F_res = m·a"},
+      {"mål": "Kraftjämvikt", "rel": "special_case", "tillåter": ["jämför", "resonera"], "not": "kraftjämvikt = resulterande kraft noll"}
+    ],
+    "prerequisite_terms": ["Kraft"],
+    "source_anchor": {"ugglansno_topics": ["krafter"], "np_source_temas": ["Resulterande kraft och kraftjämvikt", "Kraft som vektorstorhet — magnitud och riktning"], "ugglansno_chunk_ids": [], "np_question_ids": [], "note": "chunk_ids/np_ids resolved at gate time"}
+  },
+  {
+    "term": "Kraftjämvikt",
+    "definition": "Tillstånd där alla krafter på ett föremål tar ut varandra så att den resulterande kraften är noll. Föremålet är då i vila eller rör sig med konstant fart.",
+    "level_ceiling": "A",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": true,
+    "equipment": ["dynamometrar", "vikter", "remskivor", "kraftbord"],
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": ["en lampa som hänger still", "stå still på golvet", "en båt som flyter"],
+    "diagram_types": ["kraftpilar (fri-kropp-diagram)"],
+    "misconceptions": [
+      {"id": "jamvikt-betyder-stilla", "påstående": "Kraftjämvikt betyder att föremålet måste stå stilla.", "varför_fel": "Även ett föremål som rör sig med konstant fart är i kraftjämvikt (resulterande noll).", "rätt": "Kraftjämvikt ⇒ vila ELLER konstant fart."},
+      {"id": "jamvikt-en-kraft", "påstående": "I jämvikt verkar det bara en kraft.", "varför_fel": "Jämvikt innebär oftast flera krafter som tillsammans summerar till noll.", "rätt": "Flera krafter balanserar varandra till resulterande noll."}
+    ],
+    "relation_edges": [
+      {"mål": "Resulterande kraft", "rel": "special_case", "tillåter": ["resonera", "jämför"], "not": "kraftjämvikt = resulterande kraft noll"},
+      {"mål": "Tröghet", "rel": "explained_by", "tillåter": ["resonera", "förklara"], "not": "Newton I beskriver jämviktens följd"},
+      {"mål": "Normalkraft", "rel": "component_of", "tillåter": ["rita", "resonera"], "not": "normalkraften ingår i jämvikten för ett vilande föremål"}
+    ],
+    "prerequisite_terms": ["Resulterande kraft"],
+    "source_anchor": {"ugglansno_topics": ["krafter"], "np_source_temas": ["Resulterande kraft och kraftjämvikt"], "ugglansno_chunk_ids": [], "np_question_ids": [], "note": "chunk_ids/np_ids resolved at gate time"}
+  },
+  {
+    "term": "Tröghet",
+    "definition": "Ett föremåls motstånd mot att ändra sin rörelse. Ju större massa, desto större tröghet. Beskrivs av Newtons första lag (tröghetslagen).",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": true,
+    "society_contexts": ["säkerhetsbälte och nackskydd i bilar", "krockkuddar"],
+    "everyday_contexts": ["kastas framåt när bussen tvärbromsar", "en duk dras undan under tallrikar", "svårt att stoppa en tung kundvagn"],
+    "diagram_types": null,
+    "misconceptions": [
+      {"id": "rorelse-avtar-sjalv", "påstående": "Ett föremål i rörelse stannar av sig självt utan att någon kraft verkar.", "varför_fel": "Föremål stannar på grund av friktion och luftmotstånd; utan dessa krafter skulle rörelsen fortsätta (Newton I).", "rätt": "Utan resulterande kraft fortsätter rörelsen oförändrat."},
+      {"id": "troghet-bara-tunga", "påstående": "Bara tunga föremål har tröghet.", "varför_fel": "Alla föremål med massa har tröghet; lätta föremål har bara mindre tröghet.", "rätt": "All massa ger tröghet; mer massa ⇒ mer tröghet."}
+    ],
+    "relation_edges": [
+      {"mål": "Massa", "rel": "depends_on", "tillåter": ["hur beror på", "resonera", "jämför"], "not": "större massa ⇒ större tröghet"},
+      {"mål": "Likformig rörelse", "rel": "explains", "tillåter": ["resonera", "förklara"], "not": "tröghetslagen förklarar likformig rörelse"}
+    ],
+    "prerequisite_terms": ["Massa"],
+    "source_anchor": {"ugglansno_topics": ["krafter", "newtons-lagar"], "np_source_temas": ["Tröghet — definition och samband med massa", "Newton I — tröghetslagen", "Inertialsystem — definition och varför Newton I kräver det"], "ugglansno_chunk_ids": [], "np_question_ids": [], "note": "inertialsystem = fördjupning. chunk_ids/np_ids resolved at gate time"}
+  },
+  {
+    "term": "Newtons andra lag",
+    "definition": "Den resulterande kraften på ett föremål är lika med massan gånger accelerationen: F = m·a. Större kraft ger större acceleration, större massa ger mindre acceleration.",
+    "level_ceiling": "A",
+    "is_measurable": true,
+    "measured_with": ["dynamometer", "fotoceller", "vagn med vikter"],
+    "is_classroom_experimentable": true,
+    "equipment": ["dynamometer", "vagn", "vikter", "fotoceller", "spårbana"],
+    "has_formula": true,
+    "formula_latex": "F = m \\cdot a",
+    "formula_variables": {"F": {"namn": "resulterande kraft", "enhet": "N"}, "m": {"namn": "massa", "enhet": "kg"}, "a": {"namn": "acceleration", "enhet": "m/s²"}},
+    "quantity_ranges": {"F": {"min": 0.1, "max": 1000, "enhet": "N"}, "m": {"min": 0.01, "max": 1000, "enhet": "kg"}, "a": {"min": 0.1, "max": 10, "enhet": "m/s²"}},
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": ["knuffa en tom vagn jämfört med en full", "gasa en lätt jämfört med en tung bil"],
+    "diagram_types": ["v-t-graf", "kraftpilar (fri-kropp-diagram)"],
+    "misconceptions": [
+      {"id": "n2-kraft-ger-fart", "påstående": "F = m·a betyder att kraften ger föremålet en fart.", "varför_fel": "Kraften ger en acceleration (ändrad fart), inte en bestämd fart; farten beror också på hur länge kraften verkar.", "rätt": "Kraft ⇒ acceleration; F = m·a ger ändring av farten."},
+      {"id": "n2-massa-ovasentlig", "påstående": "Samma kraft ger samma acceleration oavsett massa.", "varför_fel": "a = F/m, så större massa ger mindre acceleration vid samma kraft.", "rätt": "Vid given kraft: mer massa ⇒ mindre acceleration."}
+    ],
+    "relation_edges": [
+      {"mål": "Resulterande kraft", "rel": "relates", "tillåter": ["beräkna", "resonera", "hur beror på"], "not": "F i lagen är den resulterande kraften"},
+      {"mål": "Massa", "rel": "relates", "tillåter": ["beräkna", "hur beror på"], "not": "a = F/m"},
+      {"mål": "Acceleration", "rel": "relates", "tillåter": ["beräkna", "hur beror på"], "not": "a = F/m"}
+    ],
+    "prerequisite_terms": ["Kraft", "Massa", "Acceleration", "Resulterande kraft"],
+    "source_anchor": {"ugglansno_topics": ["newtons-lagar", "krafter"], "np_source_temas": ["Newton II — $F = ma$ och variablernas innebörd"], "ugglansno_chunk_ids": [], "np_question_ids": [], "note": "chunk_ids/np_ids resolved at gate time"}
+  },
+  {
+    "term": "Newtons tredje lag",
+    "definition": "När ett föremål påverkar ett annat med en kraft, påverkar det andra tillbaka med en lika stor men motriktad kraft: kraft och motkraft. De två krafterna verkar på olika föremål.",
+    "level_ceiling": "A",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": true,
+    "equipment": ["två dynamometrar", "rullskridskor/skateboard", "fjädervåg"],
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": true,
+    "society_contexts": ["raketmotorer och rymdfärder", "framdrivning av båtar och simning"],
+    "everyday_contexts": ["hoppa från en båt mot bryggan", "en raket som skjuts upp", "trycka ifrån mot en vägg på skridskor"],
+    "diagram_types": ["kraftpilar (fri-kropp-diagram)"],
+    "misconceptions": [
+      {"id": "n3-storre-trycker-mer", "påstående": "Det tyngre föremålet trycker hårdare än det lättare i ett kraftpar.", "varför_fel": "Kraft och motkraft är alltid exakt lika stora oavsett föremålens massa; det är accelerationerna som skiljer sig.", "rätt": "Kraft = motkraft i storlek; den lättare kroppen accelererar mer."},
+      {"id": "n3-tar-ut-varandra", "påstående": "Kraft och motkraft tar ut varandra så att inget kan röra sig.", "varför_fel": "De verkar på olika föremål och kan därför inte ta ut varandra på samma kropp.", "rätt": "Kraftparet verkar på två olika kroppar, så de balanserar inte varandra."}
+    ],
+    "relation_edges": [
+      {"mål": "Kraft", "rel": "pairs", "tillåter": ["resonera", "rita", "ge exempel"], "not": "varje kraft har en lika stor motkraft på den andra kroppen"},
+      {"mål": "Rörelsemängd", "rel": "underlies", "tillåter": ["resonera", "förklara"], "not": "tredje lagen ger bevarad rörelsemängd vid stötar"}
+    ],
+    "prerequisite_terms": ["Kraft"],
+    "source_anchor": {"ugglansno_topics": ["newtons-lagar", "krafter"], "np_source_temas": ["Newton III — kraft och motkraft"], "ugglansno_chunk_ids": [], "np_question_ids": [], "note": "chunk_ids/np_ids resolved at gate time"}
+  },
+  {
+    "term": "Rörelsemängd",
+    "definition": "Produkten av ett föremåls massa och hastighet, p = m·v. Beskriver hur svårt det är att stoppa rörelsen. Vid stötar bevaras den totala rörelsemängden.",
+    "level_ceiling": "A",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": true,
+    "equipment": ["vagnar med stötdämpare", "luftkuddebana", "fotoceller"],
+    "has_formula": true,
+    "formula_latex": "p = m \\cdot v",
+    "formula_variables": {"p": {"namn": "rörelsemängd", "enhet": "kg·m/s"}, "m": {"namn": "massa", "enhet": "kg"}, "v": {"namn": "hastighet", "enhet": "m/s"}},
+    "quantity_ranges": {"p": {"min": 0.1, "max": 30000, "enhet": "kg·m/s"}, "m": {"min": 0.05, "max": 2000, "enhet": "kg"}, "v": {"min": 0.1, "max": 30, "enhet": "m/s"}},
+    "society_linked": true,
+    "society_contexts": ["krockar i trafiken", "krockkrafter och säkerhet"],
+    "everyday_contexts": ["biljardbollar som stöter ihop", "en tung lastbil är svår att stoppa", "studsande bollar"],
+    "diagram_types": null,
+    "misconceptions": [
+      {"id": "rorelsemangd-ar-energi", "påstående": "Rörelsemängd och rörelseenergi är samma sak.", "varför_fel": "Rörelsemängd är m·v (vektor, kg·m/s); rörelseenergi är ½mv² (skalär, J). De beror olika på farten.", "rätt": "p = m·v skiljer sig från E_k = ½mv²."},
+      {"id": "rorelsemangd-forsvinner", "påstående": "Vid en krock försvinner rörelsemängden.", "varför_fel": "Den totala rörelsemängden bevaras; den fördelas bara om mellan föremålen.", "rätt": "Total rörelsemängd före = efter (bevarande)."}
+    ],
+    "relation_edges": [
+      {"mål": "Massa", "rel": "proportional_to", "tillåter": ["beräkna", "hur beror på"], "not": "p = m·v"},
+      {"mål": "Hastighet", "rel": "proportional_to", "tillåter": ["beräkna", "hur beror på"], "not": "p = m·v"},
+      {"mål": "Newtons tredje lag", "rel": "explained_by", "tillåter": ["resonera"], "not": "bevarandet följer av kraft–motkraft"},
+      {"mål": "Rörelseenergi", "rel": "contrasts_with", "tillåter": ["jämför", "förklara skillnad"], "not": "p är linjär i v, E_k kvadratisk; licensierar jämförelse, ej likställande"}
+    ],
+    "prerequisite_terms": ["Massa", "Hastighet"],
+    "source_anchor": {"ugglansno_topics": ["newtons-lagar", "rorelse"], "np_source_temas": ["Rörelsemängd (impuls) — definition och bevarande"], "ugglansno_chunk_ids": [], "np_question_ids": [], "note": "kvantitativ impuls/stöt = fördjupning; kvalitativt bevarande åk-9. chunk_ids/np_ids resolved at gate time"}
+  },
+  {
+    "term": "Hävarm",
+    "definition": "Det vinkelräta avståndet från vridningspunkten till kraftens verkningslinje. Ju längre hävarm, desto mindre kraft behövs för samma vridmoment.",
+    "level_ceiling": "A",
+    "is_measurable": true,
+    "measured_with": ["måttband", "linjal"],
+    "is_classroom_experimentable": true,
+    "equipment": ["hävstång", "vikter", "dynamometer", "linjal", "vridpunkt/stativ"],
+    "has_formula": true,
+    "formula_latex": "M = F \\cdot l",
+    "formula_variables": {"M": {"namn": "vridmoment", "enhet": "Nm"}, "F": {"namn": "kraft", "enhet": "N"}, "l": {"namn": "hävarm (vinkelrätt avstånd)", "enhet": "m"}},
+    "quantity_ranges": {"M": {"min": 0.1, "max": 500, "enhet": "Nm"}, "F": {"min": 0.5, "max": 500, "enhet": "N"}, "l": {"min": 0.01, "max": 3, "enhet": "m", "typiskt": "0,1–1,5 m i klassrumsförsök"}},
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": ["öppna en burk med ett långt skaft", "dörrhandtag långt från gångjärnet", "gungbräda"],
+    "diagram_types": ["kraftpilar (fri-kropp-diagram)"],
+    "misconceptions": [
+      {"id": "havarm-inverterad", "påstående": "Ju längre hävarm, desto större kraft behövs.", "varför_fel": "Det är tvärtom: en längre hävarm ger större vridmoment för samma kraft, så mindre kraft räcker. (Detta är S1-felet om inverterad hävstång.)", "rätt": "Längre hävarm ⇒ mindre kraft behövs för samma vridmoment."},
+      {"id": "havarm-langs-kraften", "påstående": "Hävarmen mäts längs kraftens riktning.", "varför_fel": "Hävarmen är det VINKELRÄTA avståndet från vridpunkten till kraftens verkningslinje.", "rätt": "Mät hävarmen vinkelrätt mot kraften."}
+    ],
+    "relation_edges": [
+      {"mål": "Vridmoment", "rel": "determines", "tillåter": ["beräkna", "hur beror på", "resonera"], "not": "M = F·l"},
+      {"mål": "Hävstång", "rel": "component_of", "tillåter": ["resonera", "rita", "beräkna"], "not": "hävstången har en kraftarm och en lastarm"},
+      {"mål": "Mekanikens gyllene regel", "rel": "illustrates", "tillåter": ["resonera", "jämför"], "not": "längre hävarm = mindre kraft men längre väg"}
+    ],
+    "prerequisite_terms": ["Kraft"],
+    "source_anchor": {"ugglansno_topics": ["enkla-maskiner", "havstang", "kraftmoment"], "np_source_temas": ["Hävstångsarm — definition kraft- och lastarm", "Hävstångsklasser — 1:a, 2:a, 3:e klassen"], "ugglansno_chunk_ids": [], "np_question_ids": [], "note": "SPEC §2 worked row. Inverterad hävarm = verifierat S1-fel; negativ-facit-lint. chunk_ids/np_ids resolved at gate time"}
+  },
+  {
+    "term": "Vridmoment",
+    "definition": "Måttet på en krafts vridande verkan kring en punkt, M = kraft · hävarm. Mäts i newtonmeter (Nm). Stort vridmoment vrider lättare.",
+    "level_ceiling": "A",
+    "is_measurable": true,
+    "measured_with": ["dynamometer + måttband", "momentnyckel"],
+    "is_classroom_experimentable": true,
+    "equipment": ["hävstång", "vikter", "dynamometer", "linjal", "stativ"],
+    "has_formula": true,
+    "formula_latex": "M = F \\cdot l",
+    "formula_variables": {"M": {"namn": "vridmoment", "enhet": "Nm"}, "F": {"namn": "kraft", "enhet": "N"}, "l": {"namn": "hävarm", "enhet": "m"}},
+    "quantity_ranges": {"M": {"min": 0.1, "max": 500, "enhet": "Nm"}, "F": {"min": 0.5, "max": 500, "enhet": "N"}, "l": {"min": 0.01, "max": 3, "enhet": "m"}},
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": ["dra åt en skruv med skiftnyckel", "trampa på en cykelpedal", "vrida en ratt"],
+    "diagram_types": ["kraftpilar (fri-kropp-diagram)"],
+    "misconceptions": [
+      {"id": "moment-bara-kraft", "påstående": "Vridmomentet beror bara på hur stor kraften är.", "varför_fel": "Momentet beror på både kraften och hävarmen; samma kraft längre ut ger större moment.", "rätt": "M = F·l — både kraft och hävarm spelar roll."},
+      {"id": "moment-enhet-newton", "påstående": "Vridmoment mäts i newton.", "varför_fel": "Newton är enheten för kraft; vridmoment mäts i newtonmeter (Nm).", "rätt": "Vridmoment i Nm, kraft i N."}
+    ],
+    "relation_edges": [
+      {"mål": "Hävarm", "rel": "determined_by", "tillåter": ["beräkna", "hur beror på", "resonera"], "not": "M = F·l"},
+      {"mål": "Hävstång", "rel": "governs", "tillåter": ["resonera", "beräkna"], "not": "hävstången är i balans när momenten är lika stora"},
+      {"mål": "Kraftjämvikt", "rel": "extends", "tillåter": ["resonera"], "not": "momentjämvikt: summan av vridmoment = 0"}
+    ],
+    "prerequisite_terms": ["Kraft", "Hävarm"],
+    "source_anchor": {"ugglansno_topics": ["enkla-maskiner", "kraftmoment", "havstang"], "np_source_temas": ["Vridmoment ($\\tau$) — definition, enhet, beroende av vinkel"], "ugglansno_chunk_ids": [], "np_question_ids": [], "note": "vinkelberoende (sin θ) kvantitativt = fördjupning. chunk_ids/np_ids resolved at gate time"}
+  },
+  {
+    "term": "Hävstång",
+    "definition": "En enkel maskin — en stång som kan vridas kring en stödjepunkt. Används för att förstärka kraft eller väg. Är i balans när vridmomenten på var sida är lika stora.",
+    "level_ceiling": "C",
+    "is_measurable": true,
+    "measured_with": ["dynamometer", "linjal"],
+    "is_classroom_experimentable": true,
+    "equipment": ["hävstång/linjal", "stödjepunkt", "vikter", "dynamometer"],
+    "has_formula": true,
+    "formula_latex": "F_1 \\cdot l_1 = F_2 \\cdot l_2",
+    "formula_variables": {"F_1": {"namn": "kraft 1", "enhet": "N"}, "l_1": {"namn": "kraftarm 1", "enhet": "m"}, "F_2": {"namn": "kraft 2 (last)", "enhet": "N"}, "l_2": {"namn": "lastarm", "enhet": "m"}},
+    "quantity_ranges": {"F_1": {"min": 0.5, "max": 500, "enhet": "N"}, "l_1": {"min": 0.05, "max": 2, "enhet": "m"}, "F_2": {"min": 0.5, "max": 1000, "enhet": "N"}, "l_2": {"min": 0.05, "max": 2, "enhet": "m"}},
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": ["gungbräda", "kofot/bräckjärn", "sax", "skottkärra", "pincett"],
+    "diagram_types": ["kraftpilar (fri-kropp-diagram)"],
+    "misconceptions": [
+      {"id": "havstang-gratis-energi", "påstående": "En hävstång ger mer energi ut än in — man får kraft gratis.", "varför_fel": "Man vinner kraft men förlorar väg i samma mån (mekanikens gyllene regel); arbetet är detsamma.", "rätt": "Hävstången byter kraft mot väg, energin är oförändrad."},
+      {"id": "havstang-stodpunkt-mitten", "påstående": "Stödjepunkten måste sitta i mitten av hävstången.", "varför_fel": "Stödjepunktens läge avgör utväxlingen; den sitter sällan i mitten i verkliga verktyg.", "rätt": "Stödjepunktens läge bestämmer kraftförstärkningen."}
+    ],
+    "relation_edges": [
+      {"mål": "Vridmoment", "rel": "governed_by", "tillåter": ["beräkna", "resonera"], "not": "balans när F_1·l_1 = F_2·l_2"},
+      {"mål": "Hävarm", "rel": "uses", "tillåter": ["beräkna", "resonera", "rita"], "not": "hävstången har kraftarm och lastarm"},
+      {"mål": "Mekanikens gyllene regel", "rel": "instance_of", "tillåter": ["resonera", "jämför"], "not": "hävstången är ett exempel på gyllene regeln"}
+    ],
+    "prerequisite_terms": ["Hävarm", "Vridmoment"],
+    "source_anchor": {"ugglansno_topics": ["enkla-maskiner", "havstang"], "np_source_temas": ["Hävstångsklasser — 1:a, 2:a, 3:e klassen", "Hävstångsarm — definition kraft- och lastarm"], "ugglansno_chunk_ids": [], "np_question_ids": [], "note": "chunk_ids/np_ids resolved at gate time"}
+  },
+  {
+    "term": "Mekanikens gyllene regel",
+    "definition": "Det man vinner i kraft förlorar man i väg, och tvärtom. En enkel maskin kan minska kraften men aldrig minska det totala arbetet.",
+    "level_ceiling": "A",
+    "is_measurable": true,
+    "measured_with": ["dynamometer", "måttband"],
+    "is_classroom_experimentable": true,
+    "equipment": ["talja/block", "lutande plan", "dynamometer", "vikter", "måttband"],
+    "has_formula": true,
+    "formula_latex": "F_1 \\cdot s_1 = F_2 \\cdot s_2",
+    "formula_variables": {"F_1": {"namn": "kraft in", "enhet": "N"}, "s_1": {"namn": "väg in", "enhet": "m"}, "F_2": {"namn": "kraft ut (last)", "enhet": "N"}, "s_2": {"namn": "väg ut", "enhet": "m"}},
+    "quantity_ranges": {"F_1": {"min": 0.5, "max": 500, "enhet": "N"}, "s_1": {"min": 0.05, "max": 5, "enhet": "m"}, "F_2": {"min": 0.5, "max": 2000, "enhet": "N"}, "s_2": {"min": 0.01, "max": 5, "enhet": "m"}},
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": ["dra upp en hink med talja", "rulla en tunna uppför ramp", "växla på en cykel"],
+    "diagram_types": null,
+    "misconceptions": [
+      {"id": "gyllene-gratis-kraft", "påstående": "Med rätt maskin kan man få ut mer arbete än man stoppar in.", "varför_fel": "Det strider mot energiprincipen; en maskin kan som mest ge lika mycket arbete ut som in (oftast mindre p.g.a. friktion).", "rätt": "Arbete ut ≤ arbete in; ingen maskin ger gratis energi."},
+      {"id": "gyllene-bara-kraft", "påstående": "En enkel maskin minskar både kraften och vägen samtidigt.", "varför_fel": "Vinner man i kraft förlorar man i väg; båda kan inte minska samtidigt.", "rätt": "Mindre kraft kräver längre väg, och tvärtom."}
+    ],
+    "relation_edges": [
+      {"mål": "Arbete", "rel": "conserves", "tillåter": ["resonera", "beräkna", "förklara"], "not": "F_1·s_1 = F_2·s_2 är arbete in = arbete ut"},
+      {"mål": "Hävstång", "rel": "generalizes", "tillåter": ["resonera", "ge exempel"], "not": "gäller hävstänger, taljor, lutande plan"},
+      {"mål": "Energiprincipen", "rel": "follows_from", "tillåter": ["resonera", "förklara"], "not": "regeln är energiprincipen tillämpad på maskiner"},
+      {"mål": "Lutande plan", "rel": "generalizes", "tillåter": ["ge exempel", "beräkna"], "not": "lutande plan är en tillämpning"}
+    ],
+    "prerequisite_terms": ["Arbete", "Kraft"],
+    "source_anchor": {"ugglansno_topics": ["enkla-maskiner", "arbete-och-energi"], "np_source_temas": ["Mekanikens gyllene regel — formulering och tolkning"], "ugglansno_chunk_ids": [], "np_question_ids": [], "note": "chunk_ids/np_ids resolved at gate time"}
+  },
+  {
+    "term": "Lutande plan",
+    "definition": "En enkel maskin i form av en sluttande yta (ramp). Minskar den kraft som behövs för att lyfta en last, men lasten måste flyttas en längre väg.",
+    "level_ceiling": "C",
+    "is_measurable": true,
+    "measured_with": ["dynamometer", "måttband", "gradskiva"],
+    "is_classroom_experimentable": true,
+    "equipment": ["bräda/ramp", "vagn eller kloss", "dynamometer", "vikter", "måttband"],
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": ["rullstolsramp", "rulla en tunna upp på flak", "serpentinväg uppför ett berg"],
+    "diagram_types": ["kraftpilar (fri-kropp-diagram)"],
+    "misconceptions": [
+      {"id": "ramp-mindre-arbete", "påstående": "En ramp minskar det arbete som behövs för att lyfta lasten.", "varför_fel": "Rampen minskar kraften men ökar vägen; arbetet är ungefär detsamma (mer med friktion).", "rätt": "Ramp = mindre kraft, längre väg, samma arbete."},
+      {"id": "ramp-brantare-lattare", "påstående": "Ju brantare ramp, desto mindre kraft behövs.", "varför_fel": "En brantare ramp kräver större kraft; en flackare ramp kräver mindre kraft men längre väg.", "rätt": "Flackare ramp ⇒ mindre kraft behövs."}
+    ],
+    "relation_edges": [
+      {"mål": "Mekanikens gyllene regel", "rel": "instance_of", "tillåter": ["resonera", "beräkna", "jämför"], "not": "lutande plan byter kraft mot väg"},
+      {"mål": "Friktion", "rel": "affected_by", "tillåter": ["resonera"], "not": "friktion på rampen ökar kraften som behövs"},
+      {"mål": "Lägesenergi", "rel": "relates", "tillåter": ["beräkna", "resonera"], "not": "lyfthöjden bestämmer lägesenergin oavsett rampens längd"}
+    ],
+    "prerequisite_terms": ["Kraft", "Mekanikens gyllene regel"],
+    "source_anchor": {"ugglansno_topics": ["enkla-maskiner", "arbete-och-energi"], "np_source_temas": ["Mekanikens gyllene regel — formulering och tolkning"], "ugglansno_chunk_ids": [], "np_question_ids": [], "note": "chunk_ids/np_ids resolved at gate time"}
+  },
+  {
+    "term": "Arbete",
+    "definition": "Mekaniskt arbete utförs när en kraft flyttar ett föremål en sträcka i kraftens riktning: W = F·s. Mäts i joule (J). Arbete överför energi.",
+    "level_ceiling": "A",
+    "is_measurable": true,
+    "measured_with": ["dynamometer + måttband"],
+    "is_classroom_experimentable": true,
+    "equipment": ["dynamometer", "vikter", "måttband"],
+    "has_formula": true,
+    "formula_latex": "W = F \\cdot s",
+    "formula_variables": {"W": {"namn": "arbete", "enhet": "J"}, "F": {"namn": "kraft", "enhet": "N"}, "s": {"namn": "sträcka i kraftens riktning", "enhet": "m"}},
+    "quantity_ranges": {"W": {"min": 0.1, "max": 100000, "enhet": "J"}, "F": {"min": 0.5, "max": 2000, "enhet": "N"}, "s": {"min": 0.01, "max": 100, "enhet": "m"}},
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": ["lyfta en låda upp på en hylla", "dra en kälke", "bära en kasse uppför trappan"],
+    "diagram_types": ["F-s-graf (arbete = arean under grafen)"],
+    "misconceptions": [
+      {"id": "arbete-utan-rorelse", "påstående": "Man utför arbete så länge man anstränger sig, även när inget rör sig.", "varför_fel": "Fysikaliskt arbete kräver att kraften flyttar föremålet en sträcka; att hålla en tung kasse still ger noll arbete.", "rätt": "Inget arbete utan förflyttning i kraftens riktning."},
+      {"id": "arbete-vinkelratt", "påstående": "En kraft vinkelrätt mot rörelsen utför arbete.", "varför_fel": "Bara kraftkomposanten i rörelseriktningen utför arbete; en vinkelrät kraft utför noll arbete.", "rätt": "Endast kraft längs rörelsen räknas i W = F·s."}
+    ],
+    "relation_edges": [
+      {"mål": "Kraft", "rel": "proportional_to", "tillåter": ["beräkna", "hur beror på"], "not": "W = F·s"},
+      {"mål": "Energi", "rel": "transfers", "tillåter": ["resonera", "förklara"], "not": "arbete är överförd energi"},
+      {"mål": "Effekt", "rel": "input_to", "tillåter": ["beräkna"], "not": "P = W/t"},
+      {"mål": "Lägesenergi", "rel": "produces", "tillåter": ["beräkna", "resonera"], "not": "lyftarbetet blir lägesenergi"}
+    ],
+    "prerequisite_terms": ["Kraft", "Sträcka"],
+    "source_anchor": {"ugglansno_topics": ["arbete-och-energi", "energi"], "np_source_temas": ["Effekt vs energi — skillnad och enheter"], "ugglansno_chunk_ids": [], "np_question_ids": [], "note": "F-s-graf-area = A-nivå. chunk_ids/np_ids resolved at gate time"}
+  },
+  {
+    "term": "Energi",
+    "definition": "Förmågan att utföra arbete. Mäts i joule (J). Energi kan inte skapas eller försvinna, bara omvandlas mellan olika former.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": {"E": {"min": 0.1, "max": 1000000, "enhet": "J", "typiskt": "1 kJ–1 MJ i åk-9-exempel"}},
+    "society_linked": true,
+    "society_contexts": ["energikällor och elproduktion", "hållbar energianvändning"],
+    "everyday_contexts": ["mat ger kroppen energi", "ladda en telefon", "bränsle i en bil"],
+    "diagram_types": ["energiflödesdiagram (Sankey)"],
+    "misconceptions": [
+      {"id": "energi-forbrukas", "påstående": "Energi förbrukas och försvinner när den används.", "varför_fel": "Energi omvandlas till andra former (ofta värme som sprids ut), men den totala mängden bevaras.", "rätt": "Energi omvandlas, den försvinner inte."},
+      {"id": "energi-bara-en-form", "påstående": "Energi finns bara i en form (t.ex. el).", "varför_fel": "Energi finns i många former: rörelse-, läges-, värme-, kemisk, ljus-, kärnenergi m.fl.", "rätt": "Energi har många former som kan omvandlas till varandra."}
+    ],
+    "relation_edges": [
+      {"mål": "Arbete", "rel": "measured_by", "tillåter": ["resonera", "förklara"], "not": "arbete överför energi, samma enhet (J)"},
+      {"mål": "Energiomvandling", "rel": "undergoes", "tillåter": ["resonera", "ge exempel"], "not": "energi byter form"},
+      {"mål": "Energiprincipen", "rel": "governed_by", "tillåter": ["resonera", "förklara"], "not": "energin bevaras"}
+    ],
+    "prerequisite_terms": [],
+    "source_anchor": {"ugglansno_topics": ["energi", "arbete-och-energi"], "np_source_temas": ["Effekt vs energi — skillnad och enheter", "Energiprincipen — formulering och 'skenbara undantag'"], "ugglansno_chunk_ids": [], "np_question_ids": [], "note": "chunk_ids/np_ids resolved at gate time"}
+  },
+  {
+    "term": "Lägesenergi",
+    "definition": "Den energi ett föremål har på grund av sitt läge (höjd) i ett tyngdfält: E = m·g·h. Kallas även potentiell energi. Mäts i joule (J).",
+    "level_ceiling": "A",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": true,
+    "equipment": ["vikter", "linjal/måttband", "stativ", "pendel"],
+    "has_formula": true,
+    "formula_latex": "E_p = m \\cdot g \\cdot h",
+    "formula_variables": {"E_p": {"namn": "lägesenergi", "enhet": "J"}, "m": {"namn": "massa", "enhet": "kg"}, "g": {"namn": "tyngdacceleration", "enhet": "N/kg"}, "h": {"namn": "höjd", "enhet": "m"}},
+    "quantity_ranges": {"E_p": {"min": 0.1, "max": 100000, "enhet": "J"}, "m": {"min": 0.05, "max": 1000, "enhet": "kg"}, "g": {"min": 9.82, "max": 9.82, "enhet": "N/kg"}, "h": {"min": 0.1, "max": 100, "enhet": "m"}},
+    "society_linked": true,
+    "society_contexts": ["vattenkraftverk och magasinerad energi", "pumpkraftverk"],
+    "everyday_contexts": ["en bok högt på en hylla", "vatten i en damm", "åka pulka från en backe"],
+    "diagram_types": ["energiflödesdiagram (Sankey)"],
+    "misconceptions": [
+      {"id": "lagesenergi-beror-vag", "påstående": "Lägesenergin beror på vilken väg man tog upp till höjden.", "varför_fel": "Lägesenergin beror bara på höjden h (och m, g), inte på vägen; samma höjd ger samma lägesenergi.", "rätt": "E_p beror bara på höjden, inte på vägen dit."},
+      {"id": "lagesenergi-ingen-rorelse-ingen-energi", "påstående": "Ett föremål som ligger still har ingen energi.", "varför_fel": "Ett stillastående föremål högt upp har lägesenergi även utan rörelse.", "rätt": "Lägesenergi finns utan rörelse, beroende på höjd."}
+    ],
+    "relation_edges": [
+      {"mål": "Tyngd", "rel": "depends_on", "tillåter": ["beräkna", "hur beror på"], "not": "E_p = m·g·h"},
+      {"mål": "Rörelseenergi", "rel": "converts_to", "tillåter": ["resonera", "beräkna", "förklara"], "not": "vid fall omvandlas lägesenergi till rörelseenergi"},
+      {"mål": "Energiprincipen", "rel": "governed_by", "tillåter": ["resonera", "beräkna"], "not": "summan av läges- och rörelseenergi bevaras (utan friktion)"}
+    ],
+    "prerequisite_terms": ["Energi", "Tyngd"],
+    "source_anchor": {"ugglansno_topics": ["energi", "arbete-och-energi"], "np_source_temas": ["Rörelseenergi och lägesenergi — definition"], "ugglansno_chunk_ids": [], "np_question_ids": [], "note": "chunk_ids/np_ids resolved at gate time"}
+  },
+  {
+    "term": "Rörelseenergi",
+    "definition": "Den energi ett föremål har på grund av sin rörelse: E = ½·m·v². Mäts i joule (J). Beror kvadratiskt på farten — dubbla farten ger fyrdubbla energin.",
+    "level_ceiling": "A",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": true,
+    "equipment": ["vagn", "fotoceller", "vikter", "spårbana"],
+    "has_formula": true,
+    "formula_latex": "E_k = \\tfrac{1}{2} m v^2",
+    "formula_variables": {"E_k": {"namn": "rörelseenergi", "enhet": "J"}, "m": {"namn": "massa", "enhet": "kg"}, "v": {"namn": "hastighet", "enhet": "m/s"}},
+    "quantity_ranges": {"E_k": {"min": 0.1, "max": 1000000, "enhet": "J"}, "m": {"min": 0.05, "max": 2000, "enhet": "kg"}, "v": {"min": 0.1, "max": 30, "enhet": "m/s"}},
+    "society_linked": true,
+    "society_contexts": ["krockenergi och trafiksäkerhet", "bromssträcka beror på fartens kvadrat"],
+    "everyday_contexts": ["en rullande boll", "en bil i rörelse", "vinden som driver ett vindkraftverk"],
+    "diagram_types": ["energiflödesdiagram (Sankey)"],
+    "misconceptions": [
+      {"id": "rorelseenergi-linjar", "påstående": "Om farten fördubblas så fördubblas rörelseenergin.", "varför_fel": "Rörelseenergin beror på v², så dubbla farten ger fyra gånger så stor energi.", "rätt": "E_k ∝ v²; dubbla farten ⇒ fyrdubbel rörelseenergi."},
+      {"id": "rorelseenergi-bara-fart", "påstående": "Rörelseenergin beror bara på farten, inte på massan.", "varför_fel": "E_k = ½mv² beror även på massan; en tyngre kropp har mer rörelseenergi vid samma fart.", "rätt": "Både massa och fart påverkar rörelseenergin."}
+    ],
+    "relation_edges": [
+      {"mål": "Hastighet", "rel": "depends_on", "tillåter": ["beräkna", "hur beror på", "resonera"], "not": "E_k = ½mv²; kvadratiskt beroende"},
+      {"mål": "Massa", "rel": "proportional_to", "tillåter": ["beräkna", "hur beror på"], "not": "E_k = ½mv²"},
+      {"mål": "Lägesenergi", "rel": "converts_to", "tillåter": ["resonera", "beräkna"], "not": "energiomvandling vid fall/uppförsbacke"},
+      {"mål": "Friktion", "rel": "dissipated_by", "tillåter": ["resonera", "förklara"], "not": "friktion omvandlar rörelseenergi till värme"}
+    ],
+    "prerequisite_terms": ["Energi", "Hastighet", "Massa"],
+    "source_anchor": {"ugglansno_topics": ["energi", "arbete-och-energi"], "np_source_temas": ["Rörelseenergi och lägesenergi — definition"], "ugglansno_chunk_ids": [], "np_question_ids": [], "note": "kvadratiska beroendet (v²) = klassiskt C/A-resonemang. chunk_ids/np_ids resolved at gate time"}
+  },
+  {
+    "term": "Energiprincipen",
+    "definition": "Energi kan varken skapas eller förstöras, bara omvandlas mellan former. Den totala energin i ett slutet system är konstant.",
+    "level_ceiling": "A",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": true,
+    "society_contexts": ["energiomställning och hållbar utveckling", "varför perpetuum mobile är omöjligt"],
+    "everyday_contexts": ["en pendel som svänger", "berg-och-dalbana", "studsboll som studsar lägre"],
+    "diagram_types": ["energiflödesdiagram (Sankey)"],
+    "misconceptions": [
+      {"id": "energi-skapas-forsvinner", "påstående": "Energi kan skapas i en motor och försvinner när bromsen tar.", "varför_fel": "Energin omvandlas (kemisk ⇒ rörelse ⇒ värme), den nyskapas eller försvinner aldrig.", "rätt": "Energi omvandlas alltid; totalmängden är konstant."},
+      {"id": "perpetuum-mobile", "påstående": "Det går att bygga en maskin som driver sig själv för evigt.", "varför_fel": "Det skulle kräva att energi skapades ur intet; friktion omvandlar dessutom alltid en del till värme.", "rätt": "Evighetsmaskiner är omöjliga enligt energiprincipen."}
+    ],
+    "relation_edges": [
+      {"mål": "Energiomvandling", "rel": "governs", "tillåter": ["resonera", "förklara", "ge exempel"], "not": "all omvandling lyder energiprincipen"},
+      {"mål": "Verkningsgrad", "rel": "underlies", "tillåter": ["resonera", "förklara"], "not": "förlustenergin (ofta värme) förklarar varför η < 100 %"},
+      {"mål": "Mekanikens gyllene regel", "rel": "specializes", "tillåter": ["resonera"], "not": "gyllene regeln är energiprincipen för maskiner"}
+    ],
+    "prerequisite_terms": ["Energi", "Energiomvandling"],
+    "source_anchor": {"ugglansno_topics": ["energi"], "np_source_temas": ["Energiprincipen — formulering och 'skenbara undantag'"], "ugglansno_chunk_ids": [], "np_question_ids": [], "note": "chunk_ids/np_ids resolved at gate time"}
+  },
+  {
+    "term": "Energiomvandling",
+    "definition": "När energi byter form, till exempel från lägesenergi till rörelseenergi eller från kemisk energi till värme och ljus. Vid varje omvandling sprids en del energi som värme.",
+    "level_ceiling": "C",
+    "is_measurable": false,
+    "measured_with": null,
+    "is_classroom_experimentable": false,
+    "equipment": null,
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": null,
+    "society_linked": true,
+    "society_contexts": ["kraftverk (vatten-, vind-, kärnkraft)", "energikällor och miljöpåverkan"],
+    "everyday_contexts": ["ficklampa: kemisk → ljus", "vattenkraftverk: läges → el", "bromsande cykel: rörelse → värme"],
+    "diagram_types": ["energiflödesdiagram (Sankey)"],
+    "misconceptions": [
+      {"id": "omvandling-fullstandig", "påstående": "Vid en energiomvandling blir all energi till den önskade formen.", "varför_fel": "En del omvandlas alltid till värme som sprids ut, därför är verkningsgraden under 100 %.", "rätt": "Varje omvandling ger spillvärme; inte allt blir nyttig energi."},
+      {"id": "omvandling-skapar-energi", "påstående": "En generator skapar ny elenergi.", "varför_fel": "Generatorn omvandlar rörelseenergi till elenergi; den skapar ingen ny energi.", "rätt": "Generatorn omvandlar energi, skapar den inte."}
+    ],
+    "relation_edges": [
+      {"mål": "Energiprincipen", "rel": "governed_by", "tillåter": ["resonera", "förklara"], "not": "total energi bevaras vid omvandling"},
+      {"mål": "Verkningsgrad", "rel": "quantified_by", "tillåter": ["beräkna", "resonera"], "not": "verkningsgrad = nyttig/tillförd vid omvandlingen"},
+      {"mål": "Lägesenergi", "rel": "example_source", "tillåter": ["ge exempel", "resonera"], "not": "läges ⇒ rörelse är en vanlig omvandling"}
+    ],
+    "prerequisite_terms": ["Energi"],
+    "source_anchor": {"ugglansno_topics": ["energi"], "np_source_temas": ["Energiprincipen — formulering och 'skenbara undantag'"], "ugglansno_chunk_ids": [], "np_question_ids": [], "note": "chunk_ids/np_ids resolved at gate time"}
+  },
+  {
+    "term": "Effekt",
+    "definition": "Hur mycket arbete eller energi som omvandlas per tidsenhet: P = W/t. Mäts i watt (W). Stor effekt betyder att energin omvandlas snabbt.",
+    "level_ceiling": "A",
+    "is_measurable": true,
+    "measured_with": ["wattmeter", "dynamometer + tidtagarur + måttband"],
+    "is_classroom_experimentable": true,
+    "equipment": ["dynamometer", "vikter", "tidtagarur", "måttband"],
+    "has_formula": true,
+    "formula_latex": "P = \\dfrac{W}{t}",
+    "formula_variables": {"P": {"namn": "effekt", "enhet": "W"}, "W": {"namn": "arbete (energi)", "enhet": "J"}, "t": {"namn": "tid", "enhet": "s"}},
+    "quantity_ranges": {"P": {"min": 1, "max": 100000, "enhet": "W", "typiskt": "människa ≈ 100 W, dammsugare ≈ 1000 W"}, "W": {"min": 1, "max": 1000000, "enhet": "J"}, "t": {"min": 0.1, "max": 3600, "enhet": "s"}},
+    "society_linked": true,
+    "society_contexts": ["elektriska apparaters märkeffekt och elräkning", "kraftverks installerade effekt"],
+    "everyday_contexts": ["en stark motor accelererar snabbare", "lampans wattal", "springa uppför trappan snabbt vs långsamt"],
+    "diagram_types": null,
+    "misconceptions": [
+      {"id": "effekt-ar-energi", "påstående": "Effekt och energi är samma sak.", "varför_fel": "Effekt är energi per tid (W = J/s); en lågeffekt-apparat som går länge kan använda mer energi än en högeffekt som går kort.", "rätt": "Effekt = energi/tid; olika storheter med olika enheter."},
+      {"id": "hog-effekt-mer-energi", "påstående": "Hög effekt betyder alltid att mer total energi används.", "varför_fel": "Total energi = effekt · tid; en högeffekt-apparat under kort tid kan ge mindre energi än en lågeffekt under lång tid.", "rätt": "Total energi beror på både effekt och tid."}
+    ],
+    "relation_edges": [
+      {"mål": "Arbete", "rel": "rate_of", "tillåter": ["beräkna", "hur beror på"], "not": "P = W/t"},
+      {"mål": "Energi", "rel": "rate_of", "tillåter": ["beräkna", "jämför"], "not": "P = E/t"},
+      {"mål": "Verkningsgrad", "rel": "relates", "tillåter": ["beräkna", "resonera"], "not": "nyttig effekt / tillförd effekt"}
+    ],
+    "prerequisite_terms": ["Arbete", "Energi", "Tid"],
+    "source_anchor": {"ugglansno_topics": ["energi", "arbete-och-energi", "effekt"], "np_source_temas": ["Effekt vs energi — skillnad och enheter"], "ugglansno_chunk_ids": [], "np_question_ids": [], "note": "chunk_ids/np_ids resolved at gate time"}
+  },
+  {
+    "term": "Verkningsgrad",
+    "definition": "Andelen tillförd energi som blir nyttig energi: η = nyttig energi / tillförd energi. Anges ofta i procent och är alltid under 100 %.",
+    "level_ceiling": "A",
+    "is_measurable": true,
+    "measured_with": ["wattmeter", "energimätning in/ut"],
+    "is_classroom_experimentable": true,
+    "equipment": ["motor/generator", "wattmeter", "vikter", "måttband"],
+    "has_formula": true,
+    "formula_latex": "\\eta = \\dfrac{E_{nyttig}}{E_{tillf\\ddot{o}rd}}",
+    "formula_variables": {"\\eta": {"namn": "verkningsgrad", "enhet": "(andel eller %)"}, "E_nyttig": {"namn": "nyttig energi", "enhet": "J"}, "E_tillförd": {"namn": "tillförd energi", "enhet": "J"}},
+    "quantity_ranges": {"\\eta": {"min": 0.01, "max": 1, "enhet": "andel", "typiskt": "glödlampa ≈ 0,05; elmotor ≈ 0,9"}, "E_nyttig": {"min": 1, "max": 1000000, "enhet": "J"}, "E_tillförd": {"min": 1, "max": 1000000, "enhet": "J"}},
+    "society_linked": true,
+    "society_contexts": ["energieffektivitet och energimärkning", "förluster i kraftverk och elnät"],
+    "everyday_contexts": ["LED- vs glödlampa", "bränsleförbrukning i en bilmotor", "spillvärme från en dator"],
+    "diagram_types": ["energiflödesdiagram (Sankey)"],
+    "misconceptions": [
+      {"id": "verkningsgrad-over-100", "påstående": "En riktigt bra maskin kan ha verkningsgrad över 100 %.", "varför_fel": "Det skulle bryta mot energiprincipen; man kan aldrig få ut mer nyttig energi än man tillför.", "rätt": "Verkningsgraden är alltid ≤ 100 %."},
+      {"id": "verkningsgrad-alltid-100", "påstående": "Eftersom energi bevaras är verkningsgraden alltid 100 %.", "varför_fel": "Energin bevaras totalt, men en del blir spillvärme som inte är nyttig, så η < 100 %.", "rätt": "Total energi bevaras, men nyttig energi är mindre än tillförd."}
+    ],
+    "relation_edges": [
+      {"mål": "Energiomvandling", "rel": "quantifies", "tillåter": ["beräkna", "resonera"], "not": "η mäter hur effektiv en omvandling är"},
+      {"mål": "Energiprincipen", "rel": "consistent_with", "tillåter": ["resonera", "förklara"], "not": "förlustenergin (värme) förklarar η < 100 %"},
+      {"mål": "Effekt", "rel": "relates", "tillåter": ["beräkna"], "not": "kan beräknas med effekter: P_nyttig/P_tillförd"}
+    ],
+    "prerequisite_terms": ["Energi", "Energiomvandling"],
+    "source_anchor": {"ugglansno_topics": ["energi", "effekt"], "np_source_temas": ["Verkningsgrad ($\\eta$) — definition och varför alltid < 100 %"], "ugglansno_chunk_ids": [], "np_question_ids": [], "note": "chunk_ids/np_ids resolved at gate time"}
+  },
+  {
+    "term": "Tryck",
+    "definition": "Kraft per area: p = F/A. Mäts i pascal (Pa). Samma kraft på en mindre yta ger högre tryck.",
+    "level_ceiling": "A",
+    "is_measurable": true,
+    "measured_with": ["manometer", "tryckmätare"],
+    "is_classroom_experimentable": true,
+    "equipment": ["vikter", "klossar med olika ytor", "spruta", "vatten"],
+    "has_formula": true,
+    "formula_latex": "p = \\dfrac{F}{A}",
+    "formula_variables": {"p": {"namn": "tryck", "enhet": "Pa"}, "F": {"namn": "kraft", "enhet": "N"}, "A": {"namn": "area", "enhet": "m²"}},
+    "quantity_ranges": {"p": {"min": 100, "max": 1000000, "enhet": "Pa", "typiskt": "lufttryck ≈ 101 000 Pa"}, "F": {"min": 0.5, "max": 5000, "enhet": "N"}, "A": {"min": 0.0001, "max": 2, "enhet": "m²"}},
+    "society_linked": true,
+    "society_contexts": ["däcktryck och väggrepp", "dykning och vattentryck på djupet"],
+    "everyday_contexts": ["vassa knivar skär lättare", "snöskor sjunker inte ner", "trycka en häftstift"],
+    "diagram_types": null,
+    "misconceptions": [
+      {"id": "tryck-ar-kraft", "påstående": "Större kraft ger alltid större tryck.", "varför_fel": "Trycket beror också på arean; samma kraft på en större yta ger lägre tryck.", "rätt": "p = F/A — både kraft och area avgör trycket."},
+      {"id": "tryck-enhet-newton", "påstående": "Tryck mäts i newton.", "varför_fel": "Newton är enhet för kraft; tryck mäts i pascal (N/m²).", "rätt": "Tryck i Pa, kraft i N."}
+    ],
+    "relation_edges": [
+      {"mål": "Kraft", "rel": "proportional_to", "tillåter": ["beräkna", "hur beror på"], "not": "p = F/A"},
+      {"mål": "Lufttryck", "rel": "specializes", "tillåter": ["ge exempel", "jämför"], "not": "lufttryck är atmosfärens tryck"}
+    ],
+    "prerequisite_terms": ["Kraft"],
+    "source_anchor": {"ugglansno_topics": ["tryck", "krafter"], "np_source_temas": [], "ugglansno_chunk_ids": [], "np_question_ids": [], "note": "tryck ligger i gränslandet mekanik/materia; tas med för åk-9 kraft/area-koppling. chunk_ids/np_ids resolved at gate time"}
+  },
+  {
+    "term": "Densitet",
+    "definition": "Massa per volymenhet: ρ = m/V. Mäts i kg/m³ eller g/cm³. Avgör om ett ämne flyter eller sjunker i en vätska.",
+    "level_ceiling": "A",
+    "is_measurable": true,
+    "measured_with": ["våg", "mätglas (volym via vattenundanträngning)", "skjutmått"],
+    "is_classroom_experimentable": true,
+    "equipment": ["våg", "mätglas", "vatten", "olika material"],
+    "has_formula": true,
+    "formula_latex": "\\rho = \\dfrac{m}{V}",
+    "formula_variables": {"\\rho": {"namn": "densitet", "enhet": "kg/m³"}, "m": {"namn": "massa", "enhet": "kg"}, "V": {"namn": "volym", "enhet": "m³"}},
+    "quantity_ranges": {"\\rho": {"min": 0.9, "max": 21000, "enhet": "kg/m³", "typiskt": "vatten 1000, trä ≈ 600, järn ≈ 7800"}, "m": {"min": 0.001, "max": 100, "enhet": "kg"}, "V": {"min": 0.000001, "max": 1, "enhet": "m³"}},
+    "society_linked": false,
+    "society_contexts": null,
+    "everyday_contexts": ["isbitar flyter i vatten", "en sten sjunker men en kork flyter", "olja lägger sig ovanpå vatten"],
+    "diagram_types": null,
+    "misconceptions": [
+      {"id": "tungt-hog-densitet", "påstående": "Ett tungt föremål har alltid hög densitet.", "varför_fel": "Densiteten beror på både massa och volym; en stor lätt sak kan väga mer än en liten tung men ha lägre densitet.", "rätt": "ρ = m/V — jämför massa per volym, inte bara massan."},
+      {"id": "stort-sjunker", "påstående": "Stora föremål sjunker och små flyter.", "varför_fel": "Om något flyter beror på densiteten jämfört med vätskan, inte på storleken; stora fartyg flyter.", "rätt": "Flyter/sjunker avgörs av densitet relativt vätskan."}
+    ],
+    "relation_edges": [
+      {"mål": "Massa", "rel": "proportional_to", "tillåter": ["beräkna", "hur beror på"], "not": "ρ = m/V"},
+      {"mål": "Tyngd", "rel": "relates", "tillåter": ["resonera"], "not": "större densitet vid given volym ⇒ större massa ⇒ större tyngd"}
+    ],
+    "prerequisite_terms": ["Massa"],
+    "source_anchor": {"ugglansno_topics": ["densitet", "material"], "np_source_temas": [], "ugglansno_chunk_ids": [], "np_question_ids": [], "note": "densitet ligger i gränslandet mekanik/materia; tas med för flyter/sjunker-resonemang. chunk_ids/np_ids resolved at gate time"}
+  },
+  {
+    "term": "Lufttryck",
+    "definition": "Det tryck som luftens tyngd ger på allt runt omkring oss, ungefär 101 000 Pa vid havsytan. Minskar med höjden över havet.",
+    "level_ceiling": "C",
+    "is_measurable": true,
+    "measured_with": ["barometer", "manometer"],
+    "is_classroom_experimentable": true,
+    "equipment": ["sugproppar", "spruta", "vakuumklocka", "barometer"],
+    "has_formula": false,
+    "formula_latex": null,
+    "formula_variables": null,
+    "quantity_ranges": {"p": {"min": 50000, "max": 105000, "enhet": "Pa", "typiskt": "≈ 101 000 Pa vid havsnivå"}},
+    "society_linked": true,
+    "society_contexts": ["väder och högtryck/lågtryck", "tryckutjämning i flygplan"],
+    "everyday_contexts": ["sugpropp på en vägg", "öronen poppar i hissen/på berget", "dricka genom sugrör"],
+    "diagram_types": null,
+    "misconceptions": [
+      {"id": "lufttryck-uppat-nedat", "påstående": "Lufttrycket verkar bara nedåt.", "varför_fel": "Lufttrycket verkar åt alla håll lika mycket, även uppåt och i sidled.", "rätt": "Lufttryck verkar åt alla riktningar."},
+      {"id": "sugror-suger", "påstående": "När man dricker genom sugrör drar man upp vätskan med ett 'sug'.", "varför_fel": "Man sänker trycket i röret och lufttrycket utanför trycker upp vätskan.", "rätt": "Lufttrycket trycker upp vätskan när trycket i röret minskar."}
+    ],
+    "relation_edges": [
+      {"mål": "Tryck", "rel": "instance_of", "tillåter": ["ge exempel", "jämför", "resonera"], "not": "lufttryck är atmosfärens tryck (kraft/area)"}
+    ],
+    "prerequisite_terms": ["Tryck"],
+    "source_anchor": {"ugglansno_topics": ["tryck", "luft"], "np_source_temas": [], "ugglansno_chunk_ids": [], "np_question_ids": [], "note": "chunk_ids/np_ids resolved at gate time"}
+  }
+]

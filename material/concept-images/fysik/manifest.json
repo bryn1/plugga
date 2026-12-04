@@ -1,0 +1,1967 @@
+[
+  {
+    "begrepp": "Betastrålning",
+    "area": "atom",
+    "file": "betastralning.svg"
+  },
+  {
+    "begrepp": "Halveringstid",
+    "area": "atom",
+    "file": "halveringstid.svg"
+  },
+  {
+    "begrepp": "Atom",
+    "area": "atom",
+    "file": "atom.svg"
+  },
+  {
+    "begrepp": "Molekyl — atomer som sitter ihop (H₂O)",
+    "area": "atom",
+    "file": "molekyl.svg"
+  },
+  {
+    "begrepp": "Neutron — partikel utan laddning",
+    "area": "atom",
+    "file": "neutron.svg"
+  },
+  {
+    "begrepp": "Partikel — en mycket liten bit",
+    "area": "atom",
+    "file": "partikel.svg"
+  },
+  {
+    "begrepp": "Proton — positivt laddad partikel",
+    "area": "atom",
+    "file": "proton.svg"
+  },
+  {
+    "begrepp": "Grundämne (en enda sorts atomer)",
+    "area": "atom",
+    "file": "grundamne.svg"
+  },
+  {
+    "begrepp": "Elektron (laddning −1)",
+    "area": "atom",
+    "file": "elektron.svg"
+  },
+  {
+    "begrepp": "Elektronskal (banor runt kärnan)",
+    "area": "atom",
+    "file": "elektronskal.svg"
+  },
+  {
+    "begrepp": "Atomkärna (atomens mitt)",
+    "area": "atom",
+    "file": "atomkarna.svg"
+  },
+  {
+    "begrepp": "Nukleon",
+    "area": "atom",
+    "file": "nukleon.svg"
+  },
+  {
+    "begrepp": "Styrstavar i en kärnreaktor",
+    "area": "atom",
+    "file": "styrstavar.svg"
+  },
+  {
+    "begrepp": "Reaktorhärd",
+    "area": "atom",
+    "file": "reaktorhard.svg"
+  },
+  {
+    "begrepp": "Moderator (i en kärnreaktor)",
+    "area": "atom",
+    "file": "moderator.svg"
+  },
+  {
+    "begrepp": "Kisel (Si)",
+    "area": "atom",
+    "file": "kisel.svg"
+  },
+  {
+    "begrepp": "Klyvningsprodukter",
+    "area": "atom",
+    "file": "klyvningsprodukter.svg"
+  },
+  {
+    "begrepp": "Neutronstjärna — otroligt tät",
+    "area": "atom",
+    "file": "neutronstjarna.svg"
+  },
+  {
+    "begrepp": "Standardmodellen",
+    "area": "atom",
+    "file": "standardmodellen.svg"
+  },
+  {
+    "begrepp": "Stråldos",
+    "area": "atom",
+    "file": "straldos.svg"
+  },
+  {
+    "begrepp": "Sönderfallserie",
+    "area": "atom",
+    "file": "sonderfallserie.svg"
+  },
+  {
+    "begrepp": "Unit (u)",
+    "area": "atom",
+    "file": "unit.svg"
+  },
+  {
+    "begrepp": "Valenselektroner",
+    "area": "atom",
+    "file": "valenselektroner.svg"
+  },
+  {
+    "begrepp": "Linjespektrum",
+    "area": "atom",
+    "file": "linjespektrum.svg"
+  },
+  {
+    "begrepp": "Masstal (A = Z + N)",
+    "area": "atom",
+    "file": "masstal.svg"
+  },
+  {
+    "begrepp": "Nervsystem",
+    "area": "atom",
+    "file": "nervsystem.svg"
+  },
+  {
+    "begrepp": "Organisk",
+    "area": "atom",
+    "file": "organisk.svg"
+  },
+  {
+    "begrepp": "Partikelstrålning",
+    "area": "atom",
+    "file": "partikelstralning.svg"
+  },
+  {
+    "begrepp": "Skiktröntgen",
+    "area": "atom",
+    "file": "skiktrontgen.svg"
+  },
+  {
+    "begrepp": "Smutsig bomb",
+    "area": "atom",
+    "file": "smutsig_bomb.svg"
+  },
+  {
+    "begrepp": "Spektrallinje",
+    "area": "atom",
+    "file": "spektrallinje.svg"
+  },
+  {
+    "begrepp": "Kemisk reaktion (nya ämnen bildas)",
+    "area": "atom",
+    "file": "kemisk_reaktion.svg"
+  },
+  {
+    "begrepp": "Kemiskt tecken (kort för grundämne)",
+    "area": "atom",
+    "file": "kemiskt_tecken.svg"
+  },
+  {
+    "begrepp": "Kol-14-metoden (åldersbestämning)",
+    "area": "atom",
+    "file": "kol_14_metoden.svg"
+  },
+  {
+    "begrepp": "Kosmisk strålning från rymden",
+    "area": "atom",
+    "file": "kosmisk_stralning.svg"
+  },
+  {
+    "begrepp": "Kärnklyvning",
+    "area": "atom",
+    "file": "karnklyvning.svg"
+  },
+  {
+    "begrepp": "Leukemi",
+    "area": "atom",
+    "file": "leukemi.svg"
+  },
+  {
+    "begrepp": "Fria radikaler (saknar en elektron)",
+    "area": "atom",
+    "file": "fria_radikaler.svg"
+  },
+  {
+    "begrepp": "Higgs partikel ger massa",
+    "area": "atom",
+    "file": "higgs_partikel.svg"
+  },
+  {
+    "begrepp": "Joniserande strålning slår loss elektroner",
+    "area": "atom",
+    "file": "joniserande_stralning.svg"
+  },
+  {
+    "begrepp": "Jonladdning (plus eller minus)",
+    "area": "atom",
+    "file": "jonladdning.svg"
+  },
+  {
+    "begrepp": "Kedjereaktion (kärnklyvning)",
+    "area": "atom",
+    "file": "kedjereaktion.svg"
+  },
+  {
+    "begrepp": "Bakgrundsstrålning runt omkring oss",
+    "area": "atom",
+    "file": "bakgrundsstralning.svg"
+  },
+  {
+    "begrepp": "Elektronhopp ger ljus",
+    "area": "atom",
+    "file": "elektronhopp.svg"
+  },
+  {
+    "begrepp": "Energinivå (som trappsteg)",
+    "area": "atom",
+    "file": "energiniva.svg"
+  },
+  {
+    "begrepp": "Excitera en atom",
+    "area": "atom",
+    "file": "excitera.svg"
+  },
+  {
+    "begrepp": "Aktivitet (sönderfall per sekund)",
+    "area": "atom",
+    "file": "aktivitet.svg"
+  },
+  {
+    "begrepp": "Atomnummer = antal protoner",
+    "area": "atom",
+    "file": "atomnummer.svg"
+  },
+  {
+    "begrepp": "Alfapartikel (α)",
+    "area": "atom",
+    "file": "alfapartikel.svg"
+  },
+  {
+    "begrepp": "Jon",
+    "area": "atom",
+    "file": "jon.svg"
+  },
+  {
+    "begrepp": "Distributionsnät",
+    "area": "el-magnet",
+    "file": "distributionsnat.svg"
+  },
+  {
+    "begrepp": "Transformator",
+    "area": "el-magnet",
+    "file": "transformator.svg"
+  },
+  {
+    "begrepp": "Spänning",
+    "area": "el-magnet",
+    "file": "spanning.svg"
+  },
+  {
+    "begrepp": "Magnetism",
+    "area": "el-magnet",
+    "file": "magnetism.svg"
+  },
+  {
+    "begrepp": "Parallellkoppling",
+    "area": "el-magnet",
+    "file": "parallellkoppling.svg"
+  },
+  {
+    "begrepp": "Seriekoppling",
+    "area": "el-magnet",
+    "file": "seriekoppling.svg"
+  },
+  {
+    "begrepp": "Elektromagnet",
+    "area": "el-magnet",
+    "file": "elektromagnet.svg"
+  },
+  {
+    "begrepp": "Elmotor",
+    "area": "el-magnet",
+    "file": "elmotor.svg"
+  },
+  {
+    "begrepp": "Generator",
+    "area": "el-magnet",
+    "file": "generator.svg"
+  },
+  {
+    "begrepp": "Överbelastning",
+    "area": "el-magnet",
+    "file": "overbelastning.svg"
+  },
+  {
+    "begrepp": "Spole",
+    "area": "el-magnet",
+    "file": "spole.svg"
+  },
+  {
+    "begrepp": "Ström",
+    "area": "el-magnet",
+    "file": "strom.svg"
+  },
+  {
+    "begrepp": "Supraledare",
+    "area": "el-magnet",
+    "file": "supraledare.svg"
+  },
+  {
+    "begrepp": "Volt (V)",
+    "area": "el-magnet",
+    "file": "volt.svg"
+  },
+  {
+    "begrepp": "Växelström (AC)",
+    "area": "el-magnet",
+    "file": "vaxelstrom.svg"
+  },
+  {
+    "begrepp": "Likström (DC)",
+    "area": "el-magnet",
+    "file": "likstrom.svg"
+  },
+  {
+    "begrepp": "Multimeter",
+    "area": "el-magnet",
+    "file": "multimeter.svg"
+  },
+  {
+    "begrepp": "Ohm (Ω)",
+    "area": "el-magnet",
+    "file": "ohm.svg"
+  },
+  {
+    "begrepp": "Propp (säkring)",
+    "area": "el-magnet",
+    "file": "propp.svg"
+  },
+  {
+    "begrepp": "Repellera",
+    "area": "el-magnet",
+    "file": "repellera.svg"
+  },
+  {
+    "begrepp": "Isolator",
+    "area": "el-magnet",
+    "file": "isolator.svg"
+  },
+  {
+    "begrepp": "Jordad sladd",
+    "area": "el-magnet",
+    "file": "jordad_sladd.svg"
+  },
+  {
+    "begrepp": "Jordfelsbrytare",
+    "area": "el-magnet",
+    "file": "jordfelsbrytare.svg"
+  },
+  {
+    "begrepp": "Kilowatt (kW) – 1 kW = 1000 W",
+    "area": "el-magnet",
+    "file": "kilowatt.svg"
+  },
+  {
+    "begrepp": "Kilowattimme (kWh): E = P · t",
+    "area": "el-magnet",
+    "file": "kilowatttimme.svg"
+  },
+  {
+    "begrepp": "Komponent i en krets",
+    "area": "el-magnet",
+    "file": "komponent.svg"
+  },
+  {
+    "begrepp": "Ledare (leder ström lätt)",
+    "area": "el-magnet",
+    "file": "ledare.svg"
+  },
+  {
+    "begrepp": "Elektrisk potential (spänning U)",
+    "area": "el-magnet",
+    "file": "elektrisk_potential.svg"
+  },
+  {
+    "begrepp": "Fältlinje (magnetfält)",
+    "area": "el-magnet",
+    "file": "faltlinje.svg"
+  },
+  {
+    "begrepp": "Grenuttag",
+    "area": "el-magnet",
+    "file": "grenuttag.svg"
+  },
+  {
+    "begrepp": "Halvledare",
+    "area": "el-magnet",
+    "file": "halvledare.svg"
+  },
+  {
+    "begrepp": "Induktion",
+    "area": "el-magnet",
+    "file": "induktion.svg"
+  },
+  {
+    "begrepp": "Ampere (A)",
+    "area": "el-magnet",
+    "file": "ampere.svg"
+  },
+  {
+    "begrepp": "Attrahera – dra till sig",
+    "area": "el-magnet",
+    "file": "attrahera.svg"
+  },
+  {
+    "begrepp": "Automatsäkring",
+    "area": "el-magnet",
+    "file": "automatsakring.svg"
+  },
+  {
+    "begrepp": "Elektrisk energi",
+    "area": "el-magnet",
+    "file": "elektrisk_energi.svg"
+  },
+  {
+    "begrepp": "Transformatorstation",
+    "area": "el-magnet",
+    "file": "transformatorstation.svg"
+  },
+  {
+    "begrepp": "Rotor",
+    "area": "el-magnet",
+    "file": "rotor.svg"
+  },
+  {
+    "begrepp": "Stamnät",
+    "area": "el-magnet",
+    "file": "stamnat.svg"
+  },
+  {
+    "begrepp": "Parallellkoppling",
+    "area": "el-magnet",
+    "file": "parallellkoppla.svg"
+  },
+  {
+    "begrepp": "Regionnät",
+    "area": "el-magnet",
+    "file": "regionnat.svg"
+  },
+  {
+    "begrepp": "Reglera",
+    "area": "el-magnet",
+    "file": "reglera.svg"
+  },
+  {
+    "begrepp": "Kraftverk",
+    "area": "el-magnet",
+    "file": "kraftverk.svg"
+  },
+  {
+    "begrepp": "Högspänningsel",
+    "area": "el-magnet",
+    "file": "hogspanningsel.svg"
+  },
+  {
+    "begrepp": "Kapacitet",
+    "area": "el-magnet",
+    "file": "kapacitet.svg"
+  },
+  {
+    "begrepp": "Elproducent",
+    "area": "el-magnet",
+    "file": "elproducent.svg"
+  },
+  {
+    "begrepp": "Magnetfält",
+    "area": "el-magnet",
+    "file": "magnetfalt.svg"
+  },
+  {
+    "begrepp": "Kortslutning",
+    "area": "el-magnet",
+    "file": "kortslutning.svg"
+  },
+  {
+    "begrepp": "Dimension",
+    "area": "grundfysik",
+    "file": "dimension.svg"
+  },
+  {
+    "begrepp": "Prefix",
+    "area": "grundfysik",
+    "file": "prefix.svg"
+  },
+  {
+    "begrepp": "Övertryck (högre tryck inuti än utanför)",
+    "area": "grundfysik",
+    "file": "overtryck.svg"
+  },
+  {
+    "begrepp": "Vakuum (nästan inga luftmolekyler)",
+    "area": "grundfysik",
+    "file": "vakuum.svg"
+  },
+  {
+    "begrepp": "Volym (hur mycket plats något tar upp)",
+    "area": "grundfysik",
+    "file": "volym.svg"
+  },
+  {
+    "begrepp": "Yta (storleken på ett platt område)",
+    "area": "grundfysik",
+    "file": "yta.svg"
+  },
+  {
+    "begrepp": "Punkt — ett läge utan storlek",
+    "area": "grundfysik",
+    "file": "punkt.svg"
+  },
+  {
+    "begrepp": "Massa",
+    "area": "grundfysik",
+    "file": "massa.svg"
+  },
+  {
+    "begrepp": "Materia — har massa och tar plats",
+    "area": "grundfysik",
+    "file": "materia.svg"
+  },
+  {
+    "begrepp": "Kommunicerande kärl",
+    "area": "grundfysik",
+    "file": "kommunicerande_karl.svg"
+  },
+  {
+    "begrepp": "Kompakt — tätt packat material",
+    "area": "grundfysik",
+    "file": "kompakt.svg"
+  },
+  {
+    "begrepp": "Komprimera — trycka ihop luft",
+    "area": "grundfysik",
+    "file": "komprimera.svg"
+  },
+  {
+    "begrepp": "Kub",
+    "area": "grundfysik",
+    "file": "kub.svg"
+  },
+  {
+    "begrepp": "Lufttryck",
+    "area": "grundfysik",
+    "file": "lufttryck.svg"
+  },
+  {
+    "begrepp": "Aneroidmätare (lufttryck utan vätska)",
+    "area": "grundfysik",
+    "file": "aneoridmatare.svg"
+  },
+  {
+    "begrepp": "Area (A = l · b)",
+    "area": "grundfysik",
+    "file": "area.svg"
+  },
+  {
+    "begrepp": "Barometer (mäter lufttryck)",
+    "area": "grundfysik",
+    "file": "barometer.svg"
+  },
+  {
+    "begrepp": "Joule (J) – enhet för energi",
+    "area": "grundfysik",
+    "file": "joule.svg"
+  },
+  {
+    "begrepp": "Diameter (d = 2·r)",
+    "area": "grundfysik",
+    "file": "diameter.svg"
+  },
+  {
+    "begrepp": "Oxidera — ett ämne reagerar med syre",
+    "area": "grundfysik",
+    "file": "oxidera.svg"
+  },
+  {
+    "begrepp": "Megalitgrav (dös av stora stenblock)",
+    "area": "grundfysik",
+    "file": "megalitgrav.svg"
+  },
+  {
+    "begrepp": "Tangent",
+    "area": "grundfysik",
+    "file": "tangent.svg"
+  },
+  {
+    "begrepp": "Fixera (låsa fast)",
+    "area": "grundfysik",
+    "file": "fixera.svg"
+  },
+  {
+    "begrepp": "Formelmassa (H₂O = 18 u)",
+    "area": "grundfysik",
+    "file": "formelmassa.svg"
+  },
+  {
+    "begrepp": "Hypotes i vetenskaplig metod",
+    "area": "grundfysik",
+    "file": "hypotes.svg"
+  },
+  {
+    "begrepp": "De fyra elementen (forntida idé)",
+    "area": "grundfysik",
+    "file": "de_fyra_elementen.svg"
+  },
+  {
+    "begrepp": "Antioxidanter skyddar cellerna",
+    "area": "grundfysik",
+    "file": "antioxidanter.svg"
+  },
+  {
+    "begrepp": "Densitet (ρ = m / V)",
+    "area": "grundfysik",
+    "file": "densitet.svg"
+  },
+  {
+    "begrepp": "Densitet",
+    "area": "grundfysik",
+    "file": "densitet.svg"
+  },
+  {
+    "begrepp": "Ljudvåg",
+    "area": "ljud",
+    "file": "ljudvag.svg"
+  },
+  {
+    "begrepp": "Våglängd",
+    "area": "ljud",
+    "file": "vaglangd.svg"
+  },
+  {
+    "begrepp": "Tinnitus – pip i örat utan ljud",
+    "area": "ljud",
+    "file": "tinnitus.svg"
+  },
+  {
+    "begrepp": "Tonhöjd – ljus eller mörk ton",
+    "area": "ljud",
+    "file": "tonhojd.svg"
+  },
+  {
+    "begrepp": "Tonläge – högt uppe eller långt ner",
+    "area": "ljud",
+    "file": "tonlage.svg"
+  },
+  {
+    "begrepp": "Överljudsfart – snabbare än ljudet",
+    "area": "ljud",
+    "file": "overljudsfart.svg"
+  },
+  {
+    "begrepp": "Överton – extra ljusare ton i klangen",
+    "area": "ljud",
+    "file": "overton.svg"
+  },
+  {
+    "begrepp": "Membran – tunt skinn som skakar av ljud",
+    "area": "ljud",
+    "file": "membran.svg"
+  },
+  {
+    "begrepp": "Resonans – svänger kraftigt vid rätt takt",
+    "area": "ljud",
+    "file": "resonans.svg"
+  },
+  {
+    "begrepp": "Resonanslåda – förstärker svaga ljud",
+    "area": "ljud",
+    "file": "resonanslada.svg"
+  },
+  {
+    "begrepp": "Sinnescell – känner av och skickar signal",
+    "area": "ljud",
+    "file": "sinnescell.svg"
+  },
+  {
+    "begrepp": "Sinuskurva – en ren, jämn svängning",
+    "area": "ljud",
+    "file": "sinuskurva.svg"
+  },
+  {
+    "begrepp": "Stämgaffel – ger en ren ton",
+    "area": "ljud",
+    "file": "stamgaffel.svg"
+  },
+  {
+    "begrepp": "Svängning – fram och tillbaka kring en punkt",
+    "area": "ljud",
+    "file": "svangning.svg"
+  },
+  {
+    "begrepp": "Infraljud – för låg frekvens att höra",
+    "area": "ljud",
+    "file": "infraljud.svg"
+  },
+  {
+    "begrepp": "Klangfärg – samma ton, olika form",
+    "area": "ljud",
+    "file": "klangfarg.svg"
+  },
+  {
+    "begrepp": "Ljudstyrka – beror på amplituden",
+    "area": "ljud",
+    "file": "ljudstyrka.svg"
+  },
+  {
+    "begrepp": "Mach – fart jämfört med ljudet",
+    "area": "ljud",
+    "file": "mach.svg"
+  },
+  {
+    "begrepp": "Medsvängning – rätt frekvens får något att svänga",
+    "area": "ljud",
+    "file": "medsvangning.svg"
+  },
+  {
+    "begrepp": "Fas – var i svängningen vågen är",
+    "area": "ljud",
+    "file": "fas.svg"
+  },
+  {
+    "begrepp": "Förtätning – tätare luft i ljudvågen",
+    "area": "ljud",
+    "file": "fortatning.svg"
+  },
+  {
+    "begrepp": "Grundton – strängens lägsta svängning",
+    "area": "ljud",
+    "file": "grundton.svg"
+  },
+  {
+    "begrepp": "Hammaren, städet och stigbygeln",
+    "area": "ljud",
+    "file": "hammaren_stadet_och_stigbygeln.svg"
+  },
+  {
+    "begrepp": "Hertz (Hz) – svängningar per sekund",
+    "area": "ljud",
+    "file": "hertz_hz.svg"
+  },
+  {
+    "begrepp": "Hörselgång – kanalen in till trumhinnan",
+    "area": "ljud",
+    "file": "horselgang.svg"
+  },
+  {
+    "begrepp": "Hörselsnäckan – gör ljud till nervsignaler",
+    "area": "ljud",
+    "file": "horselsnackan.svg"
+  },
+  {
+    "begrepp": "Absorbera ljud",
+    "area": "ljud",
+    "file": "absorbera.svg"
+  },
+  {
+    "begrepp": "Akustisk – ljud utan elektrisk förstärkning",
+    "area": "ljud",
+    "file": "akustisk.svg"
+  },
+  {
+    "begrepp": "Buller – oönskat, störande ljud",
+    "area": "ljud",
+    "file": "buller.svg"
+  },
+  {
+    "begrepp": "Dopplereffekten",
+    "area": "ljud",
+    "file": "dopplereffekten.svg"
+  },
+  {
+    "begrepp": "Efterklang – ljudet hänger kvar",
+    "area": "ljud",
+    "file": "efterklang.svg"
+  },
+  {
+    "begrepp": "Ekolod (djup = ljudfart · tid / 2)",
+    "area": "ljud",
+    "file": "ekolod.svg"
+  },
+  {
+    "begrepp": "Ljudenergi",
+    "area": "ljud",
+    "file": "ljudenergi.svg"
+  },
+  {
+    "begrepp": "Eko",
+    "area": "ljud",
+    "file": "eko.svg"
+  },
+  {
+    "begrepp": "Ultraljud",
+    "area": "ljud",
+    "file": "ultraljud.svg"
+  },
+  {
+    "begrepp": "Prisma",
+    "area": "ljus",
+    "file": "prisma.svg"
+  },
+  {
+    "begrepp": "Spridningslins",
+    "area": "ljus",
+    "file": "spridningslins.svg"
+  },
+  {
+    "begrepp": "Synligt ljus",
+    "area": "ljus",
+    "file": "synligt_ljus.svg"
+  },
+  {
+    "begrepp": "Gammastrålning",
+    "area": "ljus",
+    "file": "gammastralning.svg"
+  },
+  {
+    "begrepp": "Konkav spegel",
+    "area": "ljus",
+    "file": "konkav.svg"
+  },
+  {
+    "begrepp": "Konvex spegel",
+    "area": "ljus",
+    "file": "konvex.svg"
+  },
+  {
+    "begrepp": "Ljusbrytning",
+    "area": "ljus",
+    "file": "ljusbrytning.svg"
+  },
+  {
+    "begrepp": "Lumen (lm) — allt ljus åt alla håll",
+    "area": "ljus",
+    "file": "lumen.svg"
+  },
+  {
+    "begrepp": "Lux (lx) — ljus som faller på en yta",
+    "area": "ljus",
+    "file": "lux.svg"
+  },
+  {
+    "begrepp": "Mikrovågor värmer mat",
+    "area": "ljus",
+    "file": "mikrovagor.svg"
+  },
+  {
+    "begrepp": "Negativ lins (sprider ljus)",
+    "area": "ljus",
+    "file": "negativ_lins.svg"
+  },
+  {
+    "begrepp": "Gula fläcken i ögat",
+    "area": "ljus",
+    "file": "gula_flacken.svg"
+  },
+  {
+    "begrepp": "Hornhinnan längst fram i ögat",
+    "area": "ljus",
+    "file": "hornhinna.svg"
+  },
+  {
+    "begrepp": "Infallsvinkel (i = r)",
+    "area": "ljus",
+    "file": "infallsvinkel.svg"
+  },
+  {
+    "begrepp": "Infraröd strålning",
+    "area": "ljus",
+    "file": "infrarod_stralning.svg"
+  },
+  {
+    "begrepp": "Laser — samlat ljus i en färg",
+    "area": "ljus",
+    "file": "laser.svg"
+  },
+  {
+    "begrepp": "Ljusår — sträckan ljus hinner på 1 år",
+    "area": "ljus",
+    "file": "ljusar.svg"
+  },
+  {
+    "begrepp": "Brytningsvinkel",
+    "area": "ljus",
+    "file": "brytningsvinkel.svg"
+  },
+  {
+    "begrepp": "Brännpunkt (samlande lins)",
+    "area": "ljus",
+    "file": "brannpunkt.svg"
+  },
+  {
+    "begrepp": "Candela (cd) — ljusstyrka i en riktning",
+    "area": "ljus",
+    "file": "candela.svg"
+  },
+  {
+    "begrepp": "Elektromagnetisk strålning (spektrum)",
+    "area": "ljus",
+    "file": "elekromagnetisk_stralning.svg"
+  },
+  {
+    "begrepp": "Fiberoptik (totalreflektion i glastråd)",
+    "area": "ljus",
+    "file": "fiberoptik.svg"
+  },
+  {
+    "begrepp": "Fokus (skarp bild via lins)",
+    "area": "ljus",
+    "file": "fokus.svg"
+  },
+  {
+    "begrepp": "Glaskroppen i ögat",
+    "area": "ljus",
+    "file": "glaskropp.svg"
+  },
+  {
+    "begrepp": "Blinda fläcken i ögat",
+    "area": "ljus",
+    "file": "blinda_flacken.svg"
+  },
+  {
+    "begrepp": "Bruten ljusstråle (luft → vatten)",
+    "area": "ljus",
+    "file": "bruten_strale.svg"
+  },
+  {
+    "begrepp": "Foton (en energibit av ljus)",
+    "area": "ljus",
+    "file": "foton.svg"
+  },
+  {
+    "begrepp": "Strålningsenergi",
+    "area": "ljus",
+    "file": "stralningsenergi.svg"
+  },
+  {
+    "begrepp": "Fokusera ljus med en lins",
+    "area": "ljus",
+    "file": "fokusera.svg"
+  },
+  {
+    "begrepp": "Elektromagnetisk strålning",
+    "area": "ljus",
+    "file": "elektromagnetisk_stralning.svg"
+  },
+  {
+    "begrepp": "UV-ljus",
+    "area": "ljus",
+    "file": "uv_ljus.svg"
+  },
+  {
+    "begrepp": "Översynthet (hyperopi)",
+    "area": "ljus",
+    "file": "oversynthet.svg"
+  },
+  {
+    "begrepp": "Reflektionsvinkel",
+    "area": "ljus",
+    "file": "reflektionsvinkel.svg"
+  },
+  {
+    "begrepp": "Regnbågshinnan (iris)",
+    "area": "ljus",
+    "file": "regnbagshinna.svg"
+  },
+  {
+    "begrepp": "Röntgenstrålning",
+    "area": "ljus",
+    "file": "rontgenstralning.svg"
+  },
+  {
+    "begrepp": "Stealth (radarsmygteknik)",
+    "area": "ljus",
+    "file": "stealth.svg"
+  },
+  {
+    "begrepp": "Synnerven",
+    "area": "ljus",
+    "file": "synnerv.svg"
+  },
+  {
+    "begrepp": "Tappar och stavar",
+    "area": "ljus",
+    "file": "tappar_och_stavar.svg"
+  },
+  {
+    "begrepp": "Näthinnan (retina)",
+    "area": "ljus",
+    "file": "nathinna.svg"
+  },
+  {
+    "begrepp": "Optisk täthet",
+    "area": "ljus",
+    "file": "optisk_tathet.svg"
+  },
+  {
+    "begrepp": "Parallella strålar",
+    "area": "ljus",
+    "file": "parallell.svg"
+  },
+  {
+    "begrepp": "Polaroidglas",
+    "area": "ljus",
+    "file": "polaroidglas.svg"
+  },
+  {
+    "begrepp": "Positiv lins (samlingslins)",
+    "area": "ljus",
+    "file": "positiv_lins.svg"
+  },
+  {
+    "begrepp": "Pupillen",
+    "area": "ljus",
+    "file": "pupill.svg"
+  },
+  {
+    "begrepp": "Radiovågor",
+    "area": "ljus",
+    "file": "radiovagor.svg"
+  },
+  {
+    "begrepp": "Spektroskop",
+    "area": "ljus",
+    "file": "spektroskop.svg"
+  },
+  {
+    "begrepp": "Ultraviolett strålning",
+    "area": "ljus",
+    "file": "ultraviolett_stralning.svg"
+  },
+  {
+    "begrepp": "Normalen",
+    "area": "ljus",
+    "file": "normal.svg"
+  },
+  {
+    "begrepp": "Elektromagnetisk strålning",
+    "area": "ljus",
+    "file": "elektromagnetisk_stralning.svg"
+  },
+  {
+    "begrepp": "Totalreflektion",
+    "area": "ljus",
+    "file": "totalreflektion.svg"
+  },
+  {
+    "begrepp": "Tyngdpunkt",
+    "area": "rorelse",
+    "file": "tyngdpunkt.svg"
+  },
+  {
+    "begrepp": "Gravitationskraft",
+    "area": "rorelse",
+    "file": "gravitationskraft.svg"
+  },
+  {
+    "begrepp": "Mekanisk energi",
+    "area": "rorelse",
+    "file": "mekanisk_energi.svg"
+  },
+  {
+    "begrepp": "Energiform",
+    "area": "rorelse",
+    "file": "energiform.svg"
+  },
+  {
+    "begrepp": "Energiövergångar",
+    "area": "rorelse",
+    "file": "energiovergangar.svg"
+  },
+  {
+    "begrepp": "Vikt (hur mycket något väger på en våg)",
+    "area": "rorelse",
+    "file": "vikt.svg"
+  },
+  {
+    "begrepp": "Gravitation (massor dras mot varandra)",
+    "area": "rorelse",
+    "file": "gravitation.svg"
+  },
+  {
+    "begrepp": "Hastighet (v = s / t)",
+    "area": "rorelse",
+    "file": "hastighet.svg"
+  },
+  {
+    "begrepp": "Jordacceleration (g ≈ 9,82 m/s²)",
+    "area": "rorelse",
+    "file": "jordacceleration.svg"
+  },
+  {
+    "begrepp": "Dragningskraft (drar mot varandra)",
+    "area": "rorelse",
+    "file": "dragningskraft.svg"
+  },
+  {
+    "begrepp": "Fågelväg (kortaste raka sträckan)",
+    "area": "rorelse",
+    "file": "fagelvag.svg"
+  },
+  {
+    "begrepp": "Arkimedes skruv",
+    "area": "rorelse",
+    "file": "arkimedes_skruv.svg"
+  },
+  {
+    "begrepp": "Rörelseenergi (E = ½ · m · v²)",
+    "area": "rorelse",
+    "file": "rorelseenergi.svg"
+  },
+  {
+    "begrepp": "Lägesenergi (E = m · g · h)",
+    "area": "rorelse",
+    "file": "lagesenergi.svg"
+  },
+  {
+    "begrepp": "Kemisk energi",
+    "area": "rorelse",
+    "file": "kemisk_energi.svg"
+  },
+  {
+    "begrepp": "Energi",
+    "area": "rorelse",
+    "file": "energi.svg"
+  },
+  {
+    "begrepp": "Energikvalité",
+    "area": "rorelse",
+    "file": "energikvalite.svg"
+  },
+  {
+    "begrepp": "Elastisk energi",
+    "area": "rorelse",
+    "file": "elastisk_energi.svg"
+  },
+  {
+    "begrepp": "Turbin driver en generator",
+    "area": "rorelse",
+    "file": "turbin.svg"
+  },
+  {
+    "begrepp": "Vattenmagasin (vattenkraft)",
+    "area": "rorelse",
+    "file": "vattenmagasin.svg"
+  },
+  {
+    "begrepp": "Verkningsgrad",
+    "area": "rorelse",
+    "file": "verkningsgrad.svg"
+  },
+  {
+    "begrepp": "Skvaltkvarn",
+    "area": "rorelse",
+    "file": "skvaltkvarn.svg"
+  },
+  {
+    "begrepp": "Tröghet",
+    "area": "rorelse",
+    "file": "troghet.svg"
+  },
+  {
+    "begrepp": "Vridningspunkt",
+    "area": "rorelse",
+    "file": "vridningspunkt.svg"
+  },
+  {
+    "begrepp": "Motriktad kraft",
+    "area": "rorelse",
+    "file": "motriktad_kraft.svg"
+  },
+  {
+    "begrepp": "Pythagoras sats (a² + b² = c²)",
+    "area": "rorelse",
+    "file": "pythagoras_sats.svg"
+  },
+  {
+    "begrepp": "Relativitetsteorin",
+    "area": "rorelse",
+    "file": "relativitetsteorin.svg"
+  },
+  {
+    "begrepp": "Resultant (summan av krafter)",
+    "area": "rorelse",
+    "file": "resultant.svg"
+  },
+  {
+    "begrepp": "Retardation (inbromsning)",
+    "area": "rorelse",
+    "file": "retardation.svg"
+  },
+  {
+    "begrepp": "Spett (hävstång)",
+    "area": "rorelse",
+    "file": "spett.svg"
+  },
+  {
+    "begrepp": "Talja",
+    "area": "rorelse",
+    "file": "talja.svg"
+  },
+  {
+    "begrepp": "Gravitationskraft",
+    "area": "rorelse",
+    "file": "gravitionskraft.svg"
+  },
+  {
+    "begrepp": "Gränshastighet",
+    "area": "rorelse",
+    "file": "granshastighet.svg"
+  },
+  {
+    "begrepp": "Hävarm",
+    "area": "rorelse",
+    "file": "havarm.svg"
+  },
+  {
+    "begrepp": "Kil",
+    "area": "rorelse",
+    "file": "kil.svg"
+  },
+  {
+    "begrepp": "Lodlinje",
+    "area": "rorelse",
+    "file": "lodlinje.svg"
+  },
+  {
+    "begrepp": "Luftmotstånd",
+    "area": "rorelse",
+    "file": "luftmotstand.svg"
+  },
+  {
+    "begrepp": "Medelhastighet",
+    "area": "rorelse",
+    "file": "medelhastighet.svg"
+  },
+  {
+    "begrepp": "Mekanikens gyllene regel",
+    "area": "rorelse",
+    "file": "mekanikens_gyllene_regel.svg"
+  },
+  {
+    "begrepp": "Angreppspunkt",
+    "area": "rorelse",
+    "file": "angreppspunkt.svg"
+  },
+  {
+    "begrepp": "Block (talja)",
+    "area": "rorelse",
+    "file": "block.svg"
+  },
+  {
+    "begrepp": "Centrifugalkraft",
+    "area": "rorelse",
+    "file": "centrifugalkraft.svg"
+  },
+  {
+    "begrepp": "Centripetalkraft",
+    "area": "rorelse",
+    "file": "centripetalkraft.svg"
+  },
+  {
+    "begrepp": "Fallhastighet",
+    "area": "rorelse",
+    "file": "fallhastighet.svg"
+  },
+  {
+    "begrepp": "Fart (v = s / t)",
+    "area": "rorelse",
+    "file": "fart.svg"
+  },
+  {
+    "begrepp": "Friktion",
+    "area": "rorelse",
+    "file": "friktion.svg"
+  },
+  {
+    "begrepp": "Acceleration (a = Δv / Δt)",
+    "area": "rorelse",
+    "file": "acceleration.svg"
+  },
+  {
+    "begrepp": "Dynamometer (fjädervåg)",
+    "area": "rorelse",
+    "file": "dynamometer.svg"
+  },
+  {
+    "begrepp": "Gammablixt (puls av gammastrålning)",
+    "area": "universum",
+    "file": "gammablixt.svg"
+  },
+  {
+    "begrepp": "Atmosfär (luftlagret runt jorden)",
+    "area": "universum",
+    "file": "atmosfar.svg"
+  },
+  {
+    "begrepp": "Solfläckar",
+    "area": "universum",
+    "file": "solflackar.svg"
+  },
+  {
+    "begrepp": "The Big Freeze (chill)",
+    "area": "universum",
+    "file": "the_big_freeze_chill.svg"
+  },
+  {
+    "begrepp": "The Big Rip",
+    "area": "universum",
+    "file": "the_big_rip.svg"
+  },
+  {
+    "begrepp": "Vintersolstånd",
+    "area": "universum",
+    "file": "vintersolstand.svg"
+  },
+  {
+    "begrepp": "Vit dvärg",
+    "area": "universum",
+    "file": "vit_dvarg.svg"
+  },
+  {
+    "begrepp": "Zodiaken",
+    "area": "universum",
+    "file": "zodiak.svg"
+  },
+  {
+    "begrepp": "Sommarsolstånd",
+    "area": "universum",
+    "file": "sommarsolstand.svg"
+  },
+  {
+    "begrepp": "Supernova",
+    "area": "universum",
+    "file": "supernova.svg"
+  },
+  {
+    "begrepp": "Svart dvärg",
+    "area": "universum",
+    "file": "svart_dvarg.svg"
+  },
+  {
+    "begrepp": "The Big Bounce",
+    "area": "universum",
+    "file": "the_big_bounce.svg"
+  },
+  {
+    "begrepp": "The Big Crunch",
+    "area": "universum",
+    "file": "the_big_crunch.svg"
+  },
+  {
+    "begrepp": "Röd jätte — gammal stjärna som svällt upp",
+    "area": "universum",
+    "file": "rod_jatte.svg"
+  },
+  {
+    "begrepp": "Rödljusförskjutning (rödförskjutning)",
+    "area": "universum",
+    "file": "rodljusforskjutning.svg"
+  },
+  {
+    "begrepp": "Satellit i omloppsbana",
+    "area": "universum",
+    "file": "satellit.svg"
+  },
+  {
+    "begrepp": "Sfär",
+    "area": "universum",
+    "file": "sfar.svg"
+  },
+  {
+    "begrepp": "Singularitet",
+    "area": "universum",
+    "file": "singularitet.svg"
+  },
+  {
+    "begrepp": "Solstorm",
+    "area": "universum",
+    "file": "solstorm.svg"
+  },
+  {
+    "begrepp": "Solvind",
+    "area": "universum",
+    "file": "solvind.svg"
+  },
+  {
+    "begrepp": "Polstjärnan — visar vägen mot norr",
+    "area": "universum",
+    "file": "polstjarna.svg"
+  },
+  {
+    "begrepp": "Protuberans — båge av het gas på solen",
+    "area": "universum",
+    "file": "protuberans.svg"
+  },
+  {
+    "begrepp": "Retrograd rörelse — verkar gå baklänges",
+    "area": "universum",
+    "file": "retrograd.svg"
+  },
+  {
+    "begrepp": "Rymdsond — obemannad farkost i rymden",
+    "area": "universum",
+    "file": "rymdsond.svg"
+  },
+  {
+    "begrepp": "Rymdteleskop — fotar ovanför molnen",
+    "area": "universum",
+    "file": "rymdteleskop.svg"
+  },
+  {
+    "begrepp": "Röd dvärg — liten, sval och långlivad",
+    "area": "universum",
+    "file": "rod_dvarg.svg"
+  },
+  {
+    "begrepp": "Mörk materia — osynlig massa drar i galaxen",
+    "area": "universum",
+    "file": "mork_materia.svg"
+  },
+  {
+    "begrepp": "Nebulosa — där stjärnor föds",
+    "area": "universum",
+    "file": "nebulosa.svg"
+  },
+  {
+    "begrepp": "Norrsken — solpartiklar krockar med luften",
+    "area": "universum",
+    "file": "norrsken.svg"
+  },
+  {
+    "begrepp": "Omloppsbana — vägen runt något i rymden",
+    "area": "universum",
+    "file": "omloppsbana.svg"
+  },
+  {
+    "begrepp": "Omloppstid — tiden för ett helt varv",
+    "area": "universum",
+    "file": "omloppstid.svg"
+  },
+  {
+    "begrepp": "Optiskt teleskop — samlar synligt ljus",
+    "area": "universum",
+    "file": "optiskt_teleskop.svg"
+  },
+  {
+    "begrepp": "Klassificering (sortera i grupper)",
+    "area": "universum",
+    "file": "klassificering.svg"
+  },
+  {
+    "begrepp": "Komet (isklump med svans)",
+    "area": "universum",
+    "file": "komet.svg"
+  },
+  {
+    "begrepp": "Meteoroid — storlek i rymden",
+    "area": "universum",
+    "file": "meteroid.svg"
+  },
+  {
+    "begrepp": "Mikroorganism (ses bara i mikroskop)",
+    "area": "universum",
+    "file": "mikrorganism.svg"
+  },
+  {
+    "begrepp": "Måne — kretsar runt en planet",
+    "area": "universum",
+    "file": "mane.svg"
+  },
+  {
+    "begrepp": "Mörk energi — universum växer allt fortare",
+    "area": "universum",
+    "file": "mork_energi.svg"
+  },
+  {
+    "begrepp": "Extremofil (liv på extrema platser)",
+    "area": "universum",
+    "file": "extremofil.svg"
+  },
+  {
+    "begrepp": "Fixstjärna (verkar stå still)",
+    "area": "universum",
+    "file": "fixstjarna.svg"
+  },
+  {
+    "begrepp": "Galaktiskt år (varv runt galaxen)",
+    "area": "universum",
+    "file": "galaktiskt_ar.svg"
+  },
+  {
+    "begrepp": "Graviton (en hypotes)",
+    "area": "universum",
+    "file": "gravition.svg"
+  },
+  {
+    "begrepp": "Himlakropp (föremål i rymden)",
+    "area": "universum",
+    "file": "himlakropp.svg"
+  },
+  {
+    "begrepp": "Interstellär rymd (mellan stjärnorna)",
+    "area": "universum",
+    "file": "interstellar.svg"
+  },
+  {
+    "begrepp": "Big Bang (universum började)",
+    "area": "universum",
+    "file": "big_bang.svg"
+  },
+  {
+    "begrepp": "Cepheid (pulserande stjärna)",
+    "area": "universum",
+    "file": "cepheid.svg"
+  },
+  {
+    "begrepp": "Dvärgplanet (för liten för planet)",
+    "area": "universum",
+    "file": "dvargplanet.svg"
+  },
+  {
+    "begrepp": "Epicykel (cirkel på cirkel)",
+    "area": "universum",
+    "file": "epicykel.svg"
+  },
+  {
+    "begrepp": "Acentrisk (förskjutet centrum)",
+    "area": "universum",
+    "file": "acentrisk.svg"
+  },
+  {
+    "begrepp": "Asteroid (stenklump runt solen)",
+    "area": "universum",
+    "file": "asteroid.svg"
+  },
+  {
+    "begrepp": "Astrologi (tro, inte vetenskap)",
+    "area": "universum",
+    "file": "astrologi.svg"
+  },
+  {
+    "begrepp": "Solförmörkelse",
+    "area": "universum",
+    "file": "solformorkelse.svg"
+  },
+  {
+    "begrepp": "Solfläck",
+    "area": "universum",
+    "file": "solflack.svg"
+  },
+  {
+    "begrepp": "Växthuseffekt",
+    "area": "varme-klimat",
+    "file": "vaxthuseffekt.svg"
+  },
+  {
+    "begrepp": "Sublimering (fast ämne → gas direkt)",
+    "area": "varme-klimat",
+    "file": "sublimering.svg"
+  },
+  {
+    "begrepp": "Den absoluta nollpunkten (−273 °C)",
+    "area": "varme-klimat",
+    "file": "den_absoluta_nollpunkten.svg"
+  },
+  {
+    "begrepp": "Expandera (blir större av värme)",
+    "area": "varme-klimat",
+    "file": "expandera.svg"
+  },
+  {
+    "begrepp": "Fryspunkt (vätska stelnar till fast)",
+    "area": "varme-klimat",
+    "file": "fryspunkt.svg"
+  },
+  {
+    "begrepp": "Avdunstning (vätska blir gas vid ytan)",
+    "area": "varme-klimat",
+    "file": "avdunstning.svg"
+  },
+  {
+    "begrepp": "Bimetall (böjs av värme)",
+    "area": "varme-klimat",
+    "file": "bimetall.svg"
+  },
+  {
+    "begrepp": "Värmeenergi",
+    "area": "varme-klimat",
+    "file": "varmeenergi.svg"
+  },
+  {
+    "begrepp": "Värmepanna",
+    "area": "varme-klimat",
+    "file": "varmepanna.svg"
+  },
+  {
+    "begrepp": "Värmeväxlare",
+    "area": "varme-klimat",
+    "file": "varmevaxlare.svg"
+  },
+  {
+    "begrepp": "Varmfront",
+    "area": "varme-klimat",
+    "file": "varmfront.svg"
+  },
+  {
+    "begrepp": "Väder — hur det är i luften just nu",
+    "area": "varme-klimat",
+    "file": "vader.svg"
+  },
+  {
+    "begrepp": "Väderprognos",
+    "area": "varme-klimat",
+    "file": "vaderprognos.svg"
+  },
+  {
+    "begrepp": "Värmekraftverk",
+    "area": "varme-klimat",
+    "file": "varmekraftverk.svg"
+  },
+  {
+    "begrepp": "Subventionera (staten ger bidrag)",
+    "area": "varme-klimat",
+    "file": "subventionera.svg"
+  },
+  {
+    "begrepp": "Svaveldioxid (SO₂) och surt regn",
+    "area": "varme-klimat",
+    "file": "svaveldioxid.svg"
+  },
+  {
+    "begrepp": "Mättad luft",
+    "area": "varme-klimat",
+    "file": "mattad.svg"
+  },
+  {
+    "begrepp": "Nederbörd",
+    "area": "varme-klimat",
+    "file": "nederbord.svg"
+  },
+  {
+    "begrepp": "Restprodukt",
+    "area": "varme-klimat",
+    "file": "restprodukt.svg"
+  },
+  {
+    "begrepp": "Luftfuktighet",
+    "area": "varme-klimat",
+    "file": "luftfuktighet.svg"
+  },
+  {
+    "begrepp": "Luftmassa",
+    "area": "varme-klimat",
+    "file": "luftmassa.svg"
+  },
+  {
+    "begrepp": "Lågtryck",
+    "area": "varme-klimat",
+    "file": "lagtryck.svg"
+  },
+  {
+    "begrepp": "Meteorolog",
+    "area": "varme-klimat",
+    "file": "meterolog.svg"
+  },
+  {
+    "begrepp": "Meteorologi — läran om vädret",
+    "area": "varme-klimat",
+    "file": "meterologi.svg"
+  },
+  {
+    "begrepp": "Klimat = vädret över många år",
+    "area": "varme-klimat",
+    "file": "klimat.svg"
+  },
+  {
+    "begrepp": "Koldioxidneutral (CO₂ ut = CO₂ in)",
+    "area": "varme-klimat",
+    "file": "koldioxidneutral.svg"
+  },
+  {
+    "begrepp": "Kontinentalplatta",
+    "area": "varme-klimat",
+    "file": "kontinentalplatta.svg"
+  },
+  {
+    "begrepp": "Lagrad energikälla",
+    "area": "varme-klimat",
+    "file": "lagrad_energikalla.svg"
+  },
+  {
+    "begrepp": "Förbrukning av energi",
+    "area": "varme-klimat",
+    "file": "forbrukning.svg"
+  },
+  {
+    "begrepp": "Förnybar energikälla",
+    "area": "varme-klimat",
+    "file": "fornybar_energikalla.svg"
+  },
+  {
+    "begrepp": "Gejser",
+    "area": "varme-klimat",
+    "file": "gejser.svg"
+  },
+  {
+    "begrepp": "Geotermisk värme – jordens inre",
+    "area": "varme-klimat",
+    "file": "geotermisk.svg"
+  },
+  {
+    "begrepp": "Icke förnybar energikälla",
+    "area": "varme-klimat",
+    "file": "icke_fornybara_energikalla.svg"
+  },
+  {
+    "begrepp": "Industrialisering",
+    "area": "varme-klimat",
+    "file": "industralisering.svg"
+  },
+  {
+    "begrepp": "Elleverantör",
+    "area": "varme-klimat",
+    "file": "ellevererator.svg"
+  },
+  {
+    "begrepp": "Energibärare",
+    "area": "varme-klimat",
+    "file": "energibarare.svg"
+  },
+  {
+    "begrepp": "Flödande energikälla",
+    "area": "varme-klimat",
+    "file": "flodande_energikalla.svg"
+  },
+  {
+    "begrepp": "Friktionsvärme",
+    "area": "varme-klimat",
+    "file": "friktionsvarme.svg"
+  },
+  {
+    "begrepp": "Front (väderterm)",
+    "area": "varme-klimat",
+    "file": "front_vaderterm.svg"
+  },
+  {
+    "begrepp": "Bergvärme",
+    "area": "varme-klimat",
+    "file": "bergvarme.svg"
+  },
+  {
+    "begrepp": "Biobränsle – förnybart kretslopp",
+    "area": "varme-klimat",
+    "file": "biobransle.svg"
+  },
+  {
+    "begrepp": "Biologisk mångfald",
+    "area": "varme-klimat",
+    "file": "biologisk_mangfald.svg"
+  },
+  {
+    "begrepp": "Partikelrörelse",
+    "area": "varme-klimat",
+    "file": "partikelrorelse.svg"
+  },
+  {
+    "begrepp": "Väderkarta",
+    "area": "varme-klimat",
+    "file": "vaderkarta.svg"
+  },
+  {
+    "begrepp": "Kärnenergi",
+    "area": "el-magnet",
+    "file": "karnkraftverk.svg"
+  },
+  {
+    "begrepp": "Isotop",
+    "area": "atom",
+    "file": "isotoper.svg"
+  },
+  {
+    "begrepp": "Periodiska systemet",
+    "area": "atom",
+    "file": "periodiska_systemet.svg"
+  },
+  {
+    "begrepp": "Radioaktiv",
+    "area": "el-magnet",
+    "file": "radioaktivitet.svg"
+  },
+  {
+    "begrepp": "Alfastrålning",
+    "area": "atom",
+    "file": "alfastralning.svg"
+  },
+  {
+    "begrepp": "Fission",
+    "area": "atom",
+    "file": "fission.svg"
+  },
+  {
+    "begrepp": "Fusion",
+    "area": "atom",
+    "file": "fusion.svg"
+  },
+  {
+    "begrepp": "Statisk elektricitet",
+    "area": "el-magnet",
+    "file": "statisk_elektricitet.svg"
+  },
+  {
+    "begrepp": "Kopplingsschema",
+    "area": "el-magnet",
+    "file": "kopplingsschema_symboler.svg"
+  },
+  {
+    "begrepp": "Resistans",
+    "area": "el-magnet",
+    "file": "ledare_resistans.svg"
+  },
+  {
+    "begrepp": "Elektrisk effekt",
+    "area": "el-magnet",
+    "file": "elektrisk_effekt.svg"
+  },
+  {
+    "begrepp": "Tryck",
+    "area": "grundfysik",
+    "file": "tryck_luft.svg"
+  },
+  {
+    "begrepp": "Tryck",
+    "area": "grundfysik",
+    "file": "tryck_vatten.svg"
+  },
+  {
+    "begrepp": "Aggregationsform",
+    "area": "grundfysik",
+    "file": "aggregationsformer.svg"
+  },
+  {
+    "begrepp": "Kraft",
+    "area": "grundfysik",
+    "file": "kraft_oversikt.svg"
+  },
+  {
+    "begrepp": "Undertryck",
+    "area": "grundfysik",
+    "file": "overtryck_undertryck.svg"
+  },
+  {
+    "begrepp": "Amplitud",
+    "area": "ljud",
+    "file": "amplitud.svg"
+  },
+  {
+    "begrepp": "Decibel",
+    "area": "ljud",
+    "file": "decibelskalan.svg"
+  },
+  {
+    "begrepp": "Frekvens",
+    "area": "ljud",
+    "file": "frekvens.svg"
+  },
+  {
+    "begrepp": "Spektrum",
+    "area": "ljus",
+    "file": "em_spektrum.svg"
+  },
+  {
+    "begrepp": "Samlingslins",
+    "area": "ljus",
+    "file": "konvex_lins.svg"
+  },
+  {
+    "begrepp": "Hävstång",
+    "area": "rorelse",
+    "file": "havstang.svg"
+  },
+  {
+    "begrepp": "Likformig rörelse",
+    "area": "rorelse",
+    "file": "likformig_rorelse.svg"
+  },
+  {
+    "begrepp": "Olikformig rörelse",
+    "area": "rorelse",
+    "file": "olikformig_rorelse.svg"
+  },
+  {
+    "begrepp": "Fysikaliskt arbete",
+    "area": "rorelse",
+    "file": "arbete.svg"
+  },
+  {
+    "begrepp": "Centralrörelse",
+    "area": "rorelse",
+    "file": "centralrorelse.svg"
+  },
+  {
+    "begrepp": "Arkimedes princip",
+    "area": "grundfysik",
+    "file": "arkimedes_princip.svg"
+  },
+  {
+    "begrepp": "Energiprincipen",
+    "area": "el-magnet",
+    "file": "energiprincipen.svg"
+  },
+  {
+    "begrepp": "Geocentrisk",
+    "area": "universum",
+    "file": "geocentrisk.svg"
+  },
+  {
+    "begrepp": "Heliocentrisk",
+    "area": "universum",
+    "file": "heliocentrisk.svg"
+  },
+  {
+    "begrepp": "Högtryck",
+    "area": "varme-klimat",
+    "file": "hogtryck_lagtryck.svg"
+  },
+  {
+    "begrepp": "Värmeutvidgning",
+    "area": "grundfysik",
+    "file": "varmeutvidgning.svg"
+  },
+  {
+    "begrepp": "Energikälla",
+    "area": "varme-klimat",
+    "file": "energikallor_oversikt.svg"
+  },
+  {
+    "begrepp": "Energikälla",
+    "area": "varme-klimat",
+    "file": "geotermisk_energi.svg"
+  },
+  {
+    "begrepp": "Fossila bränslen",
+    "area": "varme-klimat",
+    "file": "kolkraft_fossil.svg"
+  },
+  {
+    "begrepp": "Kraftvärmeverk",
+    "area": "varme-klimat",
+    "file": "kraftvarmeverk.svg"
+  }
+]

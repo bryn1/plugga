@@ -1,0 +1,9 @@
+[
+  {"begrepp": "Datalagring och integritet", "area": "tek-teknik-och-samhalle", "file": "datalagring_integritet.svg"},
+  {"begrepp": "Teknikutvecklingens drivkrafter", "area": "tek-teknikhistoria", "file": "drivkrafter.svg"},
+  {"begrepp": "Hållbar utveckling", "area": "tek-teknik-och-samhalle", "file": "hallbar_utveckling.svg"},
+  {"begrepp": "Livscykelanalys", "area": "tek-ravara-produkt", "file": "livscykelanalys.svg"},
+  {"begrepp": "Materialval och miljöpåverkan", "area": "tek-material-egenskaper", "file": "materialval_miljo.svg"},
+  {"begrepp": "Säkerhet vid teknikanvändning", "area": "tek-teknik-och-samhalle", "file": "sakerhet.svg"},
+  {"begrepp": "Vetenskap och teknik", "area": "tek-teknik-och-samhalle", "file": "vetenskap_teknik.svg"}
+]

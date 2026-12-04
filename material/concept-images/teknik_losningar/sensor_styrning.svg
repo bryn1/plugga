@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<rect width="800" height="500" fill="white"/>
+<text x="400" y="35" font-family="Arial,sans-serif" font-size="22" fill="#1e40af" text-anchor="middle" font-weight="bold">Sensorer och styrning</text>
+<rect x="100" y="190" width="130" height="60" fill="#dbeafe" stroke="#2563eb" stroke-width="2" rx="3"/>
+<text x="165" y="225" font-family="Arial,sans-serif" font-size="13" fill="#2563eb" text-anchor="middle">Sensor</text>
+<rect x="320" y="190" width="130" height="60" fill="#fef3c7" stroke="#f59e0b" stroke-width="2" rx="3"/>
+<text x="385" y="225" font-family="Arial,sans-serif" font-size="13" fill="#f59e0b" text-anchor="middle">Processor</text>
+<rect x="540" y="190" width="130" height="60" fill="#dcfce7" stroke="#16a34a" stroke-width="2" rx="3"/>
+<text x="605" y="225" font-family="Arial,sans-serif" font-size="13" fill="#16a34a" text-anchor="middle">Aktuator</text>
+<line x1="235" y1="220" x2="305.0" y2="220.0" stroke="#1f2937" stroke-width="2.5"/>
+<polygon points="315,220 305.0,224.0 305.0,216.0" fill="#1f2937"/>
+<line x1="455" y1="220" x2="525.0" y2="220.0" stroke="#1f2937" stroke-width="2.5"/>
+<polygon points="535,220 525.0,224.0 525.0,216.0" fill="#1f2937"/>
+<path d="M 605 255 Q 605 330 385 330 Q 165 330 165 255" stroke="#7c3aed" stroke-width="2" fill="none"/>
+<polygon points="165,255 159,268 171,268" fill="#7c3aed"/>
+<text x="385" y="355" font-family="Arial,sans-serif" font-size="11" fill="#7c3aed" text-anchor="middle">Återkoppling (feedback)</text>
+<text x="165" y="160" font-family="Arial,sans-serif" font-size="10" fill="#2563eb" text-anchor="middle">Mäter</text>
+<text x="165" y="175" font-family="Arial,sans-serif" font-size="9" fill="#6b7280" text-anchor="middle">(temp, ljus, tryck)</text>
+<text x="385" y="160" font-family="Arial,sans-serif" font-size="10" fill="#f59e0b" text-anchor="middle">Bestämmer</text>
+<text x="385" y="175" font-family="Arial,sans-serif" font-size="9" fill="#6b7280" text-anchor="middle">(if/then)</text>
+<text x="605" y="160" font-family="Arial,sans-serif" font-size="10" fill="#16a34a" text-anchor="middle">Gör</text>
+<text x="605" y="175" font-family="Arial,sans-serif" font-size="9" fill="#6b7280" text-anchor="middle">(motor, ventil, LED)</text>
+<text x="400" y="420" font-family="Arial,sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">Styrsystem: sensor → beslut → handling → mätning igen</text>
+
+</svg>

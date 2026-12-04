@@ -1,0 +1,1191 @@
+{
+  "_meta": {
+    "subject": "fysik",
+    "phase": "Phase-3 owner-grounded registry",
+    "area_hint": "Grundfysik",
+    "owner_begrepp_seen": 14,
+    "matched_existing": 6,
+    "new_owner_rows": 8,
+    "owner_contexts": [
+      "gungbräda jämvikt",
+      "skridskor mot snöskor",
+      "bly och trä i vatten",
+      "bilbromsning på is",
+      "jordens och månens gravitation",
+      "skiftnyckel och hävarmar",
+      "dynamometer mätning",
+      "vardagliga kraftexempel"
+    ],
+    "note": "NEW rows (source_anchor.owner_grounded) get seeded; enriched existing-term copies are NOT re-seeded (ON CONFLICT DO NOTHING protects the live NP row) — kept here for transparency."
+  },
+  "new_rows": [
+    {
+      "term": "Friktion",
+      "definition": "En motverkande kraft som uppstår vid kontakt mellan rörliga ytor.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "bromsning, halt underlag, isbana"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "friktion-ytlig",
+          "påstående": "Friktion kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Friktion ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Acceleration",
+      "definition": "Förändring av hastighet över tid, kan vara ökning eller minskning (retardation).",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "bil som ökar/förs sakta fart, cyklist"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "acceleration-ytlig",
+          "påstående": "Acceleration kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Acceleration ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Tröghet",
+      "definition": "Egenskapen hos ett föremål att motstå förändring i sitt rörelsetillstånd.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "nyckelord: Newtons 1:a lag, föremål i vila/rörelse"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "tröghet-ytlig",
+          "påstående": "Tröghet kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Tröghet ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Moment",
+      "definition": "Rotationskraft beräknad som kraft multiplicerat med avståndet till vridpunkten.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "hävarm, gungbräda, skiftnyckel"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "moment-ytlig",
+          "påstående": "Moment kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Moment ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Balanserade krafter",
+      "definition": "Nättoeffekten av alla krafter är noll, föremålet ändrar inte rörelsetillstånd.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "jämviktsläge, stillastående föremål"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "balanserade-krafter-ytlig",
+          "påstående": "Balanserade krafter kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Balanserade krafter ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Hävarm",
+      "definition": "Avståndet från vridpunkten till där kraften verkar, nyckel till mekanisk fördel.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "längd på arm, gungbräda"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "hävarm-ytlig",
+          "påstående": "Hävarm kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Hävarm ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Newtons lagar",
+      "definition": "Tre grundläggande principer som beskriver sambandet mellan kraft, massa och rörelse.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "tröghetslagen, F=ma, verkan/motverkan"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "newtons-lagar-ytlig",
+          "påstående": "Newtons lagar kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Newtons lagar ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Enhet",
+      "definition": "Standardiserad måttenhet som krävs för korrekta fysikaliska beräkningar.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "Pa, N, kg/m³, m/s²"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "enhet-ytlig",
+          "påstående": "Enhet kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Enhet ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    }
+  ],
+  "enriched_existing": [
+    {
+      "term": "Kraft",
+      "definition": "En kraft är en påverkan som drar eller trycker på ett föremål och kan ändra dess rörelsetillstånd, hastighet eller form. Kraft mäts i newton (N) och är en vektorstorheten med både storlek och riktning.",
+      "level_ceiling": "A",
+      "is_measurable": true,
+      "measured_with": [
+        "fjädervåg (newtonmeter)",
+        "kraftsensor (datalogger)"
+      ],
+      "is_classroom_experimentable": true,
+      "equipment": [
+        "fjädervåg (newtonmeter)",
+        "vikter",
+        "snöre",
+        "dynamometer",
+        "kraftsensor med datalogger"
+      ],
+      "has_formula": true,
+      "formula_latex": "F = m \\cdot a",
+      "formula_variables": {
+        "F": {
+          "namn": "kraft",
+          "enhet": "N"
+        },
+        "m": {
+          "namn": "massa",
+          "enhet": "kg"
+        },
+        "a": {
+          "namn": "acceleration",
+          "enhet": "m/s²"
+        }
+      },
+      "quantity_ranges": {
+        "F": {
+          "min": 0.1,
+          "max": 10000,
+          "enhet": "N",
+          "typiskt": "1–500 N i åk-9-uppgifter"
+        },
+        "m": {
+          "min": 0.01,
+          "max": 1000,
+          "enhet": "kg",
+          "typiskt": "0.1–100 kg i åk-9-uppgifter"
+        },
+        "a": {
+          "min": 0.1,
+          "max": 20,
+          "enhet": "m/s²",
+          "typiskt": "1–10 m/s²"
+        }
+      },
+      "society_linked": true,
+      "society_contexts": [
+        "Konstruktion av broar och byggnader – beräkning av bärande krafter",
+        "Fordonssäkerhet – bromskraft och krockkuddar vid kollision",
+        "Vindkraftverk – vindkraftens påverkan på rotorblad",
+        "Ergonomi och arbetsmiljö – lyftteknik för att minska belastningsskador"
+      ],
+      "everyday_contexts": [
+        "dynamometer, knuff/dragning",
+        "Sparka en fotboll – kraften ändrar bollens rörelsetillstånd",
+        "Hålla upp en väska – muskelkraft balanserar tyngdkraften",
+        "Öppna en dörr – trycka eller dra i handtaget",
+        "Bromsa en cykel – friktionskraften från bromsen minskar hastigheten"
+      ],
+      "diagram_types": [
+        "kraftpil (vektorpil)",
+        "kraftdiagram (friläggningsdiagram)",
+        "F-t-graf",
+        "F-a-graf"
+      ],
+      "misconceptions": [
+        {
+          "id": "kraft-kravs-for-rorelse",
+          "påstående": "Ett föremål som rör sig behöver en konstant kraft för att fortsätta röra sig.",
+          "varför_fel": "Enligt Newtons första lag fortsätter ett föremål att röra sig med konstant hastighet om ingen nettokraft verkar. Kraft behövs för att ÄNDRA rörelsetillståndet, inte för att upprätthålla det.",
+          "rätt": "En kraft krävs för att accelerera, bromsa eller ändra riktning – inte för att hålla en jämn rörelse."
+        },
+        {
+          "id": "kraft-och-massa-samma",
+          "påstående": "Kraft och massa är samma sak – ett tungt föremål har mer kraft.",
+          "varför_fel": "Massa är ett mått på tröghet (kg), medan kraft är en påverkan (N). Sambandet ges av F = m·a; ett tungt föremål kräver mer kraft för samma acceleration men har inte i sig mer kraft.",
+          "rätt": "Massa och kraft är olika storheter med olika enheter; de kopplas samman via Newtons andra lag."
+        },
+        {
+          "id": "kraft-ensam",
+          "påstående": "En kraft kan verka ensam utan en motkraft.",
+          "varför_fel": "Enligt Newtons tredje lag uppträder krafter alltid parvis – om A utövar en kraft på B utövar B en lika stor men motsatt riktad kraft på A.",
+          "rätt": "Krafter uppträder alltid i par (kraft och motkraft) med samma storlek men motsatt riktning."
+        },
+        {
+          "id": "tyngd-ar-massa",
+          "påstående": "Tyngd och massa är samma sak.",
+          "varför_fel": "Massa är mängden materia (kg) och är konstant. Tyngd är gravitationskraften på föremålet (N) och beror på var i universum föremålet befinner sig.",
+          "rätt": "Tyngd = m · g och mäts i newton; massa mäts i kilogram och ändras inte med platsen."
+        }
+      ],
+      "relation_edges": [
+        {
+          "mål": "Massa",
+          "rel": "proportional_to",
+          "tillåter": [
+            "beräkna",
+            "hur beror på",
+            "vad händer om",
+            "jämföra"
+          ],
+          "not": "F = m·a; vid konstant acceleration är kraften proportionell mot massan"
+        },
+        {
+          "mål": "Acceleration",
+          "rel": "causes",
+          "tillåter": [
+            "beräkna",
+            "hur beror på",
+            "vad händer om",
+            "jämföra"
+          ],
+          "not": "Nettokraft ger acceleration enligt Newtons andra lag"
+        },
+        {
+          "mål": "Friktion",
+          "rel": "contrasts_with",
+          "tillåter": [
+            "jämföra",
+            "hur beror på",
+            "vad händer om",
+            "värdera"
+          ],
+          "not": "Friktionskraft är en specifik typ av kraft som motverkar rörelse"
+        }
+      ],
+      "prerequisite_terms": [
+        "Massa",
+        "Rörelse",
+        "Hastighet",
+        "Acceleration"
+      ],
+      "source_anchor": {
+        "ugglansno_topics": [
+          "kraft",
+          "newtons-lagar",
+          "grundfysik",
+          "rorelse-och-kraft"
+        ],
+        "np_source_temas": [
+          "Kraft och rörelse",
+          "Newtons lagar",
+          "Grundläggande mekanik"
+        ],
+        "ugglansno_chunk_ids": [],
+        "np_question_ids": [],
+        "note": "chunk_ids/np_ids resolved at gate time",
+        "owner_context_added": "dynamometer, knuff/dragning"
+      }
+    },
+    {
+      "term": "Gravitation",
+      "definition": "Den attraherande kraft som verkar mellan alla föremål med massa. På jordens yta ger gravitationen varje kilogram massa en tyngdkraft på cirka 9,8 N (tyngdaccelerationen g ≈ 9,8 m/s²), vilket håller oss kvar på marken och ger föremål deras tyngd.",
+      "level_ceiling": "A",
+      "is_measurable": true,
+      "measured_with": [
+        "fjädervåg (mäter tyngdkraft i newton)",
+        "accelerometer",
+        "balansvåg (indirekt via massa)"
+      ],
+      "is_classroom_experimentable": true,
+      "equipment": [
+        "fjädervåg",
+        "vikter av känd massa",
+        "linjal",
+        "stoppur (för fallexperiment)",
+        "lutande plan"
+      ],
+      "has_formula": true,
+      "formula_latex": "F_g = m \\cdot g",
+      "formula_variables": {
+        "F_g": {
+          "namn": "tyngdkraft (gravitationskraft)",
+          "enhet": "N"
+        },
+        "m": {
+          "namn": "massa",
+          "enhet": "kg"
+        },
+        "g": {
+          "namn": "tyngdacceleration",
+          "enhet": "m/s²"
+        }
+      },
+      "quantity_ranges": {
+        "F_g": {
+          "min": 0.1,
+          "max": 10000,
+          "enhet": "N",
+          "typiskt": "1–1000 N i åk-9-uppgifter"
+        },
+        "m": {
+          "min": 0.01,
+          "max": 1000,
+          "enhet": "kg",
+          "typiskt": "0,1–100 kg"
+        },
+        "g": {
+          "min": 1.6,
+          "max": 9.8,
+          "enhet": "m/s²",
+          "typiskt": "9,8 m/s² på jorden, 1,6 m/s² på månen"
+        }
+      },
+      "society_linked": true,
+      "society_contexts": [
+        "Satelliter och GPS-system kräver förståelse av gravitationen för att hålla rätt bana",
+        "Rymdfärder och viktlöshet påverkar astronauters hälsa (benhälsa, muskler)",
+        "Vattenkraft utnyttjar gravitationen för att generera el",
+        "Klimatforskning med gravitationsmätande satelliter (GRACE) kartlägger issmältning"
+      ],
+      "everyday_contexts": [
+        "jord vs månen, fallande föremål",
+        "En fotboll som sparkats uppåt faller tillbaka mot marken",
+        "Äpplen och andra föremål faller ner från träd och bord",
+        "Vikten man känner när man bär en tung ryggsäck",
+        "Månens gravitation orsakar tidvatten i haven"
+      ],
+      "diagram_types": [
+        "kraftpil (tyngdkraftspil nedåt från föremålets masscentrum)",
+        "s-t-graf (fritt fall)",
+        "v-t-graf (konstant acceleration vid fritt fall)"
+      ],
+      "misconceptions": [
+        {
+          "id": "gravitation-bara-pa-jorden",
+          "påstående": "Gravitation finns bara på jorden och försvinner i rymden.",
+          "varför_fel": "Gravitation är en universell kraft som verkar mellan alla föremål med massa överallt i universum. I rymdfarkoster upplevs viktlöshet för att farkosten och astronauterna befinner sig i fritt fall runt jorden, inte för att gravitationen saknas.",
+          "rätt": "Gravitation verkar överallt i universum; viktlöshet i rymden beror på fritt fall, inte frånvaro av gravitation."
+        },
+        {
+          "id": "tyngd-massa-samma",
+          "påstående": "Massa och tyngd (vikt) är samma sak.",
+          "varför_fel": "Massa är ett mått på hur mycket materia ett föremål innehåller (kg) och är konstant. Tyngd är den gravitationskraft som verkar på massan (N) och varierar beroende på var man befinner sig, t.ex. är tyngden på månen ungefär en sjättedel av tyngden på jorden.",
+          "rätt": "Massa mäts i kg och är konstant; tyngd mäts i N och beror på den lokala tyngdaccelerationen g."
+        },
+        {
+          "id": "tyngre-faller-fortare",
+          "påstående": "Tyngre föremål faller snabbare än lättare föremål.",
+          "varför_fel": "I vakuum faller alla föremål med samma acceleration oavsett massa (g ≈ 9,8 m/s²). Skillnader i falltid i luft beror på luftmotstånd, inte på gravitationen i sig.",
+          "rätt": "Gravitationen ger alla föremål samma acceleration i fritt fall; eventuella skillnader beror på luftmotstånd."
+        },
+        {
+          "id": "gravitation-bara-nedåt",
+          "påstående": "Gravitation drar alltid rakt nedåt mot marken.",
+          "varför_fel": "Gravitation är en attraherande kraft som verkar mot ett annat föremåls masscentrum. 'Nedåt' på jordens yta innebär mot jordens centrum. Månen dras mot jordens centrum, och planeter dras mot solens centrum.",
+          "rätt": "Gravitation verkar längs linjen mellan de två föremålens masscentra, inte i en absolut riktning."
+        }
+      ],
+      "relation_edges": [
+        {
+          "mål": "Massa",
+          "rel": "proportional_to",
+          "tillåter": [
+            "beräkna",
+            "hur beror på",
+            "jämföra",
+            "vad händer om"
+          ],
+          "not": "F_g = m·g; dubbel massa ger dubbel tyngdkraft"
+        },
+        {
+          "mål": "Tyngdkraft",
+          "rel": "causes",
+          "tillåter": [
+            "beräkna",
+            "jämföra",
+            "förklara"
+          ],
+          "not": "Gravitationen är orsaken till tyngdkraften som verkar på ett föremål nära en planet"
+        },
+        {
+          "mål": "Rörelse",
+          "rel": "causes",
+          "tillåter": [
+            "förklara",
+            "hur beror på",
+            "vad händer om",
+            "jämföra"
+          ],
+          "not": "Gravitation ger upphov till acceleration och därmed rörelseförändringar (fritt fall, kaströrelse)"
+        }
+      ],
+      "prerequisite_terms": [
+        "Massa",
+        "Kraft",
+        "Acceleration",
+        "Newton (enhet)"
+      ],
+      "source_anchor": {
+        "ugglansno_topics": [
+          "gravitation",
+          "krafter",
+          "tyngdkraft",
+          "fritt-fall"
+        ],
+        "np_source_temas": [
+          "Krafter och rörelse",
+          "Gravitation och tyngdkraft"
+        ],
+        "ugglansno_chunk_ids": [],
+        "np_question_ids": [],
+        "note": "chunk_ids/np_ids resolved at gate time",
+        "owner_context_added": "jord vs månen, fallande föremål"
+      }
+    },
+    {
+      "term": "Densitet",
+      "definition": "Densitet är massa per volymsenhet och beskriver hur tätt ett ämne är packat. Definieras som ρ = m/V och mäts i kg/m³ eller g/cm³.",
+      "level_ceiling": "A",
+      "is_measurable": true,
+      "measured_with": [
+        "våg (för massa)",
+        "mätcylinder (för volym via vattennivåhöjning)",
+        "linjal och skjutmått (för volym av regelbundna kroppar)"
+      ],
+      "is_classroom_experimentable": true,
+      "equipment": [
+        "våg",
+        "mätcylinder",
+        "vatten",
+        "provkroppar av olika material",
+        "linjal",
+        "skjutmått"
+      ],
+      "has_formula": true,
+      "formula_latex": "\\rho = \\frac{m}{V}",
+      "formula_variables": {
+        "\\rho": {
+          "namn": "densitet",
+          "enhet": "kg/m³"
+        },
+        "m": {
+          "namn": "massa",
+          "enhet": "kg"
+        },
+        "V": {
+          "namn": "volym",
+          "enhet": "m³"
+        }
+      },
+      "quantity_ranges": {
+        "\\rho": {
+          "min": 0.7,
+          "max": 19300,
+          "enhet": "kg/m³",
+          "typiskt": "1000 kg/m³ (vatten), 2700 kg/m³ (aluminium), 7900 kg/m³ (stål)"
+        },
+        "m": {
+          "min": 0.001,
+          "max": 10,
+          "enhet": "kg",
+          "typiskt": "0.01–2 kg i åk-9-uppgifter"
+        },
+        "V": {
+          "min": 1e-06,
+          "max": 0.01,
+          "enhet": "m³",
+          "typiskt": "1–1000 cm³ i åk-9-uppgifter"
+        }
+      },
+      "society_linked": true,
+      "society_contexts": [
+        "Materialval i konstruktion och byggteknik (lättare material minskar energiåtgång vid transport)",
+        "Flytande och sjunkande fartyg — skrovdesign och lastkapacitet",
+        "Separation av oljeutsläpp från havsvatten (densitetsskillnad)",
+        "Återvinning och sortering av plasttyper via densitetsskillnader"
+      ],
+      "everyday_contexts": [
+        "trä vs bly i vatten, flytkraft",
+        "En sten sjunker i vatten medan ett träblock flyter, beroende på densitet relativt vattnets",
+        "Is flyter på vatten eftersom is har lägre densitet än flytande vatten",
+        "Olja lägger sig ovanpå vatten i en salladsdressing",
+        "Heliumballong stiger eftersom helium har lägre densitet än luft"
+      ],
+      "diagram_types": [
+        "stapeldiagram över densiteter för olika material",
+        "graf ρ–m vid konstant volym",
+        "graf m–V (linjär, lutning = densitet)"
+      ],
+      "misconceptions": [
+        {
+          "id": "densitet-vs-massa",
+          "påstående": "Ett tyngre föremål har alltid högre densitet.",
+          "varför_fel": "Densitet beror på massa PER volym. En stor trästock kan väga mer än en liten järnkula men ändå ha lägre densitet.",
+          "rätt": "Densitet är massa dividerat med volym; ett lättare föremål kan ha högre densitet om det också är mycket litet."
+        },
+        {
+          "id": "densitet-andras-vid-delning",
+          "påstående": "Om man delar ett föremål på hälften halveras dess densitet.",
+          "varför_fel": "Densitet är en intensiv storhet — den beror inte på mängden material. Halva föremålet har halv massa och halv volym, kvoten ρ = m/V förblir oförändrad.",
+          "rätt": "Densiteten är densamma oavsett hur stor bit av ämnet man tar."
+        },
+        {
+          "id": "sjunker-om-tung",
+          "påstående": "Ett föremål sjunker i vatten om det är tungt.",
+          "varför_fel": "Om ett föremål sjunker eller flyter avgörs av om dess densitet är större eller mindre än vätskans densitet, inte av föremålets absoluta massa.",
+          "rätt": "Föremål med densitet större än vätskans sjunker; föremål med lägre densitet flyter."
+        }
+      ],
+      "relation_edges": [
+        {
+          "mål": "Massa",
+          "rel": "quantified_by",
+          "tillåter": [
+            "beräkna",
+            "hur beror på",
+            "vad händer om"
+          ],
+          "not": "m = ρ·V; massa är en av de två storheter som bestämmer densiteten"
+        },
+        {
+          "mål": "Volym",
+          "rel": "depends_on",
+          "tillåter": [
+            "beräkna",
+            "jämföra",
+            "hur beror på"
+          ],
+          "not": "ρ = m/V; densiteten minskar om volymen ökar vid konstant massa"
+        },
+        {
+          "mål": "Flytkraft",
+          "rel": "causes",
+          "tillåter": [
+            "förklara",
+            "jämföra",
+            "vad händer om",
+            "beräkna"
+          ],
+          "not": "Densitetsskillnaden mellan föremål och vätska avgör om flytkraft överstiger tyngdkraft"
+        }
+      ],
+      "prerequisite_terms": [
+        "Massa",
+        "Volym",
+        "Enhet"
+      ],
+      "source_anchor": {
+        "ugglansno_topics": [
+          "densitet",
+          "massa-och-volym",
+          "flyta-och-sjunka"
+        ],
+        "np_source_temas": [
+          "Densitet och flytbarhet",
+          "Materia och material"
+        ],
+        "ugglansno_chunk_ids": [],
+        "np_question_ids": [],
+        "note": "chunk_ids/np_ids resolved at gate time",
+        "owner_context_added": "trä vs bly i vatten, flytkraft"
+      }
+    },
+    {
+      "term": "Tryck",
+      "definition": "Tryck är kvoten mellan en kraft och den yta den verkar vinkelrätt mot, p = F/A, mätt i pascal (Pa). Samma kraft ger högre tryck om kontaktytan är liten.",
+      "level_ceiling": "A",
+      "is_measurable": true,
+      "measured_with": [
+        "tryckmätare (manometer)",
+        "barometer",
+        "blodtrycksmätare",
+        "kraftsensor + areastyrning"
+      ],
+      "is_classroom_experimentable": true,
+      "equipment": [
+        "fjädervåg",
+        "linjal/skjutmått för arean",
+        "skumgummi eller lera (för att visualisera tryckavtryck)",
+        "tryckmätare/manometer",
+        "cykelpump med manometer"
+      ],
+      "has_formula": true,
+      "formula_latex": "p = \\frac{F}{A}",
+      "formula_variables": {
+        "p": {
+          "namn": "tryck",
+          "enhet": "Pa"
+        },
+        "F": {
+          "namn": "kraft",
+          "enhet": "N"
+        },
+        "A": {
+          "namn": "area (kontaktyta)",
+          "enhet": "m²"
+        }
+      },
+      "quantity_ranges": {
+        "p": {
+          "min": 100,
+          "max": 1000000,
+          "enhet": "Pa",
+          "typiskt": "101 325 Pa (lufttryck), 200 000–800 000 Pa (cykeldäck)"
+        },
+        "F": {
+          "min": 0.1,
+          "max": 10000,
+          "enhet": "N",
+          "typiskt": "1–1000 N i åk-9-uppgifter"
+        },
+        "A": {
+          "min": 1e-06,
+          "max": 10,
+          "enhet": "m²",
+          "typiskt": "0.0001–0.05 m² i åk-9-uppgifter"
+        }
+      },
+      "society_linked": true,
+      "society_contexts": [
+        "lufttryck och väderprognos (högtryck/lågtryck)",
+        "däcktryck och trafiksäkerhet",
+        "vattentryck i djuphavsdykning och ubåtar",
+        "blodtryck och hjärt-kärlhälsa",
+        "hydrauliska system i industri och fordon"
+      ],
+      "everyday_contexts": [
+        "skridskor vs snöskor, planka vs madrass",
+        "nål och spik tränger lätt in i trä tack vare liten spetsarea",
+        "skidåkning – breda skidor minskar trycket mot snön",
+        "cykelpump – man känner motståndet öka när trycket i däcket stiger",
+        "höghälsskor lämnar djupare märken i mjukt underlag än plattaskor"
+      ],
+      "diagram_types": [
+        "kraftpil",
+        "p-A-graf (omvänt proportionell)",
+        "p-F-graf (linjär)"
+      ],
+      "misconceptions": [
+        {
+          "id": "tryck-samma-som-kraft",
+          "påstående": "Tryck och kraft är samma sak – en stor kraft ger alltid högt tryck.",
+          "varför_fel": "Trycket beror på BÅDE kraften och arean. En stor kraft fördelad på stor yta kan ge lägre tryck än en liten kraft på en liten yta.",
+          "rätt": "Tryck = kraft delat med area; man måste känna till båda storheterna för att avgöra trycket."
+        },
+        {
+          "id": "tryck-bara-nedåt",
+          "påstående": "Tryck verkar bara nedåt, i tyngdens riktning.",
+          "varför_fel": "Tryck i vätskor och gaser verkar åt alla håll (isotropt). En nedsänkt kropp utsätts för tryck från sidor och underifrån, inte bara uppifrån.",
+          "rätt": "Tryck i en fluid verkar lika starkt i alla riktningar på samma djup."
+        },
+        {
+          "id": "hogre-area-hogre-tryck",
+          "påstående": "Om man ökar ytan som en kraft verkar på ökar trycket.",
+          "varför_fel": "Större area med samma kraft ger LÄGRE tryck, eftersom trycket är omvänt proportionellt mot arean.",
+          "rätt": "p = F/A: dubbel area med samma kraft ger halvt tryck."
+        }
+      ],
+      "relation_edges": [
+        {
+          "mål": "Kraft",
+          "rel": "depends_on",
+          "tillåter": [
+            "beräkna",
+            "hur beror på",
+            "vad händer om"
+          ],
+          "not": "p = F/A; trycket är direkt proportionellt mot kraften vid konstant area"
+        },
+        {
+          "mål": "Area",
+          "rel": "depends_on",
+          "tillåter": [
+            "beräkna",
+            "jämföra",
+            "hur beror på",
+            "vad händer om"
+          ],
+          "not": "p omvänt proportionellt mot A vid konstant kraft"
+        },
+        {
+          "mål": "Densitet",
+          "rel": "causes",
+          "tillåter": [
+            "jämföra",
+            "förklara",
+            "hur beror på"
+          ],
+          "not": "Vätskans densitet och djupet bestämmer vätsketrycket p = ρgh"
+        }
+      ],
+      "prerequisite_terms": [
+        "Kraft",
+        "Area",
+        "Enhet (Pa, N, m²)"
+      ],
+      "source_anchor": {
+        "ugglansno_topics": [
+          "tryck",
+          "kraft-och-rorelse",
+          "vatsketryck"
+        ],
+        "np_source_temas": [
+          "Kraft och tryck",
+          "Grundfysik"
+        ],
+        "ugglansno_chunk_ids": [],
+        "np_question_ids": [],
+        "note": "chunk_ids/np_ids resolved at gate time",
+        "owner_context_added": "skridskor vs snöskor, planka vs madrass"
+      }
+    },
+    {
+      "term": "Massa",
+      "definition": "Massa är ett mått på hur mycket materia ett föremål innehåller, mätt i kilogram (kg). Massan är en konstant egenskap hos föremålet och förändras inte med platsen – den är lika stor på jorden som på månen.",
+      "level_ceiling": "A",
+      "is_measurable": true,
+      "measured_with": [
+        "balansvåg",
+        "fjädervåg (indirekt via tyngd)",
+        "digitala våg"
+      ],
+      "is_classroom_experimentable": true,
+      "equipment": [
+        "balansvåg",
+        "kalibrerade vikter",
+        "digitala våg",
+        "olika föremål att väga"
+      ],
+      "has_formula": true,
+      "formula_latex": "\\rho = \\frac{m}{V}",
+      "formula_variables": {
+        "\\rho": {
+          "namn": "densitet",
+          "enhet": "kg/m³"
+        },
+        "m": {
+          "namn": "massa",
+          "enhet": "kg"
+        },
+        "V": {
+          "namn": "volym",
+          "enhet": "m³"
+        }
+      },
+      "quantity_ranges": {
+        "m": {
+          "min": 0.001,
+          "max": 10000,
+          "enhet": "kg",
+          "typiskt": "0.1–100 kg i åk-9-uppgifter"
+        },
+        "V": {
+          "min": 1e-06,
+          "max": 10,
+          "enhet": "m³",
+          "typiskt": "0.0001–0.01 m³ i åk-9-uppgifter"
+        },
+        "\\rho": {
+          "min": 0.5,
+          "max": 20000,
+          "enhet": "kg/m³",
+          "typiskt": "500–8000 kg/m³ för vanliga material"
+        }
+      },
+      "society_linked": true,
+      "society_contexts": [
+        "viktgränser för fordon och transporter i trafiken",
+        "dosering av läkemedel baserat på kroppsmassa",
+        "materialval i byggnadsteknik och hållbar konstruktion",
+        "rymdfart – bränsleåtgång beror på rymdfarkostens massa"
+      ],
+      "everyday_contexts": [
+        "våg, kg, skillnad mot vikt",
+        "en mjölkkartong på 1 kg väger lika mycket oavsett var i världen den befinner sig",
+        "en astronaut har samma massa i rymden som på jorden trots att hen är viktlös",
+        "recept i matlagning anger ingredienser i gram eller kilogram",
+        "bagageviktsgräns på flygplatsen mäter resväskans massa"
+      ],
+      "diagram_types": [
+        "m-V-graf (för densitetsbestämning)",
+        "stapeldiagram över massor"
+      ],
+      "misconceptions": [
+        {
+          "id": "massa-vs-vikt",
+          "påstående": "Massa och vikt är samma sak.",
+          "varför_fel": "Massa är mängden materia (kg) och är konstant; vikt är en kraft (N) som beror på gravitationsfältet. På månen är vikten ca 1/6 av vikten på jorden, men massan är oförändrad.",
+          "rätt": "Massa mäts i kilogram och ändras inte med platsen; vikt mäts i newton och beror på gravitationen."
+        },
+        {
+          "id": "massa-okad-i-rymden",
+          "påstående": "En astronaut i viktlöshet har ingen massa.",
+          "varför_fel": "Viktlöshet innebär att gravitationskraften inte ger ett normalkraftsreaktionskraft, men föremålets massa – mängden materia – är oförändrad.",
+          "rätt": "Astronauten är viktlös (noll tyngdkraftspåverkan upplevs) men har fortfarande samma massa som på jorden."
+        },
+        {
+          "id": "massa-okad-med-volym",
+          "påstående": "Ett större föremål har alltid större massa än ett mindre föremål.",
+          "varför_fel": "Massan beror på både volym och densitet. En liten järnkula kan ha större massa än en stor träkloss.",
+          "rätt": "Massa = densitet × volym; ett litet men tätt föremål kan ha större massa än ett stort men luftigt föremål."
+        }
+      ],
+      "relation_edges": [
+        {
+          "mål": "Densitet",
+          "rel": "quantified_by",
+          "tillåter": [
+            "beräkna",
+            "jämföra",
+            "hur beror på",
+            "vad händer om"
+          ],
+          "not": "ρ = m/V; massa och volym bestämmer densiteten"
+        },
+        {
+          "mål": "Tyngdkraft",
+          "rel": "causes",
+          "tillåter": [
+            "beräkna",
+            "jämföra",
+            "hur beror på"
+          ],
+          "not": "F = m·g; större massa ger större tyngdkraft vid samma g"
+        },
+        {
+          "mål": "Vikt",
+          "rel": "contrasts_with",
+          "tillåter": [
+            "jämföra",
+            "skilja på",
+            "vad händer om"
+          ],
+          "not": "Massa (kg) är konstant; vikt (N) varierar med gravitationsfältet"
+        }
+      ],
+      "prerequisite_terms": [
+        "Materia",
+        "Volym"
+      ],
+      "source_anchor": {
+        "ugglansno_topics": [
+          "massa-och-vikt",
+          "densitet",
+          "grundfysik"
+        ],
+        "np_source_temas": [
+          "Massa och vikt",
+          "Densitet",
+          "Krafter"
+        ],
+        "ugglansno_chunk_ids": [],
+        "np_question_ids": [],
+        "note": "chunk_ids/np_ids resolved at gate time",
+        "owner_context_added": "våg, kg, skillnad mot vikt"
+      }
+    },
+    {
+      "term": "Volym",
+      "definition": "Volym är det utrymme ett föremål eller en substans upptar, mätt i kubikmeter (m³) eller liter (L). 1 L = 1 dm³ = 0,001 m³.",
+      "level_ceiling": "A",
+      "is_measurable": true,
+      "measured_with": [
+        "mätcylinder",
+        "mätbägare",
+        "linjal (beräkning av geometriska kroppar)",
+        "överfyllningsmetod (Archimedes)"
+      ],
+      "is_classroom_experimentable": true,
+      "equipment": [
+        "mätcylinder",
+        "mätbägare",
+        "vatten",
+        "linjal",
+        "oregelbundna föremål (sten, nyckel)"
+      ],
+      "has_formula": true,
+      "formula_latex": "V = \\frac{m}{\\rho}",
+      "formula_variables": {
+        "V": {
+          "namn": "volym",
+          "enhet": "m³"
+        },
+        "m": {
+          "namn": "massa",
+          "enhet": "kg"
+        },
+        "rho": {
+          "namn": "densitet",
+          "enhet": "kg/m³"
+        }
+      },
+      "quantity_ranges": {
+        "V": {
+          "min": 1e-06,
+          "max": 1000,
+          "enhet": "m³",
+          "typiskt": "0,001–0,01 m³ (1–10 L) i åk-9-uppgifter"
+        },
+        "m": {
+          "min": 0.001,
+          "max": 10000,
+          "enhet": "kg"
+        },
+        "rho": {
+          "min": 0.9,
+          "max": 19300,
+          "enhet": "kg/m³",
+          "typiskt": "1000 kg/m³ för vatten, 2700 kg/m³ för aluminium"
+        }
+      },
+      "society_linked": true,
+      "society_contexts": [
+        "vattenförbrukning och vattenbesparing i hushåll och jordbruk",
+        "bränslemängder och energilagring (t.ex. gastankar, oljefat)",
+        "avfallsvolym och sophantering",
+        "flödesmätning i vattenverk och reningsverk"
+      ],
+      "everyday_contexts": [
+        "mätglas, cm³, m³",
+        "mjölkpaketet på 1 liter som precis får plats i kylskåpsdörren",
+        "fylla ett badkar med vatten",
+        "mäta rätt mängd mjöl i ett recept med decilitermått",
+        "kontrollera om en möbel ryms i ett rum"
+      ],
+      "diagram_types": [
+        "stapeldiagram (jämföra volymer)",
+        "s-t-graf (volym vs tid vid påfyllning)"
+      ],
+      "misconceptions": [
+        {
+          "id": "volym-vs-massa",
+          "påstående": "Ett tungt föremål har alltid större volym än ett lättare föremål.",
+          "varför_fel": "Massa och volym är oberoende storheter kopplade via densitet. En liten guldkula kan vara tyngre än en stor träkloss trots att träklossen har större volym.",
+          "rätt": "Volymen beror på hur mycket plats föremålet tar upp, inte på dess massa. Densiteten avgör sambandet mellan massa och volym."
+        },
+        {
+          "id": "volym-vs-yta",
+          "påstående": "Om man plattar ut en deg blir volymen mindre eftersom den tar upp mindre höjd.",
+          "varför_fel": "Volymen är konstant om inget material tillkommer eller försvinner. Formen ändras men inte mängden materia.",
+          "rätt": "Volym är ett mått på totalt utrymme, inte på en enskild dimension. Att ändra form påverkar inte volymen."
+        },
+        {
+          "id": "volym-enhet-forvirring",
+          "påstående": "1 kubikmeter är samma sak som 1 liter.",
+          "varför_fel": "1 m³ = 1000 L. Kubikmeter är en mycket större enhet än liter.",
+          "rätt": "1 L = 1 dm³ = 0,001 m³. Enhetsomvandlingen kräver att man kuberar längdenheten."
+        }
+      ],
+      "relation_edges": [
+        {
+          "mål": "Densitet",
+          "rel": "depends_on",
+          "tillåter": [
+            "beräkna",
+            "hur beror på",
+            "vad händer om",
+            "jämföra"
+          ],
+          "not": "ρ = m/V; volym och massa bestämmer densiteten tillsammans"
+        },
+        {
+          "mål": "Massa",
+          "rel": "quantified_by",
+          "tillåter": [
+            "beräkna",
+            "hur beror på",
+            "jämföra"
+          ],
+          "not": "m = ρ·V; vid känd densitet ger volymen massan"
+        },
+        {
+          "mål": "Tryck",
+          "rel": "depends_on",
+          "tillåter": [
+            "hur beror på",
+            "vad händer om",
+            "jämföra"
+          ],
+          "not": "Vätskans volym och form påverkar vätsketrycket via höjden, inte volymen direkt — men sammankopplade kärl och Archimedes kopplar volym till upptrykskraft"
+        }
+      ],
+      "prerequisite_terms": [
+        "Längd",
+        "Massa",
+        "Enhet"
+      ],
+      "source_anchor": {
+        "ugglansno_topics": [
+          "grundfysik",
+          "densitet",
+          "materia-och-amnen"
+        ],
+        "np_source_temas": [
+          "Densitet och volym",
+          "Materia och egenskaper"
+        ],
+        "ugglansno_chunk_ids": [],
+        "np_question_ids": [],
+        "note": "chunk_ids/np_ids resolved at gate time",
+        "owner_context_added": "mätglas, cm³, m³"
+      }
+    }
+  ]
+}

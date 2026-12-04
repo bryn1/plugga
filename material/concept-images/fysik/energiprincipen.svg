@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<rect width="800" height="500" fill="white"/>
+<text x="400" y="35" font-family="Arial,sans-serif" font-size="22" fill="#1e40af" text-anchor="middle" font-weight="bold">Energiprincipen</text>
+<text x="200" y="100" font-family="Arial,sans-serif" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Före</text>
+<rect x="100" y="220" width="60" height="150" fill="#2563eb" stroke="#2563eb" stroke-width="2" rx="2"/>
+<text x="130" y="300.0" font-family="Arial,sans-serif" font-size="10" fill="white" text-anchor="middle">E_k</text>
+<rect x="170" y="310" width="60" height="60" fill="#16a34a" stroke="#16a34a" stroke-width="2" rx="2"/>
+<text x="200" y="345.0" font-family="Arial,sans-serif" font-size="10" fill="white" text-anchor="middle">E_p</text>
+<rect x="240" y="330" width="60" height="40" fill="#dc2626" stroke="#dc2626" stroke-width="2" rx="2"/>
+<text x="270" y="355.0" font-family="Arial,sans-serif" font-size="10" fill="white" text-anchor="middle">E_v</text>
+<text x="530" y="100" font-family="Arial,sans-serif" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Efter</text>
+<rect x="430" y="290" width="60" height="80" fill="#2563eb" stroke="#2563eb" stroke-width="2" rx="2"/>
+<text x="460" y="335.0" font-family="Arial,sans-serif" font-size="10" fill="white" text-anchor="middle">E_k</text>
+<rect x="500" y="340" width="60" height="30" fill="#16a34a" stroke="#16a34a" stroke-width="2" rx="2"/>
+<text x="530" y="360.0" font-family="Arial,sans-serif" font-size="10" fill="white" text-anchor="middle">E_p</text>
+<rect x="570" y="230" width="60" height="140" fill="#dc2626" stroke="#dc2626" stroke-width="2" rx="2"/>
+<text x="600" y="305.0" font-family="Arial,sans-serif" font-size="10" fill="white" text-anchor="middle">E_v</text>
+<line x1="90" y1="120" x2="320" y2="120" stroke="#1f2937" stroke-width="1" stroke-dasharray="6,4"/>
+<text x="330" y="125" font-family="Arial,sans-serif" font-size="10" fill="#1f2937" text-anchor="start">Total</text>
+<line x1="420" y1="120" x2="650" y2="120" stroke="#1f2937" stroke-width="1" stroke-dasharray="6,4"/>
+<text x="660" y="125" font-family="Arial,sans-serif" font-size="10" fill="#1f2937" text-anchor="start">Total</text>
+<text x="375" y="250" font-family="Arial,sans-serif" font-size="30" fill="#1e40af" text-anchor="middle" font-weight="bold">=</text>
+<text x="400" y="420" font-family="Arial,sans-serif" font-size="16" fill="#1e40af" text-anchor="middle" font-weight="bold">Energi kan inte skapas eller förstöras</text>
+<text x="400" y="450" font-family="Arial,sans-serif" font-size="14" fill="#6b7280" text-anchor="middle">— bara omvandlas mellan former</text>
+
+</svg>

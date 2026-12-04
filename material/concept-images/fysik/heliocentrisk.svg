@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<rect width="800" height="500" fill="white"/>
+<text x="400" y="35" font-family="Arial,sans-serif" font-size="22" fill="#1e40af" text-anchor="middle" font-weight="bold">Heliocentrisk världsbild</text>
+<circle cx="400" cy="260" r="30" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+<text x="400" y="265" font-family="Arial,sans-serif" font-size="10" fill="#f59e0b" text-anchor="middle">Solen</text>
+<circle cx="400" cy="260" r="60" stroke="#d1d5db" stroke-width="1" stroke-dasharray="4,3" fill="none"/>
+<circle cx="456.3815572471545" cy="280.5212085995401" r="5" fill="#9ca3af" stroke="#9ca3af" stroke-width="0"/>
+<text x="456.3815572471545" y="270.5212085995401" font-family="Arial,sans-serif" font-size="9" fill="#9ca3af" text-anchor="middle">Merkurius</text>
+<circle cx="400" cy="260" r="90" stroke="#d1d5db" stroke-width="1" stroke-dasharray="4,3" fill="none"/>
+<circle cx="400.0" cy="350.0" r="7" fill="#f59e0b" stroke="#f59e0b" stroke-width="0"/>
+<text x="400.0" y="338.0" font-family="Arial,sans-serif" font-size="9" fill="#f59e0b" text-anchor="middle">Venus</text>
+<circle cx="400" cy="260" r="125" stroke="#d1d5db" stroke-width="1" stroke-dasharray="4,3" fill="none"/>
+<circle cx="282.53842240176147" cy="302.7525179157086" r="8" fill="#16a34a" stroke="#16a34a" stroke-width="0"/>
+<text x="282.53842240176147" y="289.7525179157086" font-family="Arial,sans-serif" font-size="9" fill="#16a34a" text-anchor="middle">Jorden</text>
+<circle cx="400" cy="260" r="165" stroke="#d1d5db" stroke-width="1" stroke-dasharray="4,3" fill="none"/>
+<circle cx="293.94004440172097" cy="133.60266688536865" r="6" fill="#dc2626" stroke="#dc2626" stroke-width="0"/>
+<text x="293.94004440172097" y="122.60266688536865" font-family="Arial,sans-serif" font-size="9" fill="#dc2626" text-anchor="middle">Mars</text>
+<text x="400" y="430" font-family="Arial,sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">Heliocentrisk: Solen i centrum — Kopernikus (1543)</text>
+<text x="400" y="455" font-family="Arial,sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">Bekräftad av Galilei och Kepler</text>
+
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<rect width="800" height="500" fill="white"/>
+<text x="400" y="35" font-family="Arial,sans-serif" font-size="22" fill="#1e40af" text-anchor="middle" font-weight="bold">Kopplingsschema — symboler</text>
+<text x="80" y="90" font-family="Arial,sans-serif" font-size="12" fill="#1f2937" text-anchor="start">Batteri</text>
+<line x1="210" y1="85" x2="210" y2="115" stroke="#1f2937" stroke-width="4"/>
+<line x1="235" y1="92" x2="235" y2="108" stroke="#1f2937" stroke-width="2"/>
+<line x1="180" y1="100" x2="210" y2="100" stroke="#1f2937" stroke-width="2"/>
+<line x1="235" y1="100" x2="265" y2="100" stroke="#1f2937" stroke-width="2"/>
+<text x="205" y="78" font-family="Arial,sans-serif" font-size="12" fill="#dc2626" text-anchor="middle">+</text>
+<text x="240" y="85" font-family="Arial,sans-serif" font-size="12" fill="#2563eb" text-anchor="middle">−</text>
+<text x="80" y="190" font-family="Arial,sans-serif" font-size="12" fill="#1f2937" text-anchor="start">Resistor</text>
+<polyline points="190,200 200,188 210,212 220,188 230,212 240,188 250,212 260,200" stroke="#1f2937" stroke-width="2" fill="none"/>
+<text x="80" y="290" font-family="Arial,sans-serif" font-size="12" fill="#1f2937" text-anchor="start">Lampa</text>
+<circle cx="230" cy="300" r="15" fill="white" stroke="#1f2937" stroke-width="2"/>
+<line x1="220" y1="290" x2="240" y2="310" stroke="#1f2937" stroke-width="2"/>
+<line x1="220" y1="310" x2="240" y2="290" stroke="#1f2937" stroke-width="2"/>
+<line x1="190" y1="300" x2="215" y2="300" stroke="#1f2937" stroke-width="2"/>
+<line x1="245" y1="300" x2="270" y2="300" stroke="#1f2937" stroke-width="2"/>
+<text x="80" y="390" font-family="Arial,sans-serif" font-size="12" fill="#1f2937" text-anchor="start">Strömbrytare</text>
+<line x1="190" y1="400" x2="220" y2="400" stroke="#1f2937" stroke-width="2"/>
+<circle cx="220" cy="400" r="3" fill="#1f2937" stroke="#1f2937" stroke-width="0"/>
+<line x1="220" y1="400" x2="250" y2="380" stroke="#1f2937" stroke-width="2"/>
+<circle cx="250" cy="400" r="3" fill="#1f2937" stroke="#1f2937" stroke-width="0"/>
+<line x1="250" y1="400" x2="270" y2="400" stroke="#1f2937" stroke-width="2"/>
+<text x="450" y="90" font-family="Arial,sans-serif" font-size="12" fill="#1f2937" text-anchor="start">Amperemeter</text>
+<circle cx="600" cy="100" r="15" fill="white" stroke="#1f2937" stroke-width="2"/>
+<text x="600" y="105" font-family="Arial,sans-serif" font-size="14" fill="#16a34a" text-anchor="middle" font-weight="bold">A</text>
+<line x1="560" y1="100" x2="585" y2="100" stroke="#1f2937" stroke-width="2"/>
+<line x1="615" y1="100" x2="640" y2="100" stroke="#1f2937" stroke-width="2"/>
+<text x="450" y="190" font-family="Arial,sans-serif" font-size="12" fill="#1f2937" text-anchor="start">Voltmeter</text>
+<circle cx="600" cy="200" r="15" fill="white" stroke="#1f2937" stroke-width="2"/>
+<text x="600" y="205" font-family="Arial,sans-serif" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">V</text>
+<line x1="560" y1="200" x2="585" y2="200" stroke="#1f2937" stroke-width="2"/>
+<line x1="615" y1="200" x2="640" y2="200" stroke="#1f2937" stroke-width="2"/>
+<text x="450" y="290" font-family="Arial,sans-serif" font-size="12" fill="#1f2937" text-anchor="start">Ledning</text>
+<line x1="560" y1="300" x2="640" y2="300" stroke="#1f2937" stroke-width="2"/>
+<text x="450" y="390" font-family="Arial,sans-serif" font-size="12" fill="#1f2937" text-anchor="start">Jordning</text>
+<line x1="600" y1="380" x2="600" y2="400" stroke="#1f2937" stroke-width="2"/>
+<line x1="580" y1="400" x2="620" y2="400" stroke="#1f2937" stroke-width="2"/>
+<line x1="587" y1="408" x2="613" y2="408" stroke="#1f2937" stroke-width="2"/>
+<line x1="594" y1="416" x2="606" y2="416" stroke="#1f2937" stroke-width="2"/>
+
+</svg>

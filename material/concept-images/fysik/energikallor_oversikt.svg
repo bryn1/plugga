@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<rect width="800" height="500" fill="white"/>
+<text x="400" y="35" font-family="Arial,sans-serif" font-size="22" fill="#1e40af" text-anchor="middle" font-weight="bold">Energikällor — översikt</text>
+<path d="M 300 250 L 300.0 120.0 A 130 130 0 0 1 405.2 326.4 Z" fill="#6b7280" opacity="0.6" stroke="white" stroke-width="2"/>
+<text x="442.56104387013886" y="177.36152004167252" font-family="Arial,sans-serif" font-size="10" fill="#6b7280" text-anchor="middle">Fossil (35%)</text>
+<path d="M 300 250 L 405.2 326.4 A 130 130 0 0 1 223.6 355.2 Z" fill="#dc2626" opacity="0.6" stroke="white" stroke-width="2"/>
+<text x="325.02951440643693" y="408.03013449522206" font-family="Arial,sans-serif" font-size="10" fill="#dc2626" text-anchor="middle">Kärnkraft (25%)</text>
+<path d="M 300 250 L 223.6 355.2 A 130 130 0 0 1 176.4 209.8 Z" fill="#2563eb" opacity="0.6" stroke="white" stroke-width="2"/>
+<text x="147.83095739277545" y="299.4427190999916" font-family="Arial,sans-serif" font-size="10" fill="#2563eb" text-anchor="middle">Vattenkraft (20%)</text>
+<path d="M 300 250 L 176.4 209.8 A 130 130 0 0 1 223.6 144.8 Z" fill="#16a34a" opacity="0.6" stroke="white" stroke-width="2"/>
+<text x="170.55728090000838" y="155.95435963320432" font-family="Arial,sans-serif" font-size="10" fill="#16a34a" text-anchor="middle">Vindkraft (10%)</text>
+<path d="M 300 250 L 223.6 144.8 A 130 130 0 0 1 259.8 126.4 Z" fill="#f59e0b" opacity="0.6" stroke="white" stroke-width="2"/>
+<text x="227.3615200416725" y="107.43895612986114" font-family="Arial,sans-serif" font-size="10" fill="#f59e0b" text-anchor="middle">Sol (5%)</text>
+<path d="M 300 250 L 259.8 126.4 A 130 130 0 0 1 300.0 120.0 Z" fill="#7c3aed" opacity="0.6" stroke="white" stroke-width="2"/>
+<text x="274.970485593563" y="91.96986550477797" font-family="Arial,sans-serif" font-size="10" fill="#7c3aed" text-anchor="middle">Övrigt (5%)</text>
+<text x="600" y="140" font-family="Arial,sans-serif" font-size="13" fill="#16a34a" text-anchor="middle" font-weight="bold">Förnybar:</text>
+<text x="600" y="160" font-family="Arial,sans-serif" font-size="11" fill="#16a34a" text-anchor="middle">Vatten, vind, sol, bio</text>
+<text x="600" y="200" font-family="Arial,sans-serif" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">Icke-förnybar:</text>
+<text x="600" y="220" font-family="Arial,sans-serif" font-size="11" fill="#dc2626" text-anchor="middle">Fossil, kärnkraft</text>
+<text x="400" y="430" font-family="Arial,sans-serif" font-size="11" fill="#6b7280" text-anchor="middle">Fördelningen varierar per land — ovan är ett typiskt exempel</text>
+
+</svg>

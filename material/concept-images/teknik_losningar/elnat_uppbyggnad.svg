@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<rect width="800" height="500" fill="white"/>
+<text x="400" y="35" font-family="Arial,sans-serif" font-size="22" fill="#1e40af" text-anchor="middle" font-weight="bold">Elnät (uppbyggnad)</text>
+<rect x="80" y="190" width="110" height="70" fill="white" stroke="#dc2626" stroke-width="2" rx="3"/>
+<text x="135" y="220" font-family="Arial,sans-serif" font-size="10" fill="#dc2626" text-anchor="middle">Kraftverk</text>
+<rect x="240" y="190" width="110" height="70" fill="white" stroke="#f59e0b" stroke-width="2" rx="3"/>
+<text x="295" y="220" font-family="Arial,sans-serif" font-size="10" fill="#f59e0b" text-anchor="middle">Transformator</text>
+<text x="295" y="235" font-family="Arial,sans-serif" font-size="10" fill="#f59e0b" text-anchor="middle">↑ spänning</text>
+<rect x="400" y="190" width="110" height="70" fill="white" stroke="#6b7280" stroke-width="2" rx="3"/>
+<text x="455" y="220" font-family="Arial,sans-serif" font-size="10" fill="#6b7280" text-anchor="middle">Ledning</text>
+<rect x="540" y="190" width="110" height="70" fill="white" stroke="#f59e0b" stroke-width="2" rx="3"/>
+<text x="595" y="220" font-family="Arial,sans-serif" font-size="10" fill="#f59e0b" text-anchor="middle">Transformator</text>
+<text x="595" y="235" font-family="Arial,sans-serif" font-size="10" fill="#f59e0b" text-anchor="middle">↓ spänning</text>
+<rect x="690" y="190" width="110" height="70" fill="white" stroke="#16a34a" stroke-width="2" rx="3"/>
+<text x="745" y="220" font-family="Arial,sans-serif" font-size="10" fill="#16a34a" text-anchor="middle">Hem</text>
+<line x1="195" y1="225" x2="225.0" y2="225.0" stroke="#1f2937" stroke-width="2"/>
+<polygon points="235,225 225.0,229.0 225.0,221.0" fill="#1f2937"/>
+<line x1="355" y1="225" x2="385.0" y2="225.0" stroke="#1f2937" stroke-width="2"/>
+<polygon points="395,225 385.0,229.0 385.0,221.0" fill="#1f2937"/>
+<line x1="515" y1="225" x2="525.0" y2="225.0" stroke="#1f2937" stroke-width="2"/>
+<polygon points="535,225 525.0,229.0 525.0,221.0" fill="#1f2937"/>
+<line x1="655" y1="225" x2="675.0" y2="225.0" stroke="#1f2937" stroke-width="2"/>
+<polygon points="685,225 675.0,229.0 675.0,221.0" fill="#1f2937"/>
+<text x="400" y="350" font-family="Arial,sans-serif" font-size="12" fill="#1f2937" text-anchor="middle">Högre spänning → lägre ström → mindre energiförlust i ledningen</text>
+
+</svg>

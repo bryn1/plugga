@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<rect width="800" height="500" fill="white"/>
+<text x="400" y="35" font-family="Arial,sans-serif" font-size="22" fill="#1e40af" text-anchor="middle" font-weight="bold">Övertryck och undertryck</text>
+<text x="220" y="80" font-family="Arial,sans-serif" font-size="16" fill="#dc2626" text-anchor="middle" font-weight="bold">Övertryck</text>
+<circle cx="220" cy="200" r="60" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+<line x1="260.0" y1="200.0" x2="289.0" y2="200.0" stroke="#dc2626" stroke-width="1.5"/>
+<polygon points="295.0,200.0 289.0,202.4 289.0,197.6" fill="#dc2626"/>
+<line x1="248.2842712474619" y1="228.2842712474619" x2="268.7903679018718" y2="248.79036790187178" stroke="#dc2626" stroke-width="1.5"/>
+<polygon points="273.03300858899104,253.03300858899107 267.1,250.5 270.5,247.1" fill="#dc2626"/>
+<line x1="220.0" y1="240.0" x2="220.0" y2="269.0" stroke="#dc2626" stroke-width="1.5"/>
+<polygon points="220.0,275.0 217.6,269.0 222.4,269.0" fill="#dc2626"/>
+<line x1="191.7157287525381" y1="228.2842712474619" x2="171.20963209812822" y2="248.79036790187178" stroke="#dc2626" stroke-width="1.5"/>
+<polygon points="166.96699141100893,253.03300858899107 169.5,247.1 172.9,250.5" fill="#dc2626"/>
+<line x1="180.0" y1="200.0" x2="151.0" y2="200.0" stroke="#dc2626" stroke-width="1.5"/>
+<polygon points="145.0,200.0 151.0,197.6 151.0,202.4" fill="#dc2626"/>
+<line x1="191.7157287525381" y1="171.7157287525381" x2="171.20963209812822" y2="151.20963209812822" stroke="#dc2626" stroke-width="1.5"/>
+<polygon points="166.96699141100893,146.96699141100893 172.9,149.5 169.5,152.9" fill="#dc2626"/>
+<line x1="220.0" y1="160.0" x2="220.0" y2="131.0" stroke="#dc2626" stroke-width="1.5"/>
+<polygon points="220.0,125.0 222.4,131.0 217.6,131.0" fill="#dc2626"/>
+<line x1="248.2842712474619" y1="171.7157287525381" x2="268.7903679018718" y2="151.20963209812822" stroke="#dc2626" stroke-width="1.5"/>
+<polygon points="273.03300858899104,146.96699141100893 270.5,152.9 267.1,149.5" fill="#dc2626"/>
+<text x="220" y="205" font-family="Arial,sans-serif" font-size="12" fill="#dc2626" text-anchor="middle">p > p</text>
+<text x="275" y="212" font-family="Arial,sans-serif" font-size="8" fill="#dc2626" text-anchor="start">omg</text>
+<text x="220" y="290" font-family="Arial,sans-serif" font-size="11" fill="#6b7280" text-anchor="middle">Trycket pressas ut</text>
+<text x="220" y="310" font-family="Arial,sans-serif" font-size="10" fill="#6b7280" text-anchor="middle">Ex: uppblåst ballong</text>
+<text x="560" y="80" font-family="Arial,sans-serif" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">Undertryck</text>
+<circle cx="560" cy="200" r="60" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<line x1="635.0" y1="200.0" x2="606.0" y2="200.0" stroke="#2563eb" stroke-width="1.5"/>
+<polygon points="600.0,200.0 606.0,197.6 606.0,202.4" fill="#2563eb"/>
+<line x1="613.033008588991" y1="253.03300858899107" x2="592.5269119345812" y2="232.5269119345812" stroke="#2563eb" stroke-width="1.5"/>
+<polygon points="588.2842712474619,228.2842712474619 594.2,230.8 590.8,234.2" fill="#2563eb"/>
+<line x1="560.0" y1="275.0" x2="560.0" y2="246.0" stroke="#2563eb" stroke-width="1.5"/>
+<polygon points="560.0,240.0 562.4,246.0 557.6,246.0" fill="#2563eb"/>
+<line x1="506.96699141100896" y1="253.03300858899107" x2="527.4730880654188" y2="232.5269119345812" stroke="#2563eb" stroke-width="1.5"/>
+<polygon points="531.7157287525381,228.2842712474619 529.2,234.2 525.8,230.8" fill="#2563eb"/>
+<line x1="485.0" y1="200.0" x2="514.0" y2="200.0" stroke="#2563eb" stroke-width="1.5"/>
+<polygon points="520.0,200.0 514.0,202.4 514.0,197.6" fill="#2563eb"/>
+<line x1="506.9669914110089" y1="146.96699141100893" x2="527.4730880654188" y2="167.4730880654188" stroke="#2563eb" stroke-width="1.5"/>
+<polygon points="531.7157287525381,171.7157287525381 525.8,169.2 529.2,165.8" fill="#2563eb"/>
+<line x1="560.0" y1="125.0" x2="560.0" y2="154.0" stroke="#2563eb" stroke-width="1.5"/>
+<polygon points="560.0,160.0 557.6,154.0 562.4,154.0" fill="#2563eb"/>
+<line x1="613.033008588991" y1="146.96699141100893" x2="592.5269119345812" y2="167.4730880654188" stroke="#2563eb" stroke-width="1.5"/>
+<polygon points="588.2842712474619,171.7157287525381 590.8,165.8 594.2,169.2" fill="#2563eb"/>
+<text x="560" y="205" font-family="Arial,sans-serif" font-size="12" fill="#2563eb" text-anchor="middle">p < p</text>
+<text x="615" y="212" font-family="Arial,sans-serif" font-size="8" fill="#2563eb" text-anchor="start">omg</text>
+<text x="560" y="290" font-family="Arial,sans-serif" font-size="11" fill="#6b7280" text-anchor="middle">Omgivningen pressas in</text>
+<text x="560" y="310" font-family="Arial,sans-serif" font-size="10" fill="#6b7280" text-anchor="middle">Ex: sugkopp, dammsugare</text>
+<text x="400" y="400" font-family="Arial,sans-serif" font-size="13" fill="#dc2626" text-anchor="middle">Övertryck: p > omgivning → luft strömmar UT</text>
+<text x="400" y="425" font-family="Arial,sans-serif" font-size="13" fill="#2563eb" text-anchor="middle">Undertryck: p < omgivning → luft strömmar IN</text>
+
+</svg>

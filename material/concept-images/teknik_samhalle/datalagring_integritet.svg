@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<rect width="800" height="500" fill="white"/>
+<text x="400" y="35" font-family="Arial,sans-serif" font-size="22" fill="#1e40af" text-anchor="middle" font-weight="bold">Datalagring och integritet</text>
+<path d="M 300 180 Q 280 120 340 110 Q 380 80 420 110 Q 480 90 500 130 Q 540 130 540 170 Q 540 200 500 200 L 300 200 Q 260 200 260 170 Q 260 160 300 180 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="400" y="170" font-family="Arial,sans-serif" font-size="13" fill="#2563eb" text-anchor="middle">Molntjänst</text>
+<line x1="400" y1="205" x2="400.0" y2="250.0" stroke="#1f2937" stroke-width="2"/>
+<polygon points="400,260 396.0,250.0 404.0,250.0" fill="#1f2937"/>
+<rect x="320" y="260" width="160" height="50" fill="#fef3c7" stroke="#f59e0b" stroke-width="2" rx="3"/>
+<text x="400" y="290" font-family="Arial,sans-serif" font-size="12" fill="#f59e0b" text-anchor="middle">Persondata</text>
+<rect x="360" y="340" width="80" height="60" fill="#e5e7eb" stroke="#6b7280" stroke-width="2" rx="3"/>
+<path d="M 380 340 Q 380 310 400 310 Q 420 310 420 340" stroke="#6b7280" stroke-width="3" fill="none"/>
+<text x="400" y="375" font-family="Arial,sans-serif" font-size="10" fill="#6b7280" text-anchor="middle">Kryptering</text>
+<text x="400" y="430" font-family="Arial,sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">Integritet: rätten att kontrollera sin persondata (GDPR)</text>
+<text x="400" y="455" font-family="Arial,sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">Kryptering, lösenord, tvåfaktor — skyddar data</text>
+
+</svg>

@@ -1,0 +1,60 @@
+{"id": 463, "topic_id": 1, "slug": "brak", "name": "Bråk", "display_order": 1, "created_at": "2026-05-03 08:05:35"}
+{"id": 464, "topic_id": 1, "slug": "decimaltal", "name": "Decimaltal", "display_order": 2, "created_at": "2026-05-03 08:05:35"}
+{"id": 465, "topic_id": 1, "slug": "procent", "name": "Procent", "display_order": 3, "created_at": "2026-05-03 08:05:35"}
+{"id": 466, "topic_id": 1, "slug": "negativa-tal-rakneordning", "name": "Negativa tal och räkneordning", "display_order": 4, "created_at": "2026-05-03 08:05:35"}
+{"id": 467, "topic_id": 1, "slug": "potenser", "name": "Potenser", "display_order": 5, "created_at": "2026-05-03 08:05:35"}
+{"id": 468, "topic_id": 1, "slug": "grundpotensform", "name": "Grundpotensform", "display_order": 6, "created_at": "2026-05-03 08:05:35"}
+{"id": 469, "topic_id": 1, "slug": "kvadratrotter", "name": "Kvadratrötter", "display_order": 7, "created_at": "2026-05-03 08:05:35"}
+{"id": 470, "topic_id": 1, "slug": "primtal-delbarhet", "name": "Primtal och delbarhet", "display_order": 8, "created_at": "2026-05-03 08:05:35"}
+{"id": 471, "topic_id": 1, "slug": "forhallande-proportionalitet", "name": "Förhållande och proportionalitet", "display_order": 9, "created_at": "2026-05-03 08:05:35"}
+{"id": 472, "topic_id": 1, "slug": "vaxla-talformer", "name": "Växla talformer", "display_order": 10, "created_at": "2026-05-03 08:05:35"}
+{"id": 473, "topic_id": 2, "slug": "algebraiska-uttryck", "name": "Algebraiska uttryck", "display_order": 1, "created_at": "2026-05-03 08:05:35"}
+{"id": 474, "topic_id": 2, "slug": "linjara-ekvationer", "name": "Linjära ekvationer", "display_order": 2, "created_at": "2026-05-03 08:05:35"}
+{"id": 475, "topic_id": 2, "slug": "linjara-olikheter", "name": "Linjära olikheter", "display_order": 3, "created_at": "2026-05-03 08:05:35"}
+{"id": 476, "topic_id": 2, "slug": "linjara-ekvationssystem", "name": "Linjära ekvationssystem", "display_order": 4, "created_at": "2026-05-03 08:05:35"}
+{"id": 477, "topic_id": 2, "slug": "linjara-funktioner", "name": "Linjära funktioner", "display_order": 5, "created_at": "2026-05-03 08:05:35"}
+{"id": 478, "topic_id": 2, "slug": "andragradsekvationer", "name": "Andragradsekvationer", "display_order": 6, "created_at": "2026-05-03 08:05:35"}
+{"id": 479, "topic_id": 2, "slug": "kvadrerings-konjugatregeln", "name": "Kvadrerings- och konjugatregeln", "display_order": 7, "created_at": "2026-05-03 08:05:35"}
+{"id": 480, "topic_id": 2, "slug": "faktorisering-andragradsuttryck", "name": "Faktorisering av andragradsuttryck", "display_order": 8, "created_at": "2026-05-03 08:05:35"}
+{"id": 481, "topic_id": 2, "slug": "potenslagar", "name": "Potenslagar", "display_order": 9, "created_at": "2026-05-03 08:05:35"}
+{"id": 482, "topic_id": 2, "slug": "monster-formler-textekvationer", "name": "Mönster, formler och textekvationer", "display_order": 10, "created_at": "2026-05-03 08:05:35"}
+{"id": 483, "topic_id": 3, "slug": "vinklar", "name": "Vinklar", "display_order": 1, "created_at": "2026-05-03 08:05:35"}
+{"id": 484, "topic_id": 3, "slug": "trianglar", "name": "Trianglar", "display_order": 2, "created_at": "2026-05-03 08:05:35"}
+{"id": 485, "topic_id": 3, "slug": "fyrhorningar", "name": "Fyrhörningar", "display_order": 3, "created_at": "2026-05-03 08:05:35"}
+{"id": 486, "topic_id": 3, "slug": "cirkel", "name": "Cirkel", "display_order": 4, "created_at": "2026-05-03 08:05:35"}
+{"id": 487, "topic_id": 3, "slug": "pythagoras-2d", "name": "Pythagoras 2D", "display_order": 5, "created_at": "2026-05-03 08:05:35"}
+{"id": 488, "topic_id": 3, "slug": "pythagoras-3d", "name": "Pythagoras 3D", "display_order": 6, "created_at": "2026-05-03 08:05:35"}
+{"id": 489, "topic_id": 3, "slug": "rymdfigurer-volym-area", "name": "Rymdfigurer — volym och area", "display_order": 7, "created_at": "2026-05-03 08:05:35"}
+{"id": 490, "topic_id": 3, "slug": "skala-likformighet", "name": "Skala och likformighet", "display_order": 8, "created_at": "2026-05-03 08:05:35"}
+{"id": 491, "topic_id": 3, "slug": "koordinatgeometri", "name": "Koordinatgeometri", "display_order": 9, "created_at": "2026-05-03 08:05:35"}
+{"id": 492, "topic_id": 3, "slug": "sammansatta-figurer", "name": "Sammansatta figurer", "display_order": 10, "created_at": "2026-05-03 08:05:35"}
+{"id": 493, "topic_id": 4, "slug": "klassisk-sannolikhet", "name": "Klassisk sannolikhet", "display_order": 1, "created_at": "2026-05-03 08:05:35"}
+{"id": 494, "topic_id": 4, "slug": "komplementhandelse", "name": "Komplementhändelse", "display_order": 2, "created_at": "2026-05-03 08:05:35"}
+{"id": 495, "topic_id": 4, "slug": "oberoende-handelser", "name": "Oberoende händelser", "display_order": 3, "created_at": "2026-05-03 08:05:35"}
+{"id": 496, "topic_id": 4, "slug": "beroende-handelser", "name": "Beroende händelser", "display_order": 4, "created_at": "2026-05-03 08:05:35"}
+{"id": 497, "topic_id": 4, "slug": "kombinatorik", "name": "Kombinatorik", "display_order": 5, "created_at": "2026-05-03 08:05:35"}
+{"id": 498, "topic_id": 4, "slug": "lagesmatt", "name": "Lägesmått", "display_order": 6, "created_at": "2026-05-03 08:05:35"}
+{"id": 499, "topic_id": 4, "slug": "spridning", "name": "Spridning", "display_order": 7, "created_at": "2026-05-03 08:05:35"}
+{"id": 500, "topic_id": 4, "slug": "frekvenstabell", "name": "Frekvenstabell", "display_order": 8, "created_at": "2026-05-03 08:05:35"}
+{"id": 501, "topic_id": 4, "slug": "diagram", "name": "Diagram", "display_order": 9, "created_at": "2026-05-03 08:05:35"}
+{"id": 502, "topic_id": 4, "slug": "stickprov", "name": "Stickprov", "display_order": 10, "created_at": "2026-05-03 08:05:35"}
+{"id": 503, "topic_id": 5, "slug": "direkt-proportionalitet", "name": "Direkt proportionalitet", "display_order": 1, "created_at": "2026-05-03 08:05:35"}
+{"id": 504, "topic_id": 5, "slug": "omvand-proportionalitet", "name": "Omvänd proportionalitet", "display_order": 2, "created_at": "2026-05-03 08:05:35"}
+{"id": 505, "topic_id": 5, "slug": "linjar-funktion-k-m", "name": "Linjär funktion — k och m", "display_order": 3, "created_at": "2026-05-03 08:05:35"}
+{"id": 506, "topic_id": 5, "slug": "linjar-funktion-bestam", "name": "Linjär funktion — bestäm", "display_order": 4, "created_at": "2026-05-03 08:05:35"}
+{"id": 507, "topic_id": 5, "slug": "linjar-funktion-graf", "name": "Linjär funktion — graf", "display_order": 5, "created_at": "2026-05-03 08:05:35"}
+{"id": 508, "topic_id": 5, "slug": "procentuell-forandring", "name": "Procentuell förändring", "display_order": 6, "created_at": "2026-05-03 08:05:35"}
+{"id": 509, "topic_id": 5, "slug": "sammansatt-ranta", "name": "Sammansatt ränta", "display_order": 7, "created_at": "2026-05-03 08:05:35"}
+{"id": 510, "topic_id": 5, "slug": "exponentiell-tillvaxt", "name": "Exponentiell tillväxt", "display_order": 8, "created_at": "2026-05-03 08:05:35"}
+{"id": 511, "topic_id": 5, "slug": "hastighet-stracka-tid", "name": "Hastighet, sträcka, tid", "display_order": 9, "created_at": "2026-05-03 08:05:35"}
+{"id": 512, "topic_id": 5, "slug": "ovriga-samband", "name": "Övriga samband", "display_order": 10, "created_at": "2026-05-03 08:05:35"}
+{"id": 513, "topic_id": 6, "slug": "vardagsekonomi", "name": "Vardagsekonomi", "display_order": 1, "created_at": "2026-05-03 08:05:35"}
+{"id": 514, "topic_id": 6, "slug": "procentproblem", "name": "Procentproblem", "display_order": 2, "created_at": "2026-05-03 08:05:35"}
+{"id": 515, "topic_id": 6, "slug": "ranta-investering", "name": "Ränta och investering", "display_order": 3, "created_at": "2026-05-03 08:05:35"}
+{"id": 516, "topic_id": 6, "slug": "hastighet-rorelse", "name": "Hastighet och rörelse", "display_order": 4, "created_at": "2026-05-03 08:05:35"}
+{"id": 517, "topic_id": 6, "slug": "blandning-koncentration", "name": "Blandning och koncentration", "display_order": 5, "created_at": "2026-05-03 08:05:35"}
+{"id": 518, "topic_id": 6, "slug": "optimering", "name": "Optimering", "display_order": 6, "created_at": "2026-05-03 08:05:35"}
+{"id": 519, "topic_id": 6, "slug": "geometri-tillampning", "name": "Geometri i tillämpning", "display_order": 7, "created_at": "2026-05-03 08:05:35"}
+{"id": 520, "topic_id": 6, "slug": "proportionalitet-tillampning", "name": "Proportionalitet i tillämpning", "display_order": 8, "created_at": "2026-05-03 08:05:35"}
+{"id": 521, "topic_id": 6, "slug": "ekvationssystem-flerstegs", "name": "Ekvationssystem och flerstegs", "display_order": 9, "created_at": "2026-05-03 08:05:35"}
+{"id": 522, "topic_id": 6, "slug": "statistik-tillampning", "name": "Statistik i tillämpning", "display_order": 10, "created_at": "2026-05-03 08:05:35"}

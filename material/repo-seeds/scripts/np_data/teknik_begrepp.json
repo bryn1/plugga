@@ -1,0 +1,1022 @@
+{
+  "_meta": {
+    "subject": "teknik",
+    "phase": "Phase 2 — owner-grounded begrepp. The 11 re-ground areas carry cards distilled (SEED, not verbatim) from the owner's OWN CORE material via vm153; the 5 non-re-ground areas (mekanismer, enkla-maskiner, styrning-reglering, energiomvandling, infrastruktur) keep their generic Phase-1 cards.",
+    "format": "Mirrors fysik begrepp cards: each entry {begrepp, forklaring, vardagligt_exempel, strand, area}. strand + area map to scripts/np_data/teknik_area_map.json. Phase 2 lifts these into a teknik concept_registry (term/definition/level_ceiling/...) and generates questions via Sonnet Batches + vm153 gate.",
+    "grounding": "Sibbis NO-Teknik trove topic inventory + scripts/teknik_reference.py + Lgr22 Teknik centralt innehåll åk 7-9. Question-suitable strands only.",
+    "count": 143,
+    "strand_counts": {
+      "tekniska-system": 14,
+      "komponenter-elektronik": 12,
+      "material": 12,
+      "mekanismer": 12,
+      "hallfasthet": 12,
+      "styrning-reglering": 10,
+      "energi-teknik": 12,
+      "teknik-och-samhalle": 12
+    }
+  },
+  "begrepp": [
+    {
+      "begrepp": "Infrastruktur",
+      "forklaring": "De grundläggande tekniska systemen ett samhälle behöver, som vägar, el, vatten och datanät.",
+      "vardagligt_exempel": "När en bro stängs av för reparation märks det i hela stadens infrastruktur.",
+      "strand": "tekniska-system",
+      "area": "tek-infrastruktur"
+    },
+    {
+      "begrepp": "Trafiksystem",
+      "forklaring": "Vägnät, fordon och regler som tillsammans gör att människor och varor kan transporteras.",
+      "vardagligt_exempel": "Trafikljus och rondeller är delar som styr flödet i trafiksystemet.",
+      "strand": "tekniska-system",
+      "area": "tek-infrastruktur"
+    },
+    {
+      "begrepp": "Mekanism",
+      "forklaring": "En del av en konstruktion som överför eller omvandlar en rörelse eller kraft.",
+      "vardagligt_exempel": "Pedalmekanismen på cykeln överför ditt trampande till hjulets rörelse.",
+      "strand": "mekanismer",
+      "area": "tek-mekanismer"
+    },
+    {
+      "begrepp": "Hävstång",
+      "forklaring": "En stång som vrider sig kring en punkt och förstärker eller riktar om en kraft.",
+      "vardagligt_exempel": "Med en kofot som hävstång lyfter du en tung sten med liten kraft.",
+      "strand": "mekanismer",
+      "area": "tek-mekanismer"
+    },
+    {
+      "begrepp": "Vridmoment",
+      "forklaring": "Kraftens vridande verkan kring en punkt; större avstånd ger större vridmoment.",
+      "vardagligt_exempel": "Det är lättare att lossa en mutter med en lång nyckel eftersom vridmomentet blir större.",
+      "strand": "mekanismer",
+      "area": "tek-mekanismer"
+    },
+    {
+      "begrepp": "Kugghjul",
+      "forklaring": "Ett hjul med tänder som griper in i ett annat och överför rörelse mellan axlar.",
+      "vardagligt_exempel": "Kugghjulen i en visp får vispen att snurra snabbt när du vevar långsamt.",
+      "strand": "mekanismer",
+      "area": "tek-mekanismer"
+    },
+    {
+      "begrepp": "Utväxling",
+      "forklaring": "Förhållandet mellan in- och utvarvtal i ett mekaniskt system; byter fart mot kraft.",
+      "vardagligt_exempel": "På cykelns lägsta växel ger utväxlingen mer kraft men lägre fart i uppförsbacke.",
+      "strand": "mekanismer",
+      "area": "tek-mekanismer"
+    },
+    {
+      "begrepp": "Remdrift",
+      "forklaring": "Överföring av rörelse mellan hjul med hjälp av en rem.",
+      "vardagligt_exempel": "I en symaskin driver en rem nålens rörelse från motorn.",
+      "strand": "mekanismer",
+      "area": "tek-mekanismer"
+    },
+    {
+      "begrepp": "Enkel maskin",
+      "forklaring": "En grundläggande mekanisk anordning som gör arbete lättare, t.ex. hävstång, hjul, lutande plan, kil, skruv eller block.",
+      "vardagligt_exempel": "En ramp för rullstolar är ett lutande plan, en av de enkla maskinerna.",
+      "strand": "mekanismer",
+      "area": "tek-enkla-maskiner"
+    },
+    {
+      "begrepp": "Lutande plan",
+      "forklaring": "En sluttande yta som låter dig lyfta en last med mindre kraft över en längre sträcka.",
+      "vardagligt_exempel": "Det är lättare att skjuta upp en tung låda på en ramp än att lyfta den rakt upp.",
+      "strand": "mekanismer",
+      "area": "tek-enkla-maskiner"
+    },
+    {
+      "begrepp": "Kil",
+      "forklaring": "En enkel maskin med spetsig form som omvandlar en kraft framåt till krafter åt sidorna.",
+      "vardagligt_exempel": "Yxans kil tränger in i veden och spräcker den.",
+      "strand": "mekanismer",
+      "area": "tek-enkla-maskiner"
+    },
+    {
+      "begrepp": "Skruv",
+      "forklaring": "En enkel maskin som är ett lutande plan lindat runt en axel; omvandlar vridning till rörelse i längdriktningen.",
+      "vardagligt_exempel": "Skruven drar ihop två brädor när du vrider den med skruvmejseln.",
+      "strand": "mekanismer",
+      "area": "tek-enkla-maskiner"
+    },
+    {
+      "begrepp": "Block och talja",
+      "forklaring": "Hjul med rep som låter dig lyfta tunga laster med mindre kraft genom att fördela den över flera repdelar.",
+      "vardagligt_exempel": "Med ett blocksystem hissar man tunga segel på en båt utan att orka allt själv.",
+      "strand": "mekanismer",
+      "area": "tek-enkla-maskiner"
+    },
+    {
+      "begrepp": "Kraftöverföring",
+      "forklaring": "Hur en kraft leds vidare genom en konstruktion från där den verkar till där den gör nytta.",
+      "vardagligt_exempel": "Bromskraften överförs från handtaget via en vajer till hjulet på cykeln.",
+      "strand": "mekanismer",
+      "area": "tek-enkla-maskiner"
+    },
+    {
+      "begrepp": "Styrning",
+      "forklaring": "Att påverka hur ett tekniskt system arbetar genom att skicka in kommandon eller signaler.",
+      "vardagligt_exempel": "Med fjärrkontrollen styr du värmen i värmepumpen.",
+      "strand": "styrning-reglering",
+      "area": "tek-styrning-reglering"
+    },
+    {
+      "begrepp": "Reglering",
+      "forklaring": "Automatisk styrning som håller ett värde nära ett önskat börvärde genom att hela tiden justera.",
+      "vardagligt_exempel": "Termostaten reglerar elementet så rummet håller ungefär 20 grader.",
+      "strand": "styrning-reglering",
+      "area": "tek-styrning-reglering"
+    },
+    {
+      "begrepp": "Sensor (givare)",
+      "forklaring": "En komponent som mäter något i omgivningen, t.ex. temperatur eller ljus, och omvandlar det till en signal.",
+      "vardagligt_exempel": "Ljussensorn tänder gatlyktan automatiskt när det blir mörkt.",
+      "strand": "styrning-reglering",
+      "area": "tek-styrning-reglering"
+    },
+    {
+      "begrepp": "Ställdon (aktuator)",
+      "forklaring": "En komponent som utför en handling i ett system efter en signal, t.ex. en motor eller ett ventilöppnande.",
+      "vardagligt_exempel": "Ställdonet öppnar ventilen så vattnet börjar rinna när systemet ger signal.",
+      "strand": "styrning-reglering",
+      "area": "tek-styrning-reglering"
+    },
+    {
+      "begrepp": "Återkoppling",
+      "forklaring": "När systemet mäter sitt eget resultat och använder mätningen för att justera sig själv.",
+      "vardagligt_exempel": "Marschfarten i bilen håller jämn fart genom att ständigt återkoppla hastigheten.",
+      "strand": "styrning-reglering",
+      "area": "tek-styrning-reglering"
+    },
+    {
+      "begrepp": "Öppen styrning",
+      "forklaring": "Styrning utan återkoppling: systemet gör vad det blivit tillsagt utan att kontrollera resultatet.",
+      "vardagligt_exempel": "En äggklocka kör sin tid oavsett om ägget faktiskt blivit klart — öppen styrning.",
+      "strand": "styrning-reglering",
+      "area": "tek-styrning-reglering"
+    },
+    {
+      "begrepp": "Sluten styrning",
+      "forklaring": "Styrning med återkoppling: systemet mäter resultatet och justerar tills börvärdet nås.",
+      "vardagligt_exempel": "Kylskåpets termostat är sluten styrning — den slår på kylan tills rätt temperatur nåtts.",
+      "strand": "styrning-reglering",
+      "area": "tek-styrning-reglering"
+    },
+    {
+      "begrepp": "Börvärde",
+      "forklaring": "Det värde man vill att ett reglerat system ska hålla.",
+      "vardagligt_exempel": "Du ställer in börvärdet 21 grader på termostaten.",
+      "strand": "styrning-reglering",
+      "area": "tek-styrning-reglering"
+    },
+    {
+      "begrepp": "Automation",
+      "forklaring": "Att låta tekniska system utföra uppgifter automatiskt med liten eller ingen mänsklig insats.",
+      "vardagligt_exempel": "Robotarna i en bilfabrik svetsar karosser genom automation.",
+      "strand": "styrning-reglering",
+      "area": "tek-styrning-reglering"
+    },
+    {
+      "begrepp": "Logikstyrning",
+      "forklaring": "Styrning där villkor avgör vad som händer: om något är sant utförs en handling.",
+      "vardagligt_exempel": "Om rörelse upptäcks tänds lampan — det är logikstyrning.",
+      "strand": "styrning-reglering",
+      "area": "tek-styrning-reglering"
+    },
+    {
+      "begrepp": "Energiomvandling",
+      "forklaring": "När energi byter form från en sort till en annan i en teknisk lösning.",
+      "vardagligt_exempel": "I en ficklampa omvandlas kemisk energi i batteriet till ljus och värme.",
+      "strand": "energi-teknik",
+      "area": "tek-energiomvandling"
+    },
+    {
+      "begrepp": "Lägesenergi",
+      "forklaring": "Den energi ett föremål har på grund av sin höjd över marken.",
+      "vardagligt_exempel": "Vattnet högt upp i dammen har lägesenergi som blir el i kraftverket.",
+      "strand": "energi-teknik",
+      "area": "tek-energiomvandling"
+    },
+    {
+      "begrepp": "Rörelseenergi",
+      "forklaring": "Den energi ett föremål har på grund av sin rörelse.",
+      "vardagligt_exempel": "En rullande kula har rörelseenergi som kan knuffa nästa pjäs i en händelsemaskin.",
+      "strand": "energi-teknik",
+      "area": "tek-energiomvandling"
+    },
+    {
+      "begrepp": "Verkningsgrad",
+      "forklaring": "Hur stor del av den tillförda energin som blir den nyttiga energi man vill ha; resten blir förluster.",
+      "vardagligt_exempel": "En LED-lampa har högre verkningsgrad än en glödlampa eftersom mindre energi blir spillvärme.",
+      "strand": "energi-teknik",
+      "area": "tek-energiomvandling"
+    },
+    {
+      "begrepp": "Energiförlust",
+      "forklaring": "Den del av energin som inte blir nyttig utan försvinner, oftast som värme.",
+      "vardagligt_exempel": "Mobilen blir varm när den laddar på grund av energiförluster.",
+      "strand": "energi-teknik",
+      "area": "tek-energiomvandling"
+    },
+    {
+      "begrepp": "Energikälla",
+      "forklaring": "Var energin i en teknisk lösning kommer ifrån, t.ex. sol, vind, bränsle eller batteri.",
+      "vardagligt_exempel": "Solpanelen på taket använder solen som energikälla.",
+      "strand": "energi-teknik",
+      "area": "tek-energiomvandling"
+    },
+    {
+      "begrepp": "Förnybar energi",
+      "forklaring": "Energi från källor som inte tar slut i mänsklig tidsskala, som sol, vind och vatten.",
+      "vardagligt_exempel": "Vindkraftverket utanför stan ger förnybar energi.",
+      "strand": "energi-teknik",
+      "area": "tek-energiomvandling"
+    },
+    {
+      "begrepp": "Värmeöverföring",
+      "forklaring": "Hur värme sprids genom ledning, strömning eller strålning i en teknisk lösning.",
+      "vardagligt_exempel": "Kastrullens botten leder värmen från plattan upp till maten.",
+      "strand": "energi-teknik",
+      "area": "tek-energiomvandling"
+    },
+    {
+      "begrepp": "Isolering",
+      "forklaring": "Material eller konstruktion som bromsar värmeöverföring för att hålla värme inne eller ute.",
+      "vardagligt_exempel": "Termosen har isolering så kaffet håller sig varmt länge.",
+      "strand": "energi-teknik",
+      "area": "tek-energiomvandling"
+    },
+    {
+      "begrepp": "Drivkälla",
+      "forklaring": "Det som ger ett föremål kraft att röra sig, t.ex. en motor, en fjäder eller utströmmande luft.",
+      "vardagligt_exempel": "Ballongbilens drivkälla är luften som strömmar ut bakåt ur ballongen.",
+      "strand": "energi-teknik",
+      "area": "tek-energiomvandling"
+    },
+    {
+      "begrepp": "Reaktionskraft",
+      "forklaring": "Enligt Newtons tredje lag ger varje kraft en lika stor kraft åt motsatt håll; den driver bl.a. ballongbilen framåt.",
+      "vardagligt_exempel": "Luften pressas bakåt ur ballongen och reaktionskraften skjuter bilen framåt.",
+      "strand": "energi-teknik",
+      "area": "tek-energiomvandling"
+    },
+    {
+      "begrepp": "Bränsle",
+      "forklaring": "Ett ämne som lagrar kemisk energi och frigör den när det förbränns eller reagerar.",
+      "vardagligt_exempel": "Bensin är bränslet som ger bilmotorn energi.",
+      "strand": "energi-teknik",
+      "area": "tek-energiomvandling"
+    },
+    {
+      "begrepp": "Tekniskt system",
+      "forklaring": "En helhet av samverkande tekniska lösningar som är beroende av varandra för att uppnå ett specifikt mål.",
+      "vardagligt_exempel": "Mobiltelefonen",
+      "strand": "tekniska-system",
+      "area": "tek-tekniska-system"
+    },
+    {
+      "begrepp": "Komponent",
+      "forklaring": "En enskild del eller ett mindre tekniskt system som ingår i det större sammanhanget.",
+      "vardagligt_exempel": "En del i en mobiltelefon",
+      "strand": "tekniska-system",
+      "area": "tek-tekniska-system"
+    },
+    {
+      "begrepp": "Systemgräns",
+      "forklaring": "Den avgränsning som skiljer systemet från dess omgivning.",
+      "vardagligt_exempel": "Gränsen för vad som ingår i elnätet",
+      "strand": "tekniska-system",
+      "area": "tek-tekniska-system"
+    },
+    {
+      "begrepp": "Inflöde",
+      "forklaring": "Det som matas in i systemet för att det ska kunna fungera, t.ex. energi eller information.",
+      "vardagligt_exempel": "Elektricitet till en mobiltelefon",
+      "strand": "tekniska-system",
+      "area": "tek-tekniska-system"
+    },
+    {
+      "begrepp": "Utflöde",
+      "forklaring": "Det resultat eller den produkt som lämnar systemet efter bearbetning.",
+      "vardagligt_exempel": "Information från en mobiltelefon",
+      "strand": "tekniska-system",
+      "area": "tek-tekniska-system"
+    },
+    {
+      "begrepp": "Återkoppling",
+      "forklaring": "En mekanism där systemet mäter sitt eget tillstånd för att justera och styra mot målet.",
+      "vardagligt_exempel": "Sensor i torktumlare som känner av fukt",
+      "strand": "tekniska-system",
+      "area": "tek-tekniska-system"
+    },
+    {
+      "begrepp": "Människans roll",
+      "forklaring": "Att människor skapar, styr, använder och underhåller tekniska system.",
+      "vardagligt_exempel": "Användning av internet",
+      "strand": "tekniska-system",
+      "area": "tek-tekniska-system"
+    },
+    {
+      "begrepp": "Samhällssystem",
+      "forklaring": "Stora tekniska system som är avgörande för samhällets funktion och infrastruktur.",
+      "vardagligt_exempel": "Vattenverket",
+      "strand": "tekniska-system",
+      "area": "tek-tekniska-system"
+    },
+    {
+      "begrepp": "Flytt av resurser",
+      "forklaring": "Systemens funktion att transportera energi, materia eller information.",
+      "vardagligt_exempel": "Elnätet som flyttar energi",
+      "strand": "tekniska-system",
+      "area": "tek-tekniska-system"
+    },
+    {
+      "begrepp": "Målmedvetenhet",
+      "forklaring": "Att alla tekniska system har en tydlig avsikt eller funktion de ska uppfylla.",
+      "vardagligt_exempel": "Torktumlarens mål att torka kläder",
+      "strand": "tekniska-system",
+      "area": "tek-tekniska-system"
+    },
+    {
+      "begrepp": "Induktion",
+      "forklaring": "Process där rörelse mellan magnet och spole skapar elektrisk ström, grundprincipen för elproduktion.",
+      "vardagligt_exempel": "Generatorn i ett vindkraftverk eller vattenkraftverk.",
+      "strand": "tekniska-system",
+      "area": "tek-elnatet"
+    },
+    {
+      "begrepp": "Transformator",
+      "forklaring": "Enhet med två spolar och en järnkärna som höjer eller sänker spänningen genom att ändra varvtalet, för att minska energiförluster vid transport.",
+      "vardagligt_exempel": "Laddaren till en mobiltelefon som sänker spänningen från vägguttaget.",
+      "strand": "tekniska-system",
+      "area": "tek-elnatet"
+    },
+    {
+      "begrepp": "Generator",
+      "forklaring": "Apparat som omvandlar mekanisk rörelseenergi till elektrisk energi genom induktion.",
+      "vardagligt_exempel": "Turbinen i ett kärnkraftverk som driver generatorn.",
+      "strand": "tekniska-system",
+      "area": "tek-elnatet"
+    },
+    {
+      "begrepp": "Elmotor",
+      "forklaring": "Enhet som omvandlar elektrisk energi tillbaka till mekanisk rörelse, ofta baserad på elektromagnetism.",
+      "vardagligt_exempel": "Motorn i en borrmaskin eller en bordsfläkt.",
+      "strand": "tekniska-system",
+      "area": "tek-elnatet"
+    },
+    {
+      "begrepp": "Elektromagnet",
+      "forklaring": "En spole med ström genomgående som skapar ett magnetfält, vars styrka kan påverkas av strömstyrka och antal varv.",
+      "vardagligt_exempel": "En enkel konstruktion med en spik och isolerad tråd kopplad till ett batteri.",
+      "strand": "tekniska-system",
+      "area": "tek-elnatet"
+    },
+    {
+      "begrepp": "Säkring",
+      "forklaring": "En skyddsanordning i elinstallationen som bryter kretsen om strömmen blir för hög för att förhindra brand.",
+      "vardagligt_exempel": "Proppskåpet i hemmet som 'hoppar ur' vid kortslutning eller överbelastning.",
+      "strand": "tekniska-system",
+      "area": "tek-elnatet"
+    },
+    {
+      "begrepp": "Växelström",
+      "forklaring": "Ström där elektronerna rör sig fram och tillbaka, vilket är den typ av ström som levereras via vägguttag och elnätet.",
+      "vardagligt_exempel": "Strömmen från ett vanligt vägguttag i Sverige (50 Hz).",
+      "strand": "tekniska-system",
+      "area": "tek-elnatet"
+    },
+    {
+      "begrepp": "Likström",
+      "forklaring": "Ström där elektronerna rör sig i en konstant riktning, vanligt i batterier.",
+      "vardagligt_exempel": "Strömmen från ett 9V-batteri eller en mobiltelefon.",
+      "strand": "tekniska-system",
+      "area": "tek-elnatet"
+    },
+    {
+      "begrepp": "Elektrisk effekt",
+      "forklaring": "Måttet på hur snabbt elektrisk energi omvandlas eller förbrukas, beräknat som spänning gånger ström.",
+      "vardagligt_exempel": "En 60W-lampa förbrukar energi snabbare än en 10W-lampa.",
+      "strand": "tekniska-system",
+      "area": "tek-elnatet"
+    },
+    {
+      "begrepp": "Elektrisk energi",
+      "forklaring": "Den totala mängd energi som förbrukas över tid, beräknat som effekt gånger tid, ofta mätt i kWh.",
+      "vardagligt_exempel": "Elräkningen för ett hushåll baserad på hur många kWh apparaterna använt.",
+      "strand": "tekniska-system",
+      "area": "tek-elnatet"
+    },
+    {
+      "begrepp": "Energiomvandling",
+      "forklaring": "Processen där energi byter form, t.ex. från lägesenergi till rörelseenergi och slutligen till elektrisk energi.",
+      "vardagligt_exempel": "Vatten som faller i ett vattenkraftverk (lägesenergi -> rörelseenergi -> el).",
+      "strand": "tekniska-system",
+      "area": "tek-elnatet"
+    },
+    {
+      "begrepp": "Högtalare",
+      "forklaring": "En enhet som omvandlar elektriska signaler till ljud genom att använda en elektromagnet och en membran/spole-konfiguration.",
+      "vardagligt_exempel": "Högtalaren i en radio eller en dator.",
+      "strand": "tekniska-system",
+      "area": "tek-elnatet"
+    },
+    {
+      "begrepp": "Elektromagnetism",
+      "forklaring": "Fysikalisk princip där elektrisk ström skapar magnetfält, vilket möjliggjorde konstruktionen av elektromagneter och därmed fungerande telegrafer och telefoner.",
+      "vardagligt_exempel": "Lärarens exempel: Örsteds upptäckt 1820 och kopplingen till telegrafens och telefonens komponenter.",
+      "strand": "tekniska-system",
+      "area": "tek-kommunikationssystem"
+    },
+    {
+      "begrepp": "Telegraf",
+      "forklaring": "Tidig kommunikationsform som överförde meddelanden via elektriska signaler över ledningar, en föregångare till telefonen som krävde kodning (Morsealfabetet).",
+      "vardagligt_exempel": "Lärarens exempel: Samuel Morses elektriska telegraf (1837) och den svenska telegraflinjen Stockholm-Uppsala (1853).",
+      "strand": "tekniska-system",
+      "area": "tek-kommunikationssystem"
+    },
+    {
+      "begrepp": "Masskommunikation",
+      "forklaring": "Spridning av information till stora mängder mottagare, möjliggjord av tekniska genombrott som skriftspråk, papper och boktryckarkonsten.",
+      "vardagligt_exempel": "Lärarens exempel: Utvecklingen från kilskrift till tryckpress och hur detta spred teknisk kunskap som drev på uppfinningar.",
+      "strand": "tekniska-system",
+      "area": "tek-kommunikationssystem"
+    },
+    {
+      "begrepp": "Telefonväxel",
+      "forklaring": "System eller person som manuell kopplade samtal mellan abonnenter, som senare ersattes av automatiska växlar och nummerskivor.",
+      "vardagligt_exempel": "Lärarens exempel: Växeltelefonisternas roll som försvann när automatiska växlar och riktnummer infördes på 1930-talet.",
+      "strand": "tekniska-system",
+      "area": "tek-kommunikationssystem"
+    },
+    {
+      "begrepp": "Mobilnät",
+      "forklaring": "Trådlöst kommunikationssystem som kombinerar radiovågor och fasta nät, vilket möjliggjorde mobiltelefoni från de stora 'kistorna' till moderna enheter.",
+      "vardagligt_exempel": "Lärarens exempel: 1970-talets första mobiltelefoner som en blandning av radiosignaler och fasta telefoner, samt utvecklingen fram till idag.",
+      "strand": "tekniska-system",
+      "area": "tek-kommunikationssystem"
+    },
+    {
+      "begrepp": "Patent och Upphovsrätt",
+      "forklaring": "Juridiskt skydd för uppfinningar som avgjorde vem som fick äga och tjäna på tekniken, vilket påverkade marknadsföringen och utvecklingen.",
+      "vardagligt_exempel": "Lärarens exempel: Antonio Meucci som missade patentet på grund av bristande pengar jämfört med Alexander Graham Bell.",
+      "strand": "tekniska-system",
+      "area": "tek-kommunikationssystem"
+    },
+    {
+      "begrepp": "Teknisk utveckling och samhälle",
+      "forklaring": "Det ömsesidiga beroendet där nya kommunikationsmedel sprider kunskap som leder till fler uppfinningar, samt konsekvenserna av teknikval.",
+      "vardagligt_exempel": "Lärarens exempel: Hur masskommunikationen gjorde teknisk utveckling snabbare och hur telefonnätet skapade monopol (Televerket).",
+      "strand": "tekniska-system",
+      "area": "tek-kommunikationssystem"
+    },
+    {
+      "begrepp": "Induktion",
+      "forklaring": "Processen där en förändring i ett magnetfält inom en spole skapar en elektrisk spänning/ström.",
+      "vardagligt_exempel": "Generatorn i vindkraftverk eller vattenkraftverk som omvandlar rörelse till el.",
+      "strand": "komponenter-elektronik",
+      "area": "tek-ellara"
+    },
+    {
+      "begrepp": "Elektromagnet",
+      "forklaring": "En tillfällig magnet som skapas av en strömförande spole, ofta med en järnkärna för att förstärka fältet.",
+      "vardagligt_exempel": "Magnetkranar som lyfter skrot eller ringklockor.",
+      "strand": "komponenter-elektronik",
+      "area": "tek-ellara"
+    },
+    {
+      "begrepp": "Transformator",
+      "forklaring": "En komponent som höjer eller sänker växelspänning genom induktion mellan två spolar, men fungerar inte med likström.",
+      "vardagligt_exempel": "Laddaren till mobilen som sänker spänningen från vägguttaget.",
+      "strand": "komponenter-elektronik",
+      "area": "tek-ellara"
+    },
+    {
+      "begrepp": "Likström vs Växelström",
+      "forklaring": "Likström (DC) flödar i en riktning (t.ex. batteri), medan växelström (AC) ändrar riktning periodiskt (t.ex. vägguttag).",
+      "vardagligt_exempel": "Skillnaden mellan strömmen från ett batteri och strömmen i husets elinstallation.",
+      "strand": "komponenter-elektronik",
+      "area": "tek-ellara"
+    },
+    {
+      "begrepp": "Elens distribution",
+      "forklaring": "Systemet där el produceras, höjs till högspänning för transport med minimerade förluster, och sänks för hushållsanvändning.",
+      "vardagligt_exempel": "Resan från kraftverkets generator via högspänningsledningar till husets proppskåp.",
+      "strand": "komponenter-elektronik",
+      "area": "tek-ellara"
+    },
+    {
+      "begrepp": "Elmotor",
+      "forklaring": "En maskin som omvandlar elektrisk energi till rörelseenergi genom samverkan mellan magnetfält och ström.",
+      "vardagligt_exempel": "Fläkten i badrummet eller propellern i en modellbil.",
+      "strand": "komponenter-elektronik",
+      "area": "tek-ellara"
+    },
+    {
+      "begrepp": "Ohms lag och Effektlagen",
+      "forklaring": "Matematiska samband som kopplar samman spänning, ström och resistans (Ohm) samt spänning, ström och effekt.",
+      "vardagligt_exempel": "Beräkning av hur mycket energi en 100 W-lampa förbrukar under en viss tid.",
+      "strand": "komponenter-elektronik",
+      "area": "tek-ellara"
+    },
+    {
+      "begrepp": "Säkringar och skydd",
+      "forklaring": "Säkerhetskomponenter som bryter kretsen vid överström för att förhindra överhettning och brand.",
+      "vardagligt_exempel": "Smältsäkringen i proppskåpet som bränns av vid kortslutning eller överbelastning.",
+      "strand": "komponenter-elektronik",
+      "area": "tek-ellara"
+    },
+    {
+      "begrepp": "Magnetfält och Högerhandsregeln",
+      "forklaring": "Det osynliga fält kring en strömförande ledare vars riktning bestäms av strömmens riktning enligt en tumregel.",
+      "vardagligt_exempel": "Kompassnålens avböjning när den placeras nära en sluten krets med ström.",
+      "strand": "komponenter-elektronik",
+      "area": "tek-ellara"
+    },
+    {
+      "begrepp": "Enerhiomvandling i kraftslag",
+      "forklaring": "De stegvisa omvandlingarna från ursprunglig energiform (läges-, rörelse-, kärnenergi) till elektrisk energi.",
+      "vardagligt_exempel": "Vattenkraft: lägesenergi -> rörelseenergi -> elektrisk energi.",
+      "strand": "komponenter-elektronik",
+      "area": "tek-ellara"
+    },
+    {
+      "begrepp": "Glödlampans funktion",
+      "forklaring": "Utnyttjandet av ledningsmotstånd där elektroner krockar och skapar värme och ljus.",
+      "vardagligt_exempel": "Strykjärn eller brödrost som värms upp av strömmen.",
+      "strand": "komponenter-elektronik",
+      "area": "tek-ellara"
+    },
+    {
+      "begrepp": "Galvanometer/Amperemeter",
+      "forklaring": "Instrument för att mäta elektrisk ström, ofta baserat på magnetiska krafter som påverkar en visare.",
+      "vardagligt_exempel": "Visaren som rör sig när en magnet förs in och ut ur en spole (induktion).",
+      "strand": "komponenter-elektronik",
+      "area": "tek-ellara"
+    },
+    {
+      "begrepp": "Elektromagnetism",
+      "forklaring": "Företeelsen att en elektrisk ström i en ledare skapar ett magnetfält, vilket är grunden för elektromagneter.",
+      "vardagligt_exempel": "Byggd elektromagnet med spole och järnkärna (spik) som lyfter metallföremål.",
+      "strand": "komponenter-elektronik",
+      "area": "tek-elektroniska-komponenter"
+    },
+    {
+      "begrepp": "Induktion",
+      "forklaring": "Processen där en förändring i magnetfältet (t.ex. rörlig magnet) inducerar en elektrisk ström i en ledare.",
+      "vardagligt_exempel": "Generator som omvandlar mekanisk rotation till elektricitet genom att spolar rör sig i magnetfält.",
+      "strand": "komponenter-elektronik",
+      "area": "tek-elektroniska-komponenter"
+    },
+    {
+      "begrepp": "Transformator",
+      "forklaring": "En anordning med två spolar på en gemensam järnkärna som ändrar växelströms spänning och ström.",
+      "vardagligt_exempel": "Laddare till mobiltelefon som sänker spänningen från vägguttaget till en säker nivå för enheten.",
+      "strand": "komponenter-elektronik",
+      "area": "tek-elektroniska-komponenter"
+    },
+    {
+      "begrepp": "Likström vs Växelström",
+      "forklaring": "Likström flödar i en riktning (batteri), växelström växlar riktning periodiskt (elnätet, 50 Hz).",
+      "vardagligt_exempel": "Jämförelse mellan ström från ett 9V-batteri och ström från ett vanligt vägguttag.",
+      "strand": "komponenter-elektronik",
+      "area": "tek-elektroniska-komponenter"
+    },
+    {
+      "begrepp": "Elektromotor",
+      "forklaring": "En maskin som omvandlar elektrisk energi till rörelseenergi genom att en strömförande spole påverkas av ett magnetfält.",
+      "vardagligt_exempel": "Enkel motor byggd av koppartråd, magneter och batteri som får en spole att rotera.",
+      "strand": "komponenter-elektronik",
+      "area": "tek-elektroniska-komponenter"
+    },
+    {
+      "begrepp": "Högerhandsregeln",
+      "forklaring": "En konvention för att bestämma riktningen på magnetfältet kring en strömförande ledare eller spole.",
+      "vardagligt_exempel": "Bestämning av nordändan på en elektromagnetisk spole baserat på strömriktningen.",
+      "strand": "komponenter-elektronik",
+      "area": "tek-elektroniska-komponenter"
+    },
+    {
+      "begrepp": "Spänningsförhållande vid transformering",
+      "forklaring": "Spänningen förändras proportionellt mot antalet varv i spolarna (Np/Ns = Up/Us).",
+      "vardagligt_exempel": "Beräkning av utspänning när sekundärspolen har dubbelt så många varv som primärspolen.",
+      "strand": "komponenter-elektronik",
+      "area": "tek-elektroniska-komponenter"
+    },
+    {
+      "begrepp": "Energiförlust i ledningar",
+      "forklaring": "Värmeutveckling i kraftledningar beror på strömstyrka; lägre ström minskar förlusterna vid långdistansöverföring.",
+      "vardagligt_exempel": "Anledningen till att spänningen höjs till 400 000 V i kraftnätet för att transportera energi effektivt.",
+      "strand": "komponenter-elektronik",
+      "area": "tek-elektroniska-komponenter"
+    },
+    {
+      "begrepp": "Elektromagnetisk högtalare",
+      "forklaring": "En högtalare som använder Wechselspel mellan en permanentmagnet och en elektromagnet (spole) för att få membranet att vibrera.",
+      "vardagligt_exempel": "Högtalarens uppbyggnad med permanentmagnet, spole och membran.",
+      "strand": "komponenter-elektronik",
+      "area": "tek-elektroniska-komponenter"
+    },
+    {
+      "begrepp": "Effekt och Energi",
+      "forklaring": "Elektrisk effekt är spänning gånger ström (Watt), medan energi är effekt gånger tid (kWh).",
+      "vardagligt_exempel": "Beräkning av energiförbrukning eller effekt i kretsar med kända spännings- och strömvärden.",
+      "strand": "komponenter-elektronik",
+      "area": "tek-elektroniska-komponenter"
+    },
+    {
+      "begrepp": "Modellmaterial",
+      "forklaring": "Material som används för att skapa prototyper eller förebilder, ofta med fokus på bearbetbarhet och formgivning snarare än slutgiltig hållfasthet.",
+      "vardagligt_exempel": "Gipsstomme med ståltråd för en skulptur",
+      "strand": "material",
+      "area": "tek-material-egenskaper"
+    },
+    {
+      "begrepp": "Träbearbetning",
+      "forklaring": "Hantering av trä genom antingen att ta bort material (subtraktiv) eller sätta ihop delar (additiv) med verktyg som såg, fil och lim.",
+      "vardagligt_exempel": "Att fila till en trämodell",
+      "strand": "material",
+      "area": "tek-material-egenskaper"
+    },
+    {
+      "begrepp": "Naturmaterial (textil)",
+      "forklaring": "Fibrer som härrör direkt från djur eller växter, såsom ull från får, bomull från växter och silke från insekter.",
+      "vardagligt_exempel": "Ulltröja från får",
+      "strand": "material",
+      "area": "tek-material-egenskaper"
+    },
+    {
+      "begrepp": "Konstmaterial (syntet)",
+      "forklaring": "Kemiskt framställda fibrer baserade på råolja, kända för egenskaper som vattenavstötning, elasticitet och kemikaliebeständighet.",
+      "vardagligt_exempel": "Polyesterjacka",
+      "strand": "material",
+      "area": "tek-material-egenskaper"
+    },
+    {
+      "begrepp": "Regeneratmaterial",
+      "forklaring": "Fibrer som tillverkas genom kemisk bearbetning av naturlig cellulosamassa (trä), vilket ger god fuktupptagning och andningsförmåga.",
+      "vardagligt_exempel": "Viscoseklänning",
+      "strand": "material",
+      "area": "tek-material-egenskaper"
+    },
+    {
+      "begrepp": "Värmeisolering",
+      "forklaring": "Materialets förmåga att hindra värmeöverföring, en kritisk egenskap för kläder och skyddsutrustning.",
+      "vardagligt_exempel": "Grytvantar i polyester",
+      "strand": "material",
+      "area": "tek-material-egenskaper"
+    },
+    {
+      "begrepp": "Slitstyrka",
+      "forklaring": "Materialets motståndskraft mot nötning och slitage, vilket avgör lämpligheten för frekvent användning.",
+      "vardagligt_exempel": "Canvasväskor",
+      "strand": "material",
+      "area": "tek-material-egenskaper"
+    },
+    {
+      "begrepp": "Elasticitet",
+      "forklaring": "Förmågan att återgå till ursprunglig form efter töjning, ofta uppnådd genom stickning eller syntetiska fibrer.",
+      "vardagligt_exempel": "Trikåplagg",
+      "strand": "material",
+      "area": "tek-material-egenskaper"
+    },
+    {
+      "begrepp": "Vattenavstötning",
+      "forklaring": "Egenskapen att repellerar vatten, viktig för ytterkläder och material utsatta för fukt.",
+      "vardagligt_exempel": "Softshelljacka",
+      "strand": "material",
+      "area": "tek-material-egenskaper"
+    },
+    {
+      "begrepp": "Teknisk textil",
+      "forklaring": "Specialanpassade textila material med specifika funktionella egenskaper, såsom starka vävda tyger eller värmeisolerande fodrar.",
+      "vardagligt_exempel": "Bävernylon med vattenavvisande yta",
+      "strand": "material",
+      "area": "tek-material-egenskaper"
+    },
+    {
+      "begrepp": "Råvaruursprung",
+      "forklaring": "Var den primära resursen för ett material eller livsmedel finns geografiskt, både lokalt och globalt.",
+      "vardagligt_exempel": "Järnmalm från gruvor, bomullsfält, mjölk från kor.",
+      "strand": "material",
+      "area": "tek-ravara-produkt"
+    },
+    {
+      "begrepp": "Tillverkningsprocess",
+      "forklaring": "De stegvisa omvandlingarna från råmaterial till färdig produkt, inklusive kemiska och fysiska förändringar.",
+      "vardagligt_exempel": "Stålvalsning, glasblåsning, pastörisering av mjölk.",
+      "strand": "material",
+      "area": "tek-ravara-produkt"
+    },
+    {
+      "begrepp": "Avfallshantering och sortering",
+      "forklaring": "Metoder för att hantera material efter användning, med fokus på korrekt källsortering för återvinning.",
+      "vardagligt_exempel": "Plastflaskor i plastkorgen, glas i glascontainern.",
+      "strand": "material",
+      "area": "tek-ravara-produkt"
+    },
+    {
+      "begrepp": "Materialkategorisering",
+      "forklaring": "Indelning av material baserat på deras kemiska sammansättning och fysiska egenskaper (metall, polymer, naturmaterial).",
+      "vardagligt_exempel": "Järn som metall, plast som polymer, bomull som naturfiber.",
+      "strand": "material",
+      "area": "tek-ravara-produkt"
+    },
+    {
+      "begrepp": "Användningsområden",
+      "forklaring": "De funktioner och produkter som ett specifikt material eller livsmedel används till i samhället.",
+      "vardagligt_exempel": "Stål till bilar, glas till fönster, bomull till kläder.",
+      "strand": "material",
+      "area": "tek-ravara-produkt"
+    },
+    {
+      "begrepp": "Ekonomisk aspekt",
+      "forklaring": "Kostnadsfaktorer som påverkar priset på råvaran och den färdiga produkten.",
+      "vardagligt_exempel": "Prisskillnad mellan billig plast och dyrare naturmaterial.",
+      "strand": "material",
+      "area": "tek-ravara-produkt"
+    },
+    {
+      "begrepp": "Historisk utveckling",
+      "forklaring": "Hur produktionsteknik och användning av material har förändrats över tid.",
+      "vardagligt_exempel": "Glasets historia från antiken till modern tillverkning.",
+      "strand": "material",
+      "area": "tek-ravara-produkt"
+    },
+    {
+      "begrepp": "Miljöpåverkan",
+      "forklaring": "De konsekvenser som produktion och konsumtion av material har för klimat och natur.",
+      "vardagligt_exempel": "Klimatutsläpp från plastproduktion, vattenförbrukning vid bomullsodling.",
+      "strand": "material",
+      "area": "tek-ravara-produkt"
+    },
+    {
+      "begrepp": "Livsmedelskedja",
+      "forklaring": "Specifik process för hur livsmedel (som mjölk) går från djur till konsument.",
+      "vardagligt_exempel": "Ko till mejeri till butikshylla.",
+      "strand": "material",
+      "area": "tek-ravara-produkt"
+    },
+    {
+      "begrepp": "Kunskapsredovisning",
+      "forklaring": "Förmågan att strukturera och presentera fakta om ett material muntligt och visuellt.",
+      "vardagligt_exempel": "PowerPoint-presentation med stora bilder och korta texter.",
+      "strand": "material",
+      "area": "tek-ravara-produkt"
+    },
+    {
+      "begrepp": "Hållfasthet",
+      "forklaring": "Egenskap hos material eller konstruktion att tåla påverkande krafter utan att gå sönder eller ändra form permanent.",
+      "vardagligt_exempel": "Brokonstruktioner som måste bära trafikbelastning",
+      "strand": "hallfasthet",
+      "area": "tek-hallfasthet"
+    },
+    {
+      "begrepp": "Stabilitet",
+      "forklaring": "Konstruktionens förmåga att stå stadigt utan att välta, beroende på stödytas storlek och tyngdpunktens läge.",
+      "vardagligt_exempel": "Skrivbordsstol med korta ben och utåtvinklade ben",
+      "strand": "hallfasthet",
+      "area": "tek-hallfasthet"
+    },
+    {
+      "begrepp": "Beständighet",
+      "forklaring": "Materialets förmåga att motstå nedbrytning över tid från yttre faktorer som väder, slitage eller kemikalier.",
+      "vardagligt_exempel": "Materialval för utomhusbruk som tål väder och vind",
+      "strand": "hallfasthet",
+      "area": "tek-hallfasthet"
+    },
+    {
+      "begrepp": "Elasticitet",
+      "forklaring": "Materialets egenskap att återfå sin ursprungliga form och längd efter att en dragkraft upphört.",
+      "vardagligt_exempel": "Limstav eller ballong som sträcks ut men återgår",
+      "strand": "hallfasthet",
+      "area": "tek-hallfasthet"
+    },
+    {
+      "begrepp": "Plastisk deformation",
+      "forklaring": "Permanent formförändring av materialet som kvarstår även efter att kraften släppt, vid överdriven belastning.",
+      "vardagligt_exempel": "Sträckt limstav som inte återfår ursprungslängden",
+      "strand": "hallfasthet",
+      "area": "tek-hallfasthet"
+    },
+    {
+      "begrepp": "Böjhållfasthet",
+      "forklaring": "Förmåga att motstå böjning, vilket är en kombination av tryck på ena sidan och drag på andra sidan av materialet.",
+      "vardagligt_exempel": "Planka på högkant motstår mer böjning än platt liggande",
+      "strand": "hallfasthet",
+      "area": "tek-hallfasthet"
+    },
+    {
+      "begrepp": "Balkprofil",
+      "forklaring": "Geometrisk form på en bärande balk (t.ex. I-balk) som optimerar hållfasthet genom att placera material långt från neutralaxeln.",
+      "vardagligt_exempel": "I-balkar i takkonstruktioner för lätt och hållfast bärning",
+      "strand": "hallfasthet",
+      "area": "tek-hallfasthet"
+    },
+    {
+      "begrepp": "Armerad betong",
+      "forklaring": "Betong förstärkt med stål (järn) för att ta upp dragkrafter som betong ensam är svag på, medan betongen tar tryckkrafter.",
+      "vardagligt_exempel": "Brobanor och balkonger med inlagda stålstänger",
+      "strand": "hallfasthet",
+      "area": "tek-hallfasthet"
+    },
+    {
+      "begrepp": "Korrosion",
+      "forklaring": "Kemisk nedbrytning av metaller (särskilt järn) genom reaktion med omgivningen, vilket försämrar hållfastheten.",
+      "vardagligt_exempel": "Rostig skruv eller skyddande lager på rostfritt stål",
+      "strand": "hallfasthet",
+      "area": "tek-hallfasthet"
+    },
+    {
+      "begrepp": "Kompositmaterial",
+      "forklaring": "Material som består av två eller flera olika komponenter som tillsammans ger bättre egenskaper än enskilda delar.",
+      "vardagligt_exempel": "Glasfiberarmerad plast i båtar eller skottsäkert glas",
+      "strand": "hallfasthet",
+      "area": "tek-hallfasthet"
+    },
+    {
+      "begrepp": "Fackverk",
+      "forklaring": "Konstruktionsprincip där triangelformer används för att skapa stelhet och hållfasthet genom fördelning av krafter.",
+      "vardagligt_exempel": "Krysstag i bokhyllor eller fackverksbroar",
+      "strand": "hallfasthet",
+      "area": "tek-hallfasthet"
+    },
+    {
+      "begrepp": "Förband",
+      "forklaring": "Metoder för att sammanfoga materialdelar, där val av förband påverkar konstruktionens totala hållfasthet.",
+      "vardagligt_exempel": "Svetsning, niting eller limning av konstruktionselement",
+      "strand": "hallfasthet",
+      "area": "tek-hallfasthet"
+    },
+    {
+      "begrepp": "Hållfasthet",
+      "forklaring": "Egenskap hos material eller konstruktioner att motstå krafter utan att gå sönder eller ändra form permanent.",
+      "vardagligt_exempel": "En stol som inte kollapsar när man sätter sig på den",
+      "strand": "hallfasthet",
+      "area": "tek-konstruktion-stabilitet"
+    },
+    {
+      "begrepp": "Stabilitet",
+      "forklaring": "Konstruktionens förmåga att inte välta eller glida, bestämd av stor stödyta och låg tyngdpunkt.",
+      "vardagligt_exempel": "En skrivbordsstol med korta ben och utåtvinklade ben som inte välter baklänges",
+      "strand": "hallfasthet",
+      "area": "tek-konstruktion-stabilitet"
+    },
+    {
+      "begrepp": "Tryckhållfasthet",
+      "forklaring": "Förmåga att tåla krafter som pressar ihop materialet.",
+      "vardagligt_exempel": "Betong som används i husgrundar för att bära husets vikt",
+      "strand": "hallfasthet",
+      "area": "tek-konstruktion-stabilitet"
+    },
+    {
+      "begrepp": "Draghållfasthet",
+      "forklaring": "Förmåga att tåla krafter som drar isär materialet.",
+      "vardagligt_exempel": "Stålvajrar i hissar som håller upp kabinen",
+      "strand": "hallfasthet",
+      "area": "tek-konstruktion-stabilitet"
+    },
+    {
+      "begrepp": "Böjhållfasthet",
+      "forklaring": "Förmåga att motstå böjning, en kombination av tryck på överdelen och drag på undervdelen.",
+      "vardagligt_exempel": "En träplanka som böjer sig mindre när den läggs på högkant istället för platt",
+      "strand": "hallfasthet",
+      "area": "tek-konstruktion-stabilitet"
+    },
+    {
+      "begrepp": "Armerad betong",
+      "forklaring": "Betong förstärkt med stålstänger för att ta upp dragkrafter som betong i sig är dålig på.",
+      "vardagligt_exempel": "Balkonggolv där järn placeras i överdelen för att motverka drag",
+      "strand": "hallfasthet",
+      "area": "tek-konstruktion-stabilitet"
+    },
+    {
+      "begrepp": "Fackverk",
+      "forklaring": "Konstruktionsprincip där trianglar används för att skapa styvhet och hållfasthet.",
+      "vardagligt_exempel": "Ett krysstag i en bokhylla som förhindrar att den välter",
+      "strand": "hallfasthet",
+      "area": "tek-konstruktion-stabilitet"
+    },
+    {
+      "begrepp": "Korrosion",
+      "forklaring": "Kemisk nedbrytning av material, särskilt järn som rostar, vilket försämrar hållfastheten.",
+      "vardagligt_exempel": "En rostig skruv som blir svagare och kan gå av",
+      "strand": "hallfasthet",
+      "area": "tek-konstruktion-stabilitet"
+    },
+    {
+      "begrepp": "Kompositmaterial",
+      "forklaring": "Material som består av två eller flera olika materialkombinationer för att få nya egenskaper.",
+      "vardagligt_exempel": "Glasfiberarmerad plast som används i båtar",
+      "strand": "hallfasthet",
+      "area": "tek-konstruktion-stabilitet"
+    },
+    {
+      "begrepp": "Förband",
+      "forklaring": "Sätt att sammanfoga delar, där olika metoder ger olika grad av hållfasthet.",
+      "vardagligt_exempel": "Nitförband på Titanic som visade sig vara svaga vid kollision",
+      "strand": "hallfasthet",
+      "area": "tek-konstruktion-stabilitet"
+    },
+    {
+      "begrepp": "Teknisk lösning",
+      "forklaring": "Föremål eller system som människor tillverkat för att lösa problem, uppfylla behov eller underlätta livet.",
+      "vardagligt_exempel": "Radiostyrd gräsklippare",
+      "strand": "teknik-och-samhalle",
+      "area": "tek-teknik-och-samhalle"
+    },
+    {
+      "begrepp": "Teknikens fyra funktioner",
+      "forklaring": "De grundläggande rollerna teknik fyller: att omvandla, förflytta, spara/bevara eller styra/reglera.",
+      "vardagligt_exempel": "Vindkraftverk (transformera) eller batteri (lagra)",
+      "strand": "teknik-och-samhalle",
+      "area": "tek-teknik-och-samhalle"
+    },
+    {
+      "begrepp": "Tekniska system",
+      "forklaring": "Komplexa lösningar där flera delar samverkar och ofta kräver anslutning till infrastruktur för att fungera.",
+      "vardagligt_exempel": "Mobiltelefonsystem med teleoperatörer och elnät",
+      "strand": "teknik-och-samhalle",
+      "area": "tek-teknik-och-samhalle"
+    },
+    {
+      "begrepp": "Drivkrafter till teknikutveckling",
+      "forklaring": "De faktorer som motiverar skapandet av ny teknik, såsom behov, nyfikenhet, ekonomi eller konkurrens.",
+      "vardagligt_exempel": "Formel 1-tävlingar eller krig",
+      "strand": "teknik-och-samhalle",
+      "area": "tek-teknik-och-samhalle"
+    },
+    {
+      "begrepp": "Resursberoende",
+      "forklaring": "Teknikens beroende av naturresurser (råvaror) och de negativa konsekvenser detta kan få för miljön.",
+      "vardagligt_exempel": "Olika till plast eller järnmalm till bilar",
+      "strand": "teknik-och-samhalle",
+      "area": "tek-teknik-och-samhalle"
+    },
+    {
+      "begrepp": "Kontextuell teknik",
+      "forklaring": "Hur teknik ser olika ut beroende på geografiska förhållanden, klimat och tillgång på material.",
+      "vardagligt_exempel": "Solugnar i varma länder vs. skidor i kalla länder",
+      "strand": "teknik-och-samhalle",
+      "area": "tek-teknik-och-samhalle"
+    },
+    {
+      "begrepp": "Uppfinningsförmåga",
+      "forklaring": "Människans förmåga att tänka kreativt och hitta nya lösningar, ofta genom att se ett föremål ur flera perspektiv.",
+      "vardagligt_exempel": "Att hitta flera användningsområden för en gem",
+      "strand": "teknik-och-samhalle",
+      "area": "tek-teknik-och-samhalle"
+    },
+    {
+      "begrepp": "Teknikens historiska utveckling",
+      "forklaring": "Hur tekniska lösningar har förändrats över tid från enkla redskap till komplexa system för att säkra överlevnad.",
+      "vardagligt_exempel": "Eldens användning för matlagning och skydd",
+      "strand": "teknik-och-samhalle",
+      "area": "tek-teknik-och-samhalle"
+    },
+    {
+      "begrepp": "Tekniska system",
+      "forklaring": "Storskaliga sammansättningar av många komponenter (över-, under- och sidoordnade) som samverkar för ett gemensamt ändamål, där komplexiteten ökar med antalet delar.",
+      "vardagligt_exempel": "Flygplatsens totala funktion med trafikledning, bagagehantering och säkerhetskontroller.",
+      "strand": "teknik-och-samhalle",
+      "area": "tek-teknikhistoria"
+    },
+    {
+      "begrepp": "Teknisk omvärldskunskap",
+      "forklaring": "Förutsättningen att man måste vara förtrogen med det problem som ska lösas eller den teknik som ska integreras innan en innovation kan ske.",
+      "vardagligt_exempel": "Att känna till befintliga energikällor och lagringstekniker innan man designar en ny laddstation.",
+      "strand": "teknik-och-samhalle",
+      "area": "tek-teknikhistoria"
+    },
+    {
+      "begrepp": "Bionik",
+      "forklaring": "Att härma naturens lösningar och material för att lösa tekniska problem, där biologiska egenskaper överförs till tekniska konstruktioner.",
+      "vardagligt_exempel": "Kardborrbandet inspirerat av maskfrön eller tävlingsdräkter inspirerade av hajskinn.",
+      "strand": "teknik-och-samhalle",
+      "area": "tek-teknikhistoria"
+    },
+    {
+      "begrepp": "Teknisk genialitet",
+      "forklaring": "En associationsförmåga där en lösning hittas genom att koppla ihop två tidigare okända fenomen eller genom att vända ett problem på huvudet.",
+      "vardagligt_exempel": "Synålen som kombinerar två separata verktyg eller dammsugaren som använder undertryck istället för tryck.",
+      "strand": "teknik-och-samhalle",
+      "area": "tek-teknikhistoria"
+    },
+    {
+      "begrepp": "Drivkrafter för teknikutveckling",
+      "forklaring": "De faktorer som påskyndar eller möjliggör teknisk förändring, såsom militära behov, nationell prestige, kapitalism eller politiska beslut.",
+      "vardagligt_exempel": "Rymdkapplöpningen som drev utvecklingen av satellit- och materialteknik.",
+      "strand": "teknik-och-samhalle",
+      "area": "tek-teknikhistoria"
+    },
+    {
+      "begrepp": "Komponenters roll i system",
+      "forklaring": "Förståelsen för hur enkla verktyg med få delar utvecklas till komplexa nätverk där varje komponent har en specifik funktion i helheten.",
+      "vardagligt_exempel": "Skillnaden mellan en enkel hammare (skaft + huvud) och en mobiltelefon (miljontals delar).",
+      "strand": "teknik-och-samhalle",
+      "area": "tek-teknikhistoria"
+    }
+  ]
+}

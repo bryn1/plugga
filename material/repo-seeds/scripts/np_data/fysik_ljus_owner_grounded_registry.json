@@ -1,0 +1,951 @@
+{
+  "_meta": {
+    "subject": "fysik",
+    "phase": "Phase-3 owner-grounded registry",
+    "area_hint": "Ljus",
+    "owner_begrepp_seen": 16,
+    "matched_existing": 5,
+    "new_owner_rows": 11,
+    "owner_contexts": [
+      "fiberoptik och internet",
+      "synkorrigering med glasögon",
+      "regnbåge och prisma",
+      "backspegel i bil",
+      "laserkirurgi",
+      "solbränna och UV-strålning",
+      "polaroidglasögon",
+      "skuggbildning"
+    ],
+    "note": "NEW rows (source_anchor.owner_grounded) get seeded; enriched existing-term copies are NOT re-seeded (ON CONFLICT DO NOTHING protects the live NP row) — kept here for transparency."
+  },
+  "new_rows": [
+    {
+      "term": "Elektromagnetisk strålning",
+      "definition": "Ljus är en form av vågrörelse som även inkluderar osynliga delar av spektrumet, såsom UV och infraröd strålning.",
+      "level_ceiling": "A",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": true,
+      "society_contexts": [
+        "solbränna, spektrum"
+      ],
+      "everyday_contexts": [
+        "solbränna, spektrum"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "elektromagnetisk-strålning-ytlig",
+          "påstående": "Elektromagnetisk strålning kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Elektromagnetisk strålning ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Reflektion",
+      "definition": "När ljus studsar tillbaka från en yta; grunden för att vi kan se föremål som inte lyser själv.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "spegel, skuggbildning"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "reflektion-ytlig",
+          "påstående": "Reflektion kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Reflektion ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Reflektionslagen",
+      "definition": "Principen att infallsvinkeln alltid är lika stor som reflektionsvinkeln, mätt mot normalen.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "plan spegel, vinkelmätning"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "reflektionslagen-ytlig",
+          "påstående": "Reflektionslagen kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Reflektionslagen ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Konkav spegel",
+      "definition": "En spegel som buktar inåt och samlar ljusstrålar i en brännpunkt, kan förstora bilden.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "sminkspegel, parabol"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "konkav-spegel-ytlig",
+          "påstående": "Konkav spegel kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Konkav spegel ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Konvex spegel",
+      "definition": "En spegel som buktar utåt och sprider ljus, ger förminskad bild men större synfält.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "backspegel, gathörn"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "konvex-spegel-ytlig",
+          "påstående": "Konvex spegel kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Konvex spegel ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Konvex lins (positiv)",
+      "definition": "En lins som är tjockast i mitten och samlar ljus, används för att korrigera översynthet.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "förstoringsglas, kamera"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "konvex-lins-(positiv)-ytlig",
+          "påstående": "Konvex lins (positiv) kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Konvex lins (positiv) ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Konkav lins (negativ)",
+      "definition": "En lins som är tunnast i mitten och sprider ljus, används för att korrigera närsynthet.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "glasögon, synkorrigering"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "konkav-lins-(negativ)-ytlig",
+          "påstående": "Konkav lins (negativ) kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Konkav lins (negativ) ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Polariserat ljus",
+      "definition": "Ljus vars vågor svänger i en specifik riktning, ofta uppstått vid reflektion från ytor.",
+      "level_ceiling": "A",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": true,
+      "society_contexts": [
+        "polaroidglasögon, reflexer"
+      ],
+      "everyday_contexts": [
+        "polaroidglasögon, reflexer"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "polariserat-ljus-ytlig",
+          "påstående": "Polariserat ljus kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Polariserat ljus ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Synfel (Närsynthet/Översynthet)",
+      "definition": "Förmåga att se nära eller långt bort beror på ögats brytningsförmåga och korrigeras med linser.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "glasögon, synkorrigering"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "synfel-(närsynthet/översynthet)-ytlig",
+          "påstående": "Synfel (Närsynthet/Översynthet) kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Synfel (Närsynthet/Översynthet) ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Skugga",
+      "definition": "Ett område där ljus blockeras av ett föremål, vilket bevisar ljusets rätlinjiga utbredning.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "solljus, moln"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "skugga-ytlig",
+          "påstående": "Skugga kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Skugga ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    },
+    {
+      "term": "Brännpunkt (Fokus)",
+      "definition": "Den punkt där parallella ljusstrålar möts efter reflektion eller brytning.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": false,
+      "equipment": null,
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "samlingslins, konkav spegel"
+      ],
+      "diagram_types": null,
+      "misconceptions": [
+        {
+          "id": "brännpunkt-(fokus)-ytlig",
+          "påstående": "Brännpunkt (Fokus) kan beskrivas enbart med en lärobokston utan koppling till en konkret vardags- eller samhällssituation.",
+          "varför_fel": "Begreppet blir verkligt först när det knyts till en konkret kontext (t.ex. lärarens favoritexempel); en ren ordboksdefinition räcker inte för C/A-nivå.",
+          "rätt": "Brännpunkt (Fokus) ska kunna tillämpas och resoneras kring i en konkret kontext, inte bara återges som definition."
+        }
+      ],
+      "relation_edges": [],
+      "prerequisite_terms": [],
+      "source_anchor": {
+        "owner_grounded": true,
+        "note": "Owner-trove-distilled anchor (Phase-3 pilot); SEED not verbatim. Owner context lives in everyday_contexts."
+      }
+    }
+  ],
+  "enriched_existing": [
+    {
+      "term": "Ljusbrytning",
+      "definition": "Ljusbrytning uppstår när en ljusstråle passerar gränsen mellan två ämnen med olika optisk täthet och därvid ändrar riktning. Vinkeln mot normalen ändras enligt Snells lag; ljuset böjs mot normalen när det går in i ett tätare medium och bort från normalen när det lämnar det.",
+      "level_ceiling": "A",
+      "is_measurable": true,
+      "measured_with": [
+        "gradskiva/vinkelmätare",
+        "linjal",
+        "ljuslåda med smal ljusstråle"
+      ],
+      "is_classroom_experimentable": true,
+      "equipment": [
+        "ljuslåda eller laserpekare",
+        "halvrundat glasprisma eller rektangulärt glasprisma",
+        "gradskiva",
+        "vitt papper",
+        "linjal"
+      ],
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": true,
+      "society_contexts": [
+        "Optiska fibrer för bredband och telekommunikation bygger på total inre reflexion, ett gränsfall av ljusbrytning",
+        "Linsdesign i glasögon, kikare och mikroskop utnyttjar ljusbrytning",
+        "Solcellspaneler med antireflexbehandling optimerar ljusinfångning via brytningsindex"
+      ],
+      "everyday_contexts": [
+        "pinn i vatten, prismat",
+        "Ett sugrör i ett vattenglas ser ut att vara böjt vid vattenytan",
+        "Regnbågen bildas när ljuset bryts och reflekteras i vattendroppar i luften",
+        "En pool ser grundare ut än den är på grund av ljusbrytning vid vattenytan",
+        "Glasögonlinser korrigerar synen genom att bryta ljuset mot näthinnan"
+      ],
+      "diagram_types": [
+        "stråldiagram med infallsvinkel och brytningsvinkel",
+        "normallinje-diagram vid gränsyta",
+        "prismadiagram med spektraluppdelning"
+      ],
+      "misconceptions": [
+        {
+          "id": "brytning-vs-reflexion",
+          "påstående": "Ljusbrytning och ljusreflexion är samma sak – ljuset studsar bara.",
+          "varför_fel": "Vid reflexion studsar ljuset tillbaka i samma medium; vid brytning passerar ljuset gränsen och fortsätter in i det nya mediet men med ändrad riktning. Båda kan ske samtidigt vid en gränsyta, men de är skilda fenomen.",
+          "rätt": "Ljusbrytning innebär att ljuset byter medium och ändrar riktning; ljusreflexion innebär att ljuset studsar tillbaka utan att byta medium."
+        },
+        {
+          "id": "brytning-alltid-mot-normalen",
+          "påstående": "Ljuset böjs alltid mot normalen när det bryts.",
+          "varför_fel": "Ljuset böjs mot normalen bara när det går från ett tunnare till ett tätare medium (t.ex. luft till glas). Går det från tätare till tunnare medium (t.ex. glas till luft) böjs det bort från normalen.",
+          "rätt": "Riktningen på böjningen beror på om ljuset går mot ett tätare eller tunnare medium."
+        },
+        {
+          "id": "regnbage-reflexion",
+          "påstående": "Regnbågen beror enbart på att ljuset reflekteras mot vattendropparna.",
+          "varför_fel": "Regnbågen kräver både ljusbrytning (in i och ut ur droppen) och intern reflexion inuti droppen. Det är brytningen som separerar färgerna eftersom olika våglängder bryts olika mycket.",
+          "rätt": "Regnbågen uppstår genom en kombination av ljusbrytning och intern reflexion i vattendropparna; brytningen skiljer ut färgerna."
+        },
+        {
+          "id": "hastighet-oforandrad",
+          "påstående": "Ljusets hastighet är densamma i alla ämnen, så det kan inte ändra riktning.",
+          "varför_fel": "Ljusets hastighet i vakuum är konstant, men i andra medier bromsas ljuset ned. Det är just skillnaden i ljushastighet mellan två medier som orsakar riktningsändringen vid gränsen.",
+          "rätt": "Ljuset färdas långsammare i tätare medier; skillnaden i hastighet vid gränsen är orsaken till ljusbrytningen."
+        }
+      ],
+      "relation_edges": [
+        {
+          "mål": "Ljusreflexion",
+          "rel": "contrasts_with",
+          "tillåter": [
+            "jämföra",
+            "förklara skillnad",
+            "vad händer om"
+          ],
+          "not": "Båda sker vid en optisk gränsyta men är skilda fenomen; total inre reflexion är gränsfallet"
+        },
+        {
+          "mål": "Våglängd",
+          "rel": "depends_on",
+          "tillåter": [
+            "förklara",
+            "hur beror på",
+            "jämföra"
+          ],
+          "not": "Olika våglängder (färger) bryts olika mycket, vilket ger spektraluppdelning i prisma och regnbåge"
+        },
+        {
+          "mål": "Lins",
+          "rel": "causes",
+          "tillåter": [
+            "förklara",
+            "beräkna",
+            "vad händer om"
+          ],
+          "not": "En lins fungerar genom att bryta ljuset vid två krökta gräsytor så att strålar samlas eller sprids"
+        }
+      ],
+      "prerequisite_terms": [
+        "Ljusstråle",
+        "Ljusreflexion",
+        "Normallinje",
+        "Infallsvinkel"
+      ],
+      "source_anchor": {
+        "ugglansno_topics": [
+          "ljus",
+          "ljusbrytning",
+          "optik"
+        ],
+        "np_source_temas": [
+          "Ljus och optik",
+          "Ljusbrytning och reflexion"
+        ],
+        "ugglansno_chunk_ids": [],
+        "np_question_ids": [],
+        "note": "chunk_ids/np_ids resolved at gate time",
+        "owner_context_added": "pinn i vatten, prismat"
+      }
+    },
+    {
+      "term": "Totalreflektion",
+      "definition": "Totalreflektion uppstår när ljus färdas i ett optiskt tätare medium (t.ex. glas eller vatten) och träffar gränsskiktet mot ett tunnare medium (t.ex. luft) i en vinkel som är större än den kritiska vinkeln. Då reflekteras allt ljus tillbaka in i det tätare mediet och inget ljus bryts ut.",
+      "level_ceiling": "A",
+      "is_measurable": true,
+      "measured_with": [
+        "gradskiva",
+        "laserpekare med vinkelmätning",
+        "ljuslåda med vinkeljustering"
+      ],
+      "is_classroom_experimentable": true,
+      "equipment": [
+        "halvrundt glasblock eller akrylblock",
+        "laserpekare",
+        "gradskiva",
+        "vitt papper som skärm"
+      ],
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": true,
+      "society_contexts": [
+        "Optiska fibrer i bredbandsinfrastruktur och internet bygger på totalreflektion",
+        "Medicinsk endoskopi (t.ex. gastroskopi) använder optiska fibrer med totalreflektion",
+        "Prismabaserade reflektorer i trafiksäkerhetsutrustning och cykellyktor"
+      ],
+      "everyday_contexts": [
+        "fiberoptik, internet",
+        "Undersidan av vattenytan i en pool ser ut som en spegel när man tittar snett uppåt",
+        "Diamanter gnistrar starkt tack vare totalreflektion i sina slipade ytor",
+        "Optiska fiberkablar leder ljussignaler utan förlust via totalreflektion",
+        "Periskop och kikare med prisma utnyttjar totalreflektion i stället för silverspegel"
+      ],
+      "diagram_types": [
+        "stråldiagram med infallsvinkel och kritisk vinkel",
+        "stråldiagram gränsskikt glas–luft",
+        "jämförande diagram brytning vs totalreflektion"
+      ],
+      "misconceptions": [
+        {
+          "id": "totalreflektion-alltid-vid-glas",
+          "påstående": "Totalreflektion kan ske när ljus träffar ett glasblock utifrån (från luft till glas).",
+          "varför_fel": "Totalreflektion kräver att ljuset går från ett optiskt tätare medium till ett tunnare. Från luft in i glas bryts ljuset alltid, det reflekteras aldrig totalt.",
+          "rätt": "Totalreflektion sker bara när ljuset går inifrån det tätare mediet (glas/vatten) mot det tunnare (luft), och infallsvinkeln överstiger den kritiska vinkeln."
+        },
+        {
+          "id": "totalreflektion-vid-alla-vinklar",
+          "påstående": "Ljus inne i glas reflekteras alltid totalt mot ytan, oavsett vinkel.",
+          "varför_fel": "Vid vinklar mindre än den kritiska vinkeln bryts en del av ljuset ut ur glaset och en del reflekteras. Totalreflektion inträffar bara när infallsvinkeln är större än den kritiska vinkeln.",
+          "rätt": "Totalreflektion uppstår enbart när infallsvinkeln överstiger den kritiska vinkeln för det aktuella materialet."
+        },
+        {
+          "id": "totalreflektion-samma-som-vanlig-reflektion",
+          "påstående": "Totalreflektion är samma sak som vanlig reflektion mot en spegel.",
+          "varför_fel": "Vanlig spegelreflektion sker mot en metallyta och absorberar en del av ljuset. Totalreflektion sker vid ett gränsskikt mellan två genomskinliga medier och reflekterar i princip 100 % av ljuset utan energiförlust.",
+          "rätt": "Totalreflektion är en optisk effekt vid gränsskikt mellan medier med olika optisk täthet, och är mer fullständig än reflektion mot en vanlig spegel."
+        }
+      ],
+      "relation_edges": [
+        {
+          "mål": "Ljusbrytning",
+          "rel": "contrasts_with",
+          "tillåter": [
+            "jämföra",
+            "förklara skillnad",
+            "vad händer om"
+          ],
+          "not": "Totalreflektion är gränsfallet när brytning upphör helt; de två fenomenen sker vid samma gränsskikt men under olika vinkelbetingelser."
+        },
+        {
+          "mål": "Infallsvinkel",
+          "rel": "depends_on",
+          "tillåter": [
+            "förklara villkor",
+            "hur beror på",
+            "vad händer om"
+          ],
+          "not": "Totalreflektion inträffar bara när infallsvinkeln överstiger den kritiska vinkeln."
+        },
+        {
+          "mål": "Optisk fiber",
+          "rel": "causes",
+          "tillåter": [
+            "förklara tillämpning",
+            "värdera",
+            "jämföra"
+          ],
+          "not": "Optiska fibrer fungerar tack vare att totalreflektion håller kvar ljuset inuti fibern längs hela dess längd."
+        }
+      ],
+      "prerequisite_terms": [
+        "Ljusbrytning",
+        "Infallsvinkel",
+        "Brytningsvinkel",
+        "Optiskt medium"
+      ],
+      "source_anchor": {
+        "ugglansno_topics": [
+          "ljus",
+          "ljusbrytning",
+          "totalreflektion",
+          "optik"
+        ],
+        "np_source_temas": [
+          "Ljus och optik",
+          "Ljusets egenskaper"
+        ],
+        "ugglansno_chunk_ids": [],
+        "np_question_ids": [],
+        "note": "chunk_ids/np_ids resolved at gate time",
+        "owner_context_added": "fiberoptik, internet"
+      }
+    },
+    {
+      "term": "Fiberoptik",
+      "definition": "Tunna glastrådar som leder ljus långa sträckor genom upprepade totalreflektioner mot trådväggen. Ljuset studsar inuti tråden utan att läcka ut, vilket möjliggör snabb dataöverföring.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": true,
+      "equipment": [
+        "laserpekare eller ficklampa",
+        "böjbar plastfiberoptisk kabel (demonstrationskabel)",
+        "vatten i genomskinlig slang (alternativ modell)",
+        "mörkt rum"
+      ],
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": true,
+      "society_contexts": [
+        "bredbandsutbyggnad och digital infrastruktur i Sverige",
+        "energieffektiv dataöverföring jämfört med kopparkabel",
+        "medicinsk endoskopi och minimalt invasiv kirurgi",
+        "klimatpåverkan från datacenters och nätinfrastruktur"
+      ],
+      "everyday_contexts": [
+        "digitalisering, dataöverföring",
+        "bredbands-internet via fiber till hemmet",
+        "dekorativa fiberoptiska lampor och julbelysning",
+        "medicinsk kamera (endoskop) som förs in i kroppen",
+        "snabb dataöverföring mellan länder via undervattenskablar"
+      ],
+      "diagram_types": [
+        "stråldiagram",
+        "principskiss av totalreflektion i fibertråd"
+      ],
+      "misconceptions": [
+        {
+          "id": "fiberoptik-elektrisk-signal",
+          "påstående": "Fiberoptik skickar elektriska signaler precis som vanliga elkablar.",
+          "varför_fel": "Fiberoptik transporterar ljussignaler (fotoner), inte elektrisk ström. Det är just frånvaron av elektrisk ledning som gör fibern immun mot elektromagnetiska störningar.",
+          "rätt": "Fiberoptik överför information som ljuspulser, inte som elektrisk ström."
+        },
+        {
+          "id": "fiberoptik-refraktion-inte-totalreflektion",
+          "påstående": "Ljuset böjs (refrakteras) ut ur tråden och det är så det leds framåt.",
+          "varför_fel": "Det är totalreflektion, inte refraktion, som håller kvar ljuset inuti tråden. Totalreflektion uppstår när ljuset träffar gränsskiktet i en vinkel större än den kritiska vinkeln, och inget ljus lämnar tråden.",
+          "rätt": "Ljuset hålls kvar genom totalreflektion mot trådväggen och studsar fram längs tråden."
+        },
+        {
+          "id": "fiberoptik-bara-internet",
+          "påstående": "Fiberoptik används bara för internet och telekommunikation.",
+          "varför_fel": "Fiberoptik används även inom medicin (endoskop), belysning, sensorteknik och industriell inspektion av svåråtkomliga utrymmen.",
+          "rätt": "Fiberoptik har många användningsområden: datakommunikation, medicinska instrument, belysning och sensorer."
+        }
+      ],
+      "relation_edges": [
+        {
+          "mål": "Totalreflektion",
+          "rel": "part_of",
+          "tillåter": [
+            "förklara",
+            "jämföra",
+            "hur beror på"
+          ],
+          "not": "Totalreflektion är den fysikaliska mekanism som gör fiberoptik möjlig"
+        },
+        {
+          "mål": "Reflektion",
+          "rel": "depends_on",
+          "tillåter": [
+            "förklara",
+            "jämföra"
+          ],
+          "not": "Fiberoptik bygger på en speciell form av reflektion vid gränsskikt"
+        },
+        {
+          "mål": "Ljusets hastighet",
+          "rel": "contrasts_with",
+          "tillåter": [
+            "jämföra",
+            "värdera"
+          ],
+          "not": "Ljuset i glasfibern rör sig något långsammare än i vakuum, vilket kan diskuteras vid A-nivå"
+        }
+      ],
+      "prerequisite_terms": [
+        "Reflektion",
+        "Refraktion",
+        "Totalreflektion",
+        "Ljusets utbredning"
+      ],
+      "source_anchor": {
+        "ugglansno_topics": [
+          "ljus",
+          "reflektion-och-refraktion",
+          "totalreflektion"
+        ],
+        "np_source_temas": [
+          "Ljus och optik",
+          "Reflektion och refraktion"
+        ],
+        "ugglansno_chunk_ids": [],
+        "np_question_ids": [],
+        "note": "chunk_ids/np_ids resolved at gate time",
+        "owner_context_added": "digitalisering, dataöverföring"
+      }
+    },
+    {
+      "term": "Spektrum",
+      "definition": "Ett spektrum är alla synliga färger ordnade efter våglängd, från rött (längst våglängd) till violett (kortast våglängd). Vitt ljus innehåller ett kontinuerligt spektrum av dessa färger, vilket synliggörs när ljuset bryts i ett prisma eller vattendroppar.",
+      "level_ceiling": "C",
+      "is_measurable": false,
+      "measured_with": null,
+      "is_classroom_experimentable": true,
+      "equipment": [
+        "glassprisma",
+        "CD-skiva eller DVD-skiva (som diffraktionsgitter)",
+        "ficklampa eller stark ljuskälla",
+        "vitt papper som skärm",
+        "spektroskop"
+      ],
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": false,
+      "society_contexts": null,
+      "everyday_contexts": [
+        "regnbåge, prisma",
+        "Regnbågen efter regn visar solens spektrum på himlen",
+        "CD-skivans yta sprider ljus i regnbågsfärger",
+        "Prisma i ett fönster kastar färgade fläckar på väggen",
+        "Såpbubblors yta visar interferensfärger från spektrumet"
+      ],
+      "diagram_types": [
+        "spektrumband (färgskala med våglängdsaxel)",
+        "stråldiagram för prismabrytning"
+      ],
+      "misconceptions": [
+        {
+          "id": "spektrum-bara-sju-farger",
+          "påstående": "Spektrumet består av exakt sju separata färger.",
+          "varför_fel": "Spektrumet är kontinuerligt – färgerna övergår gradvis i varandra utan skarpa gränser. Indelningen i sju färger (röd, orange, gul, grön, blå, indigo, violett) är en konvention, inte en fysikalisk gräns.",
+          "rätt": "Spektrumet är ett kontinuum av våglängder; indelningen i färger är godtycklig och kulturellt betingad."
+        },
+        {
+          "id": "spektrum-prisma-skapar-farger",
+          "påstående": "Prismat skapar färgerna i spektrumet.",
+          "varför_fel": "Prismat separerar de färger som redan finns i det vita ljuset; det tillför inga nya färger. Olika våglängder bryts olika mycket, vilket sprider ut dem.",
+          "rätt": "Prismat bryter olika våglängder olika mycket och synliggör därmed de färger som redan ingår i det vita ljuset."
+        },
+        {
+          "id": "spektrum-bara-synligt-ljus",
+          "påstående": "Spektrumet innehåller bara de färger ögat kan se.",
+          "varför_fel": "Det elektromagnetiska spektrumet sträcker sig långt utanför det synliga området och inkluderar t.ex. ultraviolett och infrarött ljus, men i åk-9 avses vanligen det synliga spektrumet.",
+          "rätt": "Det synliga spektrumet är bara en liten del av det elektromagnetiska spektrumet; utanför det synliga finns bl.a. UV- och IR-strålning."
+        }
+      ],
+      "relation_edges": [
+        {
+          "mål": "Ljusbrytning",
+          "rel": "causes",
+          "tillåter": [
+            "förklara",
+            "jämföra",
+            "vad händer om"
+          ],
+          "not": "Olika våglängder bryts olika mycket i ett prisma, vilket sprider ut spektrumet"
+        },
+        {
+          "mål": "Våglängd",
+          "rel": "quantified_by",
+          "tillåter": [
+            "ordna",
+            "jämföra",
+            "hur beror på"
+          ],
+          "not": "Färgernas ordning i spektrumet bestäms av deras våglängd"
+        },
+        {
+          "mål": "Vitt ljus",
+          "rel": "part_of",
+          "tillåter": [
+            "förklara",
+            "analysera",
+            "vad händer om"
+          ],
+          "not": "Vitt ljus är en blandning av alla spektrumets färger"
+        }
+      ],
+      "prerequisite_terms": [
+        "Ljus",
+        "Våglängd",
+        "Ljusbrytning"
+      ],
+      "source_anchor": {
+        "ugglansno_topics": [
+          "ljus",
+          "farg-och-spektrum",
+          "ljusbrytning"
+        ],
+        "np_source_temas": [
+          "Ljus och optik",
+          "Färg och spektrum"
+        ],
+        "ugglansno_chunk_ids": [],
+        "np_question_ids": [],
+        "note": "chunk_ids/np_ids resolved at gate time",
+        "owner_context_added": "regnbåge, prisma"
+      }
+    },
+    {
+      "term": "Laser",
+      "definition": "En laser sänder ut en smal, intensiv ljusstråle med en enda våglängd (färg) där alla ljusvågor är i fas med varandra (koherent ljus). Till skillnad från vanligt ljus sprider sig laserstrålen nästan inte alls.",
+      "level_ceiling": "C",
+      "is_measurable": true,
+      "measured_with": [
+        "luxmeter",
+        "fotodetektor",
+        "våglängdsmätare/spektrometer"
+      ],
+      "is_classroom_experimentable": true,
+      "equipment": [
+        "laserpekare (låg effekt, klass 2)",
+        "optisk bänk",
+        "lins",
+        "prisma",
+        "skärm/papper",
+        "linjal"
+      ],
+      "has_formula": false,
+      "formula_latex": null,
+      "formula_variables": null,
+      "quantity_ranges": null,
+      "society_linked": true,
+      "society_contexts": [
+        "laserskärning och laserschweisning inom industrin",
+        "laserkirurgi och ögonoperationer inom sjukvården",
+        "laserskanning för topografiska mätningar och självkörande fordon",
+        "fiberoptisk kommunikation med laserljus för internet"
+      ],
+      "everyday_contexts": [
+        "medicinsk kirurgi, avståndsmätning",
+        "röd laserpekare som katten jagar i vardagsrummet",
+        "streckkodsskanner i kassan i mataffären",
+        "lasernivå vid byggnadsarbete hemma",
+        "lasershow vid konserter och evenemang"
+      ],
+      "diagram_types": [
+        "stråldiagram",
+        "vågdiagram (fas och koherens)"
+      ],
+      "misconceptions": [
+        {
+          "id": "laser-sprider-sig-som-lampa",
+          "påstående": "En laserstråle sprider sig precis som ljuset från en vanlig lampa.",
+          "varför_fel": "Laserljus är koherent och kollimerat, vilket gör att strålen behåller sin smala form över långa avstånd. En vanlig lampa sänder ut ljus åt alla håll och intensiteten minskar snabbt med avståndet.",
+          "rätt": "Laserstrålen divergerar mycket lite och håller sig smal, till skillnad från vanligt ljus som sprids åt alla håll."
+        },
+        {
+          "id": "laser-alla-farger",
+          "påstående": "En laser kan lysa med alla färger samtidigt, precis som vitt ljus.",
+          "varför_fel": "En enskild laser sänder ut ljus med en enda bestämd våglängd (monokromatiskt ljus). Vitt ljus innehåller alla synliga våglängder blandade.",
+          "rätt": "Laserljus är monokromatiskt – det har bara en färg/våglängd. Olika typer av lasrar kan ha olika färger, men varje laser ger en enda våglängd."
+        },
+        {
+          "id": "laser-ofarlig",
+          "påstående": "En laserpekare är alltid ofarlig eftersom den är så liten.",
+          "varför_fel": "Även en svag laserpekare kan skada näthinnan om strålen träffar ögat direkt, eftersom energin koncentreras till en extremt liten yta.",
+          "rätt": "Laserljus kan vara farligt för ögonen trots låg effekt, eftersom intensiteten i den smala strålen är mycket hög."
+        }
+      ],
+      "relation_edges": [
+        {
+          "mål": "Ljusets våglängd",
+          "rel": "quantified_by",
+          "tillåter": [
+            "jämföra",
+            "förklara",
+            "hur beror på"
+          ],
+          "not": "Laserns färg bestäms av dess enda våglängd"
+        },
+        {
+          "mål": "Reflektion",
+          "rel": "causes",
+          "tillåter": [
+            "förklara",
+            "rita strålgång",
+            "vad händer om"
+          ],
+          "not": "Laserstrålen följer reflektionslagen precis som annat ljus"
+        },
+        {
+          "mål": "Brytning",
+          "rel": "causes",
+          "tillåter": [
+            "förklara",
+            "rita strålgång",
+            "jämföra"
+          ],
+          "not": "Laserstrålen bryts i gränsytor mellan olika medier och används för att tydligt visa brytning"
+        }
+      ],
+      "prerequisite_terms": [
+        "Ljus",
+        "Ljusets våglängd",
+        "Reflektion",
+        "Brytning"
+      ],
+      "source_anchor": {
+        "ugglansno_topics": [
+          "ljus",
+          "optik",
+          "laser"
+        ],
+        "np_source_temas": [
+          "Ljus och optik"
+        ],
+        "ugglansno_chunk_ids": [],
+        "np_question_ids": [],
+        "note": "chunk_ids/np_ids resolved at gate time",
+        "owner_context_added": "medicinsk kirurgi, avståndsmätning"
+      }
+    }
+  ]
+}

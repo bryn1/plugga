@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<rect width="800" height="500" fill="white"/>
+<text x="400" y="35" font-family="Arial,sans-serif" font-size="22" fill="#1e40af" text-anchor="middle" font-weight="bold">Omloppstid — tiden för ett helt varv</text>
+<circle cx="400.0" cy="270.0" r="34.0" fill="#fde047" stroke="#f97316" stroke-width="3"/>
+<line x1="438.0" y1="270.0" x2="450.0" y2="270.0" stroke="#f97316" stroke-width="2"/>
+<line x1="432.9" y1="289.0" x2="443.3" y2="295.0" stroke="#f97316" stroke-width="2"/>
+<line x1="419.0" y1="302.9" x2="425.0" y2="313.3" stroke="#f97316" stroke-width="2"/>
+<line x1="400.0" y1="308.0" x2="400.0" y2="320.0" stroke="#f97316" stroke-width="2"/>
+<line x1="381.0" y1="302.9" x2="375.0" y2="313.3" stroke="#f97316" stroke-width="2"/>
+<line x1="367.1" y1="289.0" x2="356.7" y2="295.0" stroke="#f97316" stroke-width="2"/>
+<line x1="362.0" y1="270.0" x2="350.0" y2="270.0" stroke="#f97316" stroke-width="2"/>
+<line x1="367.1" y1="251.0" x2="356.7" y2="245.0" stroke="#f97316" stroke-width="2"/>
+<line x1="381.0" y1="237.1" x2="375.0" y2="226.7" stroke="#f97316" stroke-width="2"/>
+<line x1="400.0" y1="232.0" x2="400.0" y2="220.0" stroke="#f97316" stroke-width="2"/>
+<line x1="419.0" y1="237.1" x2="425.0" y2="226.7" stroke="#f97316" stroke-width="2"/>
+<line x1="432.9" y1="251.0" x2="443.3" y2="245.0" stroke="#f97316" stroke-width="2"/>
+<text x="400" y="275" font-family="Arial,sans-serif" font-size="12" fill="#92400e" text-anchor="middle" font-weight="bold">Solen</text>
+<ellipse cx="400.0" cy="270.0" rx="210.0" ry="120.0" fill="none" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="6,5"/>
+<circle cx="610.0" cy="270.0" r="13.0" fill="#60a5fa" stroke="#1e40af" stroke-width="2"/>
+<text x="610" y="300" font-family="Arial,sans-serif" font-size="11" fill="#6b7280" text-anchor="middle">Vår</text>
+<circle cx="400.0" cy="150.0" r="13.0" fill="#60a5fa" stroke="#1e40af" stroke-width="2"/>
+<text x="400" y="126" font-family="Arial,sans-serif" font-size="11" fill="#6b7280" text-anchor="middle">Sommar</text>
+<circle cx="190.0" cy="270.0" r="13.0" fill="#60a5fa" stroke="#1e40af" stroke-width="2"/>
+<text x="190" y="300" font-family="Arial,sans-serif" font-size="11" fill="#6b7280" text-anchor="middle">Höst</text>
+<circle cx="400.0" cy="390.0" r="13.0" fill="#60a5fa" stroke="#1e40af" stroke-width="2"/>
+<text x="400" y="360" font-family="Arial,sans-serif" font-size="11" fill="#6b7280" text-anchor="middle">Vinter</text>
+<rect x="290" y="405" width="220" height="40" fill="#fef3c7" stroke="#f59e0b" stroke-width="2" rx="6"/>
+<text x="400" y="430" font-family="Arial,sans-serif" font-size="16" fill="#92400e" text-anchor="middle" font-weight="bold">Ett helt varv = 1 år</text>
+<text x="400" y="475" font-family="Arial,sans-serif" font-size="13" fill="#6b7280" text-anchor="middle">Jordens omloppstid runt solen är ett år — tiden för ett helt varv</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<rect width="800" height="500" fill="white"/>
+<text x="400" y="35" font-family="Arial,sans-serif" font-size="22" fill="#1e40af" text-anchor="middle" font-weight="bold">Hållbar utveckling (3 pelare)</text>
+<circle cx="400" cy="164" r="110" fill="#16a34a" opacity="0.15" stroke="#16a34a" stroke-width="2"/>
+<text x="400.0" y="90.0" font-family="Arial,sans-serif" font-size="13" fill="#16a34a" text-anchor="middle" font-weight="bold">Ekologisk</text>
+<circle cx="343" cy="263" r="110" fill="#f59e0b" opacity="0.15" stroke="#f59e0b" stroke-width="2"/>
+<text x="278.75644347017857" y="300.0" font-family="Arial,sans-serif" font-size="13" fill="#f59e0b" text-anchor="middle" font-weight="bold">Ekonomisk</text>
+<circle cx="457" cy="263" r="110" fill="#2563eb" opacity="0.15" stroke="#2563eb" stroke-width="2"/>
+<text x="521.2435565298214" y="300.0" font-family="Arial,sans-serif" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">Social</text>
+<text x="400" y="235" font-family="Arial,sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Hållbar</text>
+<text x="400" y="252" font-family="Arial,sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">utveckling</text>
+<text x="400" y="420" font-family="Arial,sans-serif" font-size="13" fill="#1f2937" text-anchor="middle">Alla tre dimensioner måste balanseras</text>
+
+</svg>

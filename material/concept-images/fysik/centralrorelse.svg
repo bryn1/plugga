@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<rect width="800" height="500" fill="white"/>
+<text x="400" y="35" font-family="Arial,sans-serif" font-size="22" fill="#1e40af" text-anchor="middle" font-weight="bold">Centralrörelse</text>
+<circle cx="400" cy="250" r="140" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="8,5" fill="none"/>
+<circle cx="400" cy="250" r="5" fill="#1f2937" stroke="#1f2937" stroke-width="0"/>
+<circle cx="498.99494936611666" cy="151.00505063388334" r="15" fill="#2563eb" stroke="#1e40af" stroke-width="2"/>
+<text x="498.99494936611666" y="156.00505063388334" font-family="Arial,sans-serif" font-size="11" fill="white" text-anchor="middle">m</text>
+<line x1="498.99494936611666" y1="151.00505063388334" x2="449.49747468305833" y2="200.50252531694167" stroke="#dc2626" stroke-width="3"/>
+<polygon points="442.42640687119285,207.57359312880715 446.7,197.7 452.3,203.3" fill="#dc2626"/>
+<text x="417.42640687119285" y="212.57359312880715" font-family="Arial,sans-serif" font-size="14" fill="#dc2626" text-anchor="middle">F</text>
+<text x="428.42640687119285" y="219.57359312880715" font-family="Arial,sans-serif" font-size="10" fill="#dc2626" text-anchor="start">c</text>
+<line x1="498.99494936611666" y1="151.00505063388334" x2="442.42640687119285" y2="94.43650813895954" stroke="#16a34a" stroke-width="3"/>
+<polygon points="435.3553390593274,87.36544032709406 445.3,91.6 439.6,97.3" fill="#16a34a"/>
+<text x="445.3553390593274" y="92.36544032709406" font-family="Arial,sans-serif" font-size="14" fill="#16a34a" text-anchor="start">v</text>
+<text x="459.49747468305833" y="215.50252531694167" font-family="Arial,sans-serif" font-size="14" fill="#6b7280" text-anchor="middle">r</text>
+<path d="M 565 220 A 165 165 0 0 1 565 280" stroke="#9ca3af" stroke-width="1.5" fill="none"/>
+<text x="400" y="430" font-family="Arial,sans-serif" font-size="16" fill="#dc2626" text-anchor="middle">F</text>
+<text x="412" y="437" font-family="Arial,sans-serif" font-size="11" fill="#dc2626" text-anchor="start">c</text>
+<text x="425" y="430" font-family="Arial,sans-serif" font-size="16" fill="#1f2937" text-anchor="start">= mv²/r</text>
+<text x="400" y="475" font-family="Arial,sans-serif" font-size="13" fill="#6b7280" text-anchor="middle">Centripetalkraften riktas mot centrum och håller föremålet i banan</text>
+</svg>

@@ -1,0 +1,195 @@
+{
+  "tek-tekniska-system": {
+    "owner_contexts": [
+      "mobiltelefon",
+      "internet",
+      "elnät",
+      "vattenverk",
+      "torktumlare",
+      "processindustri",
+      "transportsystem",
+      "sensorer"
+    ],
+    "calibration": {
+      "E": "Kunna identifiera vad som utgör ett tekniskt system och dess grundläggande beståndsdelar (komponenter, in-/utflöden).",
+      "C": "Förstå hur delarna samverkar och hur återkoppling används för att styra systemet mot ett mål.",
+      "A": "Analysera systemets beroende av omvärlden och människan, samt värdera systemens betydelse för samhället."
+    }
+  },
+  "tek-elnatet": {
+    "owner_contexts": [
+      "kraftverkstyper",
+      "energiprisberäkning",
+      "säkerhet i hemmet",
+      "låg- vs högspänning",
+      "historisk utveckling",
+      "hållbarhetsaspekter",
+      "transformatorberäkningar",
+      "överföringsförluster"
+    ],
+    "calibration": {
+      "E": "Kunna namnge och ge en enkel förklaring till grundbegrepp (induktion, transformator, motor) samt beskriva elnätets grundläggande uppbyggnad från kraftverk till hushåll. Kunna utföra enkla beräkningar av effekt och energi med givna formlor.",
+      "C": "Kunna beskriva hur komponenterna samverkar i systemet och förklara funktionen hos elektromagnet, generator, motor och transformator mer ingående. Kunna tillämpa formlor på mer komplexa situationer (t.ex. omvandling av enheter, flera apparater samtidigt) och använda utvecklade resonemang om konsekvenser av teknikval.",
+      "A": "Kunna visa på likheter och skillnader mellan olika tekniska lösningar och resonera välutvecklat om konsekvenser för individ, samhälle och miljö. Kunna analysera och lösa problem som kräver integration av flera begrepp (t.ex. dimensionering av säkringar, analys av transformatorfel) och förklara fysikaliska fenomen (som vad som händer vid likström i transformatorn) med djup förståelse."
+    }
+  },
+  "tek-kommunikationssystem": {
+    "owner_contexts": [
+      "Alessandro Volta och batteriet",
+      "Örstedt och elektromagnetism",
+      "Samuel Morse och telegrafen",
+      "Antonio Meucci vs Alexander Graham Bell",
+      "Lars Magnus Ericsson och telefonnätet",
+      "Telegrafverket och Telia",
+      "Automatiska telefonväxlar",
+      "Kobran-designtelefonen",
+      "Radiovågor och TV-sändningar",
+      "Monopolbildning i telekom"
+    ],
+    "calibration": {
+      "E": "Kunna namnge tidiga kommunikationsformer (t.ex. semaforer, telegraf) och identifiera grundläggande komponenter i telefonen/mobilen samt deras funktion.",
+      "C": "Beskriva hur tekniska lösningar (telefon/mobil) har förändrats över tid och ge enkla förklaringar till orsakerna till dessa förändringar samt hur delarna samverkar.",
+      "A": "Föra utvecklade resonemang om konsekvenserna av teknikval (telefon/mobil) ur ekologiska, ekonomiska och sociala perspektiv, samt analysera sambandet mellan masskommunikation och teknisk utveckling."
+    }
+  },
+  "tek-ellara": {
+    "owner_contexts": [
+      "kraftverkstyper",
+      "elinstallationens säkerhet",
+      "generator vs motor",
+      "högspänningsnätet",
+      "magnetiska fältlinjer",
+      "energiförbrukning i hushållet",
+      "spolens varv och kärna",
+      "strömbrytare och säkringar"
+    ],
+    "calibration": {
+      "E": "Kunna namnge och beskriva enkla funktioner hos komponenter (generator, motor, transformator, säkring) samt känna igen begreppen likström/växelström och magnetpoler.",
+      "C": "Förklara hur delar samverkar i system (t.ex. elens väg från kraftverk till hushåll) och tillämpa formler för effekt och energi i beräkningar. Förstå principen bakom induktion och elektromagneters styrka.",
+      "A": "Resonera om val av tekniska lösningar och deras konsekvenser, t.ex. varför hög spänning används vid transport (energiförluster) eller riskerna med elinstallationer (brandfara) utan skydd."
+    }
+  },
+  "tek-elektroniska-komponenter": {
+    "owner_contexts": [
+      "kraftnätets uppbyggnad",
+      "spolvarvens inverkan",
+      "energieffektivitet",
+      "generatorns funktion",
+      "enkla motorer",
+      "växelströmsprinciper",
+      "järnkärnans roll",
+      "spänningsomvandling"
+    ],
+    "calibration": {
+      "E": "Kunna definiera begrepp som likström, växelström, induktion och transformator; känna igen grundläggande komponenter i en motor eller transformator; veta att likström kommer från batterier och växelström från vägguttag.",
+      "C": "Tillämpa sambandet mellan spolvarv och spänning/ström i transformatorer; förklara varför spänningen höjs i kraftnätet för att minska energiförluster; använda högerhandsregeln för att bestämma fältriktning; beskriva hur en elektromagnet eller motor fungerar i princip.",
+      "A": "Resonera kring energiförluster i elnätet och varför transformering är nödvändig för långdistansöverföring; analysera sambandet mellan ström, spänning och effekt i olika scenarier; värdera tekniska lösningar för energioverföring baserat på fysikaliska principer."
+    }
+  },
+  "tek-material-egenskaper": {
+    "owner_contexts": [
+      "modellarbetet i trä",
+      "kartongmodeller",
+      "gipsstomme",
+      "ullens isolering",
+      "bomullens fuktupptag",
+      "synteternas hållbarhet",
+      "kanvastyg",
+      "bävernylon",
+      "softshell",
+      "värmeisolerande fodrar"
+    ],
+    "calibration": {
+      "E": "Kunna namnge och känna igen grundläggande materialgrupper (natur, syntet, regenerat) samt identifiera deras ursprung (t.ex. får, trä, olja).",
+      "C": "Kunna koppla specifika materialegenskaper (t.ex. vattenavstötande, elastiskt, värmeisolerande) till lämpliga användningsområden och produkter.",
+      "A": "Kunna resonera kring materialval utifrån kravspecifikationer, miljöaspekter (t.ex. kemikalieanvändning) och livscykel, samt värdera varför ett visst material passar bättre än ett annat i en given kontext."
+    }
+  },
+  "tek-ravara-produkt": {
+    "owner_contexts": [
+      "järnhantering",
+      "glasbranschen",
+      "papperstillverkning",
+      "plastproduktion",
+      "mjölkens färd",
+      "bomullsodling",
+      "källsortering",
+      "SGU-rapporter",
+      "naturvårdsverket",
+      "grupparbete"
+    ],
+    "calibration": {
+      "E": "Kunna identifiera grundmaterial (järn, glas, plast, papper, bomull, mjölk) och ange deras ursprung eller enkla användningsområden.",
+      "C": "Beskriva tillverkningsprocessen stegvis för ett valt material och förklara hur det ska sorteras som avfall, samt lokalisera var det finns i Sverige/världen.",
+      "A": "Resonera kring kostnad, historisk utveckling och miljömässiga konsekvenser av materialvalet, samt värdera hållbarhetsaspekter i produktion och konsumtion."
+    }
+  },
+  "tek-hallfasthet": {
+    "owner_contexts": [
+      "hisslinor och vajrar",
+      "brokonstruktioner",
+      "Titanic-skeppet",
+      "limträbalkar",
+      "väderbeständiga material",
+      "triangulära fackverk",
+      "korrugerad plåt",
+      "armeringsjärn i betong"
+    ],
+    "calibration": {
+      "E": "Kunna definiera och skilja på grundbegreppen hållfasthet, beständighet och stabilitet samt känna igen exempel på drag-, tryck- och böjkrafter i vardagliga föremål.",
+      "C": "Förklara hur materialval och geometri (t.ex. balkprofiler, armeringens placering) påverkar en konstruktions förmåga att tåla specifika krafter, samt beskriva sambandet mellan material och deras egenskaper (t.ex. elastiskt vs plastiskt).",
+      "A": "Resonera om konsekvenserna av tekniska val, t.ex. varför vissa material eller förbandsmetoder (som niting vs svetsning) kan leda till konstruktionssvikt, eller hur utvidgning och korrosion påverkar livslängd och säkerhet i tekniska system."
+    }
+  },
+  "tek-konstruktion-stabilitet": {
+    "owner_contexts": [
+      "hisslinor",
+      "brokonstruktioner",
+      "Titanic",
+      "limträbalkar",
+      "väderbeständighet",
+      "solkurvor i räls",
+      "pelare och valv",
+      "korrugerad plåt"
+    ],
+    "calibration": {
+      "E": "Kunna definiera och skilja på hållfasthet, beständighet och stabilitet samt identifiera grundläggande krafter (tryck, drag, böj) i enkla situationer.",
+      "C": "Förklara hur materialval och konstruktionssätt (t.ex. balkformer, armering, trianglar) påverkar en teknisk lösning och varför vissa material passar för specifika krafter.",
+      "A": "Resonera om konsekvenser av teknikval, t.ex. varför stålbalkar ersatt trä i stora hus, eller hur korrosion och väderpåverkan påverkar konstruktionens livslängd och säkerhet."
+    }
+  },
+  "tek-teknik-och-samhalle": {
+    "owner_contexts": [
+      "överlevnad och behov",
+      "miljöpåverkan",
+      "samarbete och specialisering",
+      "naturresurser",
+      "klimat och geografi",
+      "systemtänkande",
+      "kreativ problemlösning"
+    ],
+    "calibration": {
+      "E": "Kan identifiera enkla tekniska lösningar i vardagen och beskriva deras grundläggande funktion eller syfte.",
+      "C": "Kan analysera hur tekniska lösningar samverkar i system, koppla dem till de fyra funktionerna och förstå sambandet mellan resurser och tillverkning.",
+      "A": "Kan värdera teknikutvecklingens drivkrafter och konsekvenser för individ, samhälle och miljö, samt resonera kring hållbarhet och framtida lösningar."
+    }
+  },
+  "tek-teknikhistoria": {
+    "owner_contexts": [
+      "telefonens historia",
+      "cellnätet NMT/GSM",
+      "Alexander Graham Bell",
+      "Ericsson",
+      "ångmaskinen",
+      "elektricitetens intåg",
+      "bionik",
+      "militära behov",
+      "komplexitetsökning"
+    ],
+    "calibration": {
+      "E": "Kunna definiera teknik som problemlösning och urskilja enkla tekniska system från komplexa nätverk; känna igen grundläggande historiska milstolpar (t.ex. telegraf till telefon).",
+      "C": "Förklara hur teknisk förändring sker genom mönster som 'flyttande teknik', 'gammal teknik i ny kombination' eller 'bionik'; koppla samman tekniska framsteg med specifika drivkrafter (t.ex. kapitalism eller prestige).",
+      "A": "Bedöma och resonera kring sambandet mellan teknik och samhälle; analysera hur tekniska system påverkar individen och hur historiska mönster kan användas för att förstå och förutspå framtida teknikutveckling."
+    }
+  }
+}

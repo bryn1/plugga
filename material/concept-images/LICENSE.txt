@@ -1,0 +1,18 @@
+Skola concept-image library
+Copyright (c) 2026 Sibbamala (operator of Skola)
+
+These 123 SVG files were generated programmatically by Claude Opus 4.7
+(Anthropic API) on 2026-04-20 per commit 32b7e52. Skola owns these
+Outputs under the Anthropic Commercial Terms of Service. The files
+depict universal physics and technology concepts using primitive vector
+shapes (rect, line, polyline, circle, text) styled with Tailwind color
+tokens and Arial. No third-party attribution is required for use,
+modification, or redistribution.
+
+Skola hereby licenses these files for in-app display, modification, and
+redistribution under Skola-proprietary terms (default per audit
+recommendation). Owner may relax this to CC0 1.0 Universal or CC-BY 4.0
+prior to commercial launch; relicensing decision tracked separately in
+bead sk-21aq.
+
+Provenance audit: docs/concept-images-provenance-2026-05.md (2026-05-16).
