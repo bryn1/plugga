@@ -1,0 +1,4 @@
+/* page:vinklar1 css src:vinklar1/index.html L11-L15 MC 13056 */
+        /* Sliderbas, amber-par och rutnät ligger nu i assets/portal.css.
+           Spårfärgen är unik för vinklar1 — egen regel med eget värde. */
+        .slider-purple { color: #7c3aed; --range-track-bg: #ddd6fe; }
