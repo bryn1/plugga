@@ -1,0 +1,10 @@
+/* page:tryck css src:fysik/tryck/index.html L11-L21 MC 13056 */
+        /* Flip- och scrollbar-reglerna ligger nu i assets/portal.css. */
+        /* Pulserande animation för viktiga tips */
+        @keyframes subtlePulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.02); }
+        }
+        .animate-subtle {
+            animation: subtlePulse 3s infinite ease-in-out;
+        }
