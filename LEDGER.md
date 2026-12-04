@@ -32,8 +32,14 @@ different seed differs, and a planted wrong answer-checker turns the gate RED. N
 
 ## Quiz behaviour, settled 2026-12-04 (was: an open question)
 Driven to their real ends, **all six endable quizzes and all four exam panels already ship a visible
-restart**; there is no dead end anywhere. The maths trio (Bråk, Skala, Vinklar) has an **endless** random
-question generator by design — no score panel, no terminal state, nothing to restart from.
+restart**; there is no dead end anywhere. The maths trio (Bråk, Skala, Vinklar) ran an **endless** random
+question generator — that ended with the owner's MC 13087 ruling, verbatim: **"1 rec 2. Do 20
+questions as max"**: a run now shows at most `quizLimit = 20` questions or ends when its bank is
+exhausted (all three banks hold 6 questions, so on these pages the set ends at 6), keeps score (the
+first correction per question counts), shows a result panel (`role="status"`, "Du fick X av Y rätt!")
+and offers the owner-worded "Försök igen" restart, which replays the SAME set in the SAME order — no
+re-shuffle on these pages. Run state and the restart live in `assets/core/` (`quizRunState.js`,
+`restartQuiz.js`).
 Tryck's restart **re-shuffles** the same ten questions. Owner ruling, verbatim:
 **"Change nothing — the re-shuffle is intentional"** — so position-memorisation is the point, and the
 behaviour is annotated in `assets/pages/tryck/restartQuiz.js`. Nobody may "fix" it toward the fixed-order
@@ -41,14 +47,15 @@ restarts that Universum and Ljus use; those are correct for those pages and wron
 
 ## Open questions for the owner (no work authorised)
 1. Universum: add a plain-text word list alongside the diagrams?
-2. The maths trio's quiz has no ending. Adding one (score panel + restart after N questions) is new
-   behaviour on owner content — proposed and explicitly NOT ruled; if wanted, build a throwaway first.
+2. ~~The maths trio's quiz has no ending.~~ CLOSED by the owner (MC 13087): "1 rec 2. Do 20
+   questions as max" — built as described in the Quiz-behaviour section above.
 3. Four portal files remain >600 lines **as markup** (Universum, Tryck, Ljud, Rörelse & Kraft) with the
    labelled reason comment. Content stays verbatim; widening the exception needs a new ruling.
 
 ## Card trail (this project, Mission Control parent 12995)
 13042 13044 13048 13049 13051 13053 13054 13056 13064 13065 13066 13069 13070 13071 13073
-13074 13075 13076 13077 13078 13079 13080 13083 — all knut-verified.
+13074 13075 13076 13077 13078 13079 13080 13083 — all knut-verified. 13087 (quiz ending) lands
+with the commit that appends this line; knut verifies it at close.
 
 ## Reproducing the verification
 ```

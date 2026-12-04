@@ -1,4 +1,4 @@
-/* page:brak1,skala,vinklar1 fn:checkQuizAnswer deps:- src:brak1/index.html:app-block L862-L890 MC 13056 */
+/* page:brak1,skala,vinklar1 fn:checkQuizAnswer deps:- src:brak1/index.html:app-block L862-L890 MC 13056 (poäng räddas en gång per fråga och sväng MC 13087) */
         function checkQuizAnswer() {
             const q = quizBank[currentQuizIndex];
             const userRaw = document.getElementById('quizUserInput').value.trim().toLowerCase().replace(/\s+/g, '');
@@ -12,6 +12,14 @@
             }
 
             const isCorrect = q.acceptedAnswers.some(ans => ans.toLowerCase().replace(/\s+/g, '') === userRaw);
+
+            // Poänget räknar varje fråga högst en gång per sväng: första rättningen gäller.
+            if (!quizAnswered[currentQuizIndex]) {
+                quizAnswered[currentQuizIndex] = true;
+                if (isCorrect) {
+                    quizScore++;
+                }
+            }
 
             if (isCorrect) {
                 feedback.className = "p-4 rounded-xl text-sm font-medium bg-emerald-50 text-emerald-900 border border-emerald-200";
