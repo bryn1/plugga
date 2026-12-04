@@ -82,6 +82,54 @@
                 question: "Förkorta bråket 14/21 så långt som möjligt.",
                 acceptedAnswers: ["2/3"],
                 explanation: "Både 14 och 21 finns i 7:ans tabell. Dela båda med 7: (14 ÷ 7) / (21 ÷ 7) = 2/3."
+            },
+            {
+                category: "Förlänga bråk",
+                question: "Förläng bråket 3/7 med 5. Vilket bråk får du? (Skriv svaret som t.ex. 4/6)",
+                acceptedAnswers: ["15/35"],
+                explanation: "Multiplicera både täljare och nämnare med 5: (3 × 5) / (7 × 5) = 15/35."
+            },
+            {
+                category: "Förlänga bråk",
+                question: "Förläng bråket 2/5 med 6. Vilket bråk får du? (Skriv svaret som t.ex. 4/6)",
+                acceptedAnswers: ["12/30"],
+                explanation: "Multiplicera både täljare och nämnare med 6: (2 × 6) / (5 × 6) = 12/30."
+            },
+            {
+                category: "Förkorta till enklaste form",
+                question: "Förkorta bråket 20/28 så långt som möjligt (enklaste form). Vilket bråk får du?",
+                acceptedAnswers: ["5/7"],
+                explanation: "Både 20 och 28 kan delas med 4: (20 ÷ 4) / (28 ÷ 4) = 5/7."
+            },
+            {
+                category: "Förkorta till enklaste form",
+                question: "Förkorta bråket 24/42 till enklaste form.",
+                acceptedAnswers: ["4/7"],
+                explanation: "Både 24 och 42 kan delas med 6: (24 ÷ 6) / (42 ÷ 6) = 4/7."
+            },
+            {
+                category: "Förkorta bråk",
+                question: "Förkorta bråket 21/27 så långt som möjligt.",
+                acceptedAnswers: ["7/9"],
+                explanation: "Både 21 och 27 finns i 3:ans tabell. Dela båda med 3: (21 ÷ 3) / (27 ÷ 3) = 7/9."
+            },
+            {
+                category: "Förläng till bestämd nämnare",
+                question: "Förläng bråket 2/7 så att nämnaren blir 28. Vilket bråk får du?",
+                acceptedAnswers: ["8/28"],
+                explanation: "För att få 28 i nämnaren multiplicerar vi 7 med 4. Då gör vi likadant i täljaren: 2 × 4 = 8 → 8/28."
+            },
+            {
+                category: "Förläng till bestämd nämnare",
+                question: "Förläng bråket 5/6 så att nämnaren blir 24. Vilket bråk får du?",
+                acceptedAnswers: ["20/24"],
+                explanation: "För att få 24 i nämnaren multiplicerar vi 6 med 4. Då gör vi likadant i täljaren: 5 × 4 = 20 → 20/24."
+            },
+            {
+                category: "Förläng till hundradelar",
+                question: "Förläng bråket 1/25 så att nämnaren blir 100.",
+                acceptedAnswers: ["4/100"],
+                explanation: "25 × 4 = 100. Multiplicera även täljaren med 4: 1 × 4 = 4 → 4/100 (som också är 4 %)."
             }
         ];
 

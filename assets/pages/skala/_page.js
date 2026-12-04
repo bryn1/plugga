@@ -131,6 +131,54 @@
                 question: "En nyckelpiga är 7 mm lång i verkligheten. Du ritar av den i skala 10:1. Hur många centimeter (cm) lång blir nyckelpigan på din bild?",
                 acceptedAnswers: ["7 cm", "7cm", "7 centimeter", "7"],
                 explanation: "7 mm × 10 = 70 mm = 7 cm."
+            },
+            {
+                category: "Räkna ut skalan (Förminskning)",
+                question: "En modellbåt är 15 cm lång. I verkligheten är båten 9 m (900 cm) lång. Vilken skala är modellbåten gjord i? (Skriv t.ex. 1:50)",
+                acceptedAnswers: ["1:60", "1 : 60"],
+                explanation: "Bild : Verklighet = 15 cm : 900 cm. Dela båda sidor med 15 → 1 : 60."
+            },
+            {
+                category: "Räkna ut skalan (Förminskning)",
+                question: "På en ritning är en garagevägg 6 cm hög. I verkligheten är väggen 12 m (1200 cm) hög. Vilken skala är ritningen i? (Skriv t.ex. 1:50)",
+                acceptedAnswers: ["1:200", "1 : 200"],
+                explanation: "Bild : Verklighet = 6 cm : 1200 cm. Dela båda sidor med 6 → 1 : 200."
+            },
+            {
+                category: "Räkna ut skalan (Förstoring)",
+                question: "På en bild är en bi 6 cm stor (60 mm). I verkligheten är biet 15 mm långt. Vilken skala är bilden i? (Skriv t.ex. 10:1)",
+                acceptedAnswers: ["4:1", "4 : 1"],
+                explanation: "Bild : Verklighet = 60 mm : 15 mm. Dela båda sidor med 15 → 4 : 1."
+            },
+            {
+                category: "Räkna ut skalan (Förstoring)",
+                question: "På en förstoring är ett frö 4 cm stort (40 mm). I verkligheten är fröet 5 mm stort. Vilken skala är bilden i? (Skriv t.ex. 10:1)",
+                acceptedAnswers: ["8:1", "8 : 1"],
+                explanation: "Bild : Verklighet = 40 mm : 5 mm. Dela båda sidor med 5 → 8 : 1."
+            },
+            {
+                category: "Räkna ut längd i verkligheten",
+                question: "På en karta i skala 1:50 000 är avståndet mellan torpet och sjön 4 cm. Hur många meter är det i verkligheten? (Skriv t.ex. 500 m)",
+                acceptedAnswers: ["2000 m", "2000m", "2000 meter"],
+                explanation: "4 cm × 50 000 = 200 000 cm. 200 000 cm = 2000 m."
+            },
+            {
+                category: "Räkna ut längd i verkligheten",
+                question: "På en karta i skala 1:5 000 är gårdens längd 8 cm. Hur många meter är gården i verkligheten? (Skriv t.ex. 500 m)",
+                acceptedAnswers: ["400 m", "400m", "400 meter"],
+                explanation: "8 cm × 5 000 = 40 000 cm. 40 000 cm = 400 m."
+            },
+            {
+                category: "Räkna ut längd på bild",
+                question: "Ett köksbord är 180 cm långt i verkligheten. Du ska rita bordet i skala 1:20. Hur många centimeter långt blir bordet på ritningen?",
+                acceptedAnswers: ["9 cm", "9cm", "9 centimeter", "9"],
+                explanation: "180 cm / 20 = 9 cm."
+            },
+            {
+                category: "Räkna ut längd på bild (Förstoring)",
+                question: "En geting är 5 mm lång i verkligheten. Du ritar av den i skala 12:1. Hur många centimeter (cm) lång blir getingen på din bild?",
+                acceptedAnswers: ["6 cm", "6cm", "6 centimeter", "6"],
+                explanation: "5 mm × 12 = 60 mm = 6 cm."
             }
         ];
 
