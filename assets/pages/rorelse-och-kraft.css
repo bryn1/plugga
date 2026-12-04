@@ -1,0 +1,5 @@
+/* page:rorelse-och-kraft css src:fysik/rorelse-och-kraft/index.html L32-L37 MC 13056 */
+        /* Flip- och scrollbar-reglerna ligger nu i assets/portal.css. */
+        canvas {
+            touch-action: none;
+        }
