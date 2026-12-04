@@ -1,5 +1,5 @@
-/* page:skala fn:checkQuizAnswer deps:- src:skala/index.html:app-block L947-L975 MC 13056 */
-function checkQuizAnswer() {
+/* page:brak1,skala,vinklar1 fn:checkQuizAnswer deps:- src:brak1/index.html:app-block L862-L890 MC 13056 */
+        function checkQuizAnswer() {
             const q = quizBank[currentQuizIndex];
             const userRaw = document.getElementById('quizUserInput').value.trim().toLowerCase().replace(/\s+/g, '');
             const feedback = document.getElementById('quizFeedback');

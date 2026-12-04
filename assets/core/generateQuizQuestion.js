@@ -1,5 +1,5 @@
-/* page:skala fn:generateQuizQuestion deps:- src:skala/index.html:app-block L930-L945 MC 13056 */
-function generateQuizQuestion() {
+/* page:brak1,skala,vinklar1 fn:generateQuizQuestion deps:- src:brak1/index.html:app-block L845-L860 MC 13056 */
+        function generateQuizQuestion() {
             let nextIndex;
             do {
                 nextIndex = Math.floor(Math.random() * quizBank.length);
