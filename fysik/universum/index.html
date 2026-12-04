@@ -473,6 +473,50 @@
                     </svg>
                 </div>
             </div>
+
+            <!-- Ordlista (MC 13090): de 20 godkända begreppsförklaringarna, ordagranna
+                ur det godkända utkastet utan citatkolumnerna. Texten är alltid riktiga
+                ord i sidan — knappen skapar eller tar bort ingenting, den döljer panelen
+                bara visuellt (Tailwind sr-only), så Ctrl-F och skärmläsare läser den
+                även när listan är ihopfälld. -->
+            <div class="bg-slate-900/90 border border-slate-800 rounded-2xl p-6 shadow-xl">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div>
+                        <h3 id="textlista-heading" class="text-xl font-bold text-indigo-300 flex items-center gap-2">
+                            <span>📚</span> Textlista – alla 20 begreppen
+                        </h3>
+                        <p class="text-xs sm:text-sm text-slate-400 mt-1">
+                            Öppna listan med knappen. Texten finns i sidan även när listan är
+                            dold — det går att söka på orden med Ctrl-F ändå.
+                        </p>
+                    </div>
+                    <button onclick="toggleTextlista()" id="btn-textlista" aria-expanded="false" aria-controls="textlista-panel" class="text-xs px-3 py-1.5 rounded-lg bg-sky-600 hover:bg-sky-500 text-white font-semibold transition shrink-0 self-start">
+                        Visa textlista
+                    </button>
+                </div>
+                <dl id="textlista-panel" aria-labelledby="textlista-heading" class="sr-only mt-4">
+                    <div class="py-2 border-b border-slate-800/60 last:border-0"><dt class="text-sm font-bold text-purple-300">Solsystemet (planeternas ordning)</dt><dd class="text-slate-300 text-sm leading-relaxed">Solen är i centrum av vårt solsystem och planeterna rör sig runt solen i ordningen Merkurius, Venus, Jorden, Mars, Jupiter, Saturnus, Uranus, Neptunus — med dvärgplaneten Pluto längst ut.</dd></div>
+                    <div class="py-2 border-b border-slate-800/60 last:border-0"><dt class="text-sm font-bold text-purple-300">Stenplaneter</dt><dd class="text-slate-300 text-sm leading-relaxed">Stenplaneter är de fyra inre, små planeterna med fast yta — Merkurius, Venus, Jorden och Mars — och minst är Merkurius.</dd></div>
+                    <div class="py-2 border-b border-slate-800/60 last:border-0"><dt class="text-sm font-bold text-purple-300">Gasjättar</dt><dd class="text-slate-300 text-sm leading-relaxed">Gasjättar är de fyra yttre, stora planeterna utan fast yta — Jupiter, Saturnus, Uranus och Neptunus — och störst är Jupiter, som har sin röda fläck.</dd></div>
+                    <div class="py-2 border-b border-slate-800/60 last:border-0"><dt class="text-sm font-bold text-purple-300">Asteroidbältet</dt><dd class="text-slate-300 text-sm leading-relaxed">Asteroidbältet ligger mellan Mars och Jupiter och består av stora stenar och dvärgplaneter, till exempel Pluto.</dd></div>
+                    <div class="py-2 border-b border-slate-800/60 last:border-0"><dt class="text-sm font-bold text-purple-300">Asteroid</dt><dd class="text-slate-300 text-sm leading-relaxed">En asteroid är stora stenar och klippblock, som de som finns i asteroidbältet.</dd></div>
+                    <div class="py-2 border-b border-slate-800/60 last:border-0"><dt class="text-sm font-bold text-purple-300">Dvärgplanet</dt><dd class="text-slate-300 text-sm leading-relaxed">En dvärgplanet är en mycket stor asteroid, till exempel Pluto.</dd></div>
+                    <div class="py-2 border-b border-slate-800/60 last:border-0"><dt class="text-sm font-bold text-purple-300">Fusion</dt><dd class="text-slate-300 text-sm leading-relaxed">Fusion är processen i solens kärna där vätekärnor slås ihop till heliumkärnor och energi skapas; solen består mest av väte (H) och helium (He).</dd></div>
+                    <div class="py-2 border-b border-slate-800/60 last:border-0"><dt class="text-sm font-bold text-purple-300">Grundämnen (skapandet av)</dt><dd class="text-slate-300 text-sm leading-relaxed">Stjärnor bildar tyngre grundämnen via fusion upp till grundämne 26, järn, medan tyngre ämnen som guld och silver kräver en supernovaexplosion.</dd></div>
+                    <div class="py-2 border-b border-slate-800/60 last:border-0"><dt class="text-sm font-bold text-purple-300">Solfläckar</dt><dd class="text-slate-300 text-sm leading-relaxed">Solfläckar är mindre varma områden på solens yta.</dd></div>
+                    <div class="py-2 border-b border-slate-800/60 last:border-0"><dt class="text-sm font-bold text-purple-300">Protuberanser</dt><dd class="text-slate-300 text-sm leading-relaxed">Protuberanser är utbrott som kastar ut partiklar; de skapar norrsken på jorden och kan skada elektronik.</dd></div>
+                    <div class="py-2 border-b border-slate-800/60 last:border-0"><dt class="text-sm font-bold text-purple-300">Geocentrisk världsbild</dt><dd class="text-slate-300 text-sm leading-relaxed">Den geocentriska världsbilden är den gamla tron att Jorden är i universums centrum och att allt kretsar runt oss.</dd></div>
+                    <div class="py-2 border-b border-slate-800/60 last:border-0"><dt class="text-sm font-bold text-purple-300">Heliocentrisk världsbild</dt><dd class="text-slate-300 text-sm leading-relaxed">I den heliocentriska världsbilden är Solen i centrum av vårt solsystem och planeterna rör sig runt solen.</dd></div>
+                    <div class="py-2 border-b border-slate-800/60 last:border-0"><dt class="text-sm font-bold text-purple-300">Big Bang</dt><dd class="text-slate-300 text-sm leading-relaxed">Enligt den nuvarande världsbilden uppstod universum ur Big Bang, har inget centrum och fortsätter att utvidgas (expandera).</dd></div>
+                    <div class="py-2 border-b border-slate-800/60 last:border-0"><dt class="text-sm font-bold text-purple-300">Ljusets hastighet</dt><dd class="text-slate-300 text-sm leading-relaxed">Ljusets hastighet är 300 000 km/s i rymden.</dd></div>
+                    <div class="py-2 border-b border-slate-800/60 last:border-0"><dt class="text-sm font-bold text-purple-300">Ljusår</dt><dd class="text-slate-300 text-sm leading-relaxed">Ett ljusår är ett mått på avstånd i rymden: den sträcka som ljuset hinner färdas på ett år (cirka 9,5 biljoner kilometer).</dd></div>
+                    <div class="py-2 border-b border-slate-800/60 last:border-0"><dt class="text-sm font-bold text-purple-300">Karlavagnen &amp; Polstjärnan</dt><dd class="text-slate-300 text-sm leading-relaxed">För att hitta Polstjärnan, som alltid visar rakt mot norr, tar man avståndet mellan de två bakersta stjärnorna i Karlavagnens „korg“ och förlänger det 5 gånger uppåt.</dd></div>
+                    <div class="py-2 border-b border-slate-800/60 last:border-0"><dt class="text-sm font-bold text-purple-300">Nebulosa</dt><dd class="text-slate-300 text-sm leading-relaxed">Nebulosa är stora gasmoln i rymden där nya stjärnor föds.</dd></div>
+                    <div class="py-2 border-b border-slate-800/60 last:border-0"><dt class="text-sm font-bold text-purple-300">Supernova</dt><dd class="text-slate-300 text-sm leading-relaxed">En supernova är en mycket stor ljusstark stjärna som exploderar och skapar guld och silver.</dd></div>
+                    <div class="py-2 border-b border-slate-800/60 last:border-0"><dt class="text-sm font-bold text-purple-300">Komet</dt><dd class="text-slate-300 text-sm leading-relaxed">En komet är en stor is- och snöboll i oval bana runt solen som får svans nära solen.</dd></div>
+                    <div class="py-2 border-b border-slate-800/60 last:border-0"><dt class="text-sm font-bold text-purple-300">Meteor &amp; Meteorit</dt><dd class="text-slate-300 text-sm leading-relaxed">En meteor brinner upp i jordens atmosfär (‛ej oss når’), medan en meteorit slår ner på jordytan och gör en krater (‛ända hit’).</dd></div>
+                </dl>
+            </div>
         </section>
 
         <!-- SEKTION 2: FLASHCARDS (Begreppsträning) -->
@@ -601,6 +645,7 @@
     <script defer src="../../assets/pages/universum/nextQuestion.js"></script>
     <script defer src="../../assets/pages/universum/showQuizResult.js"></script>
     <script defer src="../../assets/pages/universum/restartQuiz.js"></script>
+    <script defer src="../../assets/pages/universum/toggleTextlista.js"></script>
     <script defer src="../../assets/pages/universum/_page.js"></script>
 <!-- hygiene: markup-only portal file, verbatim owner content (MC 13056) -->
 </body>
