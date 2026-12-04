@@ -1,0 +1,7 @@
+/* page:skala css residual portal styles, verbatim from skala/index.html L11-L16 MC 13056 */
+
+        /* Sliderbas, amber-par och rutnät ligger nu i assets/portal.css.
+           Spårfärgerna är unika för skala — egna regler med egna värden. */
+        .slider-blue { color: #2563eb; --range-track-bg: #bfdbfe; }
+        .slider-emerald { color: #059669; --range-track-bg: #a7f3d0; }
+        
